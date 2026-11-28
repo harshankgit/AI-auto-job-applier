@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-11-28 12:36:32",
+ "generated_at": "2026-11-28 13:06:38",
  "candidates": {
   "harshank": {
    "submitted": 147,
    "submitted_companies": 138,
-   "failed": 965,
+   "failed": 966,
    "reasons": {
     "needs_answer": 543,
-    "captcha": 174,
+    "captcha": 175,
     "form_rejected": 144,
     "error": 47,
     "unconfirmed": 33,
@@ -1546,6 +1546,20 @@
     }
    ],
    "failures": [
+    {
+     "company": "Snowflake",
+     "title": "Forward Deployed Engineer, Frontier Engineering",
+     "location": "IN-Bangalore-MSO",
+     "status": "CAPTCHA_BLOCKED",
+     "applied_at": "2026-11-28 12:51:04",
+     "url": "https://jobs.ashbyhq.com/snowflake/a276eb40-644b-4384-9d9a-bae1c263baa6",
+     "source": "ashby",
+     "score": 40.0,
+     "category": "captcha",
+     "why": "The site showed a captcha (robot check) that only a human can solve.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Array Behavioral Care",
      "title": "Automation Software Engineer",
@@ -7527,20 +7541,6 @@
       "Current Location:"
      ],
      "company_later_succeeded": true
-    },
-    {
-     "company": "Warner Music Group",
-     "title": "Software Engineer",
-     "location": "Bangalore",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-20 12:57:56",
-     "url": "https://jobs.lever.co/wmg/23de721a-6770-4f63-8287-6b45c1719415",
-     "source": "lever",
-     "score": 60.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
