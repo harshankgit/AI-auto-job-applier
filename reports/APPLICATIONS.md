@@ -1,10 +1,10 @@
 # AI Job Application Report
 
-**Report updated (UTC):** 2026-11-29 12:41:36
-**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-11-29 11:48:33
+**Report updated (UTC):** 2026-11-29 13:11:43
+**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-11-29 12:55:05
 **Companies applied to (all candidates):** 286
 **Applications submitted (page-confirmed):** 291
-**Total attempts logged:** 2110
+**Total attempts logged:** 2112
 
 > Only applications the job site itself confirmed are counted as done.
 > Every form value came from the candidate's own resume or their
@@ -14,8 +14,8 @@
 
 | Candidate | Companies done | Applications submitted | Total attempts | Not gone through | Dry runs |
 | --- | --- | --- | --- | --- | --- |
-| **Harshank Kanungo** | **144** | 147 | 1142 | 979 | 10 |
-| **Divya Kanungo** | **142** | 144 | 968 | 809 | 10 |
+| **Harshank Kanungo** | **144** | 147 | 1143 | 980 | 10 |
+| **Divya Kanungo** | **142** | 144 | 969 | 810 | 10 |
 
 ## Every company applied to - full details
 
@@ -313,7 +313,7 @@
 | Outcome | Count | Meaning |
 | --- | --- | --- |
 | [INCOMPLETE] FAILED_VALIDATION | 1224 | Form asked something we had no resume fact for - not submitted |
-| [CAPTCHA] CAPTCHA_BLOCKED | 370 | Form was filled but a captcha needs a human to clear it |
+| [CAPTCHA] CAPTCHA_BLOCKED | 372 | Form was filled but a captcha needs a human to clear it |
 | [APPLIED] SUBMITTED | 291 | Application sent and confirmed by the company's site |
 | [ERROR] ERROR | 149 | Technical failure - not submitted |
 | [CLOSED] CLOSED | 45 | Posting was closed by the time we opened it |
@@ -340,7 +340,7 @@
 | Experience | 3 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2024) |
 
-### Companies done: 144 (153 applications out of 1142 attempts)
+### Companies done: 144 (153 applications out of 1143 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -803,7 +803,7 @@
 - **Thumbtack**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
 - **Protege**: for your interest! Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
 
-### Attempts that did not go through (989)
+### Attempts that did not go through (990)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1796,6 +1796,7 @@
 | 2026-11-29 10:51:39 | SearchApi | Frontend Engineer & UI Designer (Developer Tooling) | Remote - Lithuania | [ERROR] ERROR | no form fields found on the apply page (form on main page) | 0 | - | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/SearchApi/597a1f05-d9bd-4827-82f1-794c0d861fff/application) | noform-searchapi.png |
 | 2026-11-29 11:33:39 | Ncontracts | Software Developer L5 | Remote | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: City/State | 15 | City/State (could not set), What are your preferred pronouns? (EEO/demographic field - intentionally not answered) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/ncontracts/142b0d39-5d02-45b5-a835-5cb74f3590bf/application) | missing-ncontracts.png |
 | 2026-11-29 11:48:33 | Crux | AI Product Engineer | Remote (US) | [ERROR] ERROR | no form fields found on the apply page (form on main page) | 0 | - | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/cruxclimate/de7fb381-026b-420a-8366-f04dffd64f61/application) | noform-cruxclimate.png |
+| 2026-11-29 12:46:49 | Poncho Hospitality Pvt. Ltd. | Front-end Engineer/Web Developer (SDE 1 & 2) | Bangalore, Karnātaka, India | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (hcaptcha challenge visible (1440x900)) - a human must clear it | 10 | Select country calling code: India (could not set), Photo (photo/image upload - the resume PDF does not belong here), Cover letter (optional cover-letter upload - the resume belongs in the resume slot), Overall and Relevant work Experience. (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://box8.recruitee.com/o/frontend-engineerweb-developer-sde-1-2/c/new) | after-box8-178180.png |
 
 ### Companies touched for this candidate
 
@@ -2161,6 +2162,7 @@
 | Unacademy | smartrecruiters | no | 1 | 0 | not yet |
 | Lendingkart | smartrecruiters | no | 1 | 0 | not yet |
 | ServiceNow | smartrecruiters | no | 1 | 0 | not yet |
+| Poncho Hospitality Pvt. Ltd. | recruitee | no | 1 | 0 | not yet |
 
 ---
 
@@ -2182,7 +2184,7 @@
 | Experience | 1 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2026) |
 
-### Companies done: 142 (149 applications out of 968 attempts)
+### Companies done: 142 (149 applications out of 969 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2635,7 +2637,7 @@
 - **Clipboard**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
 - **Protege**: for your interest! Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
 
-### Attempts that did not go through (819)
+### Attempts that did not go through (820)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3458,6 +3460,7 @@
 | 2026-11-29 10:21:14 | HackerRank | Software Engineer | Kurnool, AP, India (Remote) | [ERROR] ERROR | could not load https://jobs.smartrecruiters.com/HackerRank/743999791095679 | 0 | - | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/HackerRank/743999791095679) | loadfail-HackerRank.png |
 | 2026-11-29 10:21:24 | Shipsy | Software Engineer (Fullstack/NodeJs/ReactJs) | Gurugram, HR, India | [ERROR] ERROR | could not load https://jobs.smartrecruiters.com/oneclick-ui/company/Shipsy/publication/1389660f-f5c2-47dc-9ce6-64273137b832?dcr_ci=Shipsy | 0 | - | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Shipsy/744000002694405) | loadfail-Shipsy.png |
 | 2026-11-29 11:33:38 | Secfix | Backend Engineer – GTM Engineering (Fresh grad, India) | Remote - India | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: What is your final bachelor CGPA? Please convert it to the 10-point scale (e.g. 9.2 / 10). If | 8 | What is your final bachelor CGPA? Please convert it to the 10-point scale (e.g. 9.2 / 10). If you haven't graduated yet, state your current CGPA. (could not set) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/secfix/583140f4-b26c-47b4-a9be-c7a88dc3c0f5/application) | missing-secfix.png |
+| 2026-11-29 12:55:05 | Poncho Hospitality Pvt. Ltd. | Front-end Engineer/Web Developer (SDE 1 & 2) | Bangalore, Karnātaka, India | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (hcaptcha challenge visible (1440x900)) - a human must clear it | 10 | Select country calling code: India (could not set), Photo (photo/image upload - the resume PDF does not belong here), Cover letter (optional cover-letter upload - the resume belongs in the resume slot), Overall and Relevant work Experience. (brain: no resume fact or job fact grounds this question) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://box8.recruitee.com/o/frontend-engineerweb-developer-sde-1-2/c/new) | after-box8-178180.png |
 
 ### Companies touched for this candidate
 
@@ -3802,6 +3805,7 @@
 | Cars24 | smartrecruiters | no | 1 | 0 | not yet |
 | Quest Global Technologies | smartrecruiters | no | 1 | 1 | DONE |
 | InterviewBit | smartrecruiters | no | 1 | 1 | DONE |
+| Poncho Hospitality Pvt. Ltd. | recruitee | no | 1 | 0 | not yet |
 
 ---
 

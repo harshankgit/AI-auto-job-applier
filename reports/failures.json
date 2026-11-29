@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-11-29 12:41:36",
+ "generated_at": "2026-11-29 13:11:43",
  "candidates": {
   "harshank": {
    "submitted": 147,
    "submitted_companies": 138,
-   "failed": 979,
+   "failed": 980,
    "reasons": {
     "needs_answer": 544,
-    "captcha": 177,
+    "captcha": 178,
     "form_rejected": 144,
     "error": 57,
     "unconfirmed": 33,
@@ -1546,6 +1546,20 @@
     }
    ],
    "failures": [
+    {
+     "company": "Poncho Hospitality Pvt. Ltd.",
+     "title": "Front-end Engineer/Web Developer (SDE 1 & 2)",
+     "location": "Bangalore, Karnātaka, India",
+     "status": "CAPTCHA_BLOCKED",
+     "applied_at": "2026-11-29 12:46:49",
+     "url": "https://box8.recruitee.com/o/frontend-engineerweb-developer-sde-1-2",
+     "source": "recruitee",
+     "score": 80.0,
+     "category": "captcha",
+     "why": "The site showed a captcha (robot check) that only a human can solve.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Crux",
      "title": "AI Product Engineer",
@@ -7515,20 +7529,6 @@
       "What is your current notice period?"
      ],
      "company_later_succeeded": false
-    },
-    {
-     "company": "Warner Music Group",
-     "title": "Software Engineer  - .NET Core Backend",
-     "location": "Bangalore",
-     "status": "ERROR",
-     "applied_at": "2026-11-20 13:59:10",
-     "url": "https://jobs.lever.co/wmg/9ddb5708-7ae8-4fbe-9179-331b1998a30e",
-     "source": "lever",
-     "score": 60.0,
-     "category": "unconfirmed",
-     "why": "Submit was clicked but the site never showed a confirmation (often an email security code / OTP step).",
-     "blocking": [],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
@@ -9068,10 +9068,10 @@
   "divya": {
    "submitted": 144,
    "submitted_companies": 137,
-   "failed": 809,
+   "failed": 810,
    "reasons": {
     "needs_answer": 444,
-    "captcha": 193,
+    "captcha": 194,
     "form_rejected": 92,
     "error": 31,
     "unconfirmed": 28,
@@ -10570,6 +10570,20 @@
     }
    ],
    "failures": [
+    {
+     "company": "Poncho Hospitality Pvt. Ltd.",
+     "title": "Front-end Engineer/Web Developer (SDE 1 & 2)",
+     "location": "Bangalore, Karnātaka, India",
+     "status": "CAPTCHA_BLOCKED",
+     "applied_at": "2026-11-29 12:55:05",
+     "url": "https://box8.recruitee.com/o/frontend-engineerweb-developer-sde-1-2",
+     "source": "recruitee",
+     "score": 75.0,
+     "category": "captcha",
+     "why": "The site showed a captcha (robot check) that only a human can solve.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Secfix",
      "title": "Backend Engineer – GTM Engineering (Fresh grad, India)",
@@ -16592,25 +16606,6 @@
       "Phone"
      ],
      "company_later_succeeded": true
-    },
-    {
-     "company": "Ncontracts",
-     "title": "Software Developer - L4",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-20 12:15:38",
-     "url": "https://jobs.ashbyhq.com/ncontracts/26450edb-10ca-4286-81f6-7203f177c122",
-     "source": "ashby",
-     "score": 62.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Address",
-      "Desired Salary: (bot could not click/type it)",
-      "Referral Source?",
-      "I certify that I, the undersigned applicant, have personally completed this application. I further certify that I have not knowingly withheld any information that might adversely affect my changes for employment and that the answers given by me are true and complete to the best of my knowledge. I understand that any omission or misstatement of fact on this application, or in any interview or document used to secure employment shall be grounds for rejection of this application or for immediate discharge if I am employed, regardless of the time elapsed before discovery. I hereby authorize Ncontracts and any of its subsidiaries (the “Company”) to investigate all statements given in this application, including my references, work record, and educations as well as all other matters related to my suitability for employment, and unless otherwise noted, to contact my present and former employers. I also authorize the references and employers I have listed to disclose to the Company any and all documents and other information related to my work records and employment, without giving me prior notice of disclosure. In addition, I hereby release the Company, my present and former employers and all other persons and entities from any and all claims, demands or liabilities arising out of or in any way related to such investigation or disclosure. I understand that nothing in this application or communicated during any interview creates a contract for employment between me and Ncontracts or any of its subsidiaries (the “Company”). I further understand that if hired, my employment with the company is at will, and that I or the Company may terminate my employment at any time without notice and without any reason. I understand that no promises or representations to the contrary are binding on the Company unless made in writing and signed by me and the CEO or an authorized representative of Ncontracts."
-     ],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
