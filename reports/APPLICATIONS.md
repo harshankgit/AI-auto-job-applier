@@ -1,10 +1,10 @@
 # AI Job Application Report
 
-**Report updated (UTC):** 2026-11-29 12:11:29
-**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-11-29 09:41:12
+**Report updated (UTC):** 2026-11-29 12:41:36
+**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-11-29 11:48:33
 **Companies applied to (all candidates):** 286
 **Applications submitted (page-confirmed):** 291
-**Total attempts logged:** 2094
+**Total attempts logged:** 2110
 
 > Only applications the job site itself confirmed are counted as done.
 > Every form value came from the candidate's own resume or their
@@ -14,8 +14,8 @@
 
 | Candidate | Companies done | Applications submitted | Total attempts | Not gone through | Dry runs |
 | --- | --- | --- | --- | --- | --- |
-| **Harshank Kanungo** | **144** | 147 | 1131 | 968 | 10 |
-| **Divya Kanungo** | **142** | 144 | 963 | 804 | 10 |
+| **Harshank Kanungo** | **144** | 147 | 1142 | 979 | 10 |
+| **Divya Kanungo** | **142** | 144 | 968 | 809 | 10 |
 
 ## Every company applied to - full details
 
@@ -312,10 +312,10 @@
 
 | Outcome | Count | Meaning |
 | --- | --- | --- |
-| [INCOMPLETE] FAILED_VALIDATION | 1222 | Form asked something we had no resume fact for - not submitted |
+| [INCOMPLETE] FAILED_VALIDATION | 1224 | Form asked something we had no resume fact for - not submitted |
 | [CAPTCHA] CAPTCHA_BLOCKED | 370 | Form was filled but a captcha needs a human to clear it |
 | [APPLIED] SUBMITTED | 291 | Application sent and confirmed by the company's site |
-| [ERROR] ERROR | 135 | Technical failure - not submitted |
+| [ERROR] ERROR | 149 | Technical failure - not submitted |
 | [CLOSED] CLOSED | 45 | Posting was closed by the time we opened it |
 | [DRY RUN] SKIPPED | 20 | Dry run - filled but deliberately not submitted |
 | [DUPLICATE] ALREADY_APPLIED | 11 | Company site says this candidate already applied |
@@ -340,7 +340,7 @@
 | Experience | 3 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2024) |
 
-### Companies done: 144 (153 applications out of 1131 attempts)
+### Companies done: 144 (153 applications out of 1142 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -803,7 +803,7 @@
 - **Thumbtack**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
 - **Protege**: for your interest! Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
 
-### Attempts that did not go through (978)
+### Attempts that did not go through (989)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1785,6 +1785,17 @@
 | 2026-11-28 12:51:04 | Snowflake | Forward Deployed Engineer, Frontier Engineering | IN-Bangalore-MSO | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (recaptcha challenge visible (400x580)) - a human must clear it | 16 | - | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/snowflake/a276eb40-644b-4384-9d9a-bae1c263baa6/application) | after-snowflake-a276eb40-644b-4384-9d9a-bae1c263baa6.png |
 | 2026-11-29 08:15:25 | Atlan | AI Native Builder - Frontend | India | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (recaptcha challenge visible (400x580)) - a human must clear it | 17 | Cover Letter (optional cover-letter upload - the resume belongs in the resume slot) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/atlan/dbb8cec5-f9b8-46af-bbbe-9638c5646638/application) | after-atlan-dbb8cec5-f9b8-46af-bbbe-9638c5646638.png |
 | 2026-11-29 09:41:12 | Wonderful | Forward Deployed Engineer | India | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (recaptcha challenge visible (400x580)) - a human must clear it | 10 | - | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/wonderful/486126ff-8df1-485c-b136-f221968b4559/application) | after-wonderful-486126ff-8df1-485c-b136-f221968b4559.png |
+| 2026-11-29 10:12:16 | Shipsy | Software Engineer (Fullstack/NodeJs/ReactJs) | Gurugram, HR, India | [ERROR] ERROR | could not load https://jobs.smartrecruiters.com/oneclick-ui/company/Shipsy/publication/1389660f-f5c2-47dc-9ce6-64273137b832?dcr_ci=Shipsy | 0 | - | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/Shipsy/744000002694405) | loadfail-Shipsy.png |
+| 2026-11-29 10:12:17 | Sardine | Software Engineer - Backend | India | [ERROR] ERROR | no form fields found on the apply page (form on main page) | 0 | - | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/sardine/2524d206-42cb-4202-8d85-59e47c72d704/application) | noform-sardine.png |
+| 2026-11-29 10:21:12 | Secfix | Backend Engineer – GTM Engineering (Fresh grad, India) | Remote - India | [ERROR] ERROR | could not load https://jobs.ashbyhq.com/secfix/583140f4-b26c-47b4-a9be-c7a88dc3c0f5/application | 0 | - | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/secfix/583140f4-b26c-47b4-a9be-c7a88dc3c0f5/application) | loadfail-secfix.png |
+| 2026-11-29 10:21:12 | Eurofins | .Net Fullstack Developer | Bengaluru, KA, India | [ERROR] ERROR | could not load https://jobs.smartrecruiters.com/Eurofins/744000163285909 | 0 | - | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/Eurofins/744000163285909) | loadfail-Eurofins.png |
+| 2026-11-29 10:21:13 | Quest Global Technologies | Node.js Developer | Indore, Madhya Pradesh, India (Remote) | [ERROR] ERROR | could not load https://jobs.smartrecruiters.com/QuESTGlobalTechnologies/743999738287709 | 0 | - | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/QuESTGlobalTechnologies/743999738287709) | loadfail-QuESTGlobalTechnologies.png |
+| 2026-11-29 10:21:14 | Granica | Software Engineer, Data Platform (Bengaluru) | Bengaluru Urban | [ERROR] ERROR | could not load https://jobs.ashbyhq.com/granica/8712e354-0bd6-4706-8d30-45b6ff4bf7d4/application | 0 | - | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/granica/8712e354-0bd6-4706-8d30-45b6ff4bf7d4/application) | loadfail-granica.png |
+| 2026-11-29 10:21:15 | InterviewBit | Software Engineer | Pune, MH, India | [ERROR] ERROR | could not load https://jobs.smartrecruiters.com/InterviewBit/108121718 | 0 | - | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/InterviewBit/108121718) | loadfail-InterviewBit.png |
+| 2026-11-29 10:36:29 | Spellbook | Product Engineer | Remote - Ontario | [ERROR] ERROR | no form fields found on the apply page (form on main page) | 0 | - | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/spellbook.com/381788d0-507c-4232-b9ca-8c5b39070276/application) | noform-spellbook.com.png |
+| 2026-11-29 10:51:39 | SearchApi | Frontend Engineer & UI Designer (Developer Tooling) | Remote - Lithuania | [ERROR] ERROR | no form fields found on the apply page (form on main page) | 0 | - | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/SearchApi/597a1f05-d9bd-4827-82f1-794c0d861fff/application) | noform-searchapi.png |
+| 2026-11-29 11:33:39 | Ncontracts | Software Developer L5 | Remote | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: City/State | 15 | City/State (could not set), What are your preferred pronouns? (EEO/demographic field - intentionally not answered) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/ncontracts/142b0d39-5d02-45b5-a835-5cb74f3590bf/application) | missing-ncontracts.png |
+| 2026-11-29 11:48:33 | Crux | AI Product Engineer | Remote (US) | [ERROR] ERROR | no form fields found on the apply page (form on main page) | 0 | - | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/cruxclimate/de7fb381-026b-420a-8366-f04dffd64f61/application) | noform-cruxclimate.png |
 
 ### Companies touched for this candidate
 
@@ -1813,7 +1824,11 @@
 | OpenAI | ashby | no | 6 | 3 | DONE |
 | Stripe | greenhouse | no | 5 | 0 | not yet |
 | Plotline | ashby | no | 5 | 0 | not yet |
+| Secfix | ashby | no | 5 | 0 | not yet |
 | Handshake | ashby | no | 5 | 1 | DONE |
+| Spellbook | ashby | no | 5 | 0 | not yet |
+| Ncontracts | ashby | no | 5 | 0 | not yet |
+| Crux | ashby | no | 5 | 0 | not yet |
 | Horizon3 AI | ashby | no | 5 | 1 | DONE |
 | Hopper | ashby | no | 5 | 0 | not yet |
 | Turing | greenhouse | no | 4 | 1 | DONE |
@@ -1828,8 +1843,8 @@
 | Provenir | ashby | no | 4 | 0 | not yet |
 | Merge Money Ltd. | ashby | no | 4 | 0 | not yet |
 | Anyone AI | ashby | no | 4 | 0 | not yet |
+| Sardine | ashby | no | 4 | 1 | DONE |
 | G2 | ashby | no | 4 | 0 | not yet |
-| Secfix | ashby | no | 4 | 0 | not yet |
 | Commure | ashby | no | 4 | 0 | not yet |
 | Socure | ashby | no | 4 | 0 | not yet |
 | Parspec | ashby | no | 4 | 1 | DONE |
@@ -1839,16 +1854,15 @@
 | Kong | ashby | no | 4 | 1 | DONE |
 | SPAN | ashby | no | 4 | 1 | DONE |
 | Certa | ashby | no | 4 | 0 | not yet |
+| Granica | ashby | no | 4 | 1 | DONE |
 | Protegrity | ashby | no | 4 | 0 | not yet |
-| Spellbook | ashby | no | 4 | 0 | not yet |
+| SearchApi | ashby | no | 4 | 1 | DONE |
 | Techtorch | ashby | no | 4 | 0 | not yet |
 | Silver.dev | ashby | no | 4 | 1 | DONE |
 | Talkiatry | ashby | no | 4 | 0 | not yet |
-| Ncontracts | ashby | no | 4 | 0 | not yet |
 | MultiplyMii | ashby | no | 4 | 0 | not yet |
 | TensorWave | ashby | no | 4 | 1 | DONE |
 | OpenRouter | ashby | no | 4 | 1 | DONE |
-| Crux | ashby | no | 4 | 0 | not yet |
 | Mudflap | ashby | no | 4 | 0 | not yet |
 | Second Front Systems | ashby | no | 4 | 0 | not yet |
 | Thumbtack | ashby | no | 4 | 1 | DONE |
@@ -1880,13 +1894,10 @@
 | Pear VC | ashby | no | 3 | 1 | DONE |
 | 3Y Health | ashby | no | 3 | 1 | DONE |
 | Plane Software, Inc. | ashby | no | 3 | 1 | DONE |
-| Sardine | ashby | no | 3 | 1 | DONE |
 | Litmus | ashby | no | 3 | 1 | DONE |
 | Allata | lever | no | 3 | 0 | not yet |
 | Nightfall AI | ashby | no | 3 | 0 | not yet |
 | CertifyOS | ashby | no | 3 | 0 | not yet |
-| Granica | ashby | no | 3 | 1 | DONE |
-| SearchApi | ashby | no | 3 | 1 | DONE |
 | The Job Sauce | ashby | no | 3 | 1 | DONE |
 | Wormhole Labs | ashby | no | 3 | 1 | DONE |
 | Constructor | ashby | no | 3 | 1 | DONE |
@@ -1904,6 +1915,9 @@
 | Snowflake | ashby | no | 3 | 0 | not yet |
 | Atlan | ashby | no | 3 | 0 | not yet |
 | Wonderful | ashby | no | 3 | 0 | not yet |
+| Shipsy | smartrecruiters | no | 3 | 0 | not yet |
+| Quest Global Technologies | smartrecruiters | no | 3 | 0 | not yet |
+| InterviewBit | smartrecruiters | no | 3 | 0 | not yet |
 | Starburst | greenhouse | no | 2 | 0 | not yet |
 | Coinbase | greenhouse | no | 2 | 0 | not yet |
 | Databricks | greenhouse | no | 2 | 0 | not yet |
@@ -2036,11 +2050,9 @@
 | Endava | smartrecruiters | no | 2 | 0 | not yet |
 | GRID eSports GmbH | recruitee | no | 2 | 0 | not yet |
 | Holepunch | recruitee | no | 2 | 0 | not yet |
+| Eurofins | smartrecruiters | no | 2 | 1 | DONE |
 | HackerRank | smartrecruiters | no | 2 | 0 | not yet |
 | Sutherland | smartrecruiters | no | 2 | 0 | not yet |
-| Shipsy | smartrecruiters | no | 2 | 0 | not yet |
-| Quest Global Technologies | smartrecruiters | no | 2 | 0 | not yet |
-| InterviewBit | smartrecruiters | no | 2 | 0 | not yet |
 | LangChain | ashby | no | 1 | 1 | DONE |
 | Baseten | ashby | no | 1 | 0 | not yet |
 | Mercury | greenhouse | no | 1 | 0 | not yet |
@@ -2149,7 +2161,6 @@
 | Unacademy | smartrecruiters | no | 1 | 0 | not yet |
 | Lendingkart | smartrecruiters | no | 1 | 0 | not yet |
 | ServiceNow | smartrecruiters | no | 1 | 0 | not yet |
-| Eurofins | smartrecruiters | no | 1 | 1 | DONE |
 
 ---
 
@@ -2171,7 +2182,7 @@
 | Experience | 1 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2026) |
 
-### Companies done: 142 (149 applications out of 963 attempts)
+### Companies done: 142 (149 applications out of 968 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2624,7 +2635,7 @@
 - **Clipboard**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
 - **Protege**: for your interest! Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
 
-### Attempts that did not go through (814)
+### Attempts that did not go through (819)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3442,6 +3453,11 @@
 | 2026-11-28 04:29:01 | Array Behavioral Care | Automation Software Engineer | Nationwide Remote | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission ('required field') | 10 | What is your current age? (brain: no resume fact or job fact grounds this question), What is your gender identity? (EEO/demographic field - intentionally not answered), Do you identify as transgender? (EEO/demographic field - intentionally not answered), How do you identify your sexual orientation? Please select all that apply. - Bisexual (EEO/demographic field - intentionally not answered) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/array-behavioral-care/25961085-3e73-4dad-87b8-18bde439eb6a/application) | after-array-behavioral-care-25961085-3e73-4dad-87b8-18bde439eb6a.png |
 | 2026-11-29 08:15:25 | Atlan | AI Native Builder - Frontend | India | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (recaptcha challenge visible (400x580)) - a human must clear it | 17 | Cover Letter (optional cover-letter upload - the resume belongs in the resume slot) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/atlan/dbb8cec5-f9b8-46af-bbbe-9638c5646638/application) | after-atlan-dbb8cec5-f9b8-46af-bbbe-9638c5646638.png |
 | 2026-11-29 08:54:08 | Wonderful | Forward Deployed Engineer | India | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (recaptcha challenge visible (400x580)) - a human must clear it | 10 | - | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/wonderful/486126ff-8df1-485c-b136-f221968b4559/application) | after-wonderful-486126ff-8df1-485c-b136-f221968b4559.png |
+| 2026-11-29 10:21:11 | Sardine | Software Engineer - Backend | India | [ERROR] ERROR | no form fields found on the apply page (form on main page) | 0 | - | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/sardine/2524d206-42cb-4202-8d85-59e47c72d704/application) | noform-sardine.png |
+| 2026-11-29 10:21:13 | Eurofins | .Net Fullstack Developer | Bengaluru, KA, India | [ERROR] ERROR | could not load https://jobs.smartrecruiters.com/Eurofins/744000163285909 | 0 | - | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Eurofins/744000163285909) | loadfail-Eurofins.png |
+| 2026-11-29 10:21:14 | HackerRank | Software Engineer | Kurnool, AP, India (Remote) | [ERROR] ERROR | could not load https://jobs.smartrecruiters.com/HackerRank/743999791095679 | 0 | - | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/HackerRank/743999791095679) | loadfail-HackerRank.png |
+| 2026-11-29 10:21:24 | Shipsy | Software Engineer (Fullstack/NodeJs/ReactJs) | Gurugram, HR, India | [ERROR] ERROR | could not load https://jobs.smartrecruiters.com/oneclick-ui/company/Shipsy/publication/1389660f-f5c2-47dc-9ce6-64273137b832?dcr_ci=Shipsy | 0 | - | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Shipsy/744000002694405) | loadfail-Shipsy.png |
+| 2026-11-29 11:33:38 | Secfix | Backend Engineer – GTM Engineering (Fresh grad, India) | Remote - India | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: What is your final bachelor CGPA? Please convert it to the 10-point scale (e.g. 9.2 / 10). If | 8 | What is your final bachelor CGPA? Please convert it to the 10-point scale (e.g. 9.2 / 10). If you haven't graduated yet, state your current CGPA. (could not set) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/secfix/583140f4-b26c-47b4-a9be-c7a88dc3c0f5/application) | missing-secfix.png |
 
 ### Companies touched for this candidate
 
@@ -3468,6 +3484,7 @@
 | Turing | greenhouse | no | 5 | 1 | DONE |
 | OpenAI | ashby | yes | 5 | 2 | DONE |
 | Rubrik | greenhouse | no | 5 | 0 | not yet |
+| Secfix | ashby | no | 5 | 0 | not yet |
 | LangChain | ashby | yes | 4 | 0 | not yet |
 | Writer | ashby | yes | 4 | 0 | not yet |
 | TrueFoundry | greenhouse | yes | 4 | 2 | DONE |
@@ -3485,8 +3502,8 @@
 | 3Y Health | ashby | no | 4 | 1 | DONE |
 | Merge Money Ltd. | ashby | no | 4 | 0 | not yet |
 | Anyone AI | ashby | no | 4 | 0 | not yet |
+| Sardine | ashby | no | 4 | 1 | DONE |
 | Commure | ashby | no | 4 | 0 | not yet |
-| Secfix | ashby | no | 4 | 0 | not yet |
 | CUBE | ashby | no | 4 | 0 | not yet |
 | Cardboard | ashby | no | 4 | 0 | not yet |
 | Parspec | ashby | no | 4 | 1 | DONE |
@@ -3529,7 +3546,6 @@
 | Ramp | ashby | no | 3 | 0 | not yet |
 | Pear VC | ashby | no | 3 | 1 | DONE |
 | Certa | ashby | no | 3 | 1 | DONE |
-| Sardine | ashby | no | 3 | 1 | DONE |
 | G2 | ashby | no | 3 | 0 | not yet |
 | Metaforms | ashby | no | 3 | 1 | DONE |
 | Litmus | ashby | no | 3 | 1 | DONE |
@@ -3561,6 +3577,7 @@
 | Wonderful | ashby | no | 3 | 0 | not yet |
 | Endava | smartrecruiters | no | 3 | 0 | not yet |
 | Bosch Group | smartrecruiters | no | 3 | 1 | DONE |
+| HackerRank | smartrecruiters | no | 3 | 0 | not yet |
 | Scale AI | greenhouse | yes | 2 | 0 | not yet |
 | Suno | ashby | yes | 2 | 0 | not yet |
 | Databricks | greenhouse | yes | 2 | 0 | not yet |
@@ -3677,7 +3694,8 @@
 | Vendavo | lever | no | 2 | 0 | not yet |
 | FamPay | lever | no | 2 | 0 | not yet |
 | NielsenIQ | smartrecruiters | no | 2 | 0 | not yet |
-| HackerRank | smartrecruiters | no | 2 | 0 | not yet |
+| Shipsy | smartrecruiters | no | 2 | 1 | DONE |
+| Eurofins | smartrecruiters | no | 2 | 1 | DONE |
 | Sutherland | smartrecruiters | no | 2 | 0 | not yet |
 | Baseten | ashby | yes | 1 | 1 | DONE |
 | Planetscale | greenhouse | no | 1 | 0 | not yet |
@@ -3782,8 +3800,6 @@
 | Holepunch | recruitee | no | 1 | 0 | not yet |
 | GRID eSports GmbH | recruitee | no | 1 | 0 | not yet |
 | Cars24 | smartrecruiters | no | 1 | 0 | not yet |
-| Shipsy | smartrecruiters | no | 1 | 1 | DONE |
-| Eurofins | smartrecruiters | no | 1 | 1 | DONE |
 | Quest Global Technologies | smartrecruiters | no | 1 | 1 | DONE |
 | InterviewBit | smartrecruiters | no | 1 | 1 | DONE |
 

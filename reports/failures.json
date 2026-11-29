@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-11-29 12:11:29",
+ "generated_at": "2026-11-29 12:41:36",
  "candidates": {
   "harshank": {
    "submitted": 147,
    "submitted_companies": 138,
-   "failed": 968,
+   "failed": 979,
    "reasons": {
-    "needs_answer": 543,
+    "needs_answer": 544,
     "captcha": 177,
     "form_rejected": 144,
-    "error": 47,
+    "error": 57,
     "unconfirmed": 33,
     "closed": 24
    },
@@ -1546,6 +1546,162 @@
     }
    ],
    "failures": [
+    {
+     "company": "Crux",
+     "title": "AI Product Engineer",
+     "location": "Remote (US)",
+     "status": "ERROR",
+     "applied_at": "2026-11-29 11:48:33",
+     "url": "https://jobs.ashbyhq.com/cruxclimate/de7fb381-026b-420a-8366-f04dffd64f61",
+     "source": "ashby",
+     "score": 70.0,
+     "category": "error",
+     "why": "The page crashed or timed out: no form fields found on the apply page (form on main page)",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Ncontracts",
+     "title": "Software Developer L5",
+     "location": "Remote",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-11-29 11:33:39",
+     "url": "https://jobs.ashbyhq.com/ncontracts/142b0d39-5d02-45b5-a835-5cb74f3590bf",
+     "source": "ashby",
+     "score": 71.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "City/State (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "SearchApi",
+     "title": "Frontend Engineer & UI Designer (Developer Tooling)",
+     "location": "Remote - Lithuania",
+     "status": "ERROR",
+     "applied_at": "2026-11-29 10:51:39",
+     "url": "https://jobs.ashbyhq.com/SearchApi/597a1f05-d9bd-4827-82f1-794c0d861fff",
+     "source": "ashby",
+     "score": 77.0,
+     "category": "error",
+     "why": "The page crashed or timed out: no form fields found on the apply page (form on main page)",
+     "blocking": [],
+     "company_later_succeeded": true
+    },
+    {
+     "company": "Spellbook",
+     "title": "Product Engineer",
+     "location": "Remote - Ontario",
+     "status": "ERROR",
+     "applied_at": "2026-11-29 10:36:29",
+     "url": "https://jobs.ashbyhq.com/spellbook.com/381788d0-507c-4232-b9ca-8c5b39070276",
+     "source": "ashby",
+     "score": 81.0,
+     "category": "error",
+     "why": "The page crashed or timed out: no form fields found on the apply page (form on main page)",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "InterviewBit",
+     "title": "Software Engineer",
+     "location": "Pune, MH, India",
+     "status": "ERROR",
+     "applied_at": "2026-11-29 10:21:15",
+     "url": "https://jobs.smartrecruiters.com/InterviewBit/108121718",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "error",
+     "why": "The page crashed or timed out: could not load https://jobs.smartrecruiters.com/InterviewBit/108121718",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Granica",
+     "title": "Software Engineer, Data Platform (Bengaluru)",
+     "location": "Bengaluru Urban",
+     "status": "ERROR",
+     "applied_at": "2026-11-29 10:21:14",
+     "url": "https://jobs.ashbyhq.com/granica/8712e354-0bd6-4706-8d30-45b6ff4bf7d4",
+     "source": "ashby",
+     "score": 55.0,
+     "category": "error",
+     "why": "The page crashed or timed out: could not load https://jobs.ashbyhq.com/granica/8712e354-0bd6-4706-8d30-45b6ff4bf7d4/application",
+     "blocking": [],
+     "company_later_succeeded": true
+    },
+    {
+     "company": "Quest Global Technologies",
+     "title": "Node.js Developer",
+     "location": "Indore, Madhya Pradesh, India (Remote)",
+     "status": "ERROR",
+     "applied_at": "2026-11-29 10:21:13",
+     "url": "https://jobs.smartrecruiters.com/QuESTGlobalTechnologies/743999738287709",
+     "source": "smartrecruiters",
+     "score": 60.0,
+     "category": "error",
+     "why": "The page crashed or timed out: could not load https://jobs.smartrecruiters.com/QuESTGlobalTechnologies/743999738287709",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Eurofins",
+     "title": ".Net Fullstack Developer",
+     "location": "Bengaluru, KA, India",
+     "status": "ERROR",
+     "applied_at": "2026-11-29 10:21:12",
+     "url": "https://jobs.smartrecruiters.com/Eurofins/744000163285909",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "error",
+     "why": "The page crashed or timed out: could not load https://jobs.smartrecruiters.com/Eurofins/744000163285909",
+     "blocking": [],
+     "company_later_succeeded": true
+    },
+    {
+     "company": "Secfix",
+     "title": "Backend Engineer – GTM Engineering (Fresh grad, India)",
+     "location": "Remote - India",
+     "status": "ERROR",
+     "applied_at": "2026-11-29 10:21:12",
+     "url": "https://jobs.ashbyhq.com/secfix/583140f4-b26c-47b4-a9be-c7a88dc3c0f5",
+     "source": "ashby",
+     "score": 69.0,
+     "category": "error",
+     "why": "The page crashed or timed out: could not load https://jobs.ashbyhq.com/secfix/583140f4-b26c-47b4-a9be-c7a88dc3c0f5/application",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Sardine",
+     "title": "Software Engineer - Backend",
+     "location": "India",
+     "status": "ERROR",
+     "applied_at": "2026-11-29 10:12:17",
+     "url": "https://jobs.ashbyhq.com/sardine/2524d206-42cb-4202-8d85-59e47c72d704",
+     "source": "ashby",
+     "score": 70.0,
+     "category": "error",
+     "why": "The page crashed or timed out: no form fields found on the apply page (form on main page)",
+     "blocking": [],
+     "company_later_succeeded": true
+    },
+    {
+     "company": "Shipsy",
+     "title": "Software Engineer (Fullstack/NodeJs/ReactJs)",
+     "location": "Gurugram, HR, India",
+     "status": "ERROR",
+     "applied_at": "2026-11-29 10:12:16",
+     "url": "https://jobs.smartrecruiters.com/Shipsy/744000002694405",
+     "source": "smartrecruiters",
+     "score": 65.0,
+     "category": "error",
+     "why": "The page crashed or timed out: could not load https://jobs.smartrecruiters.com/oneclick-ui/company/Shipsy/publication/1389660f-f5c2-47dc-9ce6-64273137b832?dcr_ci=Shipsy",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Wonderful",
      "title": "Forward Deployed Engineer",
@@ -7373,167 +7529,6 @@
      "why": "Submit was clicked but the site never showed a confirmation (often an email security code / OTP step).",
      "blocking": [],
      "company_later_succeeded": false
-    },
-    {
-     "company": "Bjak",
-     "title": "Full Stack Software Engineer - AI Finance Agent",
-     "location": "India",
-     "status": "ERROR",
-     "applied_at": "2026-11-20 13:55:14",
-     "url": "https://jobs.ashbyhq.com/bjakcareer/08454ce3-a782-45b8-834e-a3c9452b1647",
-     "source": "ashby",
-     "score": 63.0,
-     "category": "error",
-     "why": "The page crashed or timed out: could not load https://jobs.ashbyhq.com/bjakcareer/08454ce3-a782-45b8-834e-a3c9452b1647/application",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "PAR Technology",
-     "title": "Software Developer",
-     "location": "Remote - Illinois",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-20 13:24:25",
-     "url": "https://jobs.ashbyhq.com/PAR%20Technology/cec2db23-b91d-42a6-9b8f-043c773faf56",
-     "source": "ashby",
-     "score": 57.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Phone Number",
-      "What is your desired compensation? (bot could not click/type it)"
-     ],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "ElevenLabs",
-     "title": "Full-Stack Engineer - ElevenMusic",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-20 13:23:54",
-     "url": "https://jobs.ashbyhq.com/ElevenLabs/0547cf3a-856f-4db2-8307-73db634c4096",
-     "source": "ashby",
-     "score": 69.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "What is your current notice period?"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Traversal",
-     "title": "Solutions Engineer - West",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-20 13:08:41",
-     "url": "https://jobs.ashbyhq.com/traversal/db825a84-eea5-4595-b69b-71e443ce0416",
-     "source": "ashby",
-     "score": 42.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "OpenGov",
-     "title": "Product Engineer III",
-     "location": "India | Pune",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-20 13:08:35",
-     "url": "https://jobs.ashbyhq.com/opengov/5f1e8745-a49d-4f0d-9973-876c8253b8fa",
-     "source": "ashby",
-     "score": 55.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Current Location:"
-     ],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "Warner Music Group",
-     "title": "Software Engineer",
-     "location": "Bangalore",
-     "status": "ERROR",
-     "applied_at": "2026-11-20 13:08:13",
-     "url": "https://jobs.lever.co/wmg/4a5ad353-6b27-46b2-b9a0-6fde3f73c7e4",
-     "source": "lever",
-     "score": 60.0,
-     "category": "error",
-     "why": "The page crashed or timed out: could not load https://jobs.lever.co/wmg/4a5ad353-6b27-46b2-b9a0-6fde3f73c7e4/apply",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "ElevenLabs",
-     "title": "Full-Stack Engineer - Ads Engine",
-     "location": "Remote",
-     "status": "ERROR",
-     "applied_at": "2026-11-20 13:02:47",
-     "url": "https://jobs.ashbyhq.com/ElevenLabs/3abf96ca-2937-4290-9d23-5208aece08b2",
-     "source": "ashby",
-     "score": 68.0,
-     "category": "error",
-     "why": "The page crashed or timed out: could not load https://jobs.ashbyhq.com/ElevenLabs/3abf96ca-2937-4290-9d23-5208aece08b2/application",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Warner Music Group",
-     "title": "Software Engineer  - .NET Core Backend",
-     "location": "Bangalore",
-     "status": "ERROR",
-     "applied_at": "2026-11-20 13:02:46",
-     "url": "https://jobs.lever.co/wmg/9ddb5708-7ae8-4fbe-9179-331b1998a30e",
-     "source": "lever",
-     "score": 60.0,
-     "category": "error",
-     "why": "The page crashed or timed out: could not load https://jobs.lever.co/wmg/9ddb5708-7ae8-4fbe-9179-331b1998a30e/apply",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "PAR Technology",
-     "title": "Software Developer",
-     "location": "Remote - Illinois",
-     "status": "ERROR",
-     "applied_at": "2026-11-20 13:02:46",
-     "url": "https://jobs.ashbyhq.com/PAR%20Technology/cec2db23-b91d-42a6-9b8f-043c773faf56",
-     "source": "ashby",
-     "score": 57.0,
-     "category": "error",
-     "why": "The page crashed or timed out: could not load https://jobs.ashbyhq.com/PAR%20Technology/cec2db23-b91d-42a6-9b8f-043c773faf56/application",
-     "blocking": [],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "ElevenLabs",
-     "title": "Full-Stack Engineer - ElevenMusic",
-     "location": "Remote",
-     "status": "ERROR",
-     "applied_at": "2026-11-20 13:02:45",
-     "url": "https://jobs.ashbyhq.com/ElevenLabs/0547cf3a-856f-4db2-8307-73db634c4096",
-     "source": "ashby",
-     "score": 69.0,
-     "category": "error",
-     "why": "The page crashed or timed out: could not load https://jobs.ashbyhq.com/ElevenLabs/0547cf3a-856f-4db2-8307-73db634c4096/application",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "OpenGov",
-     "title": "Product Engineer III",
-     "location": "India | Pune",
-     "status": "ERROR",
-     "applied_at": "2026-11-20 13:02:45",
-     "url": "https://jobs.ashbyhq.com/opengov/5f1e8745-a49d-4f0d-9973-876c8253b8fa",
-     "source": "ashby",
-     "score": 55.0,
-     "category": "error",
-     "why": "The page crashed or timed out: could not load https://jobs.ashbyhq.com/opengov/5f1e8745-a49d-4f0d-9973-876c8253b8fa/application",
-     "blocking": [],
-     "company_later_succeeded": true
     }
    ],
    "questions": [
@@ -9073,13 +9068,13 @@
   "divya": {
    "submitted": 144,
    "submitted_companies": 137,
-   "failed": 804,
+   "failed": 809,
    "reasons": {
-    "needs_answer": 443,
+    "needs_answer": 444,
     "captcha": 193,
     "form_rejected": 92,
+    "error": 31,
     "unconfirmed": 28,
-    "error": 27,
     "closed": 21
    },
    "successes": [
@@ -10575,6 +10570,78 @@
     }
    ],
    "failures": [
+    {
+     "company": "Secfix",
+     "title": "Backend Engineer – GTM Engineering (Fresh grad, India)",
+     "location": "Remote - India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-11-29 11:33:38",
+     "url": "https://jobs.ashbyhq.com/secfix/583140f4-b26c-47b4-a9be-c7a88dc3c0f5",
+     "source": "ashby",
+     "score": 64.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "What is your final bachelor CGPA? Please convert it to the 10-point scale (e.g. 9.2 / 10). If you haven't graduated yet, state your current CGPA. (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Shipsy",
+     "title": "Software Engineer (Fullstack/NodeJs/ReactJs)",
+     "location": "Gurugram, HR, India",
+     "status": "ERROR",
+     "applied_at": "2026-11-29 10:21:24",
+     "url": "https://jobs.smartrecruiters.com/Shipsy/744000002694405",
+     "source": "smartrecruiters",
+     "score": 65.0,
+     "category": "error",
+     "why": "The page crashed or timed out: could not load https://jobs.smartrecruiters.com/oneclick-ui/company/Shipsy/publication/1389660f-f5c2-47dc-9ce6-64273137b832?dcr_ci=Shipsy",
+     "blocking": [],
+     "company_later_succeeded": true
+    },
+    {
+     "company": "HackerRank",
+     "title": "Software Engineer",
+     "location": "Kurnool, AP, India (Remote)",
+     "status": "ERROR",
+     "applied_at": "2026-11-29 10:21:14",
+     "url": "https://jobs.smartrecruiters.com/HackerRank/743999791095679",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "error",
+     "why": "The page crashed or timed out: could not load https://jobs.smartrecruiters.com/HackerRank/743999791095679",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Eurofins",
+     "title": ".Net Fullstack Developer",
+     "location": "Bengaluru, KA, India",
+     "status": "ERROR",
+     "applied_at": "2026-11-29 10:21:13",
+     "url": "https://jobs.smartrecruiters.com/Eurofins/744000163285909",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "error",
+     "why": "The page crashed or timed out: could not load https://jobs.smartrecruiters.com/Eurofins/744000163285909",
+     "blocking": [],
+     "company_later_succeeded": true
+    },
+    {
+     "company": "Sardine",
+     "title": "Software Engineer - Backend",
+     "location": "India",
+     "status": "ERROR",
+     "applied_at": "2026-11-29 10:21:11",
+     "url": "https://jobs.ashbyhq.com/sardine/2524d206-42cb-4202-8d85-59e47c72d704",
+     "source": "ashby",
+     "score": 70.0,
+     "category": "error",
+     "why": "The page crashed or timed out: no form fields found on the apply page (form on main page)",
+     "blocking": [],
+     "company_later_succeeded": true
+    },
     {
      "company": "Wonderful",
      "title": "Forward Deployed Engineer",
@@ -16544,87 +16611,6 @@
       "I certify that I, the undersigned applicant, have personally completed this application. I further certify that I have not knowingly withheld any information that might adversely affect my changes for employment and that the answers given by me are true and complete to the best of my knowledge. I understand that any omission or misstatement of fact on this application, or in any interview or document used to secure employment shall be grounds for rejection of this application or for immediate discharge if I am employed, regardless of the time elapsed before discovery. I hereby authorize Ncontracts and any of its subsidiaries (the “Company”) to investigate all statements given in this application, including my references, work record, and educations as well as all other matters related to my suitability for employment, and unless otherwise noted, to contact my present and former employers. I also authorize the references and employers I have listed to disclose to the Company any and all documents and other information related to my work records and employment, without giving me prior notice of disclosure. In addition, I hereby release the Company, my present and former employers and all other persons and entities from any and all claims, demands or liabilities arising out of or in any way related to such investigation or disclosure. I understand that nothing in this application or communicated during any interview creates a contract for employment between me and Ncontracts or any of its subsidiaries (the “Company”). I further understand that if hired, my employment with the company is at will, and that I or the Company may terminate my employment at any time without notice and without any reason. I understand that no promises or representations to the contrary are binding on the Company unless made in writing and signed by me and the CEO or an authorized representative of Ncontracts."
      ],
      "company_later_succeeded": false
-    },
-    {
-     "company": "Warner Music Group",
-     "title": "Backend Engineer",
-     "location": "Bangalore",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-20 12:15:21",
-     "url": "https://jobs.lever.co/wmg/bd93e552-e497-44a2-bbae-4f2dc318b2f4",
-     "source": "lever",
-     "score": 55.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "ShyftLabs",
-     "title": "Software Developer",
-     "location": "Noida, Uttar Pradesh",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-20 12:14:52",
-     "url": "https://jobs.lever.co/shyftlabs/4547a228-9cd7-4af6-9588-5cd4c8ae1612",
-     "source": "lever",
-     "score": 55.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Tenna",
-     "title": "Web Developer (Back-End)",
-     "location": "Remote - Nationwide",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-20 12:14:36",
-     "url": "https://jobs.lever.co/tenna/b7281f96-bf3e-4851-ad91-9db4c746c6f1",
-     "source": "lever",
-     "score": 52.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Date available for work ✱",
-      "What is the highest level of education that you have completed? ✱",
-      "As of the date you are submitting this application, which of the following best describes your situation? Responses are used solely to determine employment eligibility and work-location requirements, and will not be used to discriminate on any basis prohibited by law. ✱",
-      "Do you have hands-on technical experience building and maintaining sites in Elementor? ✱",
-      "Do you have direct experience owning website security tasks such as hardening, vulnerability management, or incident response? ✱"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Swarm Aero",
-     "title": "Software Engineer, Autonomy ",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-20 12:14:11",
-     "url": "https://jobs.ashbyhq.com/swarmaero/b9081408-93dc-40c0-b0b5-37aa5522f0fa",
-     "source": "ashby",
-     "score": 52.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Do you meet the citizenship requirements to obtain a U.S. security clearance?"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "fal",
-     "title": "Software Engineer, Distributed Systems ",
-     "location": "Remote - Global",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-20 12:14:07",
-     "url": "https://jobs.ashbyhq.com/fal-ai/0acf2909-a4c4-4ad5-a0fb-61fba66eb89e",
-     "source": "ashby",
-     "score": 52.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Website (GitHub, Stack Overflow, Medium, Substack)",
-      "What is your preferred coding language?"
-     ],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
@@ -18067,6 +18053,10 @@
      "count": 4
     },
     {
+     "question": "What is your final bachelor CGPA? Please convert it to the 10-point scale (e.g. 9.2 / 10). If you haven't graduated yet, state your current CGPA.",
+     "count": 3
+    },
+    {
      "question": "Do you currently have the legal right to work in the country where the job is based?",
      "count": 3
     },
@@ -18096,10 +18086,6 @@
     },
     {
      "question": "Notice period",
-     "count": 2
-    },
-    {
-     "question": "What is your final bachelor CGPA? Please convert it to the 10-point scale (e.g. 9.2 / 10). If you haven't graduated yet, state your current CGPA.",
      "count": 2
     },
     {
