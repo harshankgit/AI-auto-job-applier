@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-11-29 08:11:33",
+ "generated_at": "2026-11-29 08:41:32",
  "candidates": {
   "harshank": {
    "submitted": 147,
    "submitted_companies": 138,
-   "failed": 966,
+   "failed": 967,
    "reasons": {
     "needs_answer": 543,
-    "captcha": 175,
+    "captcha": 176,
     "form_rejected": 144,
     "error": 47,
     "unconfirmed": 33,
@@ -1546,6 +1546,20 @@
     }
    ],
    "failures": [
+    {
+     "company": "Atlan",
+     "title": "AI Native Builder - Frontend",
+     "location": "India",
+     "status": "CAPTCHA_BLOCKED",
+     "applied_at": "2026-11-29 08:15:25",
+     "url": "https://jobs.ashbyhq.com/atlan/dbb8cec5-f9b8-46af-bbbe-9638c5646638",
+     "source": "ashby",
+     "score": 78.0,
+     "category": "captcha",
+     "why": "The site showed a captcha (robot check) that only a human can solve.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Snowflake",
      "title": "Forward Deployed Engineer, Frontier Engineering",
@@ -7525,22 +7539,6 @@
       "Have you worked on improving mobile UX, app speed, crash rate, loading states, reliability or user journey after launch? (bot could not click/type it)"
      ],
      "company_later_succeeded": false
-    },
-    {
-     "company": "OpenGov",
-     "title": "Implementation Engineer III",
-     "location": "India | Pune",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-20 12:58:10",
-     "url": "https://jobs.ashbyhq.com/opengov/ca7a795a-f93b-4ee1-a444-1124df4af3fa",
-     "source": "ashby",
-     "score": 56.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Current Location:"
-     ],
-     "company_later_succeeded": true
     }
    ],
    "questions": [
@@ -9080,10 +9078,10 @@
   "divya": {
    "submitted": 144,
    "submitted_companies": 137,
-   "failed": 802,
+   "failed": 803,
    "reasons": {
     "needs_answer": 443,
-    "captcha": 191,
+    "captcha": 192,
     "form_rejected": 92,
     "unconfirmed": 28,
     "error": 27,
@@ -10582,6 +10580,20 @@
     }
    ],
    "failures": [
+    {
+     "company": "Atlan",
+     "title": "AI Native Builder - Frontend",
+     "location": "India",
+     "status": "CAPTCHA_BLOCKED",
+     "applied_at": "2026-11-29 08:15:25",
+     "url": "https://jobs.ashbyhq.com/atlan/dbb8cec5-f9b8-46af-bbbe-9638c5646638",
+     "source": "ashby",
+     "score": 78.0,
+     "category": "captcha",
+     "why": "The site showed a captcha (robot check) that only a human can solve.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Array Behavioral Care",
      "title": "Automation Software Engineer",
@@ -16620,25 +16632,6 @@
       "Phone",
       "Phone",
       "Where do you plan on working from (for payroll tax purposes)?"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Universe",
-     "title": "Data Platform Engineer ",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-20 12:13:58",
-     "url": "https://jobs.ashbyhq.com/universe/720f76e0-2cf0-4d58-833a-9e8a167ae5bf",
-     "source": "ashby",
-     "score": 52.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Які маєш фінансові очікування, на яку суму орієнтуєшся? ($ в gross, тобто до сплати податків)",
-      "Поділись, будь ласка, своїм контактом в Телеграм.",
-      "Чи знав/-ла про Universe до подачі на цю роль?",
-      "Як ти дізнався/-лась про Universe?"
      ],
      "company_later_succeeded": false
     }
