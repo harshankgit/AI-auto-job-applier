@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-11-29 09:11:32",
+ "generated_at": "2026-11-29 09:41:47",
  "candidates": {
   "harshank": {
    "submitted": 147,
    "submitted_companies": 138,
-   "failed": 967,
+   "failed": 968,
    "reasons": {
     "needs_answer": 543,
-    "captcha": 176,
+    "captcha": 177,
     "form_rejected": 144,
     "error": 47,
     "unconfirmed": 33,
@@ -1546,6 +1546,20 @@
     }
    ],
    "failures": [
+    {
+     "company": "Wonderful",
+     "title": "Forward Deployed Engineer",
+     "location": "India",
+     "status": "CAPTCHA_BLOCKED",
+     "applied_at": "2026-11-29 09:41:12",
+     "url": "https://jobs.ashbyhq.com/wonderful/486126ff-8df1-485c-b136-f221968b4559",
+     "source": "ashby",
+     "score": 40.0,
+     "category": "captcha",
+     "why": "The site showed a captcha (robot check) that only a human can solve.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Atlan",
      "title": "AI Native Builder - Frontend",
@@ -7520,25 +7534,6 @@
      "why": "The page crashed or timed out: could not load https://jobs.ashbyhq.com/opengov/5f1e8745-a49d-4f0d-9973-876c8253b8fa/application",
      "blocking": [],
      "company_later_succeeded": true
-    },
-    {
-     "company": "Bjak",
-     "title": "Android Software Engineer",
-     "location": "India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-20 12:58:19",
-     "url": "https://jobs.ashbyhq.com/bjakcareer/763c619d-c688-41e0-bf11-155220e86c03",
-     "source": "ashby",
-     "score": 65.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Have you shipped at least one production mobile app used by real users? (bot could not click/type it)",
-      "For iOS: Swift / iOS (bot could not click/type it)",
-      "Have you personally owned a mobile feature from development to production release? (bot could not click/type it)",
-      "Have you worked on improving mobile UX, app speed, crash rate, loading states, reliability or user journey after launch? (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
     }
    ],
    "questions": [

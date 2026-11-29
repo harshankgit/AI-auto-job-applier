@@ -1,10 +1,10 @@
 # AI Job Application Report
 
-**Report updated (UTC):** 2026-11-29 09:11:32
-**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-11-29 08:54:08
+**Report updated (UTC):** 2026-11-29 09:41:47
+**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-11-29 09:41:12
 **Companies applied to (all candidates):** 286
 **Applications submitted (page-confirmed):** 291
-**Total attempts logged:** 2093
+**Total attempts logged:** 2094
 
 > Only applications the job site itself confirmed are counted as done.
 > Every form value came from the candidate's own resume or their
@@ -14,7 +14,7 @@
 
 | Candidate | Companies done | Applications submitted | Total attempts | Not gone through | Dry runs |
 | --- | --- | --- | --- | --- | --- |
-| **Harshank Kanungo** | **144** | 147 | 1130 | 967 | 10 |
+| **Harshank Kanungo** | **144** | 147 | 1131 | 968 | 10 |
 | **Divya Kanungo** | **142** | 144 | 963 | 804 | 10 |
 
 ## Every company applied to - full details
@@ -313,7 +313,7 @@
 | Outcome | Count | Meaning |
 | --- | --- | --- |
 | [INCOMPLETE] FAILED_VALIDATION | 1222 | Form asked something we had no resume fact for - not submitted |
-| [CAPTCHA] CAPTCHA_BLOCKED | 369 | Form was filled but a captcha needs a human to clear it |
+| [CAPTCHA] CAPTCHA_BLOCKED | 370 | Form was filled but a captcha needs a human to clear it |
 | [APPLIED] SUBMITTED | 291 | Application sent and confirmed by the company's site |
 | [ERROR] ERROR | 135 | Technical failure - not submitted |
 | [CLOSED] CLOSED | 45 | Posting was closed by the time we opened it |
@@ -340,7 +340,7 @@
 | Experience | 3 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2024) |
 
-### Companies done: 144 (153 applications out of 1130 attempts)
+### Companies done: 144 (153 applications out of 1131 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -803,7 +803,7 @@
 - **Thumbtack**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
 - **Protege**: for your interest! Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
 
-### Attempts that did not go through (977)
+### Attempts that did not go through (978)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1784,6 +1784,7 @@
 | 2026-11-28 04:29:01 | Array Behavioral Care | Automation Software Engineer | Nationwide Remote | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission ('required field') | 10 | What is your current age? (brain: no resume fact or job fact grounds this question), What is your gender identity? (EEO/demographic field - intentionally not answered), Do you identify as transgender? (EEO/demographic field - intentionally not answered), How do you identify your sexual orientation? Please select all that apply. - Bisexual (EEO/demographic field - intentionally not answered) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/array-behavioral-care/25961085-3e73-4dad-87b8-18bde439eb6a/application) | after-array-behavioral-care-25961085-3e73-4dad-87b8-18bde439eb6a.png |
 | 2026-11-28 12:51:04 | Snowflake | Forward Deployed Engineer, Frontier Engineering | IN-Bangalore-MSO | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (recaptcha challenge visible (400x580)) - a human must clear it | 16 | - | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/snowflake/a276eb40-644b-4384-9d9a-bae1c263baa6/application) | after-snowflake-a276eb40-644b-4384-9d9a-bae1c263baa6.png |
 | 2026-11-29 08:15:25 | Atlan | AI Native Builder - Frontend | India | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (recaptcha challenge visible (400x580)) - a human must clear it | 17 | Cover Letter (optional cover-letter upload - the resume belongs in the resume slot) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/atlan/dbb8cec5-f9b8-46af-bbbe-9638c5646638/application) | after-atlan-dbb8cec5-f9b8-46af-bbbe-9638c5646638.png |
+| 2026-11-29 09:41:12 | Wonderful | Forward Deployed Engineer | India | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (recaptcha challenge visible (400x580)) - a human must clear it | 10 | - | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/wonderful/486126ff-8df1-485c-b136-f221968b4559/application) | after-wonderful-486126ff-8df1-485c-b136-f221968b4559.png |
 
 ### Companies touched for this candidate
 
@@ -1902,6 +1903,7 @@
 | Protege | ashby | no | 3 | 1 | DONE |
 | Snowflake | ashby | no | 3 | 0 | not yet |
 | Atlan | ashby | no | 3 | 0 | not yet |
+| Wonderful | ashby | no | 3 | 0 | not yet |
 | Starburst | greenhouse | no | 2 | 0 | not yet |
 | Coinbase | greenhouse | no | 2 | 0 | not yet |
 | Databricks | greenhouse | no | 2 | 0 | not yet |
@@ -2029,7 +2031,6 @@
 | Gushwork | lever | no | 2 | 0 | not yet |
 | Dozee | lever | no | 2 | 0 | not yet |
 | Vendavo | lever | no | 2 | 0 | not yet |
-| Wonderful | ashby | no | 2 | 0 | not yet |
 | NielsenIQ | smartrecruiters | no | 2 | 0 | not yet |
 | Tether Operations Limited | recruitee | no | 2 | 0 | not yet |
 | Endava | smartrecruiters | no | 2 | 0 | not yet |
