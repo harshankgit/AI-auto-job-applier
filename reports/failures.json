@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29 08:41:32",
+ "generated_at": "2026-11-29 09:11:32",
  "candidates": {
   "harshank": {
    "submitted": 147,
@@ -9078,10 +9078,10 @@
   "divya": {
    "submitted": 144,
    "submitted_companies": 137,
-   "failed": 803,
+   "failed": 804,
    "reasons": {
     "needs_answer": 443,
-    "captcha": 192,
+    "captcha": 193,
     "form_rejected": 92,
     "unconfirmed": 28,
     "error": 27,
@@ -10580,6 +10580,20 @@
     }
    ],
    "failures": [
+    {
+     "company": "Wonderful",
+     "title": "Forward Deployed Engineer",
+     "location": "India",
+     "status": "CAPTCHA_BLOCKED",
+     "applied_at": "2026-11-29 08:54:08",
+     "url": "https://jobs.ashbyhq.com/wonderful/486126ff-8df1-485c-b136-f221968b4559",
+     "source": "ashby",
+     "score": 40.0,
+     "category": "captcha",
+     "why": "The site showed a captcha (robot check) that only a human can solve.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Atlan",
      "title": "AI Native Builder - Frontend",
@@ -16614,24 +16628,6 @@
      "blocking": [
       "Website (GitHub, Stack Overflow, Medium, Substack)",
       "What is your preferred coding language?"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Ramp",
-     "title": "Software Engineer, Backend, Comms Platform",
-     "location": "Remote (US)",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-20 12:14:01",
-     "url": "https://jobs.ashbyhq.com/ramp/939892e5-5273-4bfc-8c41-a6c51cabb228",
-     "source": "ashby",
-     "score": 52.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Phone",
-      "Phone",
-      "Where do you plan on working from (for payroll tax purposes)?"
      ],
      "company_later_succeeded": false
     }
