@@ -1,10 +1,10 @@
 # AI Job Application Report
 
-**Report updated (UTC):** 2026-11-30 10:16:55
-**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-11-30 04:20:44
+**Report updated (UTC):** 2026-11-30 10:47:04
+**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-11-30 10:46:21
 **Companies applied to (all candidates):** 286
 **Applications submitted (page-confirmed):** 291
-**Total attempts logged:** 2117
+**Total attempts logged:** 2125
 
 > Only applications the job site itself confirmed are counted as done.
 > Every form value came from the candidate's own resume or their
@@ -14,8 +14,8 @@
 
 | Candidate | Companies done | Applications submitted | Total attempts | Not gone through | Dry runs |
 | --- | --- | --- | --- | --- | --- |
-| **Harshank Kanungo** | **144** | 147 | 1145 | 982 | 10 |
-| **Divya Kanungo** | **142** | 144 | 972 | 813 | 10 |
+| **Harshank Kanungo** | **144** | 147 | 1149 | 986 | 10 |
+| **Divya Kanungo** | **142** | 144 | 976 | 817 | 10 |
 
 ## Every company applied to - full details
 
@@ -312,10 +312,10 @@
 
 | Outcome | Count | Meaning |
 | --- | --- | --- |
-| [INCOMPLETE] FAILED_VALIDATION | 1227 | Form asked something we had no resume fact for - not submitted |
+| [INCOMPLETE] FAILED_VALIDATION | 1231 | Form asked something we had no resume fact for - not submitted |
 | [CAPTCHA] CAPTCHA_BLOCKED | 374 | Form was filled but a captcha needs a human to clear it |
 | [APPLIED] SUBMITTED | 291 | Application sent and confirmed by the company's site |
-| [ERROR] ERROR | 149 | Technical failure - not submitted |
+| [ERROR] ERROR | 153 | Technical failure - not submitted |
 | [CLOSED] CLOSED | 45 | Posting was closed by the time we opened it |
 | [DRY RUN] SKIPPED | 20 | Dry run - filled but deliberately not submitted |
 | [DUPLICATE] ALREADY_APPLIED | 11 | Company site says this candidate already applied |
@@ -340,7 +340,7 @@
 | Experience | 3 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2024) |
 
-### Companies done: 144 (153 applications out of 1145 attempts)
+### Companies done: 144 (153 applications out of 1149 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -803,7 +803,7 @@
 - **Thumbtack**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
 - **Protege**: for your interest! Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
 
-### Attempts that did not go through (992)
+### Attempts that did not go through (996)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1799,6 +1799,10 @@
 | 2026-11-29 12:46:49 | Poncho Hospitality Pvt. Ltd. | Front-end Engineer/Web Developer (SDE 1 & 2) | Bangalore, Karnātaka, India | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (hcaptcha challenge visible (1440x900)) - a human must clear it | 10 | Select country calling code: India (could not set), Photo (photo/image upload - the resume PDF does not belong here), Cover letter (optional cover-letter upload - the resume belongs in the resume slot), Overall and Relevant work Experience. (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://box8.recruitee.com/o/frontend-engineerweb-developer-sde-1-2/c/new) | after-box8-178180.png |
 | 2026-11-30 04:19:12 | Poncho Hospitality Pvt. Ltd. | Front-end Engineer/Web Developer (SDE 1 & 2) | Bangalore, Karnātaka, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission ('please fill') | 10 | Select country calling code: India (could not set), Photo (photo/image upload - the resume PDF does not belong here), Cover letter (optional cover-letter upload - the resume belongs in the resume slot), Overall and Relevant work Experience. (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://box8.recruitee.com/o/frontend-engineerweb-developer-sde-1-2/c/new) | after-box8-178180.png |
 | 2026-11-30 04:20:37 | Poncho Hospitality Pvt. Ltd. | Front-end Engineer/Web Developer (SDE 1 & 2) | Bangalore, Karnātaka, India | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (hcaptcha challenge visible (1440x900)) - a human must clear it | 10 | Select country calling code: India (could not set), Photo (photo/image upload - the resume PDF does not belong here), Cover letter (optional cover-letter upload - the resume belongs in the resume slot), Overall and Relevant work Experience. (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://box8.recruitee.com/o/frontend-engineerweb-developer-sde-1-2/c/new) | after-box8-178180.png |
+| 2026-11-30 10:25:13 | Endava | Full Stack Developer | Bengaluru, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | step 2: required questions we have no resume fact or confirmed answer for: Do you currently have the legal right to work in the country where the job is based? | 21 | Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Do you currently have the legal right to work in the country where the job is based? (could not set) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/Endava/744000163812389) | missing-Endava.png |
+| 2026-11-30 10:26:02 | Endava | Full Stack Java Developer | Pune, MH, India | [INCOMPLETE] FAILED_VALIDATION | step 2: required questions we have no resume fact or confirmed answer for: Do you currently have the legal right to work in the country where the job is based? | 20 | Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Do you currently have the legal right to work in the country where the job is based? (could not set) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/Endava/744000162668429) | missing-Endava.png |
+| 2026-11-30 10:28:57 | NielsenIQ | Software Engineer (Java, Springboot, RestAPI) | Chennai, TN, India | [ERROR] ERROR | clicked submit but the page never confirmed - treating as NOT submitted | 20 | Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Have you worked with Nielsen in the past ? (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/NielsenIQ/744000164228108) | after-NielsenIQ-744000164228108.png |
+| 2026-11-30 10:42:24 | NielsenIQ | Software Engineer (python,Django,Pandas/ Polars) | Chennai, TN, India | [ERROR] ERROR | clicked submit but the page never confirmed - treating as NOT submitted | 20 | Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Have you worked with Nielsen in the past ? (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/NielsenIQ/744000157850657) | after-NielsenIQ-744000157850657.png |
 
 ### Companies touched for this candidate
 
@@ -1883,6 +1887,8 @@
 | Breakmark | ashby | no | 4 | 1 | DONE |
 | Applied | ashby | no | 4 | 0 | not yet |
 | Array Behavioral Care | ashby | no | 4 | 0 | not yet |
+| NielsenIQ | smartrecruiters | no | 4 | 0 | not yet |
+| Endava | smartrecruiters | no | 4 | 0 | not yet |
 | Dust | ashby | no | 3 | 0 | not yet |
 | Scale AI | greenhouse | no | 3 | 0 | not yet |
 | Unstructured | ashby | no | 3 | 1 | DONE |
@@ -2049,9 +2055,7 @@
 | Gushwork | lever | no | 2 | 0 | not yet |
 | Dozee | lever | no | 2 | 0 | not yet |
 | Vendavo | lever | no | 2 | 0 | not yet |
-| NielsenIQ | smartrecruiters | no | 2 | 0 | not yet |
 | Tether Operations Limited | recruitee | no | 2 | 0 | not yet |
-| Endava | smartrecruiters | no | 2 | 0 | not yet |
 | GRID eSports GmbH | recruitee | no | 2 | 0 | not yet |
 | Holepunch | recruitee | no | 2 | 0 | not yet |
 | Eurofins | smartrecruiters | no | 2 | 1 | DONE |
@@ -2186,7 +2190,7 @@
 | Experience | 1 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2026) |
 
-### Companies done: 142 (149 applications out of 972 attempts)
+### Companies done: 142 (149 applications out of 976 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2639,7 +2643,7 @@
 - **Clipboard**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
 - **Protege**: for your interest! Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
 
-### Attempts that did not go through (823)
+### Attempts that did not go through (827)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3466,6 +3470,10 @@
 | 2026-11-29 12:18:46 | Sutherland | Software Full stack Developer | Bengaluru, KA, India | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: City* | 7 | Upload profile image (photo/image upload - the resume PDF does not belong here), City* (could not set) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Sutherland/744000161998729) | missing-Sutherland.png |
 | 2026-11-30 04:19:16 | Poncho Hospitality Pvt. Ltd. | Front-end Engineer/Web Developer (SDE 1 & 2) | Bangalore, Karnātaka, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission ('please fill') | 10 | Select country calling code: India (could not set), Photo (photo/image upload - the resume PDF does not belong here), Cover letter (optional cover-letter upload - the resume belongs in the resume slot), Overall and Relevant work Experience. (brain: no resume fact or job fact grounds this question) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://box8.recruitee.com/o/frontend-engineerweb-developer-sde-1-2/c/new) | after-box8-178180.png |
 | 2026-11-30 04:20:44 | Poncho Hospitality Pvt. Ltd. | Front-end Engineer/Web Developer (SDE 1 & 2) | Bangalore, Karnātaka, India | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (hcaptcha challenge visible (1440x900)) - a human must clear it | 10 | Select country calling code: India (could not set), Photo (photo/image upload - the resume PDF does not belong here), Cover letter (optional cover-letter upload - the resume belongs in the resume slot), Overall and Relevant work Experience. (brain: no resume fact or job fact grounds this question) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://box8.recruitee.com/o/frontend-engineerweb-developer-sde-1-2/c/new) | after-box8-178180.png |
+| 2026-11-30 10:31:46 | NielsenIQ | Software Engineer (Python, GenAI, FastAPi) | Chennai, TN, India | [ERROR] ERROR | clicked submit but the page never confirmed - treating as NOT submitted | 20 | Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Have you worked with Nielsen in the past ? (brain: no resume fact or job fact grounds this question) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/NielsenIQ/744000163292094) | after-NielsenIQ-744000163292094.png |
+| 2026-11-30 10:42:38 | Endava | Full Stack Developer | Bengaluru, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | step 2: required questions we have no resume fact or confirmed answer for: Do you currently have the legal right to work in the country where the job is based? | 21 | Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Do you currently have the legal right to work in the country where the job is based? (could not set) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Endava/744000163812389) | missing-Endava.png |
+| 2026-11-30 10:43:26 | Endava | Full Stack Java Developer | Pune, MH, India | [INCOMPLETE] FAILED_VALIDATION | step 2: required questions we have no resume fact or confirmed answer for: Do you currently have the legal right to work in the country where the job is based? | 20 | Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Do you currently have the legal right to work in the country where the job is based? (could not set) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Endava/744000162668429) | missing-Endava.png |
+| 2026-11-30 10:46:21 | NielsenIQ | Software Engineer (Java, Springboot, RestAPI) | Chennai, TN, India | [ERROR] ERROR | clicked submit but the page never confirmed - treating as NOT submitted | 20 | Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Have you worked with Nielsen in the past ? (brain: no resume fact or job fact grounds this question) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/NielsenIQ/744000164228108) | after-NielsenIQ-744000164228108.png |
 
 ### Companies touched for this candidate
 
@@ -3493,6 +3501,7 @@
 | OpenAI | ashby | yes | 5 | 2 | DONE |
 | Rubrik | greenhouse | no | 5 | 0 | not yet |
 | Secfix | ashby | no | 5 | 0 | not yet |
+| Endava | smartrecruiters | no | 5 | 0 | not yet |
 | LangChain | ashby | yes | 4 | 0 | not yet |
 | Writer | ashby | yes | 4 | 0 | not yet |
 | TrueFoundry | greenhouse | yes | 4 | 2 | DONE |
@@ -3545,6 +3554,7 @@
 | Snowflake | ashby | no | 4 | 0 | not yet |
 | Payabli | ashby | no | 4 | 0 | not yet |
 | Array Behavioral Care | ashby | no | 4 | 0 | not yet |
+| NielsenIQ | smartrecruiters | no | 4 | 0 | not yet |
 | Starburst | greenhouse | no | 3 | 0 | not yet |
 | Smallest AI | ashby | yes | 3 | 0 | not yet |
 | Agoda | greenhouse | no | 3 | 0 | not yet |
@@ -3583,7 +3593,6 @@
 | Protege | ashby | no | 3 | 1 | DONE |
 | Atlan | ashby | no | 3 | 0 | not yet |
 | Wonderful | ashby | no | 3 | 0 | not yet |
-| Endava | smartrecruiters | no | 3 | 0 | not yet |
 | Bosch Group | smartrecruiters | no | 3 | 1 | DONE |
 | HackerRank | smartrecruiters | no | 3 | 0 | not yet |
 | Sutherland | smartrecruiters | no | 3 | 0 | not yet |
@@ -3703,7 +3712,6 @@
 | Aera Technology | lever | no | 2 | 0 | not yet |
 | Vendavo | lever | no | 2 | 0 | not yet |
 | FamPay | lever | no | 2 | 0 | not yet |
-| NielsenIQ | smartrecruiters | no | 2 | 0 | not yet |
 | Shipsy | smartrecruiters | no | 2 | 1 | DONE |
 | Eurofins | smartrecruiters | no | 2 | 1 | DONE |
 | Baseten | ashby | yes | 1 | 1 | DONE |

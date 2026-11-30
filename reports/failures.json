@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-11-30 10:16:56",
+ "generated_at": "2026-11-30 10:47:04",
  "candidates": {
   "harshank": {
    "submitted": 147,
    "submitted_companies": 138,
-   "failed": 982,
+   "failed": 986,
    "reasons": {
-    "needs_answer": 544,
+    "needs_answer": 546,
     "captcha": 179,
     "form_rejected": 145,
     "error": 57,
-    "unconfirmed": 33,
+    "unconfirmed": 35,
     "closed": 24
    },
    "successes": [
@@ -1546,6 +1546,66 @@
     }
    ],
    "failures": [
+    {
+     "company": "NielsenIQ",
+     "title": "Software Engineer (python,Django,Pandas/ Polars)",
+     "location": "Chennai, TN, India",
+     "status": "ERROR",
+     "applied_at": "2026-11-30 10:42:24",
+     "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000157850657",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "unconfirmed",
+     "why": "Submit was clicked but the site never showed a confirmation (often an email security code / OTP step).",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "NielsenIQ",
+     "title": "Software Engineer (Java, Springboot, RestAPI)",
+     "location": "Chennai, TN, India",
+     "status": "ERROR",
+     "applied_at": "2026-11-30 10:28:57",
+     "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000164228108",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "unconfirmed",
+     "why": "Submit was clicked but the site never showed a confirmation (often an email security code / OTP step).",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Endava",
+     "title": "Full Stack Java Developer",
+     "location": "Pune, MH, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-11-30 10:26:02",
+     "url": "https://jobs.smartrecruiters.com/Endava/744000162668429",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "Do you currently have the legal right to work in the country where the job is based? (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Endava",
+     "title": "Full Stack Developer",
+     "location": "Bengaluru, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-11-30 10:25:13",
+     "url": "https://jobs.smartrecruiters.com/Endava/744000163812389",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "Do you currently have the legal right to work in the country where the job is based? (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
     {
      "company": "Poncho Hospitality Pvt. Ltd.",
      "title": "Front-end Engineer/Web Developer (SDE 1 & 2)",
@@ -7463,70 +7523,6 @@
      "why": "The page crashed or timed out: no form fields found on the apply page (form on main page)",
      "blocking": [],
      "company_later_succeeded": false
-    },
-    {
-     "company": "OpenGov",
-     "title": "Product Engineer III",
-     "location": "India | Pune",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-20 14:02:19",
-     "url": "https://jobs.ashbyhq.com/opengov/b3a64e77-a9e2-406f-a44c-0c1308eed3fd",
-     "source": "ashby",
-     "score": 55.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Current Location:"
-     ],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "Bjak",
-     "title": "Full Stack Software Engineer - AI Finance Agent",
-     "location": "India",
-     "status": "ERROR",
-     "applied_at": "2026-11-20 14:01:58",
-     "url": "https://jobs.ashbyhq.com/bjakcareer/08454ce3-a782-45b8-834e-a3c9452b1647",
-     "source": "ashby",
-     "score": 63.0,
-     "category": "unconfirmed",
-     "why": "Submit was clicked but the site never showed a confirmation (often an email security code / OTP step).",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Traversal",
-     "title": "Solutions Engineer - West",
-     "location": "Remote",
-     "status": "ERROR",
-     "applied_at": "2026-11-20 14:01:34",
-     "url": "https://jobs.ashbyhq.com/traversal/db825a84-eea5-4595-b69b-71e443ce0416",
-     "source": "ashby",
-     "score": 42.0,
-     "category": "error",
-     "why": "The page crashed or timed out: no form fields found on the apply page (form on main page)",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Jeeves",
-     "title": "AI Engineer",
-     "location": "India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-20 14:01:21",
-     "url": "https://jobs.lever.co/tryjeeves/ded9e04e-f18e-4d4c-ae43-4b7882c6200b",
-     "source": "lever",
-     "score": 44.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "How would you rate your professional English fluency? ✱",
-      "Which additional language(s) do you speak at a professional level? (Select all that apply) ✱ - Spanish — professional / native fluency",
-      "Which additional language(s) do you speak at a professional level? (Select all that apply) ✱ - Portuguese — professional / native fluency",
-      "Which additional language(s) do you speak at a professional level? (Select all that apply) ✱ - Spanish — conversational only",
-      "Which additional language(s) do you speak at a professional level? (Select all that apply) ✱ - Portuguese — conversational only"
-     ],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
@@ -8942,6 +8938,10 @@
      "count": 6
     },
     {
+     "question": "Do you currently have the legal right to work in the country where the job is based?",
+     "count": 4
+    },
+    {
      "question": "Please specify your salary expectations (gross, in $)",
      "count": 4
     },
@@ -9022,10 +9022,6 @@
      "count": 2
     },
     {
-     "question": "Do you currently have the legal right to work in the country where the job is based?",
-     "count": 2
-    },
-    {
      "question": "Are you comfortable participating in an out-of-hours program? *",
      "count": 2
     },
@@ -9066,13 +9062,13 @@
   "divya": {
    "submitted": 144,
    "submitted_companies": 137,
-   "failed": 813,
+   "failed": 817,
    "reasons": {
-    "needs_answer": 445,
+    "needs_answer": 447,
     "captcha": 195,
     "form_rejected": 93,
     "error": 31,
-    "unconfirmed": 28,
+    "unconfirmed": 30,
     "closed": 21
    },
    "successes": [
@@ -10568,6 +10564,66 @@
     }
    ],
    "failures": [
+    {
+     "company": "NielsenIQ",
+     "title": "Software Engineer (Java, Springboot, RestAPI)",
+     "location": "Chennai, TN, India",
+     "status": "ERROR",
+     "applied_at": "2026-11-30 10:46:21",
+     "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000164228108",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "unconfirmed",
+     "why": "Submit was clicked but the site never showed a confirmation (often an email security code / OTP step).",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Endava",
+     "title": "Full Stack Java Developer",
+     "location": "Pune, MH, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-11-30 10:43:26",
+     "url": "https://jobs.smartrecruiters.com/Endava/744000162668429",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "Do you currently have the legal right to work in the country where the job is based? (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Endava",
+     "title": "Full Stack Developer",
+     "location": "Bengaluru, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-11-30 10:42:38",
+     "url": "https://jobs.smartrecruiters.com/Endava/744000163812389",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "Do you currently have the legal right to work in the country where the job is based? (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "NielsenIQ",
+     "title": "Software Engineer (Python, GenAI, FastAPi)",
+     "location": "Chennai, TN, India",
+     "status": "ERROR",
+     "applied_at": "2026-11-30 10:31:46",
+     "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000163292094",
+     "source": "smartrecruiters",
+     "score": 63.0,
+     "category": "unconfirmed",
+     "why": "Submit was clicked but the site never showed a confirmation (often an email security code / OTP step).",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Poncho Hospitality Pvt. Ltd.",
      "title": "Front-end Engineer/Web Developer (SDE 1 & 2)",
@@ -16537,70 +16593,6 @@
       "GitHub Profile"
      ],
      "company_later_succeeded": false
-    },
-    {
-     "company": "Realm",
-     "title": "Software Engineer - New Grad",
-     "location": "Remote",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-20 12:16:53",
-     "url": "https://jobs.ashbyhq.com/realmalliance/56d8b433-31ad-43a2-997e-b8538f5f2c9f",
-     "source": "ashby",
-     "score": 57.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Silver.dev",
-     "title": "Serie B - Fintech Company - Software Engineer",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-20 12:16:39",
-     "url": "https://jobs.ashbyhq.com/Silver/d9623c22-88a7-456c-9fef-b6935d570e92",
-     "source": "ashby",
-     "score": 62.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Are you Physically located in Argentina?"
-     ],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "OpenRouter",
-     "title": "Software Engineer, Trust & Safety",
-     "location": "Remote (US)",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-20 12:16:27",
-     "url": "https://jobs.ashbyhq.com/openrouter/cd5340a1-e787-4916-abb8-a08ab1bb229b",
-     "source": "ashby",
-     "score": 71.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Are you currently based in the United States or Canada?",
-      "Have you interviewed with Stripe in the last year?"
-     ],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "TensorWave",
-     "title": "Software Engineer (Front-End)",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-20 12:16:16",
-     "url": "https://jobs.ashbyhq.com/TensorWave/31e9b0a4-d5fe-4227-9714-1d0885cbe2b7",
-     "source": "ashby",
-     "score": 72.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "GitHub",
-      "Will you now or in the future require authorization to work in the United States?"
-     ],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
@@ -18007,6 +17999,10 @@
      "count": 6
     },
     {
+     "question": "Do you currently have the legal right to work in the country where the job is based?",
+     "count": 5
+    },
+    {
      "question": "I acknowledge that I have read Rubrik’s Candidate Privacy Notice and understand that the information I submit as part of this application will be used in accordance with this policy.*",
      "count": 5
     },
@@ -18044,10 +18040,6 @@
     },
     {
      "question": "What is your final bachelor CGPA? Please convert it to the 10-point scale (e.g. 9.2 / 10). If you haven't graduated yet, state your current CGPA.",
-     "count": 3
-    },
-    {
-     "question": "Do you currently have the legal right to work in the country where the job is based?",
      "count": 3
     },
     {
