@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-11-30 04:14:50",
+ "generated_at": "2026-11-30 04:44:52",
  "candidates": {
   "harshank": {
    "submitted": 147,
    "submitted_companies": 138,
-   "failed": 980,
+   "failed": 982,
    "reasons": {
     "needs_answer": 544,
-    "captcha": 178,
-    "form_rejected": 144,
+    "captcha": 179,
+    "form_rejected": 145,
     "error": 57,
     "unconfirmed": 33,
     "closed": 24
@@ -1546,6 +1546,34 @@
     }
    ],
    "failures": [
+    {
+     "company": "Poncho Hospitality Pvt. Ltd.",
+     "title": "Front-end Engineer/Web Developer (SDE 1 & 2)",
+     "location": "Bangalore, Karnātaka, India",
+     "status": "CAPTCHA_BLOCKED",
+     "applied_at": "2026-11-30 04:20:37",
+     "url": "https://box8.recruitee.com/o/frontend-engineerweb-developer-sde-1-2",
+     "source": "recruitee",
+     "score": 80.0,
+     "category": "captcha",
+     "why": "The site showed a captcha (robot check) that only a human can solve.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Poncho Hospitality Pvt. Ltd.",
+     "title": "Front-end Engineer/Web Developer (SDE 1 & 2)",
+     "location": "Bangalore, Karnātaka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-11-30 04:19:12",
+     "url": "https://box8.recruitee.com/o/frontend-engineerweb-developer-sde-1-2",
+     "source": "recruitee",
+     "score": 80.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Poncho Hospitality Pvt. Ltd.",
      "title": "Front-end Engineer/Web Developer (SDE 1 & 2)",
@@ -7499,36 +7527,6 @@
       "Which additional language(s) do you speak at a professional level? (Select all that apply) ✱ - Portuguese — conversational only"
      ],
      "company_later_succeeded": false
-    },
-    {
-     "company": "Bjak",
-     "title": "Backend Software Engineer - AI Finance Agent",
-     "location": "India",
-     "status": "ERROR",
-     "applied_at": "2026-11-20 14:00:27",
-     "url": "https://jobs.ashbyhq.com/bjakcareer/7f6692fb-eed1-4134-9baa-76cb68850037",
-     "source": "ashby",
-     "score": 63.0,
-     "category": "unconfirmed",
-     "why": "Submit was clicked but the site never showed a confirmation (often an email security code / OTP step).",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "ElevenLabs",
-     "title": "Full-Stack Engineer - Ads Engine",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-20 13:59:29",
-     "url": "https://jobs.ashbyhq.com/ElevenLabs/3abf96ca-2937-4290-9d23-5208aece08b2",
-     "source": "ashby",
-     "score": 68.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "What is your current notice period?"
-     ],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
@@ -9068,11 +9066,11 @@
   "divya": {
    "submitted": 144,
    "submitted_companies": 137,
-   "failed": 810,
+   "failed": 813,
    "reasons": {
-    "needs_answer": 444,
-    "captcha": 194,
-    "form_rejected": 92,
+    "needs_answer": 445,
+    "captcha": 195,
+    "form_rejected": 93,
     "error": 31,
     "unconfirmed": 28,
     "closed": 21
@@ -10570,6 +10568,50 @@
     }
    ],
    "failures": [
+    {
+     "company": "Poncho Hospitality Pvt. Ltd.",
+     "title": "Front-end Engineer/Web Developer (SDE 1 & 2)",
+     "location": "Bangalore, Karnātaka, India",
+     "status": "CAPTCHA_BLOCKED",
+     "applied_at": "2026-11-30 04:20:44",
+     "url": "https://box8.recruitee.com/o/frontend-engineerweb-developer-sde-1-2",
+     "source": "recruitee",
+     "score": 75.0,
+     "category": "captcha",
+     "why": "The site showed a captcha (robot check) that only a human can solve.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Poncho Hospitality Pvt. Ltd.",
+     "title": "Front-end Engineer/Web Developer (SDE 1 & 2)",
+     "location": "Bangalore, Karnātaka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-11-30 04:19:16",
+     "url": "https://box8.recruitee.com/o/frontend-engineerweb-developer-sde-1-2",
+     "source": "recruitee",
+     "score": 75.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Sutherland",
+     "title": "Software Full stack Developer",
+     "location": "Bengaluru, KA, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-11-29 12:18:46",
+     "url": "https://jobs.smartrecruiters.com/Sutherland/744000161998729",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "City* (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
     {
      "company": "Poncho Hospitality Pvt. Ltd.",
      "title": "Front-end Engineer/Web Developer (SDE 1 & 2)",
@@ -16559,53 +16601,6 @@
       "Will you now or in the future require authorization to work in the United States?"
      ],
      "company_later_succeeded": false
-    },
-    {
-     "company": "TSMG",
-     "title": "Software Developer I (Technical Support Specialist I)",
-     "location": "Hyderabad",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-20 12:16:06",
-     "url": "https://jobs.lever.co/tsmg/07f5c7da-2cc3-440c-83a1-79264b4a8943",
-     "source": "lever",
-     "score": 55.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "I would like to receive information about training opportunities and courses from TSMG Academy in addition to recruitment-related communication ✱"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Onehouse",
-     "title": "Backend Engineer- Kubernetes Infrastructure (India)",
-     "location": "India-Remote",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-20 12:15:53",
-     "url": "https://jobs.lever.co/Onehouse/02defd5a-e1d8-46b4-8e3b-7bac65b0f59a",
-     "source": "lever",
-     "score": 55.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Horizon3 AI",
-     "title": "Federal Platform Engineer",
-     "location": "US, Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-20 12:15:52",
-     "url": "https://jobs.ashbyhq.com/horizon3ai/ec9a5ca0-2a2d-4e1a-b338-4264cce36a9b",
-     "source": "ashby",
-     "score": 57.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Phone",
-      "Phone"
-     ],
-     "company_later_succeeded": true
     }
    ],
    "questions": [
@@ -18072,6 +18067,10 @@
      "count": 3
     },
     {
+     "question": "City*",
+     "count": 2
+    },
+    {
      "question": "Які маєш фінансові очікування, на яку суму орієнтуєшся? ($ в gross, тобто до сплати податків)",
      "count": 2
     },
@@ -18137,10 +18136,6 @@
     },
     {
      "question": "Are you legally permitted to work in the country where the job is located?*",
-     "count": 2
-    },
-    {
-     "question": "Tentative Salary",
      "count": 2
     }
    ]
