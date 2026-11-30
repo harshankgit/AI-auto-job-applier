@@ -1,17 +1,17 @@
 # Why applications failed
 
-_Generated 2026-11-30 13:47:45_
+_Generated 2026-11-30 14:17:53_
 
 ## Harshank
 
-Submitted: **161** (152 companies) | Failed: **1002**
+Submitted: **161** (152 companies) | Failed: **1013**
 
 | Reason | Count |
 |---|---|
-| Needs an answer from you | 552 |
+| Needs an answer from you | 558 |
 | Captcha | 181 |
-| Form rejected | 151 |
-| Page error | 58 |
+| Form rejected | 152 |
+| Page error | 62 |
 | No confirmation / OTP | 36 |
 | Job closed | 24 |
 
@@ -30,21 +30,24 @@ Submitted: **161** (152 companies) | Failed: **1002**
 - (6x) Are you on location (BLR) or willing to move? - Rox Data Corp -> answered (saved privately)
 - (6x) Cover Letter - Reteam
 - (5x) Are you currently able to legally work for any employer in either France, Belgium or Spain? - Alan -> answered (saved privately)
+- (5x) Please check any of the boxes that describe your skill set: - Experience building AI agents - Crux
+- (5x) Please check any of the boxes that describe your skill set: - Experience building engineering teams from 0 to 1 - Crux
+- (5x) Please check any of the boxes that describe your skill set: - Familiarity with modern AI tooling & frameworks (LangChain, LlamaIndex, etc.) - Crux
+- (5x) What color is the sky - Blue - Protegrity
+- (5x) What color is the sky - Orange - Protegrity
 - (5x) Which industries are you interested in? - Consumer - SignalFire
 - (5x) Which industries are you interested in? - Cyber - SignalFire
 - (5x) Which industries are you interested in? - Enterprise SaaS - SignalFire
 - (4x) Do you have a minimum of 3 years of experience as a Software Engineer? - Alan -> answered (saved privately)
 - (4x) Do you opt-in to receive WhatsApp messages from Stripe Recruiting?* - Stripe -> answered (saved privately)
-- (4x) Please check any of the boxes that describe your skill set: - Experience building AI agents - Crux
-- (4x) Please check any of the boxes that describe your skill set: - Experience building engineering teams from 0 to 1 - Crux
-- (4x) Please check any of the boxes that describe your skill set: - Familiarity with modern AI tooling & frameworks (LangChain, LlamaIndex, etc.) - Crux
-- (4x) What color is the sky - Blue - Protegrity
-- (4x) What color is the sky - Orange - Protegrity
 - (4x) What is your most recent bonus pay/unvested stock option? (in INR)* - IMC Trading
 - (4x) What is your non - compete period? (in months)* - IMC Trading -> answered (saved privately)
 - (4x) Чи знав/-ла про Universe до подачі на цю роль? - Universe
 - (3x) If so, what type of visa are you currently on and when does it expire? - Kong
 - (3x) Total & Relevant Experience in Software Engineering? ✱ - Allata -> answered (saved privately)
+- (3x) What color is the sky - Green - Protegrity
+- (3x) What color is the sky - Other - Protegrity
+- (3x) What color is the sky - White - Protegrity
 - (3x) Which industries are you interested in? - FinTech - SignalFire
 - (3x) Which industries are you interested in? - Health and PharmaTech - SignalFire
 - (2x) A “U.S. person” is a citizen, legal permanent resident, or legal temporary resident (i.e., a refugee or asylee) of the United States. Which of the following best describes your “U.S. person” status? - Snowflake
@@ -54,21 +57,18 @@ Submitted: **161** (152 companies) | Failed: **1002**
 - (2x) Are you Physically located in Argentina? - Silver.dev
 - (2x) Are you a U.S. Citizen? - Second Front Systems
 - (2x) Are you a current employee of Perforce? ✱ - Perforce
-- (2x) Are you a prior employee or contractor of Perforce? ✱ - Perforce
-- (2x) Are you able to work 5 days within a 7-day schedule, including weekends, on assigned shifts? - Clipboard
-- (2x) Are you already on Notice period? ✱ - Mactores -> answered (saved privately)
 
 ## Divya
 
-Submitted: **151** (144 companies) | Failed: **839**
+Submitted: **152** (145 companies) | Failed: **850**
 
 | Reason | Count |
 |---|---|
-| Needs an answer from you | 452 |
+| Needs an answer from you | 457 |
 | Captcha | 196 |
-| Form rejected | 102 |
-| Page error | 37 |
-| No confirmation / OTP | 31 |
+| Form rejected | 104 |
+| Page error | 40 |
+| No confirmation / OTP | 32 |
 | Job closed | 21 |
 
 ### Questions waiting for your answer
@@ -90,17 +90,20 @@ Submitted: **151** (144 companies) | Failed: **839**
 - (5x) Do you opt-in to receive WhatsApp messages from Stripe Recruiting?* - Stripe -> answered (saved privately)
 - (4x) Are you currently living in Bengaluru? If not, are you planning on moving to Bengaluru? - SPAN -> answered (saved privately)
 - (4x) Do you have a minimum of 3 years of experience as a Software Engineer? - Alan -> answered (saved privately)
+- (4x) What color is the sky - Green - Protegrity
+- (4x) What color is the sky - Other - Protegrity
 - (4x) What is your most recent bonus pay/unvested stock option? (in INR)* - IMC Trading
 - (4x) What is your non - compete period? (in months)* - IMC Trading -> answered (saved privately)
+- (4x) Which industries are you interested in? - Consumer - SignalFire
+- (4x) Which industries are you interested in? - Cyber - SignalFire
+- (4x) Which industries are you interested in? - Enterprise SaaS - SignalFire
 - (4x) Чи знав/-ла про Universe до подачі на цю роль? - Universe
 - (3x) Are you able to do a full-time internship for 6 months (24 weeks)?* - Agoda -> answered (saved privately)
 - (3x) Do you allow us to provide you TEXT/SMS updates of your interview process? We may engage with a service provider to do so.* - Agoda -> answered (saved privately)
+- (3x) Please check any of the boxes that describe your skill set: - Experience building AI agents - Crux
+- (3x) Please check any of the boxes that describe your skill set: - Experience building engineering teams from 0 to 1 - Crux
+- (3x) Please check any of the boxes that describe your skill set: - Familiarity with modern AI tooling & frameworks (LangChain, LlamaIndex, etc.) - Crux
 - (3x) Total & Relevant Experience in Software Engineering? ✱ - Allata -> answered (saved privately)
-- (3x) What color is the sky - Green - Protegrity
-- (3x) What color is the sky - Other - Protegrity
-- (3x) Which industries are you interested in? - Consumer - SignalFire
-- (3x) Which industries are you interested in? - Cyber - SignalFire
-- (3x) Which industries are you interested in? - Enterprise SaaS - SignalFire
 - (2x) <1 Yrs - Model N
 - (2x) <15 Days - Model N
 - (2x) AI/ML - ValGenesis
@@ -110,6 +113,3 @@ Submitted: **151** (144 companies) | Failed: **839**
 - (2x) Are you a current employee of Perforce? ✱ - Perforce -> answered (saved privately)
 - (2x) Are you a prior employee or contractor of Perforce? ✱ - Perforce -> answered (saved privately)
 - (2x) Are you comfortable participating in interviews and conducting business entirely in English? - SimSpace Corporation
-- (2x) Are you currently a US Citizen? - HavocAI
-- (2x) Are you currently able to legally work for any employer in either France, Belgium, Spain or Canada ? - Alan -> answered (saved privately)
-- (2x) Are you currently an intern, freelancer, or employee at WPP or one of its agencies?* - VML Enterprise Solutions -> answered (saved privately)

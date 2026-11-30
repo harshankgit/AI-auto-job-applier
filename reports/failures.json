@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-11-30 13:47:45",
+ "generated_at": "2026-11-30 14:17:53",
  "candidates": {
   "harshank": {
    "submitted": 161,
    "submitted_companies": 152,
-   "failed": 1002,
+   "failed": 1013,
    "reasons": {
-    "needs_answer": 552,
+    "needs_answer": 558,
     "captcha": 181,
-    "form_rejected": 151,
-    "error": 58,
+    "form_rejected": 152,
+    "error": 62,
     "unconfirmed": 36,
     "closed": 24
    },
@@ -1686,6 +1686,184 @@
     }
    ],
    "failures": [
+    {
+     "company": "HackerRank",
+     "title": "Software Engineer",
+     "location": "Kurnool, AP, India (Remote)",
+     "status": "ERROR",
+     "applied_at": "2026-11-30 14:14:54",
+     "url": "https://jobs.smartrecruiters.com/HackerRank/743999791095679",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "error",
+     "why": "The page crashed or timed out: form filled but no submit button found",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Applied",
+     "title": "Electrical Integration Engineer",
+     "location": "Bangalore",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-11-30 14:05:07",
+     "url": "https://jobs.ashbyhq.com/applied/2ffcb384-3729-450c-8363-25818c76f2c7",
+     "source": "ashby",
+     "score": 41.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "Education History (bot could not click/type it)",
+      "Education History (bot could not click/type it)",
+      "Education History (bot could not click/type it)",
+      "Education History (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Sutherland",
+     "title": "Platform Engineer & Cloud Ops Engineer",
+     "location": "Hyderabad, //TS, India (Remote)",
+     "status": "ERROR",
+     "applied_at": "2026-11-30 14:04:28",
+     "url": "https://jobs.smartrecruiters.com/Sutherland/744000152885943",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "error",
+     "why": "The page crashed or timed out: form filled but no submit button found",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Sutherland",
+     "title": "Software Full stack Developer",
+     "location": "Bengaluru, KA, India",
+     "status": "ERROR",
+     "applied_at": "2026-11-30 14:04:05",
+     "url": "https://jobs.smartrecruiters.com/Sutherland/744000161998729",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "error",
+     "why": "The page crashed or timed out: form filled but no submit button found",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "HackerRank",
+     "title": "Software Engineer",
+     "location": "Kurnool, AP, India (Remote)",
+     "status": "ERROR",
+     "applied_at": "2026-11-30 14:03:43",
+     "url": "https://jobs.smartrecruiters.com/HackerRank/743999791095679",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "error",
+     "why": "The page crashed or timed out: form filled but no submit button found",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Applied",
+     "title": "Electrical Integration Engineer",
+     "location": "Bangalore",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-11-30 14:03:18",
+     "url": "https://jobs.ashbyhq.com/applied/2ffcb384-3729-450c-8363-25818c76f2c7",
+     "source": "ashby",
+     "score": 41.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "Education History (bot could not click/type it)",
+      "Education History (bot could not click/type it)",
+      "Education History (bot could not click/type it)",
+      "Education History (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Universe",
+     "title": "Data Platform Engineer ",
+     "location": "Remote",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-11-30 13:53:15",
+     "url": "https://jobs.ashbyhq.com/universe/720f76e0-2cf0-4d58-833a-9e8a167ae5bf",
+     "source": "ashby",
+     "score": 52.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "Які маєш фінансові очікування, на яку суму орієнтуєшся? ($ в gross, тобто до сплати податків) (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Crux",
+     "title": "AI Product Engineer",
+     "location": "Remote (US)",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-11-30 13:51:28",
+     "url": "https://jobs.ashbyhq.com/cruxclimate/de7fb381-026b-420a-8366-f04dffd64f61",
+     "source": "ashby",
+     "score": 70.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "Please check any of the boxes that describe your skill set: - Experience building AI agents",
+      "Please check any of the boxes that describe your skill set: - Experience building engineering teams from 0 to 1",
+      "Please check any of the boxes that describe your skill set: - Familiarity with modern AI tooling & frameworks (LangChain, LlamaIndex, etc.)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Talkiatry",
+     "title": "Software Engineer DOLCE",
+     "location": "Remote",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-11-30 13:51:01",
+     "url": "https://jobs.ashbyhq.com/talkiatry/4343b2d6-b89f-4534-b208-515963523015",
+     "source": "ashby",
+     "score": 72.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Protegrity",
+     "title": "Software Engineer, Big Data (829)",
+     "location": "Navi Mumbai",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-11-30 13:50:27",
+     "url": "https://jobs.ashbyhq.com/protegrity/132ede34-6b5d-422d-a45b-df400294aacb",
+     "source": "ashby",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "What color is the sky - Orange",
+      "What color is the sky - Blue",
+      "What color is the sky - White",
+      "What color is the sky - Green",
+      "What color is the sky - Other"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Secfix",
+     "title": "Backend Engineer – GTM Engineering (Fresh grad, India)",
+     "location": "Remote - India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-11-30 13:49:53",
+     "url": "https://jobs.ashbyhq.com/secfix/583140f4-b26c-47b4-a9be-c7a88dc3c0f5",
+     "source": "ashby",
+     "score": 69.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "What is your final bachelor CGPA? Please convert it to the 10-point scale (e.g. 9.2 / 10). If you haven't graduated yet, state your current CGPA. (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
     {
      "company": "Quora",
      "title": "Full Stack Software Engineer, New Grad - Quora (Remote)",
@@ -7511,170 +7689,6 @@
      "why": "The site showed a captcha (robot check) that only a human can solve.",
      "blocking": [],
      "company_later_succeeded": false
-    },
-    {
-     "company": "ElevenLabs",
-     "title": "Developer Experience Engineer",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-23 05:22:09",
-     "url": "https://jobs.ashbyhq.com/ElevenLabs/d16a7ad6-ffbd-4655-8716-4872263f99ce",
-     "source": "ashby",
-     "score": 45.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "What is your current notice period?"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Warner Music Group",
-     "title": "Forward Deployed Engineer, Data & AI",
-     "location": "Bangalore",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-23 05:21:45",
-     "url": "https://jobs.lever.co/wmg/8df40da7-d7fc-4eb0-9896-87a6511c1c41",
-     "source": "lever",
-     "score": 49.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Cursor (Anysphere)",
-     "title": "Forward Deployed Strategist",
-     "location": "Remote",
-     "status": "CLOSED",
-     "applied_at": "2026-11-23 05:20:53",
-     "url": "https://jobs.ashbyhq.com/cursor/6960dfef-6dc1-4dbb-887b-0fc9e6e4292e",
-     "source": "ashby",
-     "score": 49.0,
-     "category": "closed",
-     "why": "The job was already closed when the bot opened it.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Hopper",
-     "title": "Ingénieur(e) IA en déploiement avancé// Forward Deployed Engineer, AI Trust and Reliability",
-     "location": "Montréal - Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-23 05:20:48",
-     "url": "https://jobs.ashbyhq.com/hopper/d7b425d8-3f41-449a-b6da-c828f9db6597",
-     "source": "ashby",
-     "score": 46.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Have you worked embedded with an enterprise customer or partner, inside their systems, data controls and security reviews?",
-      "Which best describes your experience in travel or travel-adjacent services (airlines, hotels, OTAs, metasearch, travel technology, or bank travel and loyalty programs)"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "pod network",
-     "title": "QA Engineer",
-     "location": "UK & Europe,Turkey & Eastern Europe,South Africa,UAE / Gulf region,India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-23 05:20:28",
-     "url": "https://jobs.ashbyhq.com/pod-network/60fffc28-e1ed-45f9-aca0-b38f6535df5b",
-     "source": "ashby",
-     "score": 46.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "Hevo Data",
-     "title": "Solutions Engineer",
-     "location": "Bangalore, India",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-23 05:19:45",
-     "url": "https://jobs.lever.co/hevodata/ee02ca24-94ec-415b-ab36-7dec4d62099b",
-     "source": "lever",
-     "score": 48.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "ElevenLabs",
-     "title": "Developer Experience Engineer",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-23 05:11:28",
-     "url": "https://jobs.ashbyhq.com/ElevenLabs/d16a7ad6-ffbd-4655-8716-4872263f99ce",
-     "source": "ashby",
-     "score": 45.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "What is your current notice period?"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Warner Music Group",
-     "title": "Forward Deployed Engineer, Data & AI",
-     "location": "Bangalore",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-23 05:11:04",
-     "url": "https://jobs.lever.co/wmg/8df40da7-d7fc-4eb0-9896-87a6511c1c41",
-     "source": "lever",
-     "score": 49.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Cursor (Anysphere)",
-     "title": "Forward Deployed Strategist",
-     "location": "Remote",
-     "status": "CLOSED",
-     "applied_at": "2026-11-23 05:09:49",
-     "url": "https://jobs.ashbyhq.com/cursor/6960dfef-6dc1-4dbb-887b-0fc9e6e4292e",
-     "source": "ashby",
-     "score": 49.0,
-     "category": "closed",
-     "why": "The job was already closed when the bot opened it.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Hopper",
-     "title": "Ingénieur(e) IA en déploiement avancé// Forward Deployed Engineer, AI Trust and Reliability",
-     "location": "Montréal - Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-23 05:09:44",
-     "url": "https://jobs.ashbyhq.com/hopper/d7b425d8-3f41-449a-b6da-c828f9db6597",
-     "source": "ashby",
-     "score": 46.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Have you worked embedded with an enterprise customer or partner, inside their systems, data controls and security reviews?",
-      "Which best describes your experience in travel or travel-adjacent services (airlines, hotels, OTAs, metasearch, travel technology, or bank travel and loyalty programs)"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Clarium",
-     "title": "Data Integration Engineer",
-     "location": "Remote/US",
-     "status": "ERROR",
-     "applied_at": "2026-11-23 05:09:26",
-     "url": "https://jobs.ashbyhq.com/clarium/0ee517d6-6579-4c8d-9562-10785c638a23",
-     "source": "ashby",
-     "score": 47.0,
-     "category": "unconfirmed",
-     "why": "Submit was clicked but the site never showed a confirmation (often an email security code / OTP step).",
-     "blocking": [],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
@@ -7815,6 +7829,51 @@
      "maybe_not_eligible": true
     },
     {
+     "question": "Please check any of the boxes that describe your skill set: - Experience building AI agents",
+     "count": 5,
+     "companies": [
+      "Crux"
+     ],
+     "learned": false,
+     "maybe_not_eligible": false
+    },
+    {
+     "question": "Please check any of the boxes that describe your skill set: - Experience building engineering teams from 0 to 1",
+     "count": 5,
+     "companies": [
+      "Crux"
+     ],
+     "learned": false,
+     "maybe_not_eligible": false
+    },
+    {
+     "question": "Please check any of the boxes that describe your skill set: - Familiarity with modern AI tooling & frameworks (LangChain, LlamaIndex, etc.)",
+     "count": 5,
+     "companies": [
+      "Crux"
+     ],
+     "learned": false,
+     "maybe_not_eligible": false
+    },
+    {
+     "question": "What color is the sky - Blue",
+     "count": 5,
+     "companies": [
+      "Protegrity"
+     ],
+     "learned": false,
+     "maybe_not_eligible": false
+    },
+    {
+     "question": "What color is the sky - Orange",
+     "count": 5,
+     "companies": [
+      "Protegrity"
+     ],
+     "learned": false,
+     "maybe_not_eligible": false
+    },
+    {
      "question": "Which industries are you interested in? - Consumer",
      "count": 5,
      "companies": [
@@ -7860,51 +7919,6 @@
      "maybe_not_eligible": false
     },
     {
-     "question": "Please check any of the boxes that describe your skill set: - Experience building AI agents",
-     "count": 4,
-     "companies": [
-      "Crux"
-     ],
-     "learned": false,
-     "maybe_not_eligible": false
-    },
-    {
-     "question": "Please check any of the boxes that describe your skill set: - Experience building engineering teams from 0 to 1",
-     "count": 4,
-     "companies": [
-      "Crux"
-     ],
-     "learned": false,
-     "maybe_not_eligible": false
-    },
-    {
-     "question": "Please check any of the boxes that describe your skill set: - Familiarity with modern AI tooling & frameworks (LangChain, LlamaIndex, etc.)",
-     "count": 4,
-     "companies": [
-      "Crux"
-     ],
-     "learned": false,
-     "maybe_not_eligible": false
-    },
-    {
-     "question": "What color is the sky - Blue",
-     "count": 4,
-     "companies": [
-      "Protegrity"
-     ],
-     "learned": false,
-     "maybe_not_eligible": false
-    },
-    {
-     "question": "What color is the sky - Orange",
-     "count": 4,
-     "companies": [
-      "Protegrity"
-     ],
-     "learned": false,
-     "maybe_not_eligible": false
-    },
-    {
      "question": "What is your most recent bonus pay/unvested stock option? (in INR)*",
      "count": 4,
      "companies": [
@@ -7947,6 +7961,33 @@
       "Allata"
      ],
      "learned": true,
+     "maybe_not_eligible": false
+    },
+    {
+     "question": "What color is the sky - Green",
+     "count": 3,
+     "companies": [
+      "Protegrity"
+     ],
+     "learned": false,
+     "maybe_not_eligible": false
+    },
+    {
+     "question": "What color is the sky - Other",
+     "count": 3,
+     "companies": [
+      "Protegrity"
+     ],
+     "learned": false,
+     "maybe_not_eligible": false
+    },
+    {
+     "question": "What color is the sky - White",
+     "count": 3,
+     "companies": [
+      "Protegrity"
+     ],
+     "learned": false,
      "maybe_not_eligible": false
     },
     {
@@ -9019,33 +9060,6 @@
      ],
      "learned": false,
      "maybe_not_eligible": false
-    },
-    {
-     "question": "How would you rate your professional English fluency? ✱",
-     "count": 2,
-     "companies": [
-      "Jeeves"
-     ],
-     "learned": false,
-     "maybe_not_eligible": false
-    },
-    {
-     "question": "I certify that I, the undersigned applicant, have personally completed this application. I further certify that I have not knowingly withheld any information that might adversely affect my changes for employment and that the answers given by me are true and complete to the best of my knowledge. I understand that any omission or misstatement of fact on this application, or in any interview or document used to secure employment shall be grounds for rejection of this application or for immediate discharge if I am employed, regardless of the time elapsed before discovery. I hereby authorize Ncontracts and any of its subsidiaries (the “Company”) to investigate all statements given in this application, including my references, work record, and educations as well as all other matters related to my suitability for employment, and unless otherwise noted, to contact my present and former employers. I also authorize the references and employers I have listed to disclose to the Company any and all documents and other information related to my work records and employment, without giving me prior notice of disclosure. In addition, I hereby release the Company, my present and former employers and all other persons and entities from any and all claims, demands or liabilities arising out of or in any way related to such investigation or disclosure. I understand that nothing in this application or communicated during any interview creates a contract for employment between me and Ncontracts or any of its subsidiaries (the “Company”). I further understand that if hired, my employment with the company is at will, and that I or the Company may terminate my employment at any time without notice and without any reason. I understand that no promises or representations to the contrary are binding on the Company unless made in writing and signed by me and the CEO or an authorized representative of Ncontracts.",
-     "count": 2,
-     "companies": [
-      "Ncontracts"
-     ],
-     "learned": false,
-     "maybe_not_eligible": true
-    },
-    {
-     "question": "I would like to receive information about training opportunities and courses from TSMG Academy in addition to recruitment-related communication ✱",
-     "count": 2,
-     "companies": [
-      "TSMG"
-     ],
-     "learned": false,
-     "maybe_not_eligible": false
     }
    ],
    "form_control_issues": [
@@ -9056,6 +9070,10 @@
     {
      "question": "What are your fixed salary expectations?",
      "count": 17
+    },
+    {
+     "question": "Education History",
+     "count": 16
     },
     {
      "question": "Please respond truthfully. How much hands-on experience do you have with MCP servers (such as GitHub MCP Server) and agent-based workflow automation? ✱",
@@ -9078,16 +9096,16 @@
      "count": 8
     },
     {
-     "question": "Education History",
-     "count": 8
-    },
-    {
      "question": "Location (City)*",
      "count": 8
     },
     {
      "question": "What is your desired compensation?",
      "count": 6
+    },
+    {
+     "question": "Які маєш фінансові очікування, на яку суму орієнтуєшся? ($ в gross, тобто до сплати податків)",
+     "count": 4
     },
     {
      "question": "Do you currently have the legal right to work in the country where the job is based?",
@@ -9130,7 +9148,7 @@
      "count": 4
     },
     {
-     "question": "Які маєш фінансові очікування, на яку суму орієнтуєшся? ($ в gross, тобто до сплати податків)",
+     "question": "What is your final bachelor CGPA? Please convert it to the 10-point scale (e.g. 9.2 / 10). If you haven't graduated yet, state your current CGPA.",
      "count": 3
     },
     {
@@ -9159,10 +9177,6 @@
     },
     {
      "question": "Notice period",
-     "count": 2
-    },
-    {
-     "question": "What is your final bachelor CGPA? Please convert it to the 10-point scale (e.g. 9.2 / 10). If you haven't graduated yet, state your current CGPA.",
      "count": 2
     },
     {
@@ -9212,18 +9226,28 @@
    ]
   },
   "divya": {
-   "submitted": 151,
-   "submitted_companies": 144,
-   "failed": 839,
+   "submitted": 152,
+   "submitted_companies": 145,
+   "failed": 850,
    "reasons": {
-    "needs_answer": 452,
+    "needs_answer": 457,
     "captcha": 196,
-    "form_rejected": 102,
-    "error": 37,
-    "unconfirmed": 31,
+    "form_rejected": 104,
+    "error": 40,
+    "unconfirmed": 32,
     "closed": 21
    },
    "successes": [
+    {
+     "company": "Mudflap",
+     "title": "Software Engineer, Ruby on Rails",
+     "location": "Remote",
+     "status": "SUBMITTED",
+     "applied_at": "2026-11-30 13:49:50",
+     "url": "https://jobs.ashbyhq.com/mudflap/6d599ccc-4566-4cd3-9721-2273601acba6",
+     "source": "ashby",
+     "score": 60.0
+    },
     {
      "company": "Rain",
      "title": "Software Engineer - Wallets  ",
@@ -10787,6 +10811,178 @@
    ],
    "failures": [
     {
+     "company": "Sutherland",
+     "title": "Platform Engineer & Cloud Ops Engineer",
+     "location": "Hyderabad, //TS, India (Remote)",
+     "status": "ERROR",
+     "applied_at": "2026-11-30 14:13:53",
+     "url": "https://jobs.smartrecruiters.com/Sutherland/744000152885943",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "error",
+     "why": "The page crashed or timed out: form filled but no submit button found",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Universe",
+     "title": "Data Platform Engineer ",
+     "location": "Remote",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-11-30 14:13:31",
+     "url": "https://jobs.ashbyhq.com/universe/720f76e0-2cf0-4d58-833a-9e8a167ae5bf",
+     "source": "ashby",
+     "score": 52.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "Які маєш фінансові очікування, на яку суму орієнтуєшся? ($ в gross, тобто до сплати податків) (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Sutherland",
+     "title": "Software Full stack Developer",
+     "location": "Bengaluru, KA, India",
+     "status": "ERROR",
+     "applied_at": "2026-11-30 14:13:05",
+     "url": "https://jobs.smartrecruiters.com/Sutherland/744000161998729",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "error",
+     "why": "The page crashed or timed out: form filled but no submit button found",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "HackerRank",
+     "title": "Software Engineer",
+     "location": "Kurnool, AP, India (Remote)",
+     "status": "ERROR",
+     "applied_at": "2026-11-30 14:12:43",
+     "url": "https://jobs.smartrecruiters.com/HackerRank/743999791095679",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "error",
+     "why": "The page crashed or timed out: form filled but no submit button found",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "SignalFire",
+     "title": "Forward Deployed Engineer (FDE) - VC Backed Startups",
+     "location": "Remote - No Preference",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-11-30 14:12:25",
+     "url": "https://jobs.ashbyhq.com/SignalFire/ecfd70ab-44a8-4e78-a7ae-5a4efe187e4d",
+     "source": "ashby",
+     "score": 62.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "Which industries are you interested in? - Consumer",
+      "Which industries are you interested in? - Cyber",
+      "Which industries are you interested in? - Enterprise SaaS",
+      "Which industries are you interested in? - FinTech",
+      "Which industries are you interested in? - Health and PharmaTech"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Crux",
+     "title": "AI Product Engineer",
+     "location": "Remote (US)",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-11-30 14:02:00",
+     "url": "https://jobs.ashbyhq.com/cruxclimate/de7fb381-026b-420a-8366-f04dffd64f61",
+     "source": "ashby",
+     "score": 70.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "Please check any of the boxes that describe your skill set: - Experience building AI agents",
+      "Please check any of the boxes that describe your skill set: - Experience building engineering teams from 0 to 1",
+      "Please check any of the boxes that describe your skill set: - Familiarity with modern AI tooling & frameworks (LangChain, LlamaIndex, etc.)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Talkiatry",
+     "title": "Software Engineer DOLCE",
+     "location": "Remote",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-11-30 14:01:35",
+     "url": "https://jobs.ashbyhq.com/talkiatry/4343b2d6-b89f-4534-b208-515963523015",
+     "source": "ashby",
+     "score": 72.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Protegrity",
+     "title": "Software Engineer, Big Data (829)",
+     "location": "Navi Mumbai",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-11-30 14:00:57",
+     "url": "https://jobs.ashbyhq.com/protegrity/132ede34-6b5d-422d-a45b-df400294aacb",
+     "source": "ashby",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "What's APP Number (bot could not click/type it)",
+      "What color is the sky - Green",
+      "What color is the sky - Other"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Secfix",
+     "title": "Backend Engineer – GTM Engineering (Fresh grad, India)",
+     "location": "Remote - India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-11-30 13:59:50",
+     "url": "https://jobs.ashbyhq.com/secfix/583140f4-b26c-47b4-a9be-c7a88dc3c0f5",
+     "source": "ashby",
+     "score": 64.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "What is your final bachelor CGPA? Please convert it to the 10-point scale (e.g. 9.2 / 10). If you haven't graduated yet, state your current CGPA. (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Techtorch",
+     "title": "Forward Deployed Engineer ",
+     "location": "India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-11-30 13:49:34",
+     "url": "https://jobs.ashbyhq.com/techtorch/db625e79-1dc4-495e-8a16-aa0f4a962a2d",
+     "source": "ashby",
+     "score": 50.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Vesta Innovations Inc.",
+     "title": "Software Engineer - Platform",
+     "location": "Remote",
+     "status": "ERROR",
+     "applied_at": "2026-11-30 13:48:24",
+     "url": "https://jobs.ashbyhq.com/vesta/deee60e6-d180-41aa-8d0e-f7e9e4baf0ba",
+     "source": "ashby",
+     "score": 52.0,
+     "category": "unconfirmed",
+     "why": "Submit was clicked but the site never showed a confirmation (often an email security code / OTP step).",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
      "company": "Atlys",
      "title": "Backend Engineer",
      "location": "Delhi HQ",
@@ -10985,7 +11181,7 @@
      "category": "form_rejected",
      "why": "The form refused the submission because a required field was still empty.",
      "blocking": [],
-     "company_later_succeeded": false
+     "company_later_succeeded": true
     },
     {
      "company": "TensorWave",
@@ -11729,7 +11925,7 @@
      "category": "form_rejected",
      "why": "The form refused the submission because a required field was still empty.",
      "blocking": [],
-     "company_later_succeeded": false
+     "company_later_succeeded": true
     },
     {
      "company": "Quora",
@@ -12285,7 +12481,7 @@
      "category": "form_rejected",
      "why": "The form refused the submission because a required field was still empty.",
      "blocking": [],
-     "company_later_succeeded": false
+     "company_later_succeeded": true
     },
     {
      "company": "Constructor",
@@ -16613,186 +16809,7 @@
      "blocking": [
       "Do you currently reside in the U.S.?"
      ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Oneleet",
-     "title": "Fullstack Engineer, AI Implementation",
-     "location": "US/EU - Remote",
-     "status": "ERROR",
-     "applied_at": "2026-11-20 12:23:51",
-     "url": "https://jobs.ashbyhq.com/oneleet/e178bb4b-b402-4630-aaba-89a3c2841518",
-     "source": "ashby",
-     "score": 70.0,
-     "category": "error",
-     "why": "The page crashed or timed out: no form fields found on the apply page (form on main page)",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Crux",
-     "title": "AI Product Engineer",
-     "location": "Remote (US)",
-     "status": "ERROR",
-     "applied_at": "2026-11-20 12:23:49",
-     "url": "https://jobs.ashbyhq.com/cruxclimate/de7fb381-026b-420a-8366-f04dffd64f61",
-     "source": "ashby",
-     "score": 70.0,
-     "category": "error",
-     "why": "The page crashed or timed out: no form fields found on the apply page (form on main page)",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Talkiatry",
-     "title": "Software Engineer DOLCE",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-20 12:23:46",
-     "url": "https://jobs.ashbyhq.com/talkiatry/4343b2d6-b89f-4534-b208-515963523015",
-     "source": "ashby",
-     "score": 72.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Phone",
-      "Are you currently on an OPT or H4 visa?",
-      "Is the posted salary range aligned with your requirements?",
-      "Are you happy for Metaview to transcribe your interviews?"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Egen",
-     "title": "ML Platform Engineer, Distributed Training",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-20 12:23:39",
-     "url": "https://jobs.lever.co/egen/d1ed13ca-ebb1-4cbc-8277-8e849d69b522",
-     "source": "lever",
-     "score": 60.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Do you currently reside in the USA? ✱"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "SearchApi",
-     "title": "Frontend Engineer & UI Designer (Developer Tooling)",
-     "location": "Remote - Lithuania",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-20 12:23:32",
-     "url": "https://jobs.ashbyhq.com/SearchApi/597a1f05-d9bd-4827-82f1-794c0d861fff",
-     "source": "ashby",
-     "score": 77.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Can you work as a sole proprietor and issue invoices?",
-      "GitHub link"
-     ],
      "company_later_succeeded": true
-    },
-    {
-     "company": "Wormhole Labs",
-     "title": "Full-Stack Blockchain Engineer",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-20 12:23:31",
-     "url": "https://jobs.ashbyhq.com/wormholelabs/1f13ccfb-be18-46e7-9b9f-52f7f343c4d9",
-     "source": "ashby",
-     "score": 65.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "What was the most difficult engineering problem you've recently solved?"
-     ],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "Spellbook",
-     "title": "Product Engineer",
-     "location": "Remote - Ontario",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-20 12:23:26",
-     "url": "https://jobs.ashbyhq.com/spellbook.com/381788d0-507c-4232-b9ca-8c5b39070276",
-     "source": "ashby",
-     "score": 81.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "GitHub or Other Links to Work",
-      "Are you currently legally entitled to work in Canada?"
-     ],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "Growly",
-     "title": "Front-End Engineer",
-     "location": "Ukraine, Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-20 12:23:25",
-     "url": "https://jobs.ashbyhq.com/Growly/8ecb0ce3-ea0f-49e2-8ce6-348a4db614a1",
-     "source": "ashby",
-     "score": 67.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "What is your current level of English?",
-      "Preferred work mode - All listed above Offices",
-      "Please specify your salary expectations (gross, in $) (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "MultiplyMii",
-     "title": "Full Stack Developer",
-     "location": "Remote Philippines",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-20 12:23:17",
-     "url": "https://jobs.ashbyhq.com/multiplymii/c2034ab4-c455-4d22-bc49-a8cb403071e7",
-     "source": "ashby",
-     "score": 77.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "What is your preferred work arrangement?",
-      "Expected Salary (bot could not click/type it)",
-      "How did you first hear about MultiplyMii?"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Perforce",
-     "title": "Software Engineer, (Ruby/Clojure) - Puppet",
-     "location": "Pune, Maharashtra",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-20 12:23:14",
-     "url": "https://jobs.lever.co/perforce/88e3048f-7fa2-4052-ba15-f2518d42d654",
-     "source": "lever",
-     "score": 55.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Techtorch",
-     "title": "Forward Deployed Engineer ",
-     "location": "India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-20 12:23:07",
-     "url": "https://jobs.ashbyhq.com/techtorch/db625e79-1dc4-495e-8a16-aa0f4a962a2d",
-     "source": "ashby",
-     "score": 50.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "What are your expectations (in INR)?"
-     ],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
@@ -16972,6 +16989,24 @@
      "maybe_not_eligible": true
     },
     {
+     "question": "What color is the sky - Green",
+     "count": 4,
+     "companies": [
+      "Protegrity"
+     ],
+     "learned": false,
+     "maybe_not_eligible": false
+    },
+    {
+     "question": "What color is the sky - Other",
+     "count": 4,
+     "companies": [
+      "Protegrity"
+     ],
+     "learned": false,
+     "maybe_not_eligible": false
+    },
+    {
      "question": "What is your most recent bonus pay/unvested stock option? (in INR)*",
      "count": 4,
      "companies": [
@@ -16987,6 +17022,33 @@
       "IMC Trading"
      ],
      "learned": true,
+     "maybe_not_eligible": false
+    },
+    {
+     "question": "Which industries are you interested in? - Consumer",
+     "count": 4,
+     "companies": [
+      "SignalFire"
+     ],
+     "learned": false,
+     "maybe_not_eligible": false
+    },
+    {
+     "question": "Which industries are you interested in? - Cyber",
+     "count": 4,
+     "companies": [
+      "SignalFire"
+     ],
+     "learned": false,
+     "maybe_not_eligible": false
+    },
+    {
+     "question": "Which industries are you interested in? - Enterprise SaaS",
+     "count": 4,
+     "companies": [
+      "SignalFire"
+     ],
+     "learned": false,
      "maybe_not_eligible": false
     },
     {
@@ -17017,57 +17079,39 @@
      "maybe_not_eligible": false
     },
     {
+     "question": "Please check any of the boxes that describe your skill set: - Experience building AI agents",
+     "count": 3,
+     "companies": [
+      "Crux"
+     ],
+     "learned": false,
+     "maybe_not_eligible": false
+    },
+    {
+     "question": "Please check any of the boxes that describe your skill set: - Experience building engineering teams from 0 to 1",
+     "count": 3,
+     "companies": [
+      "Crux"
+     ],
+     "learned": false,
+     "maybe_not_eligible": false
+    },
+    {
+     "question": "Please check any of the boxes that describe your skill set: - Familiarity with modern AI tooling & frameworks (LangChain, LlamaIndex, etc.)",
+     "count": 3,
+     "companies": [
+      "Crux"
+     ],
+     "learned": false,
+     "maybe_not_eligible": false
+    },
+    {
      "question": "Total & Relevant Experience in Software Engineering? ✱",
      "count": 3,
      "companies": [
       "Allata"
      ],
      "learned": true,
-     "maybe_not_eligible": false
-    },
-    {
-     "question": "What color is the sky - Green",
-     "count": 3,
-     "companies": [
-      "Protegrity"
-     ],
-     "learned": false,
-     "maybe_not_eligible": false
-    },
-    {
-     "question": "What color is the sky - Other",
-     "count": 3,
-     "companies": [
-      "Protegrity"
-     ],
-     "learned": false,
-     "maybe_not_eligible": false
-    },
-    {
-     "question": "Which industries are you interested in? - Consumer",
-     "count": 3,
-     "companies": [
-      "SignalFire"
-     ],
-     "learned": false,
-     "maybe_not_eligible": false
-    },
-    {
-     "question": "Which industries are you interested in? - Cyber",
-     "count": 3,
-     "companies": [
-      "SignalFire"
-     ],
-     "learned": false,
-     "maybe_not_eligible": false
-    },
-    {
-     "question": "Which industries are you interested in? - Enterprise SaaS",
-     "count": 3,
-     "companies": [
-      "SignalFire"
-     ],
-     "learned": false,
      "maybe_not_eligible": false
     },
     {
@@ -18140,33 +18184,6 @@
      ],
      "learned": false,
      "maybe_not_eligible": false
-    },
-    {
-     "question": "In our pursuit of AI-driven advancements, how would you rate your overall familiarity with artificial intelligence (AI) concepts and tools?*",
-     "count": 2,
-     "companies": [
-      "Smartsheet"
-     ],
-     "learned": false,
-     "maybe_not_eligible": false
-    },
-    {
-     "question": "In which language(s) are you fluent (spoken) other than English?*",
-     "count": 2,
-     "companies": [
-      "Point72"
-     ],
-     "learned": true,
-     "maybe_not_eligible": false
-    },
-    {
-     "question": "In which language(s) are you fluent (written) other than English?*",
-     "count": 2,
-     "companies": [
-      "Point72"
-     ],
-     "learned": true,
-     "maybe_not_eligible": false
     }
    ],
    "form_control_issues": [
@@ -18207,6 +18224,18 @@
      "count": 5
     },
     {
+     "question": "Які маєш фінансові очікування, на яку суму орієнтуєшся? ($ в gross, тобто до сплати податків)",
+     "count": 4
+    },
+    {
+     "question": "What's APP Number",
+     "count": 4
+    },
+    {
+     "question": "What is your final bachelor CGPA? Please convert it to the 10-point scale (e.g. 9.2 / 10). If you haven't graduated yet, state your current CGPA.",
+     "count": 4
+    },
+    {
      "question": "Please specify your salary expectations (gross, in $)",
      "count": 4
     },
@@ -18237,18 +18266,6 @@
     {
      "question": "Privacy Statement*",
      "count": 4
-    },
-    {
-     "question": "Які маєш фінансові очікування, на яку суму орієнтуєшся? ($ в gross, тобто до сплати податків)",
-     "count": 3
-    },
-    {
-     "question": "What's APP Number",
-     "count": 3
-    },
-    {
-     "question": "What is your final bachelor CGPA? Please convert it to the 10-point scale (e.g. 9.2 / 10). If you haven't graduated yet, state your current CGPA.",
-     "count": 3
     },
     {
      "question": "Are you subject to any employment agreements and/or post-employment restrictions with your current employer or a past employer?*",
