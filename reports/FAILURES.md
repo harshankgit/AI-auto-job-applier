@@ -1,18 +1,18 @@
 # Why applications failed
 
-_Generated 2026-11-30 13:17:38_
+_Generated 2026-11-30 13:47:45_
 
 ## Harshank
 
-Submitted: **151** (142 companies) | Failed: **989**
+Submitted: **161** (152 companies) | Failed: **1002**
 
 | Reason | Count |
 |---|---|
-| Needs an answer from you | 548 |
-| Captcha | 180 |
-| Form rejected | 145 |
-| Page error | 57 |
-| No confirmation / OTP | 35 |
+| Needs an answer from you | 552 |
+| Captcha | 181 |
+| Form rejected | 151 |
+| Page error | 58 |
+| No confirmation / OTP | 36 |
 | Job closed | 24 |
 
 ### Questions waiting for your answer
@@ -28,23 +28,25 @@ Submitted: **151** (142 companies) | Failed: **989**
 - (9x) Title* - Razorpay Software Private Limited, AiDASH, Inc., IMC Trading, Coinbase -> answered (saved privately)
 - (9x) University Name ✱ - ION Group -> answered (saved privately)
 - (6x) Are you on location (BLR) or willing to move? - Rox Data Corp -> answered (saved privately)
+- (6x) Cover Letter - Reteam
 - (5x) Are you currently able to legally work for any employer in either France, Belgium or Spain? - Alan -> answered (saved privately)
-- (4x) Cover Letter - Reteam
+- (5x) Which industries are you interested in? - Consumer - SignalFire
+- (5x) Which industries are you interested in? - Cyber - SignalFire
+- (5x) Which industries are you interested in? - Enterprise SaaS - SignalFire
 - (4x) Do you have a minimum of 3 years of experience as a Software Engineer? - Alan -> answered (saved privately)
 - (4x) Do you opt-in to receive WhatsApp messages from Stripe Recruiting?* - Stripe -> answered (saved privately)
 - (4x) Please check any of the boxes that describe your skill set: - Experience building AI agents - Crux
 - (4x) Please check any of the boxes that describe your skill set: - Experience building engineering teams from 0 to 1 - Crux
 - (4x) Please check any of the boxes that describe your skill set: - Familiarity with modern AI tooling & frameworks (LangChain, LlamaIndex, etc.) - Crux
+- (4x) What color is the sky - Blue - Protegrity
+- (4x) What color is the sky - Orange - Protegrity
 - (4x) What is your most recent bonus pay/unvested stock option? (in INR)* - IMC Trading
 - (4x) What is your non - compete period? (in months)* - IMC Trading -> answered (saved privately)
-- (4x) Which industries are you interested in? - Consumer - SignalFire
-- (4x) Which industries are you interested in? - Cyber - SignalFire
-- (4x) Which industries are you interested in? - Enterprise SaaS - SignalFire
 - (4x) Чи знав/-ла про Universe до подачі на цю роль? - Universe
 - (3x) If so, what type of visa are you currently on and when does it expire? - Kong
 - (3x) Total & Relevant Experience in Software Engineering? ✱ - Allata -> answered (saved privately)
-- (3x) What color is the sky - Blue - Protegrity
-- (3x) What color is the sky - Orange - Protegrity
+- (3x) Which industries are you interested in? - FinTech - SignalFire
+- (3x) Which industries are you interested in? - Health and PharmaTech - SignalFire
 - (2x) A “U.S. person” is a citizen, legal permanent resident, or legal temporary resident (i.e., a refugee or asylee) of the United States. Which of the following best describes your “U.S. person” status? - Snowflake
 - (2x) AI/ML - ValGenesis
 - (2x) Address - Ncontracts
@@ -55,20 +57,18 @@ Submitted: **151** (142 companies) | Failed: **989**
 - (2x) Are you a prior employee or contractor of Perforce? ✱ - Perforce
 - (2x) Are you able to work 5 days within a 7-day schedule, including weekends, on assigned shifts? - Clipboard
 - (2x) Are you already on Notice period? ✱ - Mactores -> answered (saved privately)
-- (2x) Are you comfortable participating in interviews and conducting business entirely in English? - SimSpace Corporation
-- (2x) Are you comfortable working the fixed shift hours of 12 PM – 9:30 PM IST (Summer) and 1 PM – 10:30 PM IST (Winter), Monday to Friday? ✱ - Smart Working Solutions -> answered (saved privately)
 
 ## Divya
 
-Submitted: **147** (140 companies) | Failed: **823**
+Submitted: **151** (144 companies) | Failed: **839**
 
 | Reason | Count |
 |---|---|
-| Needs an answer from you | 450 |
-| Captcha | 195 |
-| Form rejected | 95 |
+| Needs an answer from you | 452 |
+| Captcha | 196 |
+| Form rejected | 102 |
+| Page error | 37 |
 | No confirmation / OTP | 31 |
-| Page error | 31 |
 | Job closed | 21 |
 
 ### Questions waiting for your answer
@@ -85,10 +85,10 @@ Submitted: **147** (140 companies) | Failed: **823**
 - (8x) Leetcode/Github Link* - Bitgo
 - (7x) Link to your Github profile - ElevenLabs
 - (6x) Are you currently able to legally work for any employer in either France, Belgium or Spain? - Alan -> answered (saved privately)
+- (6x) Cover Letter - Reteam
 - (6x) GitHub - Diagrid, TensorWave, Cardboard
 - (5x) Do you opt-in to receive WhatsApp messages from Stripe Recruiting?* - Stripe -> answered (saved privately)
 - (4x) Are you currently living in Bengaluru? If not, are you planning on moving to Bengaluru? - SPAN -> answered (saved privately)
-- (4x) Cover Letter - Reteam
 - (4x) Do you have a minimum of 3 years of experience as a Software Engineer? - Alan -> answered (saved privately)
 - (4x) What is your most recent bonus pay/unvested stock option? (in INR)* - IMC Trading
 - (4x) What is your non - compete period? (in months)* - IMC Trading -> answered (saved privately)
