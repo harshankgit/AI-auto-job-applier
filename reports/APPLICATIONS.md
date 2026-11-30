@@ -1,10 +1,10 @@
 # AI Job Application Report
 
-**Report updated (UTC):** 2026-11-30 12:47:31
-**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-11-30 10:46:21
-**Companies applied to (all candidates):** 286
-**Applications submitted (page-confirmed):** 291
-**Total attempts logged:** 2125
+**Report updated (UTC):** 2026-11-30 13:17:38
+**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-11-30 13:14:18
+**Companies applied to (all candidates):** 293
+**Applications submitted (page-confirmed):** 298
+**Total attempts logged:** 2141
 
 > Only applications the job site itself confirmed are counted as done.
 > Every form value came from the candidate's own resume or their
@@ -14,8 +14,8 @@
 
 | Candidate | Companies done | Applications submitted | Total attempts | Not gone through | Dry runs |
 | --- | --- | --- | --- | --- | --- |
-| **Harshank Kanungo** | **144** | 147 | 1149 | 986 | 10 |
-| **Divya Kanungo** | **142** | 144 | 976 | 817 | 10 |
+| **Harshank Kanungo** | **148** | 151 | 1156 | 989 | 10 |
+| **Divya Kanungo** | **145** | 147 | 985 | 823 | 10 |
 
 ## Every company applied to - full details
 
@@ -307,22 +307,29 @@
 | 284 | Harshank Kanungo | **Thumbtack** | (2027 Talent Pool) Software Engineer, AI/ML Infrastructure | Remote, Ontario | Tech | 2026-11-27 14:15:02 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `Harshank_Kanungo_Full_Stack_Developer_ATS.pdf` (attached) | 8 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/thumbtack/fc9f96bc-bd4e-4883-95a8-91d25833fa35/application) |
 | 285 | Harshank Kanungo | **Protege** | Founding Platform Engineer | Remote | Tech | 2026-11-28 04:28:24 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `Harshank_Kanungo_Full_Stack_Developer_ATS.pdf` (attached) | 17 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/protege/4df379fc-49c6-4695-ab32-721d1663d800/application) |
 | 286 | Divya Kanungo | **Protege** | Founding Platform Engineer | Remote | Tech | 2026-11-28 04:28:24 | divyakanungo008@gmail.com | +91 9109625701 | Gurugram, Haryana, India | https://linkedin.com/in/divya-kanungo-29b407339 | - | `Divya_Kanungo_MERN_Stack_Developer.pdf` (attached) | 17 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/protege/4df379fc-49c6-4695-ab32-721d1663d800/application) |
+| 287 | Divya Kanungo | **Anyone AI** | Full-Stack Developer - AI Trainer (India) | India | Tech | 2026-11-30 13:10:22 | divyakanungo008@gmail.com | +91 9109625701 | Gurugram, Haryana, India | https://linkedin.com/in/divya-kanungo-29b407339 | - | `Divya_Kanungo_MERN_Stack_Developer.pdf` (attached) | 6 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/anyone-ai/e825df23-e721-465b-87d7-04a569f7269e/application) |
+| 288 | Harshank Kanungo | **Gen Digital Inc.** | Princ Software Engineer - Mobile | IND - Chennai | Tech | 2026-11-30 13:12:31 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `Harshank_Kanungo_Full_Stack_Developer_ATS.pdf` (attached) | 18 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/gen-digital/17ade73e-17cd-4d21-a8ba-91368fefef13/application) |
+| 289 | Divya Kanungo | **CUBE** | QA Engineer | Bangalore | Tech | 2026-11-30 13:12:37 | divyakanungo008@gmail.com | +91 9109625701 | Gurugram, Haryana, India | https://linkedin.com/in/divya-kanungo-29b407339 | - | `Divya_Kanungo_MERN_Stack_Developer.pdf` (attached) | 7 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/CUBE/d047c79a-f461-4702-a54d-1437ba9b992f/application) |
+| 290 | Harshank Kanungo | **Certa** | Forward Deployed Engineer | India | Tech | 2026-11-30 13:12:44 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `Harshank_Kanungo_Full_Stack_Developer_ATS.pdf` (attached) | 10 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/certa/0b101c4d-6e2e-4711-9a70-6302d0c094e1/application) |
+| 291 | Harshank Kanungo | **G2** | Data Platform Engineer II | Bengaluru | Tech | 2026-11-30 13:12:58 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `Harshank_Kanungo_Full_Stack_Developer_ATS.pdf` (attached) | 10 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/G2/c40ad14e-1f6e-4d90-9cb5-598335c54244/application) |
+| 292 | Harshank Kanungo | **Neural Concept** | Platform Engineer - Release and Distribution | Pune | Tech | 2026-11-30 13:13:32 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `Harshank_Kanungo_Full_Stack_Developer_ATS.pdf` (attached) | 11 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/neuralconcept/d55dc112-aa6c-49ae-a088-20c4ecef6fc8/application) |
+| 293 | Divya Kanungo | **Sophos** | Software Engineer 1 (Java Developer) | India | Tech | 2026-11-30 13:14:18 | divyakanungo008@gmail.com | +91 9109625701 | Gurugram, Haryana, India | https://linkedin.com/in/divya-kanungo-29b407339 | - | `Divya_Kanungo_MERN_Stack_Developer.pdf` (attached) | 9 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/sophos/6b42a0ac-2500-4559-a813-2bfa43eb2ea6/application) |
 
 ## Outcome summary (all runs)
 
 | Outcome | Count | Meaning |
 | --- | --- | --- |
-| [INCOMPLETE] FAILED_VALIDATION | 1231 | Form asked something we had no resume fact for - not submitted |
-| [CAPTCHA] CAPTCHA_BLOCKED | 374 | Form was filled but a captcha needs a human to clear it |
-| [APPLIED] SUBMITTED | 291 | Application sent and confirmed by the company's site |
-| [ERROR] ERROR | 153 | Technical failure - not submitted |
+| [INCOMPLETE] FAILED_VALIDATION | 1238 | Form asked something we had no resume fact for - not submitted |
+| [CAPTCHA] CAPTCHA_BLOCKED | 375 | Form was filled but a captcha needs a human to clear it |
+| [APPLIED] SUBMITTED | 298 | Application sent and confirmed by the company's site |
+| [ERROR] ERROR | 154 | Technical failure - not submitted |
 | [CLOSED] CLOSED | 45 | Posting was closed by the time we opened it |
 | [DRY RUN] SKIPPED | 20 | Dry run - filled but deliberately not submitted |
 | [DUPLICATE] ALREADY_APPLIED | 11 | Company site says this candidate already applied |
 
 ---
 
-## Harshank Kanungo - 144 companies done
+## Harshank Kanungo - 148 companies done
 
 ### Contact details used on every form
 
@@ -340,7 +347,7 @@
 | Experience | 3 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2024) |
 
-### Companies done: 144 (153 applications out of 1149 attempts)
+### Companies done: 148 (157 applications out of 1156 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -497,6 +504,10 @@
 | 151 | 2026-11-27 14:04:02 | **Rwazi, Inc.** | AI Engineer – Marketing & GTM Systems | Global (Remote) | ashby | Tech | 46 | attached | 17 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.ashbyhq.com/rwazi/21ca2582-5797-4488-b46f-5103f9d77226/application) |
 | 152 | 2026-11-27 14:15:02 | **Thumbtack** | (2027 Talent Pool) Software Engineer, AI/ML Infrastructure | Remote, Ontario | ashby | Tech | 65 | attached | 8 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.ashbyhq.com/thumbtack/fc9f96bc-bd4e-4883-95a8-91d25833fa35/application) |
 | 153 | 2026-11-28 04:28:24 | **Protege** | Founding Platform Engineer | Remote | ashby | Tech | 52 | attached | 17 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.ashbyhq.com/protege/4df379fc-49c6-4695-ab32-721d1663d800/application) |
+| 154 | 2026-11-30 13:12:31 | **Gen Digital Inc.** | Princ Software Engineer - Mobile | IND - Chennai | ashby | Tech | 60 | attached | 18 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.ashbyhq.com/gen-digital/17ade73e-17cd-4d21-a8ba-91368fefef13/application) |
+| 155 | 2026-11-30 13:12:44 | **Certa** | Forward Deployed Engineer | India | ashby | Tech | 55 | attached | 10 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.ashbyhq.com/certa/0b101c4d-6e2e-4711-9a70-6302d0c094e1/application) |
+| 156 | 2026-11-30 13:12:58 | **G2** | Data Platform Engineer II | Bengaluru | ashby | Tech | 55 | attached | 10 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.ashbyhq.com/G2/c40ad14e-1f6e-4d90-9cb5-598335c54244/application) |
+| 157 | 2026-11-30 13:13:32 | **Neural Concept** | Platform Engineer - Release and Distribution | Pune | ashby | Tech | 65 | attached | 11 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.ashbyhq.com/neuralconcept/d55dc112-aa6c-49ae-a088-20c4ecef6fc8/application) |
 
 #### Why each of those jobs was chosen
 
@@ -653,6 +664,10 @@
 151. **Rwazi, Inc. - AI Engineer – Marketing & GTM Systems** (score 46): adjacent role 'ai engineer'; 1 resume skills in posting (typescript); AI role keyword 'ai'; remote, globally open (Global (Remote))
 152. **Thumbtack - (2027 Talent Pool) Software Engineer, AI/ML Infrastructure** (score 65): core role match 'software engineer'; seniority suits candidate ('2'); 1 resume skills in posting (express); AI role keyword 'ai'; remote, no country restriction stated (Remote, Ontario)
 153. **Protege - Founding Platform Engineer** (score 52): core role match 'platform engineer'; remote, no country restriction stated (Remote)
+154. **Gen Digital Inc. - Princ Software Engineer - Mobile** (score 60): core role match 'software engineer'; 1 resume skills in posting (git); India location (IND - Chennai)
+155. **Certa - Forward Deployed Engineer** (score 55): adjacent role 'forward deployed'; 3 resume skills in posting (git, javascript, rest api); AI mentioned in description; India location (India)
+156. **G2 - Data Platform Engineer II** (score 55): core role match 'platform engineer'; seniority suits candidate ('ii'); India location (Bengaluru)
+157. **Neural Concept - Platform Engineer - Release and Distribution** (score 65): core role match 'platform engineer'; 2 resume skills in posting (git, node); India location (Pune)
 
 #### Confirmation text shown by the company site
 
@@ -802,8 +817,12 @@
 - **Rwazi, Inc.**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
 - **Thumbtack**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
 - **Protege**: for your interest! Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
+- **Gen Digital Inc.**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
+- **Certa**: plication Success Your application was successfully submitted! We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
+- **G2**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
+- **Neural Concept**: tion Success Your application has been successfully submitted! We'll be in touch soon if there are any next steps. Thank you for your interest! Powered by Privacy PolicySecurityVulnerability Discl
 
-### Attempts that did not go through (996)
+### Attempts that did not go through (999)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1803,6 +1822,9 @@
 | 2026-11-30 10:26:02 | Endava | Full Stack Java Developer | Pune, MH, India | [INCOMPLETE] FAILED_VALIDATION | step 2: required questions we have no resume fact or confirmed answer for: Do you currently have the legal right to work in the country where the job is based? | 20 | Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Do you currently have the legal right to work in the country where the job is based? (could not set) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/Endava/744000162668429) | missing-Endava.png |
 | 2026-11-30 10:28:57 | NielsenIQ | Software Engineer (Java, Springboot, RestAPI) | Chennai, TN, India | [ERROR] ERROR | clicked submit but the page never confirmed - treating as NOT submitted | 20 | Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Have you worked with Nielsen in the past ? (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/NielsenIQ/744000164228108) | after-NielsenIQ-744000164228108.png |
 | 2026-11-30 10:42:24 | NielsenIQ | Software Engineer (python,Django,Pandas/ Polars) | Chennai, TN, India | [ERROR] ERROR | clicked submit but the page never confirmed - treating as NOT submitted | 20 | Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Have you worked with Nielsen in the past ? (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/NielsenIQ/744000157850657) | after-NielsenIQ-744000157850657.png |
+| 2026-11-30 13:10:11 | Bjak | Android Software Engineer - AI Finance Agent | India | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: Have you shipped at least one production mobile app used by real users?, Do you have 3+ years | 11 | Do you need a work visa? (brain: no resume fact or job fact grounds this question), Have you shipped at least one production mobile app used by real users? (could not set), Do you have 3+ years of professional mobile development experience in this platform? For Android: Kotlin / Android, For iOS: Swift / iOS (could not set) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/bjakcareer/8ae8267f-b14a-4762-af95-0a933eea9fcf/application) | missing-bjakcareer.png |
+| 2026-11-30 13:10:20 | Bjak | Android Software Engineer | India | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: Have you shipped at least one production mobile app used by real users?, Do you have 3+ years | 11 | Do you need a work visa? (brain: no resume fact or job fact grounds this question), Have you shipped at least one production mobile app used by real users? (could not set), Do you have 3+ years of professional mobile development experience in this platform? For Android: Kotlin / Android, For iOS: Swift / iOS (could not set) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/bjakcareer/763c619d-c688-41e0-bf11-155220e86c03/application) | missing-bjakcareer.png |
+| 2026-11-30 13:12:06 | Neural Concept | Platform Engineer - Security & Reliability | Pune | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (recaptcha challenge visible (400x580)) - a human must clear it | 11 | Cite references that inspire you daily in what you do and want to achieve (could be people, products, books, past experiences, etc) (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/neuralconcept/c93995c1-84a7-4a73-a12c-e167090c36b2/application) | after-neuralconcept-c93995c1-84a7-4a73-a12c-e167090c36b2.png |
 
 ### Companies touched for this candidate
 
@@ -1814,7 +1836,7 @@
 | Warner Music Group | lever | no | 27 | 0 | not yet |
 | NETGEAR | ashby | no | 23 | 1 | DONE |
 | ShyftLabs | lever | no | 22 | 0 | not yet |
-| Bjak | ashby | no | 16 | 0 | not yet |
+| Bjak | ashby | no | 18 | 0 | not yet |
 | MongoDB | greenhouse | no | 15 | 0 | not yet |
 | Cursor (Anysphere) | ashby | no | 14 | 0 | not yet |
 | Smart Working Solutions | lever | no | 14 | 0 | not yet |
@@ -1829,9 +1851,13 @@
 | Writer | ashby | no | 8 | 0 | not yet |
 | Supabase | ashby | no | 8 | 4 | DONE |
 | OpenAI | ashby | no | 6 | 3 | DONE |
+| Neural Concept | ashby | no | 6 | 1 | DONE |
 | Stripe | greenhouse | no | 5 | 0 | not yet |
 | Plotline | ashby | no | 5 | 0 | not yet |
+| G2 | ashby | no | 5 | 1 | DONE |
 | Secfix | ashby | no | 5 | 0 | not yet |
+| Gen Digital Inc. | ashby | no | 5 | 1 | DONE |
+| Certa | ashby | no | 5 | 1 | DONE |
 | Handshake | ashby | no | 5 | 1 | DONE |
 | Spellbook | ashby | no | 5 | 0 | not yet |
 | Ncontracts | ashby | no | 5 | 0 | not yet |
@@ -1851,16 +1877,13 @@
 | Merge Money Ltd. | ashby | no | 4 | 0 | not yet |
 | Anyone AI | ashby | no | 4 | 0 | not yet |
 | Sardine | ashby | no | 4 | 1 | DONE |
-| G2 | ashby | no | 4 | 0 | not yet |
 | Commure | ashby | no | 4 | 0 | not yet |
 | Socure | ashby | no | 4 | 0 | not yet |
 | Parspec | ashby | no | 4 | 1 | DONE |
 | CUBE | ashby | no | 4 | 0 | not yet |
 | Cardboard | ashby | no | 4 | 0 | not yet |
-| Gen Digital Inc. | ashby | no | 4 | 0 | not yet |
 | Kong | ashby | no | 4 | 1 | DONE |
 | SPAN | ashby | no | 4 | 1 | DONE |
-| Certa | ashby | no | 4 | 0 | not yet |
 | Granica | ashby | no | 4 | 1 | DONE |
 | Protegrity | ashby | no | 4 | 0 | not yet |
 | SearchApi | ashby | no | 4 | 1 | DONE |
@@ -1883,7 +1906,6 @@
 | Virta Health | ashby | no | 4 | 0 | not yet |
 | Vesta Innovations Inc. | ashby | no | 4 | 0 | not yet |
 | Universe | ashby | no | 4 | 0 | not yet |
-| Neural Concept | ashby | no | 4 | 0 | not yet |
 | Breakmark | ashby | no | 4 | 1 | DONE |
 | Applied | ashby | no | 4 | 0 | not yet |
 | Array Behavioral Care | ashby | no | 4 | 0 | not yet |
@@ -2172,7 +2194,7 @@
 
 ---
 
-## Divya Kanungo - 142 companies done
+## Divya Kanungo - 145 companies done
 
 ### Contact details used on every form
 
@@ -2190,7 +2212,7 @@
 | Experience | 1 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2026) |
 
-### Companies done: 142 (149 applications out of 976 attempts)
+### Companies done: 145 (152 applications out of 985 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2343,6 +2365,9 @@
 | 147 | 2026-11-27 14:12:02 | **Augrade Inc** | Forward Deployed Engineer (Design + Modeling) | Bangalore | ashby | Tech | 44 | attached | 5 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.ashbyhq.com/augrade/a5772a05-3579-4ae7-ae42-7476d64ed0f7/application) |
 | 148 | 2026-11-27 14:13:19 | **Clipboard** | Technical Support Engineer | Remote (APAC) | ashby | Tech | 41 | attached | 12 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.ashbyhq.com/clipboard/64936960-e9e5-4294-b09b-194a562d09f0/application) |
 | 149 | 2026-11-28 04:28:24 | **Protege** | Founding Platform Engineer | Remote | ashby | Tech | 52 | attached | 17 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.ashbyhq.com/protege/4df379fc-49c6-4695-ab32-721d1663d800/application) |
+| 150 | 2026-11-30 13:10:22 | **Anyone AI** | Full-Stack Developer - AI Trainer (India) | India | ashby | Tech | 73 | attached | 6 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.ashbyhq.com/anyone-ai/e825df23-e721-465b-87d7-04a569f7269e/application) |
+| 151 | 2026-11-30 13:12:37 | **CUBE** | QA Engineer | Bangalore | ashby | Tech | 55 | attached | 7 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.ashbyhq.com/CUBE/d047c79a-f461-4702-a54d-1437ba9b992f/application) |
+| 152 | 2026-11-30 13:14:18 | **Sophos** | Software Engineer 1 (Java Developer) | India | ashby | Tech | 55 | attached | 9 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.ashbyhq.com/sophos/6b42a0ac-2500-4559-a813-2bfa43eb2ea6/application) |
 
 #### Why each of those jobs was chosen
 
@@ -2495,6 +2520,9 @@
 147. **Augrade Inc - Forward Deployed Engineer (Design + Modeling)** (score 44): adjacent role 'forward deployed'; AI role keyword 'model'; India location (Bangalore)
 148. **Clipboard - Technical Support Engineer** (score 41): adjacent role 'technical support engineer'; 1 resume skills in posting (react); remote within India (Remote (APAC))
 149. **Protege - Founding Platform Engineer** (score 52): core role match 'platform engineer'; remote, no country restriction stated (Remote)
+150. **Anyone AI - Full-Stack Developer - AI Trainer (India)** (score 73): core role match 'full-stack'; 2 resume skills in posting (javascript, typescript); AI role keyword 'ai'; India location (India)
+151. **CUBE - QA Engineer** (score 55): adjacent role 'qa engineer'; 3 resume skills in posting (html, rest api, vite); AI mentioned in description; India location (Bangalore)
+152. **Sophos - Software Engineer 1 (Java Developer)** (score 55): core role match 'software engineer'; seniority suits candidate ('1'); India location (India)
 
 #### Confirmation text shown by the company site
 
@@ -2642,8 +2670,11 @@
 - **Augrade Inc**: terest in Augrade! Your application was successfully submitted, and we'll contact you if there's a fit. Powered by Privacy PolicySecurityVulnerability Disclosure
 - **Clipboard**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
 - **Protege**: for your interest! Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
+- **Anyone AI**: plication Success Your application was successfully submitted. Our team will be in touch soon with the next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
+- **CUBE**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
+- **Sophos**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
 
-### Attempts that did not go through (827)
+### Attempts that did not go through (833)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3474,6 +3505,12 @@
 | 2026-11-30 10:42:38 | Endava | Full Stack Developer | Bengaluru, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | step 2: required questions we have no resume fact or confirmed answer for: Do you currently have the legal right to work in the country where the job is based? | 21 | Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Do you currently have the legal right to work in the country where the job is based? (could not set) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Endava/744000163812389) | missing-Endava.png |
 | 2026-11-30 10:43:26 | Endava | Full Stack Java Developer | Pune, MH, India | [INCOMPLETE] FAILED_VALIDATION | step 2: required questions we have no resume fact or confirmed answer for: Do you currently have the legal right to work in the country where the job is based? | 20 | Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Do you currently have the legal right to work in the country where the job is based? (could not set) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Endava/744000162668429) | missing-Endava.png |
 | 2026-11-30 10:46:21 | NielsenIQ | Software Engineer (Java, Springboot, RestAPI) | Chennai, TN, India | [ERROR] ERROR | clicked submit but the page never confirmed - treating as NOT submitted | 20 | Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Have you worked with Nielsen in the past ? (brain: no resume fact or job fact grounds this question) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/NielsenIQ/744000164228108) | after-NielsenIQ-744000164228108.png |
+| 2026-11-30 13:10:31 | Bjak | Android Software Engineer - AI Finance Agent | India | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: Have you shipped at least one production mobile app used by real users?, Do you have 3+ years | 11 | Do you need a work visa? (brain: no resume fact or job fact grounds this question), Have you shipped at least one production mobile app used by real users? (could not set), Do you have 3+ years of professional mobile development experience in this platform? For Android: Kotlin / Android, For iOS: Swift / iOS (could not set) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/bjakcareer/8ae8267f-b14a-4762-af95-0a933eea9fcf/application) | missing-bjakcareer.png |
+| 2026-11-30 13:11:31 | Plotline | Founding SDET | Bengaluru Office | [ERROR] ERROR | clicked submit but the page never confirmed - treating as NOT submitted | 8 | Which of these have you personally written automated tests for in a production codebase? - Web Applications (brain: no resume fact or job fact grounds this question), Which of these have you personally written automated tests for in a production codebase? - Backend APIs (brain: no resume fact or job fact grounds this question) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/plotlineso/a1b58fd5-ea48-4be1-9dd8-e8119d19e933/application) | after-plotlineso-a1b58fd5-ea48-4be1-9dd8-e8119d19e933.png |
+| 2026-11-30 13:11:38 | Bjak | Android Software Engineer | India | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: Have you shipped at least one production mobile app used by real users?, Do you have 3+ years | 11 | Do you need a work visa? (brain: no resume fact or job fact grounds this question), Have you shipped at least one production mobile app used by real users? (could not set), Do you have 3+ years of professional mobile development experience in this platform? For Android: Kotlin / Android, For iOS: Swift / iOS (could not set) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/bjakcareer/763c619d-c688-41e0-bf11-155220e86c03/application) | missing-bjakcareer.png |
+| 2026-11-30 13:12:25 | Cardboard | Backend Engineer | Bengaluru | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission ('required field') | 9 | Optional: If you'd like, record and send us a quick video : ) (brain: no resume fact or job fact grounds this question) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/cardboard/71a37ec3-d1df-4769-b018-a1c8f986bc1f/application) | after-cardboard-71a37ec3-d1df-4769-b018-a1c8f986bc1f.png |
+| 2026-11-30 13:13:24 | Cardboard | Product Engineer (Mobile) | Bengaluru | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission ('required field') | 9 | Optional: If you'd like, record and send us a quick video : ) (brain: no resume fact or job fact grounds this question) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/cardboard/a18a5b6c-8b4a-4418-be14-55235744313f/application) | after-cardboard-a18a5b6c-8b4a-4418-be14-55235744313f.png |
+| 2026-11-30 13:14:02 | Protegrity | Software Engineer, Big Data (829) | Navi Mumbai | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: What color is the sky - Green, What color is the sky - Other, What's APP Number | 20 | What's APP Number (could not set), What color is the sky - Green (brain: no resume fact or job fact grounds this question), What color is the sky - Other (brain: no resume fact or job fact grounds this question) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/protegrity/132ede34-6b5d-422d-a45b-df400294aacb/application) | missing-protegrity.png |
 
 ### Companies touched for this candidate
 
@@ -3484,8 +3521,8 @@
 | NETGEAR | ashby | no | 27 | 1 | DONE |
 | Supabase | ashby | no | 21 | 1 | DONE |
 | Cursor (Anysphere) | ashby | no | 19 | 0 | not yet |
+| Bjak | ashby | no | 17 | 0 | not yet |
 | ElevenLabs | ashby | no | 15 | 0 | not yet |
-| Bjak | ashby | no | 15 | 0 | not yet |
 | Kobie | lever | no | 15 | 0 | not yet |
 | ION Group | lever | no | 14 | 0 | not yet |
 | Perforce | lever | no | 13 | 0 | not yet |
@@ -3497,10 +3534,16 @@
 | Handshake | ashby | no | 7 | 1 | DONE |
 | Horizon3 AI | ashby | no | 7 | 1 | DONE |
 | Stripe | greenhouse | no | 6 | 0 | not yet |
+| Cardboard | ashby | no | 6 | 0 | not yet |
 | Turing | greenhouse | no | 5 | 1 | DONE |
 | OpenAI | ashby | yes | 5 | 2 | DONE |
 | Rubrik | greenhouse | no | 5 | 0 | not yet |
+| Sophos | ashby | no | 5 | 1 | DONE |
+| Plotline | ashby | no | 5 | 0 | not yet |
+| Anyone AI | ashby | no | 5 | 1 | DONE |
 | Secfix | ashby | no | 5 | 0 | not yet |
+| CUBE | ashby | no | 5 | 1 | DONE |
+| Protegrity | ashby | no | 5 | 0 | not yet |
 | Endava | smartrecruiters | no | 5 | 0 | not yet |
 | LangChain | ashby | yes | 4 | 0 | not yet |
 | Writer | ashby | yes | 4 | 0 | not yet |
@@ -3510,22 +3553,16 @@
 | Unstructured | ashby | no | 4 | 1 | DONE |
 | IMC Trading | greenhouse | no | 4 | 0 | not yet |
 | Phantom | ashby | no | 4 | 1 | DONE |
-| Sophos | ashby | no | 4 | 0 | not yet |
 | Notion | ashby | no | 4 | 0 | not yet |
 | Atlys | ashby | no | 4 | 0 | not yet |
 | Provenir | ashby | no | 4 | 0 | not yet |
 | Plane Software, Inc. | ashby | no | 4 | 1 | DONE |
-| Plotline | ashby | no | 4 | 0 | not yet |
 | 3Y Health | ashby | no | 4 | 1 | DONE |
 | Merge Money Ltd. | ashby | no | 4 | 0 | not yet |
-| Anyone AI | ashby | no | 4 | 0 | not yet |
 | Sardine | ashby | no | 4 | 1 | DONE |
 | Commure | ashby | no | 4 | 0 | not yet |
-| CUBE | ashby | no | 4 | 0 | not yet |
-| Cardboard | ashby | no | 4 | 0 | not yet |
 | Parspec | ashby | no | 4 | 1 | DONE |
 | Gen Digital Inc. | ashby | no | 4 | 0 | not yet |
-| Protegrity | ashby | no | 4 | 0 | not yet |
 | SearchApi | ashby | no | 4 | 1 | DONE |
 | Talkiatry | ashby | no | 4 | 0 | not yet |
 | Ncontracts | ashby | no | 4 | 0 | not yet |

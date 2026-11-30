@@ -1,19 +1,59 @@
 {
- "generated_at": "2026-11-30 12:47:31",
+ "generated_at": "2026-11-30 13:17:38",
  "candidates": {
   "harshank": {
-   "submitted": 147,
-   "submitted_companies": 138,
-   "failed": 986,
+   "submitted": 151,
+   "submitted_companies": 142,
+   "failed": 989,
    "reasons": {
-    "needs_answer": 546,
-    "captcha": 179,
+    "needs_answer": 548,
+    "captcha": 180,
     "form_rejected": 145,
     "error": 57,
     "unconfirmed": 35,
     "closed": 24
    },
    "successes": [
+    {
+     "company": "Neural Concept",
+     "title": "Platform Engineer - Release and Distribution",
+     "location": "Pune",
+     "status": "SUBMITTED",
+     "applied_at": "2026-11-30 13:13:32",
+     "url": "https://jobs.ashbyhq.com/neuralconcept/d55dc112-aa6c-49ae-a088-20c4ecef6fc8",
+     "source": "ashby",
+     "score": 65.0
+    },
+    {
+     "company": "G2",
+     "title": "Data Platform Engineer II",
+     "location": "Bengaluru",
+     "status": "SUBMITTED",
+     "applied_at": "2026-11-30 13:12:58",
+     "url": "https://jobs.ashbyhq.com/G2/c40ad14e-1f6e-4d90-9cb5-598335c54244",
+     "source": "ashby",
+     "score": 55.0
+    },
+    {
+     "company": "Certa",
+     "title": "Forward Deployed Engineer",
+     "location": "India",
+     "status": "SUBMITTED",
+     "applied_at": "2026-11-30 13:12:44",
+     "url": "https://jobs.ashbyhq.com/certa/0b101c4d-6e2e-4711-9a70-6302d0c094e1",
+     "source": "ashby",
+     "score": 55.0
+    },
+    {
+     "company": "Gen Digital Inc.",
+     "title": "Princ Software Engineer - Mobile",
+     "location": "IND - Chennai",
+     "status": "SUBMITTED",
+     "applied_at": "2026-11-30 13:12:31",
+     "url": "https://jobs.ashbyhq.com/gen-digital/17ade73e-17cd-4d21-a8ba-91368fefef13",
+     "source": "ashby",
+     "score": 60.0
+    },
     {
      "company": "Protege",
      "title": "Founding Platform Engineer",
@@ -1547,6 +1587,58 @@
    ],
    "failures": [
     {
+     "company": "Neural Concept",
+     "title": "Platform Engineer - Security & Reliability",
+     "location": "Pune",
+     "status": "CAPTCHA_BLOCKED",
+     "applied_at": "2026-11-30 13:12:06",
+     "url": "https://jobs.ashbyhq.com/neuralconcept/c93995c1-84a7-4a73-a12c-e167090c36b2",
+     "source": "ashby",
+     "score": 65.0,
+     "category": "captcha",
+     "why": "The site showed a captcha (robot check) that only a human can solve.",
+     "blocking": [],
+     "company_later_succeeded": true
+    },
+    {
+     "company": "Bjak",
+     "title": "Android Software Engineer",
+     "location": "India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-11-30 13:10:20",
+     "url": "https://jobs.ashbyhq.com/bjakcareer/763c619d-c688-41e0-bf11-155220e86c03",
+     "source": "ashby",
+     "score": 65.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "Have you shipped at least one production mobile app used by real users? (bot could not click/type it)",
+      "For iOS: Swift / iOS (bot could not click/type it)",
+      "Have you personally owned a mobile feature from development to production release? (bot could not click/type it)",
+      "Have you worked on improving mobile UX, app speed, crash rate, loading states, reliability or user journey after launch? (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Bjak",
+     "title": "Android Software Engineer - AI Finance Agent ",
+     "location": "India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-11-30 13:10:11",
+     "url": "https://jobs.ashbyhq.com/bjakcareer/8ae8267f-b14a-4762-af95-0a933eea9fcf",
+     "source": "ashby",
+     "score": 73.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "Have you shipped at least one production mobile app used by real users? (bot could not click/type it)",
+      "For iOS: Swift / iOS (bot could not click/type it)",
+      "Have you personally owned a mobile feature from development to production release? (bot could not click/type it)",
+      "Have you worked on improving mobile UX, app speed, crash rate, loading states, reliability or user journey after launch? (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
      "company": "NielsenIQ",
      "title": "Software Engineer (python,Django,Pandas/ Polars)",
      "location": "Chennai, TN, India",
@@ -2535,7 +2627,7 @@
      "category": "form_rejected",
      "why": "The form refused the submission because a required field was still empty.",
      "blocking": [],
-     "company_later_succeeded": false
+     "company_later_succeeded": true
     },
     {
      "company": "Socure",
@@ -2664,7 +2756,7 @@
      "category": "form_rejected",
      "why": "The form refused the submission because a required field was still empty.",
      "blocking": [],
-     "company_later_succeeded": false
+     "company_later_succeeded": true
     },
     {
      "company": "G2",
@@ -2680,7 +2772,7 @@
      "blocking": [
       "How many days is your notice period? (bot could not click/type it)"
      ],
-     "company_later_succeeded": false
+     "company_later_succeeded": true
     },
     {
      "company": "Atlys",
@@ -2708,7 +2800,7 @@
      "category": "form_rejected",
      "why": "The form refused the submission because a required field was still empty.",
      "blocking": [],
-     "company_later_succeeded": false
+     "company_later_succeeded": true
     },
     {
      "company": "Ramp",
@@ -3194,7 +3286,7 @@
      "category": "form_rejected",
      "why": "The form refused the submission because a required field was still empty.",
      "blocking": [],
-     "company_later_succeeded": false
+     "company_later_succeeded": true
     },
     {
      "company": "Bjak",
@@ -3241,7 +3333,7 @@
      "category": "form_rejected",
      "why": "The form refused the submission because a required field was still empty.",
      "blocking": [],
-     "company_later_succeeded": false
+     "company_later_succeeded": true
     },
     {
      "company": "Socure",
@@ -3313,7 +3405,7 @@
      "category": "error",
      "why": "The page crashed or timed out: no form fields found on the apply page (form on main page)",
      "blocking": [],
-     "company_later_succeeded": false
+     "company_later_succeeded": true
     },
     {
      "company": "Commure",
@@ -3344,7 +3436,7 @@
       "Location (bot could not click/type it)",
       "How many days is your notice period? (bot could not click/type it)"
      ],
-     "company_later_succeeded": false
+     "company_later_succeeded": true
     },
     {
      "company": "Atlys",
@@ -7477,52 +7569,6 @@
       "What is your current notice period?"
      ],
      "company_later_succeeded": false
-    },
-    {
-     "company": "OpenGov",
-     "title": "Product Engineer III",
-     "location": "India | Pune",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-20 14:04:49",
-     "url": "https://jobs.ashbyhq.com/opengov/b3a64e77-a9e2-406f-a44c-0c1308eed3fd",
-     "source": "ashby",
-     "score": 55.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Current Location:"
-     ],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "ElevenLabs",
-     "title": "Full-Stack Engineer (Frontend Leaning) - Studio",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-20 14:02:48",
-     "url": "https://jobs.ashbyhq.com/ElevenLabs/e6924f60-c8cc-42b3-9d05-2442ec30e12d",
-     "source": "ashby",
-     "score": 64.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "What is your current notice period?"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "ElevenLabs",
-     "title": "Full-Stack Engineer - ElevenCreative Enterprise",
-     "location": "Remote",
-     "status": "ERROR",
-     "applied_at": "2026-11-20 14:02:28",
-     "url": "https://jobs.ashbyhq.com/ElevenLabs/34dbe44c-9815-40b2-81f4-91c607fd84b2",
-     "source": "ashby",
-     "score": 68.0,
-     "category": "error",
-     "why": "The page crashed or timed out: no form fields found on the apply page (form on main page)",
-     "blocking": [],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
@@ -8910,28 +8956,28 @@
      "count": 14
     },
     {
-     "question": "Education History",
+     "question": "Have you shipped at least one production mobile app used by real users?",
+     "count": 10
+    },
+    {
+     "question": "For iOS: Swift / iOS",
      "count": 8
     },
     {
-     "question": "Have you shipped at least one production mobile app used by real users?",
+     "question": "Have you personally owned a mobile feature from development to production release?",
+     "count": 8
+    },
+    {
+     "question": "Have you worked on improving mobile UX, app speed, crash rate, loading states, reliability or user journey after launch?",
+     "count": 8
+    },
+    {
+     "question": "Education History",
      "count": 8
     },
     {
      "question": "Location (City)*",
      "count": 8
-    },
-    {
-     "question": "For iOS: Swift / iOS",
-     "count": 6
-    },
-    {
-     "question": "Have you personally owned a mobile feature from development to production release?",
-     "count": 6
-    },
-    {
-     "question": "Have you worked on improving mobile UX, app speed, crash rate, loading states, reliability or user journey after launch?",
-     "count": 6
     },
     {
      "question": "What is your desired compensation?",
@@ -9060,18 +9106,48 @@
    ]
   },
   "divya": {
-   "submitted": 144,
-   "submitted_companies": 137,
-   "failed": 817,
+   "submitted": 147,
+   "submitted_companies": 140,
+   "failed": 823,
    "reasons": {
-    "needs_answer": 447,
+    "needs_answer": 450,
     "captcha": 195,
-    "form_rejected": 93,
+    "form_rejected": 95,
+    "unconfirmed": 31,
     "error": 31,
-    "unconfirmed": 30,
     "closed": 21
    },
    "successes": [
+    {
+     "company": "Sophos",
+     "title": "Software Engineer 1 (Java Developer)",
+     "location": "India",
+     "status": "SUBMITTED",
+     "applied_at": "2026-11-30 13:14:18",
+     "url": "https://jobs.ashbyhq.com/sophos/6b42a0ac-2500-4559-a813-2bfa43eb2ea6",
+     "source": "ashby",
+     "score": 55.0
+    },
+    {
+     "company": "CUBE",
+     "title": "QA Engineer",
+     "location": "Bangalore",
+     "status": "SUBMITTED",
+     "applied_at": "2026-11-30 13:12:37",
+     "url": "https://jobs.ashbyhq.com/CUBE/d047c79a-f461-4702-a54d-1437ba9b992f",
+     "source": "ashby",
+     "score": 55.0
+    },
+    {
+     "company": "Anyone AI",
+     "title": "Full-Stack Developer - AI Trainer (India)",
+     "location": "India",
+     "status": "SUBMITTED",
+     "applied_at": "2026-11-30 13:10:22",
+     "url": "https://jobs.ashbyhq.com/anyone-ai/e825df23-e721-465b-87d7-04a569f7269e",
+     "source": "ashby",
+     "score": 73.0
+    },
     {
      "company": "Protege",
      "title": "Founding Platform Engineer",
@@ -10565,6 +10641,104 @@
    ],
    "failures": [
     {
+     "company": "Protegrity",
+     "title": "Software Engineer, Big Data (829)",
+     "location": "Navi Mumbai",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-11-30 13:14:02",
+     "url": "https://jobs.ashbyhq.com/protegrity/132ede34-6b5d-422d-a45b-df400294aacb",
+     "source": "ashby",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "What's APP Number (bot could not click/type it)",
+      "What color is the sky - Green",
+      "What color is the sky - Other"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Cardboard",
+     "title": "Product Engineer (Mobile)",
+     "location": "Bengaluru",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-11-30 13:13:24",
+     "url": "https://jobs.ashbyhq.com/cardboard/a18a5b6c-8b4a-4418-be14-55235744313f",
+     "source": "ashby",
+     "score": 60.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Cardboard",
+     "title": "Backend Engineer",
+     "location": "Bengaluru",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-11-30 13:12:25",
+     "url": "https://jobs.ashbyhq.com/cardboard/71a37ec3-d1df-4769-b018-a1c8f986bc1f",
+     "source": "ashby",
+     "score": 60.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Bjak",
+     "title": "Android Software Engineer",
+     "location": "India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-11-30 13:11:38",
+     "url": "https://jobs.ashbyhq.com/bjakcareer/763c619d-c688-41e0-bf11-155220e86c03",
+     "source": "ashby",
+     "score": 60.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "Have you shipped at least one production mobile app used by real users? (bot could not click/type it)",
+      "For iOS: Swift / iOS (bot could not click/type it)",
+      "Have you personally owned a mobile feature from development to production release? (bot could not click/type it)",
+      "Have you worked on improving mobile UX, app speed, crash rate, loading states, reliability or user journey after launch? (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Plotline",
+     "title": "Founding SDET",
+     "location": "Bengaluru Office",
+     "status": "ERROR",
+     "applied_at": "2026-11-30 13:11:31",
+     "url": "https://jobs.ashbyhq.com/plotlineso/a1b58fd5-ea48-4be1-9dd8-e8119d19e933",
+     "source": "ashby",
+     "score": 50.0,
+     "category": "unconfirmed",
+     "why": "Submit was clicked but the site never showed a confirmation (often an email security code / OTP step).",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Bjak",
+     "title": "Android Software Engineer - AI Finance Agent ",
+     "location": "India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-11-30 13:10:31",
+     "url": "https://jobs.ashbyhq.com/bjakcareer/8ae8267f-b14a-4762-af95-0a933eea9fcf",
+     "source": "ashby",
+     "score": 68.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "Have you shipped at least one production mobile app used by real users? (bot could not click/type it)",
+      "For iOS: Swift / iOS (bot could not click/type it)",
+      "Have you personally owned a mobile feature from development to production release? (bot could not click/type it)",
+      "Have you worked on improving mobile UX, app speed, crash rate, loading states, reliability or user journey after launch? (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
      "company": "NielsenIQ",
      "title": "Software Engineer (Java, Springboot, RestAPI)",
      "location": "Chennai, TN, India",
@@ -11072,7 +11246,7 @@
      "category": "error",
      "why": "The page crashed or timed out: no form fields found on the apply page (form on main page)",
      "blocking": [],
-     "company_later_succeeded": false
+     "company_later_succeeded": true
     },
     {
      "company": "Protegrity",
@@ -11120,7 +11294,7 @@
      "blocking": [
       "Notice period (bot could not click/type it)"
      ],
-     "company_later_succeeded": false
+     "company_later_succeeded": true
     },
     {
      "company": "Secfix",
@@ -11353,7 +11527,7 @@
      "category": "captcha",
      "why": "The site showed a captcha (robot check) that only a human can solve.",
      "blocking": [],
-     "company_later_succeeded": false
+     "company_later_succeeded": true
     },
     {
      "company": "Reteam",
@@ -11946,7 +12120,7 @@
      "category": "form_rejected",
      "why": "The form refused the submission because a required field was still empty.",
      "blocking": [],
-     "company_later_succeeded": false
+     "company_later_succeeded": true
     },
     {
      "company": "Techtorch",
@@ -12008,7 +12182,7 @@
      "blocking": [
       "Notice period (bot could not click/type it)"
      ],
-     "company_later_succeeded": false
+     "company_later_succeeded": true
     },
     {
      "company": "Cardboard",
@@ -12080,7 +12254,7 @@
      "category": "form_rejected",
      "why": "The form refused the submission because a required field was still empty.",
      "blocking": [],
-     "company_later_succeeded": false
+     "company_later_succeeded": true
     },
     {
      "company": "Gen Digital Inc.",
@@ -16489,110 +16663,6 @@
      "why": "The form refused the submission because a required field was still empty.",
      "blocking": [],
      "company_later_succeeded": false
-    },
-    {
-     "company": "MCA Connect",
-     "title": "Power Platform Engineer (Managed Services)",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-20 12:18:33",
-     "url": "https://jobs.lever.co/mcaconnect/c66a1004-ae81-4a84-8eaa-fa2696f413af",
-     "source": "lever",
-     "score": 52.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Please provide your FULL home address including zip code ✱",
-      "This position is a full-time W2 role. It is NOT open to contractors or C2C arrangements. Do you meet this requirement? ✱",
-      "Which of the following AI tools do you use frequently to perform daily tasks?? ✱ - Claude",
-      "Which of the following AI tools do you use frequently to perform daily tasks?? ✱ - GitHub Copilot",
-      "Which of the following AI tools do you use frequently to perform daily tasks?? ✱ - Microsoft 365 Copilot"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Second Front Systems",
-     "title": "Platform Engineer",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-20 12:18:11",
-     "url": "https://jobs.ashbyhq.com/Second-Front-Systems/2171c580-fc91-4c66-b39c-542219248bd0",
-     "source": "ashby",
-     "score": 52.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Phone Number",
-      "Are you located in any of the following geographies?",
-      "Are you a U.S. Citizen?",
-      "Do you currently obtain a security clearance?"
-     ],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "Reteam",
-     "title": "Backend Engineer (Remote)",
-     "location": "EU - Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-20 12:17:52",
-     "url": "https://jobs.ashbyhq.com/reteam/714121ad-59e8-49b1-ad56-244a89de574c",
-     "source": "ashby",
-     "score": 52.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Cover Letter",
-      "How did you first hear about us?",
-      "Cover Letter",
-      "Take Home Submission"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Metabase",
-     "title": "Software Engineer (Frontend)",
-     "location": "Global Remote",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-20 12:17:50",
-     "url": "https://jobs.lever.co/metabase/8f02d3fa-edf4-4433-a6d1-4f9e517ac8f9",
-     "source": "lever",
-     "score": 52.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "webAI",
-     "title": "CRDT Software Engineer - Product",
-     "location": "Remote Office",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-20 12:17:14",
-     "url": "https://jobs.ashbyhq.com/webAI/ac849bd2-1fd6-4fef-bbbb-a903d3813214",
-     "source": "ashby",
-     "score": 57.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Authorization"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Constructor",
-     "title": "Platform Engineer: Platform Enablement",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-20 12:16:59",
-     "url": "https://jobs.ashbyhq.com/constructor/fe2b4f29-b0d8-4944-bf3a-89596746a9c9",
-     "source": "ashby",
-     "score": 57.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "GitHub Profile"
-     ],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
@@ -16823,6 +16893,24 @@
       "Allata"
      ],
      "learned": true,
+     "maybe_not_eligible": false
+    },
+    {
+     "question": "What color is the sky - Green",
+     "count": 3,
+     "companies": [
+      "Protegrity"
+     ],
+     "learned": false,
+     "maybe_not_eligible": false
+    },
+    {
+     "question": "What color is the sky - Other",
+     "count": 3,
+     "companies": [
+      "Protegrity"
+     ],
+     "learned": false,
      "maybe_not_eligible": false
     },
     {
@@ -17949,24 +18037,6 @@
      ],
      "learned": true,
      "maybe_not_eligible": false
-    },
-    {
-     "question": "In which of the following employment eligible countries (https://www.careers.quora.com/eligible-countries) are you seeking to work, if hired?",
-     "count": 2,
-     "companies": [
-      "Quora"
-     ],
-     "learned": false,
-     "maybe_not_eligible": false
-    },
-    {
-     "question": "Instagram or TikTok handels",
-     "count": 2,
-     "companies": [
-      "Alt Platform Inc"
-     ],
-     "learned": false,
-     "maybe_not_eligible": false
     }
    ],
    "form_control_issues": [
@@ -17976,23 +18046,23 @@
     },
     {
      "question": "Have you shipped at least one production mobile app used by real users?",
+     "count": 11
+    },
+    {
+     "question": "For iOS: Swift / iOS",
+     "count": 9
+    },
+    {
+     "question": "Have you personally owned a mobile feature from development to production release?",
+     "count": 9
+    },
+    {
+     "question": "Have you worked on improving mobile UX, app speed, crash rate, loading states, reliability or user journey after launch?",
      "count": 9
     },
     {
      "question": "Location (City)*",
      "count": 9
-    },
-    {
-     "question": "For iOS: Swift / iOS",
-     "count": 7
-    },
-    {
-     "question": "Have you personally owned a mobile feature from development to production release?",
-     "count": 7
-    },
-    {
-     "question": "Have you worked on improving mobile UX, app speed, crash rate, loading states, reliability or user journey after launch?",
-     "count": 7
     },
     {
      "question": "Location",
@@ -18039,6 +18109,10 @@
      "count": 4
     },
     {
+     "question": "What's APP Number",
+     "count": 3
+    },
+    {
      "question": "What is your final bachelor CGPA? Please convert it to the 10-point scale (e.g. 9.2 / 10). If you haven't graduated yet, state your current CGPA.",
      "count": 3
     },
@@ -18064,10 +18138,6 @@
     },
     {
      "question": "Які маєш фінансові очікування, на яку суму орієнтуєшся? ($ в gross, тобто до сплати податків)",
-     "count": 2
-    },
-    {
-     "question": "What's APP Number",
      "count": 2
     },
     {

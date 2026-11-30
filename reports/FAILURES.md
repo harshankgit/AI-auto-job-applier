@@ -1,15 +1,15 @@
 # Why applications failed
 
-_Generated 2026-11-30 12:47:31_
+_Generated 2026-11-30 13:17:38_
 
 ## Harshank
 
-Submitted: **147** (138 companies) | Failed: **986**
+Submitted: **151** (142 companies) | Failed: **989**
 
 | Reason | Count |
 |---|---|
-| Needs an answer from you | 546 |
-| Captcha | 179 |
+| Needs an answer from you | 548 |
+| Captcha | 180 |
 | Form rejected | 145 |
 | Page error | 57 |
 | No confirmation / OTP | 35 |
@@ -60,15 +60,15 @@ Submitted: **147** (138 companies) | Failed: **986**
 
 ## Divya
 
-Submitted: **144** (137 companies) | Failed: **817**
+Submitted: **147** (140 companies) | Failed: **823**
 
 | Reason | Count |
 |---|---|
-| Needs an answer from you | 447 |
+| Needs an answer from you | 450 |
 | Captcha | 195 |
-| Form rejected | 93 |
+| Form rejected | 95 |
+| No confirmation / OTP | 31 |
 | Page error | 31 |
-| No confirmation / OTP | 30 |
 | Job closed | 21 |
 
 ### Questions waiting for your answer
@@ -96,6 +96,8 @@ Submitted: **144** (137 companies) | Failed: **817**
 - (3x) Are you able to do a full-time internship for 6 months (24 weeks)?* - Agoda -> answered (saved privately)
 - (3x) Do you allow us to provide you TEXT/SMS updates of your interview process? We may engage with a service provider to do so.* - Agoda -> answered (saved privately)
 - (3x) Total & Relevant Experience in Software Engineering? ✱ - Allata -> answered (saved privately)
+- (3x) What color is the sky - Green - Protegrity
+- (3x) What color is the sky - Other - Protegrity
 - (3x) Which industries are you interested in? - Consumer - SignalFire
 - (3x) Which industries are you interested in? - Cyber - SignalFire
 - (3x) Which industries are you interested in? - Enterprise SaaS - SignalFire
@@ -111,5 +113,3 @@ Submitted: **144** (137 companies) | Failed: **817**
 - (2x) Are you currently a US Citizen? - HavocAI
 - (2x) Are you currently able to legally work for any employer in either France, Belgium, Spain or Canada ? - Alan -> answered (saved privately)
 - (2x) Are you currently an intern, freelancer, or employee at WPP or one of its agencies?* - VML Enterprise Solutions -> answered (saved privately)
-- (2x) Are you currently based in the United States or Canada? - OpenRouter
-- (2x) Are you currently based in the United States? - Brigit
