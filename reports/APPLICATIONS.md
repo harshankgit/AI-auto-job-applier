@@ -1,10 +1,10 @@
 # AI Job Application Report
 
-**Report updated (UTC):** 2026-11-30 14:17:53
-**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-11-30 14:14:54
+**Report updated (UTC):** 2026-11-30 14:48:00
+**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-11-30 14:25:39
 **Companies applied to (all candidates):** 308
 **Applications submitted (page-confirmed):** 313
-**Total attempts logged:** 2207
+**Total attempts logged:** 2211
 
 > Only applications the job site itself confirmed are counted as done.
 > Every form value came from the candidate's own resume or their
@@ -14,7 +14,7 @@
 
 | Candidate | Companies done | Applications submitted | Total attempts | Not gone through | Dry runs |
 | --- | --- | --- | --- | --- | --- |
-| **Harshank Kanungo** | **158** | 161 | 1190 | 1013 | 10 |
+| **Harshank Kanungo** | **158** | 161 | 1194 | 1017 | 10 |
 | **Divya Kanungo** | **150** | 152 | 1017 | 850 | 10 |
 
 ## Every company applied to - full details
@@ -334,10 +334,10 @@
 
 | Outcome | Count | Meaning |
 | --- | --- | --- |
-| [INCOMPLETE] FAILED_VALIDATION | 1271 | Form asked something we had no resume fact for - not submitted |
+| [INCOMPLETE] FAILED_VALIDATION | 1272 | Form asked something we had no resume fact for - not submitted |
 | [CAPTCHA] CAPTCHA_BLOCKED | 377 | Form was filled but a captcha needs a human to clear it |
 | [APPLIED] SUBMITTED | 313 | Application sent and confirmed by the company's site |
-| [ERROR] ERROR | 170 | Technical failure - not submitted |
+| [ERROR] ERROR | 173 | Technical failure - not submitted |
 | [CLOSED] CLOSED | 45 | Posting was closed by the time we opened it |
 | [DRY RUN] SKIPPED | 20 | Dry run - filled but deliberately not submitted |
 | [DUPLICATE] ALREADY_APPLIED | 11 | Company site says this candidate already applied |
@@ -362,7 +362,7 @@
 | Experience | 3 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2024) |
 
-### Companies done: 158 (167 applications out of 1190 attempts)
+### Companies done: 158 (167 applications out of 1194 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -867,7 +867,7 @@
 - **Ncontracts**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
 - **Ramp**: s Thank you for your interest in Ramp! Your application has been received and will be reviewed by our team. While we would be thrilled to speak with everyone about opportunities, it is simply not pos
 
-### Attempts that did not go through (1023)
+### Attempts that did not go through (1027)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1894,6 +1894,10 @@
 | 2026-11-30 14:04:28 | Sutherland | Platform Engineer & Cloud Ops Engineer | Hyderabad, //TS, India (Remote) | [ERROR] ERROR | form filled but no submit button found | 9 | Upload profile image (photo/image upload - the resume PDF does not belong here) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/Sutherland/744000152885943) | filled-Sutherland-744000152885943.png |
 | 2026-11-30 14:05:07 | Applied | Electrical Integration Engineer | Bangalore | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: Education History | 10 | Education History (could not set), Education History (could not set), Education History (could not set), Education History (could not set) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/applied/2ffcb384-3729-450c-8363-25818c76f2c7/application) | missing-applied.png |
 | 2026-11-30 14:14:54 | HackerRank | Software Engineer | Kurnool, AP, India (Remote) | [ERROR] ERROR | form filled but no submit button found | 11 | Upload profile image (photo/image upload - the resume PDF does not belong here), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/HackerRank/743999791095679) | filled-HackerRank-743999791095679.png |
+| 2026-11-30 14:25:18 | Shipsy | Software Engineer (Fullstack/NodeJs/ReactJs) | Gurugram, HR, India | [ERROR] ERROR | no form fields found on the apply page (form found in embedded frame: https://geo.captcha-delivery.com/captcha/?initialCid=AHrlqAAAAAMATwzVn5ZV1xQArNZnBw%3D%3D& | 0 | - | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/Shipsy/744000002694405) | noform-Shipsy.png |
+| 2026-11-30 14:25:24 | Quest Global Technologies | Node.js Developer | Indore, Madhya Pradesh, India (Remote) | [ERROR] ERROR | no form fields found on the apply page (form found in embedded frame: https://geo.captcha-delivery.com/captcha/?initialCid=AHrlqAAAAAMATwzVn5ZV1xQArNZnBw%3D%3D& | 0 | - | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/QuESTGlobalTechnologies/743999738287709) | noform-QuESTGlobalTechnologies.png |
+| 2026-11-30 14:25:28 | InterviewBit | Software Engineer | Pune, MH, India | [ERROR] ERROR | no form fields found on the apply page (form found in embedded frame: https://geo.captcha-delivery.com/captcha/?initialCid=AHrlqAAAAAMATwzVn5ZV1xQArNZnBw%3D%3D& | 0 | - | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/InterviewBit/108121718) | noform-InterviewBit.png |
+| 2026-11-30 14:25:39 | SignalFire | Forward Deployed Engineer (FDE) - VC Backed Startups | Remote - No Preference | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: Which industries are you interested in? - Consumer, Which industries are you interested in? - | 14 | Which industries are you interested in? - Consumer (brain: no resume fact or job fact grounds this question), Which industries are you interested in? - Cyber (brain: no resume fact or job fact grounds this question), Which industries are you interested in? - Enterprise SaaS (brain: no resume fact or job fact grounds this question), Which industries are you interested in? - FinTech (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/SignalFire/ecfd70ab-44a8-4e78-a7ae-5a4efe187e4d/application) | missing-signalfire.png |
 
 ### Companies touched for this candidate
 
@@ -1928,6 +1932,7 @@
 | Ncontracts | ashby | no | 6 | 1 | DONE |
 | MultiplyMii | ashby | no | 6 | 0 | not yet |
 | Crux | ashby | no | 6 | 0 | not yet |
+| SignalFire | ashby | no | 6 | 0 | not yet |
 | Reteam | ashby | no | 6 | 0 | not yet |
 | Universe | ashby | no | 6 | 0 | not yet |
 | Neural Concept | ashby | no | 6 | 1 | DONE |
@@ -1947,7 +1952,6 @@
 | Second Front Systems | ashby | no | 5 | 1 | DONE |
 | Forward Financing | ashby | no | 5 | 1 | DONE |
 | Horizon3 AI | ashby | no | 5 | 1 | DONE |
-| SignalFire | ashby | no | 5 | 0 | not yet |
 | Rain | ashby | no | 5 | 1 | DONE |
 | webAI | ashby | no | 5 | 1 | DONE |
 | Hopper | ashby | no | 5 | 0 | not yet |
@@ -1982,6 +1986,9 @@
 | Endava | smartrecruiters | no | 4 | 0 | not yet |
 | HackerRank | smartrecruiters | no | 4 | 0 | not yet |
 | Sutherland | smartrecruiters | no | 4 | 0 | not yet |
+| Shipsy | smartrecruiters | no | 4 | 0 | not yet |
+| Quest Global Technologies | smartrecruiters | no | 4 | 0 | not yet |
+| InterviewBit | smartrecruiters | no | 4 | 0 | not yet |
 | Dust | ashby | no | 3 | 0 | not yet |
 | Scale AI | greenhouse | no | 3 | 0 | not yet |
 | Unstructured | ashby | no | 3 | 1 | DONE |
@@ -2018,9 +2025,6 @@
 | Snowflake | ashby | no | 3 | 0 | not yet |
 | Atlan | ashby | no | 3 | 0 | not yet |
 | Wonderful | ashby | no | 3 | 0 | not yet |
-| Shipsy | smartrecruiters | no | 3 | 0 | not yet |
-| Quest Global Technologies | smartrecruiters | no | 3 | 0 | not yet |
-| InterviewBit | smartrecruiters | no | 3 | 0 | not yet |
 | Poncho Hospitality Pvt. Ltd. | recruitee | no | 3 | 0 | not yet |
 | Starburst | greenhouse | no | 2 | 0 | not yet |
 | Coinbase | greenhouse | no | 2 | 0 | not yet |

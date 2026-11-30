@@ -1,17 +1,17 @@
 # Why applications failed
 
-_Generated 2026-11-30 14:17:53_
+_Generated 2026-11-30 14:48:00_
 
 ## Harshank
 
-Submitted: **161** (152 companies) | Failed: **1013**
+Submitted: **161** (152 companies) | Failed: **1017**
 
 | Reason | Count |
 |---|---|
-| Needs an answer from you | 558 |
+| Needs an answer from you | 559 |
 | Captcha | 181 |
 | Form rejected | 152 |
-| Page error | 62 |
+| Page error | 65 |
 | No confirmation / OTP | 36 |
 | Job closed | 24 |
 
@@ -29,27 +29,27 @@ Submitted: **161** (152 companies) | Failed: **1013**
 - (9x) University Name ✱ - ION Group -> answered (saved privately)
 - (6x) Are you on location (BLR) or willing to move? - Rox Data Corp -> answered (saved privately)
 - (6x) Cover Letter - Reteam
+- (6x) Which industries are you interested in? - Consumer - SignalFire
+- (6x) Which industries are you interested in? - Cyber - SignalFire
+- (6x) Which industries are you interested in? - Enterprise SaaS - SignalFire
 - (5x) Are you currently able to legally work for any employer in either France, Belgium or Spain? - Alan -> answered (saved privately)
 - (5x) Please check any of the boxes that describe your skill set: - Experience building AI agents - Crux
 - (5x) Please check any of the boxes that describe your skill set: - Experience building engineering teams from 0 to 1 - Crux
 - (5x) Please check any of the boxes that describe your skill set: - Familiarity with modern AI tooling & frameworks (LangChain, LlamaIndex, etc.) - Crux
 - (5x) What color is the sky - Blue - Protegrity
 - (5x) What color is the sky - Orange - Protegrity
-- (5x) Which industries are you interested in? - Consumer - SignalFire
-- (5x) Which industries are you interested in? - Cyber - SignalFire
-- (5x) Which industries are you interested in? - Enterprise SaaS - SignalFire
 - (4x) Do you have a minimum of 3 years of experience as a Software Engineer? - Alan -> answered (saved privately)
 - (4x) Do you opt-in to receive WhatsApp messages from Stripe Recruiting?* - Stripe -> answered (saved privately)
 - (4x) What is your most recent bonus pay/unvested stock option? (in INR)* - IMC Trading
 - (4x) What is your non - compete period? (in months)* - IMC Trading -> answered (saved privately)
+- (4x) Which industries are you interested in? - FinTech - SignalFire
+- (4x) Which industries are you interested in? - Health and PharmaTech - SignalFire
 - (4x) Чи знав/-ла про Universe до подачі на цю роль? - Universe
 - (3x) If so, what type of visa are you currently on and when does it expire? - Kong
 - (3x) Total & Relevant Experience in Software Engineering? ✱ - Allata -> answered (saved privately)
 - (3x) What color is the sky - Green - Protegrity
 - (3x) What color is the sky - Other - Protegrity
 - (3x) What color is the sky - White - Protegrity
-- (3x) Which industries are you interested in? - FinTech - SignalFire
-- (3x) Which industries are you interested in? - Health and PharmaTech - SignalFire
 - (2x) A “U.S. person” is a citizen, legal permanent resident, or legal temporary resident (i.e., a refugee or asylee) of the United States. Which of the following best describes your “U.S. person” status? - Snowflake
 - (2x) AI/ML - ValGenesis
 - (2x) Address - Ncontracts
