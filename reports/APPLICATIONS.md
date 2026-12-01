@@ -1,10 +1,10 @@
 # AI Job Application Report
 
-**Report updated (UTC):** 2026-12-01 16:26:11
-**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-01 16:24:00
+**Report updated (UTC):** 2026-12-01 16:56:22
+**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-01 16:30:26
 **Companies applied to (all candidates):** 316
 **Applications submitted (page-confirmed):** 335
-**Total attempts logged:** 2262
+**Total attempts logged:** 2263
 
 > Only applications the job site itself confirmed are counted as done.
 > Every form value came from the candidate's own resume or their
@@ -14,7 +14,7 @@
 
 | Candidate | Companies done | Applications submitted | Total attempts | Not gone through | Dry runs |
 | --- | --- | --- | --- | --- | --- |
-| **Harshank Kanungo** | **160** | 172 | 1217 | 1029 | 10 |
+| **Harshank Kanungo** | **160** | 172 | 1218 | 1030 | 10 |
 | **Divya Kanungo** | **156** | 163 | 1045 | 867 | 10 |
 
 ## Every company applied to - full details
@@ -343,7 +343,7 @@
 | Outcome | Count | Meaning |
 | --- | --- | --- |
 | [INCOMPLETE] FAILED_VALIDATION | 1291 | Form asked something we had no resume fact for - not submitted |
-| [CAPTCHA] CAPTCHA_BLOCKED | 379 | Form was filled but a captcha needs a human to clear it |
+| [CAPTCHA] CAPTCHA_BLOCKED | 380 | Form was filled but a captcha needs a human to clear it |
 | [APPLIED] SUBMITTED | 335 | Application sent and confirmed by the company's site |
 | [ERROR] ERROR | 181 | Technical failure - not submitted |
 | [CLOSED] CLOSED | 45 | Posting was closed by the time we opened it |
@@ -370,7 +370,7 @@
 | Experience | 3 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2024) |
 
-### Companies done: 160 (178 applications out of 1217 attempts)
+### Companies done: 160 (178 applications out of 1218 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -908,7 +908,7 @@
 - **webAI**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
 - **PlantingSpace**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
 
-### Attempts that did not go through (1039)
+### Attempts that did not go through (1040)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1951,6 +1951,7 @@
 | 2026-12-01 04:20:37 | Sutherland | Platform Engineer & Cloud Ops Engineer | Hyderabad, //TS, India (Remote) | [ERROR] ERROR | form filled but no submit button found | 9 | Upload profile image (photo/image upload - the resume PDF does not belong here) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/Sutherland/744000152885943) | filled-Sutherland-744000152885943.png |
 | 2026-12-01 04:20:50 | Reteam | Backend Engineer (Remote) | EU - Remote | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: Cover Letter | 14 | Cover Letter (optional cover-letter upload - the resume belongs in the resume slot), Nasdfdsfsdfsdme (brain: no resume fact or job fact grounds this question), Cover Letter (optional cover-letter upload - the resume belongs in the resume slot), Nasdfdsfsdfsdme (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/reteam/714121ad-59e8-49b1-ad56-244a89de574c/application) | missing-reteam.png |
 | 2026-12-01 04:23:49 | NielsenIQ | Software Engineer (Java, Springboot, RestAPI) | Chennai, TN, India | [ERROR] ERROR | clicked submit but the page never confirmed - treating as NOT submitted | 20 | Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Have you worked with Nielsen in the past ? (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/NielsenIQ/744000164228108) | after-NielsenIQ-744000164228108.png |
+| 2026-12-01 16:30:26 | OakNorth | Software Engineer (Application Security) | Gurugram | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (recaptcha challenge visible (400x580)) - a human must clear it | 7 | LinkdIn Profile (brain: no resume fact or job fact grounds this question), Other social network (if applicable) (conditional follow-up field - not applicable to our answers) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/oaknorth/bad0d11f-9d31-4fdc-9b0c-e53c53427958/application) | after-oaknorth-bad0d11f-9d31-4fdc-9b0c-e53c53427958.png |
 
 ### Companies touched for this candidate
 
@@ -2317,6 +2318,7 @@
 | Unacademy | smartrecruiters | no | 1 | 0 | not yet |
 | Lendingkart | smartrecruiters | no | 1 | 0 | not yet |
 | ServiceNow | smartrecruiters | no | 1 | 0 | not yet |
+| OakNorth | ashby | no | 1 | 0 | not yet |
 
 ---
 

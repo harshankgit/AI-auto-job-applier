@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-01 16:26:11",
+ "generated_at": "2026-12-01 16:56:22",
  "candidates": {
   "harshank": {
    "submitted": 172,
    "submitted_companies": 154,
-   "failed": 1029,
+   "failed": 1030,
    "reasons": {
     "needs_answer": 564,
-    "captcha": 181,
+    "captcha": 182,
     "form_rejected": 156,
     "error": 67,
     "unconfirmed": 37,
@@ -1796,6 +1796,20 @@
     }
    ],
    "failures": [
+    {
+     "company": "OakNorth",
+     "title": "Software Engineer (Application Security)",
+     "location": "Gurugram",
+     "status": "CAPTCHA_BLOCKED",
+     "applied_at": "2026-12-01 16:30:26",
+     "url": "https://jobs.ashbyhq.com/oaknorth/bad0d11f-9d31-4fdc-9b0c-e53c53427958",
+     "source": "ashby",
+     "score": 80.0,
+     "category": "captcha",
+     "why": "The site showed a captcha (robot check) that only a human can solve.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "NielsenIQ",
      "title": "Software Engineer (Java, Springboot, RestAPI)",
@@ -7771,23 +7785,6 @@
       "Have you converted bespoke customer deployments into an automated, scalable platform?"
      ],
      "company_later_succeeded": true
-    },
-    {
-     "company": "Array Behavioral Care",
-     "title": "Automation Software Engineer",
-     "location": "Nationwide Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-25 04:24:27",
-     "url": "https://jobs.ashbyhq.com/array-behavioral-care/25961085-3e73-4dad-87b8-18bde439eb6a",
-     "source": "ashby",
-     "score": 67.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Are you legally eligible for employment in the United States?",
-      "This position requires United States residency. Will you reside in the United States if employed for this position?"
-     ],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
