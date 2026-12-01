@@ -1,10 +1,10 @@
 # AI Job Application Report
 
-**Report updated (UTC):** 2026-12-01 17:25:14
-**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-01 17:10:36
-**Companies applied to (all candidates):** 317
-**Applications submitted (page-confirmed):** 336
-**Total attempts logged:** 2264
+**Report updated (UTC):** 2026-12-01 17:56:12
+**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-01 17:50:23
+**Companies applied to (all candidates):** 318
+**Applications submitted (page-confirmed):** 337
+**Total attempts logged:** 2266
 
 > Only applications the job site itself confirmed are counted as done.
 > Every form value came from the candidate's own resume or their
@@ -14,8 +14,8 @@
 
 | Candidate | Companies done | Applications submitted | Total attempts | Not gone through | Dry runs |
 | --- | --- | --- | --- | --- | --- |
-| **Harshank Kanungo** | **160** | 172 | 1218 | 1030 | 10 |
-| **Divya Kanungo** | **157** | 164 | 1046 | 867 | 10 |
+| **Harshank Kanungo** | **161** | 173 | 1219 | 1030 | 10 |
+| **Divya Kanungo** | **157** | 164 | 1047 | 868 | 10 |
 
 ## Every company applied to - full details
 
@@ -338,14 +338,15 @@
 | 315 | Harshank Kanungo | **PlantingSpace** | Backend Software Engineering | Remote | Tech | 2026-12-01 14:38:40 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `Harshank_Kanungo_Full_Stack_Developer_ATS.pdf` (attached) | 14 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/PlantingSpace/ee49f642-c430-4071-aac5-fcc62654ccf8/application) |
 | 316 | Divya Kanungo | **PlantingSpace** | Backend Software Engineering | Remote | Tech | 2026-12-01 14:38:56 | divyakanungo008@gmail.com | +91 9109625701 | Gurugram, Haryana, India | https://linkedin.com/in/divya-kanungo-29b407339 | - | `Divya_Kanungo_MERN_Stack_Developer.pdf` (attached) | 13 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/PlantingSpace/ee49f642-c430-4071-aac5-fcc62654ccf8/application) |
 | 317 | Divya Kanungo | **Thumbtack** | Software Engineer, AI/ML Infrastructure | Remote, Ontario | Tech | 2026-12-01 17:10:36 | divyakanungo008@gmail.com | +91 9109625701 | Gurugram, Haryana, India | https://linkedin.com/in/divya-kanungo-29b407339 | - | `Divya_Kanungo_MERN_Stack_Developer.pdf` (attached) | 8 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/thumbtack/eceb74c3-a09c-4d08-b8fe-303b28b85ceb/application) |
+| 318 | Harshank Kanungo | **Cyberhaven** | Software Engineer (MacOS Endpoint) | India Remote | Tech | 2026-12-01 17:49:08 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `Harshank_Kanungo_Full_Stack_Developer_ATS.pdf` (attached) | 11 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/Cyberhaven/23c6f735-13a2-4c4e-a8dc-a95ffd95f57e/application) |
 
 ## Outcome summary (all runs)
 
 | Outcome | Count | Meaning |
 | --- | --- | --- |
 | [INCOMPLETE] FAILED_VALIDATION | 1291 | Form asked something we had no resume fact for - not submitted |
-| [CAPTCHA] CAPTCHA_BLOCKED | 380 | Form was filled but a captcha needs a human to clear it |
-| [APPLIED] SUBMITTED | 336 | Application sent and confirmed by the company's site |
+| [CAPTCHA] CAPTCHA_BLOCKED | 381 | Form was filled but a captcha needs a human to clear it |
+| [APPLIED] SUBMITTED | 337 | Application sent and confirmed by the company's site |
 | [ERROR] ERROR | 181 | Technical failure - not submitted |
 | [CLOSED] CLOSED | 45 | Posting was closed by the time we opened it |
 | [DRY RUN] SKIPPED | 20 | Dry run - filled but deliberately not submitted |
@@ -353,7 +354,7 @@
 
 ---
 
-## Harshank Kanungo - 160 companies done
+## Harshank Kanungo - 161 companies done
 
 ### Contact details used on every form
 
@@ -371,7 +372,7 @@
 | Experience | 3 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2024) |
 
-### Companies done: 160 (178 applications out of 1218 attempts)
+### Companies done: 161 (179 applications out of 1219 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -553,6 +554,7 @@
 | 176 | 2026-12-01 04:18:55 | **Phantom** | AI Engineer | Remote-US | ashby | Tech | 46 | attached | 11 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.ashbyhq.com/phantom/f4fcc35e-bdc0-498b-a5f0-ac553d146531/application) |
 | 177 | 2026-12-01 04:19:23 | **webAI** | Peer to Peer Software Engineer - Product | Remote Office | ashby | Tech | 57 | attached | 9 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.ashbyhq.com/webAI/96678445-0459-48fe-8266-59518805b0f8/application) |
 | 178 | 2026-12-01 14:38:40 | **PlantingSpace** | Backend Software Engineering | Remote | ashby | Tech | 61 | attached | 14 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.ashbyhq.com/PlantingSpace/ee49f642-c430-4071-aac5-fcc62654ccf8/application) |
+| 179 | 2026-12-01 17:49:08 | **Cyberhaven** | Software Engineer (MacOS Endpoint) | India Remote | ashby | Tech | 64 | attached | 11 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.ashbyhq.com/Cyberhaven/23c6f735-13a2-4c4e-a8dc-a95ffd95f57e/application) |
 
 #### Why each of those jobs was chosen
 
@@ -734,6 +736,7 @@
 176. **Phantom - AI Engineer** (score 46): adjacent role 'ai engineer'; 1 resume skills in posting (typescript); AI role keyword 'ai'; remote, no country restriction stated (Remote-US)
 177. **webAI - Peer to Peer Software Engineer - Product** (score 57): core role match 'software engineer'; 1 resume skills in posting (express); remote, no country restriction stated (Remote Office)
 178. **PlantingSpace - Backend Software Engineering** (score 61): core role match 'software engineer'; 1 resume skills in posting (typescript); AI mentioned in description; remote, no country restriction stated (Remote)
+179. **Cyberhaven - Software Engineer (MacOS Endpoint)** (score 64): core role match 'software engineer'; 1 resume skills in posting (express); AI mentioned in description; remote within India (India Remote)
 
 #### Confirmation text shown by the company site
 
@@ -908,6 +911,7 @@
 - **Phantom**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
 - **webAI**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
 - **PlantingSpace**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
+- **Cyberhaven**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Thank you! Powered by Privacy PolicySecurityVulnerability Disclosure
 
 ### Attempts that did not go through (1040)
 
@@ -2320,6 +2324,7 @@
 | Lendingkart | smartrecruiters | no | 1 | 0 | not yet |
 | ServiceNow | smartrecruiters | no | 1 | 0 | not yet |
 | OakNorth | ashby | no | 1 | 0 | not yet |
+| Cyberhaven | ashby | no | 1 | 1 | DONE |
 
 ---
 
@@ -2341,7 +2346,7 @@
 | Experience | 1 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2026) |
 
-### Companies done: 157 (169 applications out of 1046 attempts)
+### Companies done: 157 (169 applications out of 1047 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2854,7 +2859,7 @@
 - **PlantingSpace**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
 - **Thumbtack**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
 
-### Attempts that did not go through (877)
+### Attempts that did not go through (878)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3735,6 +3740,7 @@
 | 2026-12-01 04:26:15 | NielsenIQ | Software Engineer (Java, Springboot, RestAPI) | Chennai, TN, India | [ERROR] ERROR | clicked submit but the page never confirmed - treating as NOT submitted | 20 | Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Have you worked with Nielsen in the past ? (brain: no resume fact or job fact grounds this question) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/NielsenIQ/744000164228108) | after-NielsenIQ-744000164228108.png |
 | 2026-12-01 09:27:10 | DDN | Technical Support Engineer L1  - Storage | Bangalore Office | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (recaptcha challenge visible (400x580)) - a human must clear it | 8 | - | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/ddn/9ee27397-4453-4d14-97c6-57ddff08cefa/application) | after-ddn-9ee27397-4453-4d14-97c6-57ddff08cefa.png |
 | 2026-12-01 16:24:00 | OakNorth | Software Engineer (Application Security) | Gurugram | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (recaptcha challenge visible (400x580)) - a human must clear it | 7 | LinkdIn Profile (brain: no resume fact or job fact grounds this question), Other social network (if applicable) (conditional follow-up field - not applicable to our answers) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/oaknorth/bad0d11f-9d31-4fdc-9b0c-e53c53427958/application) | after-oaknorth-bad0d11f-9d31-4fdc-9b0c-e53c53427958.png |
+| 2026-12-01 17:50:23 | Cyberhaven | Software Engineer (MacOS Endpoint) | India Remote | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (recaptcha challenge visible (400x580)) - a human must clear it | 11 | If you answered "Yes" to the above, please briefly describe the nature of the restriction and its anticipated duration. Do not disclose confidential or proprietary information. (optional free-text question with no grounded answer - left blank), Which ethnicity(ies) do you identify with? Please select all that apply. - Asian or Asian American (EEO/demographic field - intentionally not answered), Which ethnicity(ies) do you identify with? Please select all that apply. - Black or African American (EEO/demographic field - intentionally not answered), Which ethnicity(ies) do you identify with? Please select all that apply. - Hispanic or LatinX (EEO/demographic field - intentionally not answered) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/Cyberhaven/23c6f735-13a2-4c4e-a8dc-a95ffd95f57e/application) | after-cyberhaven-23c6f735-13a2-4c4e-a8dc-a95ffd95f57e.png |
 
 ### Companies touched for this candidate
 
@@ -4082,6 +4088,7 @@
 | InterviewBit | smartrecruiters | no | 1 | 1 | DONE |
 | DDN | ashby | no | 1 | 0 | not yet |
 | OakNorth | ashby | no | 1 | 0 | not yet |
+| Cyberhaven | ashby | no | 1 | 0 | not yet |
 
 ---
 

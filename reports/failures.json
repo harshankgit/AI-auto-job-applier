@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-01 17:25:14",
+ "generated_at": "2026-12-01 17:56:13",
  "candidates": {
   "harshank": {
-   "submitted": 172,
-   "submitted_companies": 154,
+   "submitted": 173,
+   "submitted_companies": 155,
    "failed": 1030,
    "reasons": {
     "needs_answer": 564,
@@ -14,6 +14,16 @@
     "closed": 24
    },
    "successes": [
+    {
+     "company": "Cyberhaven",
+     "title": "Software Engineer (MacOS Endpoint)",
+     "location": "India Remote",
+     "status": "SUBMITTED",
+     "applied_at": "2026-12-01 17:49:08",
+     "url": "https://jobs.ashbyhq.com/Cyberhaven/23c6f735-13a2-4c4e-a8dc-a95ffd95f57e",
+     "source": "ashby",
+     "score": 64.0
+    },
     {
      "company": "PlantingSpace",
      "title": "Backend Software Engineering ",
@@ -9324,10 +9334,10 @@
   "divya": {
    "submitted": 164,
    "submitted_companies": 152,
-   "failed": 867,
+   "failed": 868,
    "reasons": {
     "needs_answer": 461,
-    "captcha": 198,
+    "captcha": 199,
     "form_rejected": 110,
     "error": 41,
     "unconfirmed": 36,
@@ -11026,6 +11036,20 @@
     }
    ],
    "failures": [
+    {
+     "company": "Cyberhaven",
+     "title": "Software Engineer (MacOS Endpoint)",
+     "location": "India Remote",
+     "status": "CAPTCHA_BLOCKED",
+     "applied_at": "2026-12-01 17:50:23",
+     "url": "https://jobs.ashbyhq.com/Cyberhaven/23c6f735-13a2-4c4e-a8dc-a95ffd95f57e",
+     "source": "ashby",
+     "score": 64.0,
+     "category": "captcha",
+     "why": "The site showed a captcha (robot check) that only a human can solve.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "OakNorth",
      "title": "Software Engineer (Application Security)",
@@ -16978,22 +17002,6 @@
       "Are you eligible for a US security clearance?"
      ],
      "company_later_succeeded": false
-    },
-    {
-     "company": "PlantingSpace",
-     "title": "Backend Software Engineering ",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-20 12:28:19",
-     "url": "https://jobs.ashbyhq.com/PlantingSpace/ee49f642-c430-4071-aac5-fcc62654ccf8",
-     "source": "ashby",
-     "score": 61.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Location (bot could not click/type it)"
-     ],
-     "company_later_succeeded": true
     }
    ],
    "questions": [
