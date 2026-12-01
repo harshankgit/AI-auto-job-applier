@@ -1,18 +1,18 @@
 # Why applications failed
 
-_Generated 2026-12-01 04:22:08_
+_Generated 2026-12-01 04:52:10_
 
 ## Harshank
 
-Submitted: **161** (152 companies) | Failed: **1017**
+Submitted: **171** (153 companies) | Failed: **1029**
 
 | Reason | Count |
 |---|---|
-| Needs an answer from you | 559 |
+| Needs an answer from you | 564 |
 | Captcha | 181 |
-| Form rejected | 152 |
-| Page error | 65 |
-| No confirmation / OTP | 36 |
+| Form rejected | 156 |
+| Page error | 67 |
+| No confirmation / OTP | 37 |
 | Job closed | 24 |
 
 ### Questions waiting for your answer
@@ -27,8 +27,8 @@ Submitted: **161** (152 companies) | Failed: **1017**
 - (10x) Education History - Applied
 - (9x) Title* - Razorpay Software Private Limited, AiDASH, Inc., IMC Trading, Coinbase -> answered (saved privately)
 - (9x) University Name ✱ - ION Group -> answered (saved privately)
+- (8x) Cover Letter - Reteam
 - (6x) Are you on location (BLR) or willing to move? - Rox Data Corp -> answered (saved privately)
-- (6x) Cover Letter - Reteam
 - (6x) Which industries are you interested in? - Consumer - SignalFire
 - (6x) Which industries are you interested in? - Cyber - SignalFire
 - (6x) Which industries are you interested in? - Enterprise SaaS - SignalFire
@@ -60,15 +60,15 @@ Submitted: **161** (152 companies) | Failed: **1017**
 
 ## Divya
 
-Submitted: **152** (145 companies) | Failed: **850**
+Submitted: **162** (150 companies) | Failed: **865**
 
 | Reason | Count |
 |---|---|
-| Needs an answer from you | 457 |
+| Needs an answer from you | 461 |
 | Captcha | 196 |
-| Form rejected | 104 |
-| Page error | 40 |
-| No confirmation / OTP | 32 |
+| Form rejected | 110 |
+| Page error | 41 |
+| No confirmation / OTP | 36 |
 | Job closed | 21 |
 
 ### Questions waiting for your answer
