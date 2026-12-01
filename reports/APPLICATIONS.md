@@ -1,10 +1,10 @@
 # AI Job Application Report
 
-**Report updated (UTC):** 2026-12-01 14:25:26
-**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-01 09:27:10
-**Companies applied to (all candidates):** 314
-**Applications submitted (page-confirmed):** 333
-**Total attempts logged:** 2259
+**Report updated (UTC):** 2026-12-01 14:55:37
+**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-01 14:38:56
+**Companies applied to (all candidates):** 316
+**Applications submitted (page-confirmed):** 335
+**Total attempts logged:** 2261
 
 > Only applications the job site itself confirmed are counted as done.
 > Every form value came from the candidate's own resume or their
@@ -14,8 +14,8 @@
 
 | Candidate | Companies done | Applications submitted | Total attempts | Not gone through | Dry runs |
 | --- | --- | --- | --- | --- | --- |
-| **Harshank Kanungo** | **159** | 171 | 1216 | 1029 | 10 |
-| **Divya Kanungo** | **155** | 162 | 1043 | 866 | 10 |
+| **Harshank Kanungo** | **160** | 172 | 1217 | 1029 | 10 |
+| **Divya Kanungo** | **156** | 163 | 1044 | 866 | 10 |
 
 ## Every company applied to - full details
 
@@ -335,6 +335,8 @@
 | 312 | Divya Kanungo | **ElevenLabs** | Full-Stack Engineer - Ads Engine | Remote | AI company | 2026-12-01 04:20:49 | divyakanungo008@gmail.com | +91 9109625701 | Gurugram, Haryana, India | https://linkedin.com/in/divya-kanungo-29b407339 | - | `Divya_Kanungo_MERN_Stack_Developer.pdf` (attached) | 11 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/ElevenLabs/3abf96ca-2937-4290-9d23-5208aece08b2/application) |
 | 313 | Divya Kanungo | **webAI** | Peer to Peer Software Engineer - Product | Remote Office | Tech | 2026-12-01 04:21:07 | divyakanungo008@gmail.com | +91 9109625701 | Gurugram, Haryana, India | https://linkedin.com/in/divya-kanungo-29b407339 | - | `Divya_Kanungo_MERN_Stack_Developer.pdf` (attached) | 9 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/webAI/96678445-0459-48fe-8266-59518805b0f8/application) |
 | 314 | Divya Kanungo | **Payabli** | Forward Deployed Engineer | Remote | Tech | 2026-12-01 04:26:43 | divyakanungo008@gmail.com | +91 9109625701 | Gurugram, Haryana, India | https://linkedin.com/in/divya-kanungo-29b407339 | - | `Divya_Kanungo_MERN_Stack_Developer.pdf` (attached) | 7 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/payabli/0c2342cf-603a-4da9-97e1-64fb2bae61ef/application) |
+| 315 | Harshank Kanungo | **PlantingSpace** | Backend Software Engineering | Remote | Tech | 2026-12-01 14:38:40 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `Harshank_Kanungo_Full_Stack_Developer_ATS.pdf` (attached) | 14 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/PlantingSpace/ee49f642-c430-4071-aac5-fcc62654ccf8/application) |
+| 316 | Divya Kanungo | **PlantingSpace** | Backend Software Engineering | Remote | Tech | 2026-12-01 14:38:56 | divyakanungo008@gmail.com | +91 9109625701 | Gurugram, Haryana, India | https://linkedin.com/in/divya-kanungo-29b407339 | - | `Divya_Kanungo_MERN_Stack_Developer.pdf` (attached) | 13 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/PlantingSpace/ee49f642-c430-4071-aac5-fcc62654ccf8/application) |
 
 ## Outcome summary (all runs)
 
@@ -342,7 +344,7 @@
 | --- | --- | --- |
 | [INCOMPLETE] FAILED_VALIDATION | 1291 | Form asked something we had no resume fact for - not submitted |
 | [CAPTCHA] CAPTCHA_BLOCKED | 378 | Form was filled but a captcha needs a human to clear it |
-| [APPLIED] SUBMITTED | 333 | Application sent and confirmed by the company's site |
+| [APPLIED] SUBMITTED | 335 | Application sent and confirmed by the company's site |
 | [ERROR] ERROR | 181 | Technical failure - not submitted |
 | [CLOSED] CLOSED | 45 | Posting was closed by the time we opened it |
 | [DRY RUN] SKIPPED | 20 | Dry run - filled but deliberately not submitted |
@@ -350,7 +352,7 @@
 
 ---
 
-## Harshank Kanungo - 159 companies done
+## Harshank Kanungo - 160 companies done
 
 ### Contact details used on every form
 
@@ -368,7 +370,7 @@
 | Experience | 3 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2024) |
 
-### Companies done: 159 (177 applications out of 1216 attempts)
+### Companies done: 160 (178 applications out of 1217 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -549,6 +551,7 @@
 | 175 | 2026-12-01 04:17:38 | **Ncontracts** | Software Developer - L4 | Remote | ashby | Tech | 62 | attached | 17 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.ashbyhq.com/ncontracts/26450edb-10ca-4286-81f6-7203f177c122/application) |
 | 176 | 2026-12-01 04:18:55 | **Phantom** | AI Engineer | Remote-US | ashby | Tech | 46 | attached | 11 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.ashbyhq.com/phantom/f4fcc35e-bdc0-498b-a5f0-ac553d146531/application) |
 | 177 | 2026-12-01 04:19:23 | **webAI** | Peer to Peer Software Engineer - Product | Remote Office | ashby | Tech | 57 | attached | 9 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.ashbyhq.com/webAI/96678445-0459-48fe-8266-59518805b0f8/application) |
+| 178 | 2026-12-01 14:38:40 | **PlantingSpace** | Backend Software Engineering | Remote | ashby | Tech | 61 | attached | 14 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.ashbyhq.com/PlantingSpace/ee49f642-c430-4071-aac5-fcc62654ccf8/application) |
 
 #### Why each of those jobs was chosen
 
@@ -729,6 +732,7 @@
 175. **Ncontracts - Software Developer - L4** (score 62): core role match 'software developer'; 2 resume skills in posting (express, javascript); remote, no country restriction stated (Remote)
 176. **Phantom - AI Engineer** (score 46): adjacent role 'ai engineer'; 1 resume skills in posting (typescript); AI role keyword 'ai'; remote, no country restriction stated (Remote-US)
 177. **webAI - Peer to Peer Software Engineer - Product** (score 57): core role match 'software engineer'; 1 resume skills in posting (express); remote, no country restriction stated (Remote Office)
+178. **PlantingSpace - Backend Software Engineering** (score 61): core role match 'software engineer'; 1 resume skills in posting (typescript); AI mentioned in description; remote, no country restriction stated (Remote)
 
 #### Confirmation text shown by the company site
 
@@ -902,6 +906,7 @@
 - **Ncontracts**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
 - **Phantom**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
 - **webAI**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
+- **PlantingSpace**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
 
 ### Attempts that did not go through (1039)
 
@@ -2059,6 +2064,7 @@
 | The Job Sauce | ashby | no | 3 | 1 | DONE |
 | Wormhole Labs | ashby | no | 3 | 1 | DONE |
 | Constructor | ashby | no | 3 | 1 | DONE |
+| PlantingSpace | ashby | no | 3 | 1 | DONE |
 | Sibill Srl | ashby | no | 3 | 1 | DONE |
 | BIO | ashby | no | 3 | 1 | DONE |
 | SKELAR | ashby | no | 3 | 1 | DONE |
@@ -2182,7 +2188,6 @@
 | Egen | lever | no | 2 | 0 | not yet |
 | Zeely Inc. | ashby | no | 2 | 0 | not yet |
 | Entefy | lever | no | 2 | 0 | not yet |
-| PlantingSpace | ashby | no | 2 | 0 | not yet |
 | MCA Connect | lever | no | 2 | 0 | not yet |
 | Realm | ashby | no | 2 | 1 | DONE |
 | Raya | lever | no | 2 | 0 | not yet |
@@ -2315,7 +2320,7 @@
 
 ---
 
-## Divya Kanungo - 155 companies done
+## Divya Kanungo - 156 companies done
 
 ### Contact details used on every form
 
@@ -2333,7 +2338,7 @@
 | Experience | 1 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2026) |
 
-### Companies done: 155 (167 applications out of 1043 attempts)
+### Companies done: 156 (168 applications out of 1044 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2504,6 +2509,7 @@
 | 165 | 2026-12-01 04:20:49 | **ElevenLabs** | Full-Stack Engineer - Ads Engine | Remote | ashby | AI company | 68 | attached | 11 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.ashbyhq.com/ElevenLabs/3abf96ca-2937-4290-9d23-5208aece08b2/application) |
 | 166 | 2026-12-01 04:21:07 | **webAI** | Peer to Peer Software Engineer - Product | Remote Office | ashby | Tech | 57 | attached | 9 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.ashbyhq.com/webAI/96678445-0459-48fe-8266-59518805b0f8/application) |
 | 167 | 2026-12-01 04:26:43 | **Payabli** | Forward Deployed Engineer | Remote | ashby | Tech | 48 | attached | 7 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.ashbyhq.com/payabli/0c2342cf-603a-4da9-97e1-64fb2bae61ef/application) |
+| 168 | 2026-12-01 14:38:56 | **PlantingSpace** | Backend Software Engineering | Remote | ashby | Tech | 61 | attached | 13 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.ashbyhq.com/PlantingSpace/ee49f642-c430-4071-aac5-fcc62654ccf8/application) |
 
 #### Why each of those jobs was chosen
 
@@ -2674,6 +2680,7 @@
 165. **ElevenLabs - Full-Stack Engineer - Ads Engine** (score 68): core role match 'full-stack'; AI company; AI mentioned in description; remote, no country restriction stated (Remote)
 166. **webAI - Peer to Peer Software Engineer - Product** (score 57): core role match 'software engineer'; 1 resume skills in posting (express); remote, no country restriction stated (Remote Office)
 167. **Payabli - Forward Deployed Engineer** (score 48): adjacent role 'forward deployed'; 3 resume skills in posting (express, javascript, typescript); remote, no country restriction stated (Remote)
+168. **PlantingSpace - Backend Software Engineering** (score 61): core role match 'software engineer'; 1 resume skills in posting (typescript); AI mentioned in description; remote, no country restriction stated (Remote)
 
 #### Confirmation text shown by the company site
 
@@ -2839,6 +2846,7 @@
 - **ElevenLabs**: tive Ads Overview Application Success Thank you for applying to ElevenLabs! We'll be in touch via email shortly. Powered by Privacy PolicySecurityVulnerability Disclosure
 - **webAI**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
 - **Payabli**: erations Overview Application Success Your application has been received. Our team will review your background, and if it aligns with the role, we will be in touch with next steps. Powered by Pri
+- **PlantingSpace**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
 
 ### Attempts that did not go through (876)
 
@@ -3827,6 +3835,7 @@
 | OpenRouter | ashby | no | 3 | 1 | DONE |
 | Thumbtack | ashby | no | 3 | 0 | not yet |
 | Wormhole Labs | ashby | no | 3 | 1 | DONE |
+| PlantingSpace | ashby | no | 3 | 1 | DONE |
 | Realm | ashby | no | 3 | 0 | not yet |
 | HavocAI | ashby | no | 3 | 0 | not yet |
 | Virta Health | ashby | no | 3 | 0 | not yet |
@@ -3932,7 +3941,6 @@
 | Brigit | ashby | no | 2 | 0 | not yet |
 | Growly | ashby | no | 2 | 0 | not yet |
 | Allium | ashby | no | 2 | 0 | not yet |
-| PlantingSpace | ashby | no | 2 | 0 | not yet |
 | Egen | lever | no | 2 | 0 | not yet |
 | Virtualitics, Inc | lever | no | 2 | 0 | not yet |
 | Zeely Inc. | ashby | no | 2 | 0 | not yet |

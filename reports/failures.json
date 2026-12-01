@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-01 14:25:27",
+ "generated_at": "2026-12-01 14:55:37",
  "candidates": {
   "harshank": {
-   "submitted": 171,
-   "submitted_companies": 153,
+   "submitted": 172,
+   "submitted_companies": 154,
    "failed": 1029,
    "reasons": {
     "needs_answer": 564,
@@ -14,6 +14,16 @@
     "closed": 24
    },
    "successes": [
+    {
+     "company": "PlantingSpace",
+     "title": "Backend Software Engineering ",
+     "location": "Remote",
+     "status": "SUBMITTED",
+     "applied_at": "2026-12-01 14:38:40",
+     "url": "https://jobs.ashbyhq.com/PlantingSpace/ee49f642-c430-4071-aac5-fcc62654ccf8",
+     "source": "ashby",
+     "score": 61.0
+    },
     {
      "company": "webAI",
      "title": "Peer to Peer Software Engineer - Product",
@@ -9315,8 +9325,8 @@
    ]
   },
   "divya": {
-   "submitted": 162,
-   "submitted_companies": 150,
+   "submitted": 163,
+   "submitted_companies": 151,
    "failed": 866,
    "reasons": {
     "needs_answer": 461,
@@ -9327,6 +9337,16 @@
     "closed": 21
    },
    "successes": [
+    {
+     "company": "PlantingSpace",
+     "title": "Backend Software Engineering ",
+     "location": "Remote",
+     "status": "SUBMITTED",
+     "applied_at": "2026-12-01 14:38:56",
+     "url": "https://jobs.ashbyhq.com/PlantingSpace/ee49f642-c430-4071-aac5-fcc62654ccf8",
+     "source": "ashby",
+     "score": 61.0
+    },
     {
      "company": "Payabli",
      "title": "Forward Deployed Engineer",
@@ -16952,7 +16972,7 @@
      "blocking": [
       "Location (bot could not click/type it)"
      ],
-     "company_later_succeeded": false
+     "company_later_succeeded": true
     },
     {
      "company": "Horizon3 AI",
