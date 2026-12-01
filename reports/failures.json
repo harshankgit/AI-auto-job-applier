@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01 09:23:49",
+ "generated_at": "2026-12-01 09:53:58",
  "candidates": {
   "harshank": {
    "submitted": 171,
@@ -9317,10 +9317,10 @@
   "divya": {
    "submitted": 162,
    "submitted_companies": 150,
-   "failed": 865,
+   "failed": 866,
    "reasons": {
     "needs_answer": 461,
-    "captcha": 196,
+    "captcha": 197,
     "form_rejected": 110,
     "error": 41,
     "unconfirmed": 36,
@@ -10999,6 +10999,20 @@
     }
    ],
    "failures": [
+    {
+     "company": "DDN",
+     "title": "Technical Support Engineer L1  - Storage",
+     "location": "Bangalore Office",
+     "status": "CAPTCHA_BLOCKED",
+     "applied_at": "2026-12-01 09:27:10",
+     "url": "https://jobs.ashbyhq.com/ddn/9ee27397-4453-4d14-97c6-57ddff08cefa",
+     "source": "ashby",
+     "score": 44.0,
+     "category": "captcha",
+     "why": "The site showed a captcha (robot check) that only a human can solve.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "NielsenIQ",
      "title": "Software Engineer (Java, Springboot, RestAPI)",
@@ -16956,26 +16970,6 @@
       "Phone"
      ],
      "company_later_succeeded": true
-    },
-    {
-     "company": "SignalFire",
-     "title": "Forward Deployed Engineer (FDE) - VC Backed Startups",
-     "location": "Remote - No Preference",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-20 12:27:33",
-     "url": "https://jobs.ashbyhq.com/SignalFire/ecfd70ab-44a8-4e78-a7ae-5a4efe187e4d",
-     "source": "ashby",
-     "score": 62.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "What is your preferred work environment?",
-      "Which industries are you interested in? - Industry Agnostic",
-      "Which industries are you interested in? - Consumer",
-      "Which industries are you interested in? - Cyber",
-      "Which industries are you interested in? - Enterprise SaaS"
-     ],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
