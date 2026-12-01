@@ -1,10 +1,10 @@
 # AI Job Application Report
 
-**Report updated (UTC):** 2026-12-01 15:55:59
-**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-01 14:38:56
+**Report updated (UTC):** 2026-12-01 16:26:11
+**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-01 16:24:00
 **Companies applied to (all candidates):** 316
 **Applications submitted (page-confirmed):** 335
-**Total attempts logged:** 2261
+**Total attempts logged:** 2262
 
 > Only applications the job site itself confirmed are counted as done.
 > Every form value came from the candidate's own resume or their
@@ -15,7 +15,7 @@
 | Candidate | Companies done | Applications submitted | Total attempts | Not gone through | Dry runs |
 | --- | --- | --- | --- | --- | --- |
 | **Harshank Kanungo** | **160** | 172 | 1217 | 1029 | 10 |
-| **Divya Kanungo** | **156** | 163 | 1044 | 866 | 10 |
+| **Divya Kanungo** | **156** | 163 | 1045 | 867 | 10 |
 
 ## Every company applied to - full details
 
@@ -343,7 +343,7 @@
 | Outcome | Count | Meaning |
 | --- | --- | --- |
 | [INCOMPLETE] FAILED_VALIDATION | 1291 | Form asked something we had no resume fact for - not submitted |
-| [CAPTCHA] CAPTCHA_BLOCKED | 378 | Form was filled but a captcha needs a human to clear it |
+| [CAPTCHA] CAPTCHA_BLOCKED | 379 | Form was filled but a captcha needs a human to clear it |
 | [APPLIED] SUBMITTED | 335 | Application sent and confirmed by the company's site |
 | [ERROR] ERROR | 181 | Technical failure - not submitted |
 | [CLOSED] CLOSED | 45 | Posting was closed by the time we opened it |
@@ -2338,7 +2338,7 @@
 | Experience | 1 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2026) |
 
-### Companies done: 156 (168 applications out of 1044 attempts)
+### Companies done: 156 (168 applications out of 1045 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2848,7 +2848,7 @@
 - **Payabli**: erations Overview Application Success Your application has been received. Our team will review your background, and if it aligns with the role, we will be in touch with next steps. Powered by Pri
 - **PlantingSpace**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
 
-### Attempts that did not go through (876)
+### Attempts that did not go through (877)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3728,6 +3728,7 @@
 | 2026-12-01 04:23:16 | Bjak | Android Software Engineer | India | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: Have you shipped at least one production mobile app used by real users?, Do you have 3+ years | 11 | Do you need a work visa? (brain: no resume fact or job fact grounds this question), Have you shipped at least one production mobile app used by real users? (could not set), Do you have 3+ years of professional mobile development experience in this platform? For Android: Kotlin / Android, For iOS: Swift / iOS (could not set) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/bjakcareer/763c619d-c688-41e0-bf11-155220e86c03/application) | missing-bjakcareer.png |
 | 2026-12-01 04:26:15 | NielsenIQ | Software Engineer (Java, Springboot, RestAPI) | Chennai, TN, India | [ERROR] ERROR | clicked submit but the page never confirmed - treating as NOT submitted | 20 | Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Have you worked with Nielsen in the past ? (brain: no resume fact or job fact grounds this question) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/NielsenIQ/744000164228108) | after-NielsenIQ-744000164228108.png |
 | 2026-12-01 09:27:10 | DDN | Technical Support Engineer L1  - Storage | Bangalore Office | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (recaptcha challenge visible (400x580)) - a human must clear it | 8 | - | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/ddn/9ee27397-4453-4d14-97c6-57ddff08cefa/application) | after-ddn-9ee27397-4453-4d14-97c6-57ddff08cefa.png |
+| 2026-12-01 16:24:00 | OakNorth | Software Engineer (Application Security) | Gurugram | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (recaptcha challenge visible (400x580)) - a human must clear it | 7 | LinkdIn Profile (brain: no resume fact or job fact grounds this question), Other social network (if applicable) (conditional follow-up field - not applicable to our answers) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/oaknorth/bad0d11f-9d31-4fdc-9b0c-e53c53427958/application) | after-oaknorth-bad0d11f-9d31-4fdc-9b0c-e53c53427958.png |
 
 ### Companies touched for this candidate
 
@@ -4074,6 +4075,7 @@
 | Quest Global Technologies | smartrecruiters | no | 1 | 1 | DONE |
 | InterviewBit | smartrecruiters | no | 1 | 1 | DONE |
 | DDN | ashby | no | 1 | 0 | not yet |
+| OakNorth | ashby | no | 1 | 0 | not yet |
 
 ---
 

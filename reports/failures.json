@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01 15:55:59",
+ "generated_at": "2026-12-01 16:26:11",
  "candidates": {
   "harshank": {
    "submitted": 172,
@@ -9327,10 +9327,10 @@
   "divya": {
    "submitted": 163,
    "submitted_companies": 151,
-   "failed": 866,
+   "failed": 867,
    "reasons": {
     "needs_answer": 461,
-    "captcha": 197,
+    "captcha": 198,
     "form_rejected": 110,
     "error": 41,
     "unconfirmed": 36,
@@ -11019,6 +11019,20 @@
     }
    ],
    "failures": [
+    {
+     "company": "OakNorth",
+     "title": "Software Engineer (Application Security)",
+     "location": "Gurugram",
+     "status": "CAPTCHA_BLOCKED",
+     "applied_at": "2026-12-01 16:24:00",
+     "url": "https://jobs.ashbyhq.com/oaknorth/bad0d11f-9d31-4fdc-9b0c-e53c53427958",
+     "source": "ashby",
+     "score": 70.0,
+     "category": "captcha",
+     "why": "The site showed a captcha (robot check) that only a human can solve.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "DDN",
      "title": "Technical Support Engineer L1  - Storage",
@@ -16971,23 +16985,6 @@
      "why": "Required questions that are not in the resume - answer them below once.",
      "blocking": [
       "Location (bot could not click/type it)"
-     ],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "Horizon3 AI",
-     "title": "WebApp Offensive Security Software Engineer",
-     "location": "US, Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-20 12:27:50",
-     "url": "https://jobs.ashbyhq.com/horizon3ai/169d3dde-b8e7-4545-a5a4-cd5cc882c101",
-     "source": "ashby",
-     "score": 61.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Phone",
-      "Phone"
      ],
      "company_later_succeeded": true
     }
