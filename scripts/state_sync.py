@@ -10,7 +10,7 @@ as an asset on the GitHub release tagged ``bot-state`` (never in git history).
 
 Merging never loses rows: attempts are unioned on
 (candidate_id, job_key, status, applied_at); learned answers and the private
-profile are unioned with local values winning; missing resumes are copied.
+profile are unioned with local values winning; newer resumes replace older ones.
 """
 from __future__ import annotations
 
@@ -165,7 +165,7 @@ def _merge_tree(extracted: Path) -> dict:
         (DATA / "resumes").mkdir(parents=True, exist_ok=True)
         for f in res.iterdir():
             dst = DATA / "resumes" / f.name
-            if f.is_file() and not dst.exists():
+            if f.is_file() and (not dst.exists() or f.stat().st_mtime > dst.stat().st_mtime + 1):
                 shutil.copy2(f, dst)
     return out
 
