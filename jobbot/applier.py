@@ -497,6 +497,8 @@ def apply_to_job(
             except Exception:
                 pass
             step_text = _page_text(page)
+            if "/assessment" in (page.url or "") or _has_phrase(step_text, ("redirected out of smartrecruiters", "to a partner site", "complete the assessment", "take the assessment")):
+                return build(LOGIN_REQUIRED, "needs an online assessment on a partner site (e.g. a HackerRank test) before the application can be submitted - the candidate must do it", screenshot=browser.shoot(page, f"assessment-{job.company_token}"))
             if _has_phrase(step_text, CONFIRM_PHRASES):
                 break
             container, _ = forms.form_container(page)

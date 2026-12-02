@@ -202,14 +202,17 @@ def hopeless(candidate_id: str, job_key: str) -> str | None:
     with closing(_connect()) as conn:
         row = conn.execute(
             "SELECT SUM(status='CLOSED') AS closed,"
-            " SUM(status='CAPTCHA_BLOCKED' AND candidate_id=?) AS cap"
+            " SUM(status='CAPTCHA_BLOCKED' AND candidate_id=?) AS cap,"
+            " SUM(status='LOGIN_REQUIRED' AND candidate_id=?) AS wall"
             " FROM attempts WHERE job_key=?",
-            (candidate_id, job_key),
+            (candidate_id, candidate_id, job_key),
         ).fetchone()
     if row and (row["closed"] or 0):
         return "closed"
     if row and (row["cap"] or 0):
         return "captcha"
+    if row and (row["wall"] or 0):
+        return "login wall / online assessment"
     return None
 
 
