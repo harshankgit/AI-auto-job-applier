@@ -213,6 +213,51 @@ def _find_next(page):
     return None
 
 
+_OVERLAY_CLOSERS = (
+    # chat assistants / bots that float over the form's Next/Submit buttons
+    "[aria-label='Close chat' i]", "[aria-label='Close' i][class*='chat' i]",
+    "[class*='chat' i] [aria-label*='close' i]", "[class*='assistant' i] [aria-label*='close' i]",
+    "[data-test*='close' i][class*='chat' i]", "[data-test*='assistant' i] [aria-label*='close' i]",
+)
+
+
+def _dismiss_overlays(page) -> None:
+    """Close floating chat widgets (e.g. SmartRecruiters' 'Aura') that sit over
+    the bottom-right buttons and swallow clicks."""
+    for sel in _OVERLAY_CLOSERS:
+        try:
+            loc = page.locator(sel)
+            for i in range(min(loc.count(), 2)):
+                if loc.nth(i).is_visible():
+                    loc.nth(i).click(timeout=1500)
+        except Exception:
+            continue
+    try:
+        page.keyboard.press("Escape")
+    except Exception:
+        pass
+
+
+def _press(btn) -> bool:
+    """Click a button; when something overlays it (a floating chat launcher),
+    click it through the DOM instead - a forced coordinate click would hit the
+    overlay. Works for spl-button shadow hosts too."""
+    try:
+        btn.scroll_into_view_if_needed(timeout=4000)
+    except Exception:
+        pass
+    try:
+        btn.click(timeout=5000)
+        return True
+    except Exception:
+        pass
+    try:
+        btn.evaluate("(b) => { const inner = b.shadowRoot && b.shadowRoot.querySelector('button'); (inner || b).click(); }")
+        return True
+    except Exception:
+        return False
+
+
 def _wait_for_outcome(page, timeout_s: float = 20.0) -> str:
     """Poll the page after submit until it confirms, errors, or we give up."""
     start_url = page.url
@@ -443,10 +488,8 @@ def apply_to_job(
             nxt = _find_next(container)
             if nxt is None:
                 break
-            try:
-                nxt.scroll_into_view_if_needed(timeout=4000)
-                nxt.click(timeout=8000)
-            except Exception:
+            _dismiss_overlays(page)
+            if not _press(nxt):
                 break
             browser.human_pause(2.0, 3.0)
             try:
@@ -496,14 +539,17 @@ def apply_to_job(
         # pointer like a person before clicking so it passes without a challenge.
         browser.human_mouse(page, btn)
 
+        _dismiss_overlays(page)
         try:
             btn.click(timeout=15000)
         except Exception as exc:
-            return build(
-                ERROR, f"submit click failed: {type(exc).__name__}: {exc}",
-                fields_filled=filled, fields_skipped=skipped,
-                resume_attached=resume_ok, screenshot=pre_shot,
-            )
+            # A floating chat launcher over the button: click it via the DOM.
+            if not _press(btn):
+                return build(
+                    ERROR, f"submit click failed: {type(exc).__name__}: {exc}",
+                    fields_filled=filled, fields_skipped=skipped,
+                    resume_attached=resume_ok, screenshot=pre_shot,
+                )
 
         after = _wait_for_outcome(page)
         if not _has_phrase(after, CONFIRM_PHRASES) and _click_turnstile(page):

@@ -1276,6 +1276,11 @@ def _fill_phone(page: Page, el: Locator, value: str) -> bool:
     exposes a country picker. Falls back to the full +91... string otherwise."""
     root = _iti_root(el)
     if root is None:
+        # Widgets with their own dial-code picker already showing +91 (e.g.
+        # SmartRecruiters spl-phone-field): type only the national number, or
+        # the form reads '+91 +91 ...' and silently refuses to advance.
+        if _dial_code_shown(el) == "+91":
+            return _fill_text(el, national_number(value))
         return _fill_text(el, value)
 
     picked = _select_india_dial_code(page, root)
@@ -1284,6 +1289,38 @@ def _fill_phone(page: Page, el: Locator, value: str) -> bool:
         return True
     # Last resort: hand the widget the fully qualified international number.
     return _fill_text(el, value)
+
+
+_DIAL_JS = r"""(el) => {
+  let node = el;
+  for (let depth = 0; depth < 6 && node; depth++) {
+    let parent = node.parentElement;
+    if (!parent) { const r = node.getRootNode && node.getRootNode(); parent = r && r.host ? r.host : null; }
+    if (!parent) break;
+    const walk = (root) => {
+      for (const n of root.querySelectorAll('*')) {
+        if (n === el) continue;
+        const own = Array.from(n.childNodes).filter(c => c.nodeType === 3).map(c => c.textContent).join('').trim();
+        const m = own.match(/^\+\d{1,3}$/);
+        if (m) return m[0];
+        if (n.shadowRoot) { const s = walk(n.shadowRoot); if (s) return s; }
+      }
+      return null;
+    };
+    const hit = walk(parent);
+    if (hit) return hit;
+    node = parent;
+  }
+  return null;
+}"""
+
+
+def _dial_code_shown(el: Locator) -> str | None:
+    """The '+NN' dial code a phone widget already displays next to the input."""
+    try:
+        return el.evaluate(_DIAL_JS)
+    except Exception:
+        return None
 
 def _pick_decline(page: Page, el: Locator, kind: str) -> bool:
     """Choose the form's own decline-to-answer option for a required EEO field."""
