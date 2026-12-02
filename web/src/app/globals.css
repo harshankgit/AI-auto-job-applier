@@ -97,3 +97,19 @@ body {
 .live-dot {
   animation: pulse-dot 1.4s ease-in-out infinite;
 }
+
+@keyframes ai-talk {
+  from {
+    height: 4px;
+  }
+  to {
+    height: 22px;
+  }
+}
+
+@media print {
+  header,
+  .no-print {
+    display: none !important;
+  }
+}
