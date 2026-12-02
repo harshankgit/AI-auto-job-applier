@@ -1,10 +1,10 @@
 # AI Job Application Report
 
-**Report updated (UTC):** 2026-12-02 04:58:54
-**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-01 17:50:23
-**Companies applied to (all candidates):** 318
-**Applications submitted (page-confirmed):** 337
-**Total attempts logged:** 2266
+**Report updated (UTC):** 2026-12-02 05:28:56
+**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-02 04:42:53
+**Companies applied to (all candidates):** 320
+**Applications submitted (page-confirmed):** 341
+**Total attempts logged:** 2270
 
 > Only applications the job site itself confirmed are counted as done.
 > Every form value came from the candidate's own resume or their
@@ -14,8 +14,8 @@
 
 | Candidate | Companies done | Applications submitted | Total attempts | Not gone through | Dry runs |
 | --- | --- | --- | --- | --- | --- |
-| **Harshank Kanungo** | **161** | 173 | 1219 | 1030 | 10 |
-| **Divya Kanungo** | **157** | 164 | 1047 | 868 | 10 |
+| **Harshank Kanungo** | **162** | 175 | 1221 | 1030 | 10 |
+| **Divya Kanungo** | **158** | 166 | 1049 | 868 | 10 |
 
 ## Every company applied to - full details
 
@@ -339,6 +339,8 @@
 | 316 | Divya Kanungo | **PlantingSpace** | Backend Software Engineering | Remote | Tech | 2026-12-01 14:38:56 | divyakanungo008@gmail.com | +91 9109625701 | Gurugram, Haryana, India | https://linkedin.com/in/divya-kanungo-29b407339 | - | `Divya_Kanungo_MERN_Stack_Developer.pdf` (attached) | 13 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/PlantingSpace/ee49f642-c430-4071-aac5-fcc62654ccf8/application) |
 | 317 | Divya Kanungo | **Thumbtack** | Software Engineer, AI/ML Infrastructure | Remote, Ontario | Tech | 2026-12-01 17:10:36 | divyakanungo008@gmail.com | +91 9109625701 | Gurugram, Haryana, India | https://linkedin.com/in/divya-kanungo-29b407339 | - | `Divya_Kanungo_MERN_Stack_Developer.pdf` (attached) | 8 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/thumbtack/eceb74c3-a09c-4d08-b8fe-303b28b85ceb/application) |
 | 318 | Harshank Kanungo | **Cyberhaven** | Software Engineer (MacOS Endpoint) | India Remote | Tech | 2026-12-01 17:49:08 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `Harshank_Kanungo_Full_Stack_Developer_ATS.pdf` (attached) | 11 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/Cyberhaven/23c6f735-13a2-4c4e-a8dc-a95ffd95f57e/application) |
+| 319 | Harshank Kanungo | **OakNorth** | Software Engineer (Application Security) | Gurugram | Tech | 2026-12-02 04:41:24 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `Harshank_Kanungo_Full_Stack_Developer_ATS.pdf` (attached) | 7 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/oaknorth/bad0d11f-9d31-4fdc-9b0c-e53c53427958/application) |
+| 320 | Divya Kanungo | **Cyberhaven** | Software Engineer (MacOS Endpoint) | India Remote | Tech | 2026-12-02 04:41:55 | divyakanungo008@gmail.com | +91 9109625701 | Gurugram, Haryana, India | https://linkedin.com/in/divya-kanungo-29b407339 | - | `Divya_Kanungo_MERN_Stack_Developer.pdf` (attached) | 11 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/Cyberhaven/23c6f735-13a2-4c4e-a8dc-a95ffd95f57e/application) |
 
 ## Outcome summary (all runs)
 
@@ -346,7 +348,7 @@
 | --- | --- | --- |
 | [INCOMPLETE] FAILED_VALIDATION | 1291 | Form asked something we had no resume fact for - not submitted |
 | [CAPTCHA] CAPTCHA_BLOCKED | 381 | Form was filled but a captcha needs a human to clear it |
-| [APPLIED] SUBMITTED | 337 | Application sent and confirmed by the company's site |
+| [APPLIED] SUBMITTED | 341 | Application sent and confirmed by the company's site |
 | [ERROR] ERROR | 181 | Technical failure - not submitted |
 | [CLOSED] CLOSED | 45 | Posting was closed by the time we opened it |
 | [DRY RUN] SKIPPED | 20 | Dry run - filled but deliberately not submitted |
@@ -354,7 +356,7 @@
 
 ---
 
-## Harshank Kanungo - 161 companies done
+## Harshank Kanungo - 162 companies done
 
 ### Contact details used on every form
 
@@ -372,7 +374,7 @@
 | Experience | 3 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2024) |
 
-### Companies done: 161 (179 applications out of 1219 attempts)
+### Companies done: 162 (181 applications out of 1221 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -555,6 +557,8 @@
 | 177 | 2026-12-01 04:19:23 | **webAI** | Peer to Peer Software Engineer - Product | Remote Office | ashby | Tech | 57 | attached | 9 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.ashbyhq.com/webAI/96678445-0459-48fe-8266-59518805b0f8/application) |
 | 178 | 2026-12-01 14:38:40 | **PlantingSpace** | Backend Software Engineering | Remote | ashby | Tech | 61 | attached | 14 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.ashbyhq.com/PlantingSpace/ee49f642-c430-4071-aac5-fcc62654ccf8/application) |
 | 179 | 2026-12-01 17:49:08 | **Cyberhaven** | Software Engineer (MacOS Endpoint) | India Remote | ashby | Tech | 64 | attached | 11 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.ashbyhq.com/Cyberhaven/23c6f735-13a2-4c4e-a8dc-a95ffd95f57e/application) |
+| 180 | 2026-12-02 04:41:24 | **OakNorth** | Software Engineer (Application Security) | Gurugram | ashby | Tech | 80 | attached | 7 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.ashbyhq.com/oaknorth/bad0d11f-9d31-4fdc-9b0c-e53c53427958/application) |
+| 181 | 2026-12-02 04:41:29 | **Cyberhaven** | Software Engineer (MacOS Endpoint) | India Remote | ashby | Tech | 64 | attached | 11 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.ashbyhq.com/Cyberhaven/23c6f735-13a2-4c4e-a8dc-a95ffd95f57e/application) |
 
 #### Why each of those jobs was chosen
 
@@ -737,6 +741,8 @@
 177. **webAI - Peer to Peer Software Engineer - Product** (score 57): core role match 'software engineer'; 1 resume skills in posting (express); remote, no country restriction stated (Remote Office)
 178. **PlantingSpace - Backend Software Engineering** (score 61): core role match 'software engineer'; 1 resume skills in posting (typescript); AI mentioned in description; remote, no country restriction stated (Remote)
 179. **Cyberhaven - Software Engineer (MacOS Endpoint)** (score 64): core role match 'software engineer'; 1 resume skills in posting (express); AI mentioned in description; remote within India (India Remote)
+180. **OakNorth - Software Engineer (Application Security)** (score 80): core role match 'software engineer'; 5 resume skills in posting (authentication, git, javascript, rbac, typescript); India location (Gurugram)
+181. **Cyberhaven - Software Engineer (MacOS Endpoint)** (score 64): core role match 'software engineer'; 1 resume skills in posting (express); AI mentioned in description; remote within India (India Remote)
 
 #### Confirmation text shown by the company site
 
@@ -911,6 +917,8 @@
 - **Phantom**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
 - **webAI**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
 - **PlantingSpace**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
+- **Cyberhaven**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Thank you! Powered by Privacy PolicySecurityVulnerability Disclosure
+- **OakNorth**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
 - **Cyberhaven**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Thank you! Powered by Privacy PolicySecurityVulnerability Disclosure
 
 ### Attempts that did not go through (1040)
@@ -2215,6 +2223,8 @@
 | GRID eSports GmbH | recruitee | no | 2 | 0 | not yet |
 | Holepunch | recruitee | no | 2 | 0 | not yet |
 | Eurofins | smartrecruiters | no | 2 | 1 | DONE |
+| OakNorth | ashby | no | 2 | 1 | DONE |
+| Cyberhaven | ashby | no | 2 | 2 | DONE |
 | LangChain | ashby | no | 1 | 1 | DONE |
 | Baseten | ashby | no | 1 | 0 | not yet |
 | Mercury | greenhouse | no | 1 | 0 | not yet |
@@ -2323,12 +2333,10 @@
 | Unacademy | smartrecruiters | no | 1 | 0 | not yet |
 | Lendingkart | smartrecruiters | no | 1 | 0 | not yet |
 | ServiceNow | smartrecruiters | no | 1 | 0 | not yet |
-| OakNorth | ashby | no | 1 | 0 | not yet |
-| Cyberhaven | ashby | no | 1 | 1 | DONE |
 
 ---
 
-## Divya Kanungo - 157 companies done
+## Divya Kanungo - 158 companies done
 
 ### Contact details used on every form
 
@@ -2346,7 +2354,7 @@
 | Experience | 1 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2026) |
 
-### Companies done: 157 (169 applications out of 1047 attempts)
+### Companies done: 158 (171 applications out of 1049 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2519,6 +2527,8 @@
 | 167 | 2026-12-01 04:26:43 | **Payabli** | Forward Deployed Engineer | Remote | ashby | Tech | 48 | attached | 7 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.ashbyhq.com/payabli/0c2342cf-603a-4da9-97e1-64fb2bae61ef/application) |
 | 168 | 2026-12-01 14:38:56 | **PlantingSpace** | Backend Software Engineering | Remote | ashby | Tech | 61 | attached | 13 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.ashbyhq.com/PlantingSpace/ee49f642-c430-4071-aac5-fcc62654ccf8/application) |
 | 169 | 2026-12-01 17:10:36 | **Thumbtack** | Software Engineer, AI/ML Infrastructure | Remote, Ontario | ashby | Tech | 65 | attached | 8 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.ashbyhq.com/thumbtack/eceb74c3-a09c-4d08-b8fe-303b28b85ceb/application) |
+| 170 | 2026-12-02 04:41:55 | **Cyberhaven** | Software Engineer (MacOS Endpoint) | India Remote | ashby | Tech | 64 | attached | 11 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.ashbyhq.com/Cyberhaven/23c6f735-13a2-4c4e-a8dc-a95ffd95f57e/application) |
+| 171 | 2026-12-02 04:42:53 | **Thumbtack** | Software Engineer, AI/ML Infrastructure | Remote, Ontario | ashby | Tech | 65 | attached | 8 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.ashbyhq.com/thumbtack/eceb74c3-a09c-4d08-b8fe-303b28b85ceb/application) |
 
 #### Why each of those jobs was chosen
 
@@ -2691,6 +2701,8 @@
 167. **Payabli - Forward Deployed Engineer** (score 48): adjacent role 'forward deployed'; 3 resume skills in posting (express, javascript, typescript); remote, no country restriction stated (Remote)
 168. **PlantingSpace - Backend Software Engineering** (score 61): core role match 'software engineer'; 1 resume skills in posting (typescript); AI mentioned in description; remote, no country restriction stated (Remote)
 169. **Thumbtack - Software Engineer, AI/ML Infrastructure** (score 65): core role match 'software engineer'; 1 resume skills in posting (express); AI role keyword 'ai'; remote, no country restriction stated (Remote, Ontario)
+170. **Cyberhaven - Software Engineer (MacOS Endpoint)** (score 64): core role match 'software engineer'; 1 resume skills in posting (express); AI mentioned in description; remote within India (India Remote)
+171. **Thumbtack - Software Engineer, AI/ML Infrastructure** (score 65): core role match 'software engineer'; 1 resume skills in posting (express); AI role keyword 'ai'; remote, no country restriction stated (Remote, Ontario)
 
 #### Confirmation text shown by the company site
 
@@ -2857,6 +2869,8 @@
 - **webAI**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
 - **Payabli**: erations Overview Application Success Your application has been received. Our team will review your background, and if it aligns with the role, we will be in touch with next steps. Powered by Pri
 - **PlantingSpace**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
+- **Thumbtack**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
+- **Cyberhaven**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Thank you! Powered by Privacy PolicySecurityVulnerability Disclosure
 - **Thumbtack**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
 
 ### Attempts that did not go through (878)
@@ -3793,6 +3807,7 @@
 | Rubrik | greenhouse | no | 5 | 0 | not yet |
 | Sophos | ashby | no | 5 | 1 | DONE |
 | Glomopay | ashby | no | 5 | 2 | DONE |
+| Thumbtack | ashby | no | 5 | 2 | DONE |
 | Rain | ashby | no | 5 | 1 | DONE |
 | LangChain | ashby | yes | 4 | 0 | not yet |
 | Writer | ashby | yes | 4 | 0 | not yet |
@@ -3815,7 +3830,6 @@
 | Ncontracts | ashby | no | 4 | 0 | not yet |
 | Oneleet | ashby | no | 4 | 0 | not yet |
 | Silver.dev | ashby | no | 4 | 1 | DONE |
-| Thumbtack | ashby | no | 4 | 1 | DONE |
 | Reliable Robotics Corporation | ashby | no | 4 | 0 | not yet |
 | Second Front Systems | ashby | no | 4 | 1 | DONE |
 | Turnkey | ashby | no | 4 | 0 | not yet |
@@ -3981,6 +3995,7 @@
 | FamPay | lever | no | 2 | 0 | not yet |
 | Shipsy | smartrecruiters | no | 2 | 1 | DONE |
 | Eurofins | smartrecruiters | no | 2 | 1 | DONE |
+| Cyberhaven | ashby | no | 2 | 1 | DONE |
 | Baseten | ashby | yes | 1 | 1 | DONE |
 | Planetscale | greenhouse | no | 1 | 0 | not yet |
 | Adyen | greenhouse | no | 1 | 1 | DONE |
@@ -4088,7 +4103,6 @@
 | InterviewBit | smartrecruiters | no | 1 | 1 | DONE |
 | DDN | ashby | no | 1 | 0 | not yet |
 | OakNorth | ashby | no | 1 | 0 | not yet |
-| Cyberhaven | ashby | no | 1 | 0 | not yet |
 
 ---
 
