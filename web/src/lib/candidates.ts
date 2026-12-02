@@ -40,7 +40,7 @@ export const CANDIDATES: readonly CandidateMeta[] = [
     email: null,
     phone: null,
     location: "Gurugram, Haryana, India",
-    defaultResume: "/Users/apple/jobbot/data/resumes/Divya_Kanungo_MERN_Stack_Developer.pdf",
+    defaultResume: "/Users/apple/jobbot/data/resumes/Divya_Kanungo_MERN_Developer_Resume.pdf",
   },
 ];
 
