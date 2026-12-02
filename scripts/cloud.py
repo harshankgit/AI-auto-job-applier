@@ -350,6 +350,20 @@ def _push_state() -> None:
         print(f"run: state push failed: {exc}")
 
 
+def _code_updated() -> bool:
+    """True when main has new commits outside reports/ (a fix was pushed) -> hand over to a fresh run."""
+    if not os.environ.get("GITHUB_ACTIONS"):
+        return False
+    try:
+        subprocess.run(["git", "fetch", "-q", "origin", "main"], cwd=ROOT, timeout=60, check=True)
+        out = subprocess.run(["git", "diff", "--name-only", "HEAD", "origin/main", "--", ".", ":(exclude)reports"],
+                             cwd=ROOT, timeout=60, capture_output=True, text=True).stdout
+        return bool(out.strip())
+    except Exception as exc:
+        print(f"run: code check failed: {exc}")
+        return False
+
+
 def run() -> int:
     LOGS.mkdir(exist_ok=True)
     DATA.mkdir(exist_ok=True)
@@ -380,13 +394,18 @@ def run() -> int:
             bot = subprocess.Popen(BOT_CMD, cwd=ROOT, stdout=fh, stderr=subprocess.STDOUT)
         print(f"run: bot started (pid {bot.pid})")
         heartbeat(True, started, log_path, "started")
-        last_hb = last_check = time.time()
+        last_hb = last_check = last_code = time.time()
         while bot.poll() is None:
             time.sleep(15)
             now = time.time()
             if now - last_check > 45:
                 last_check = now
                 why = "time limit" if now > deadline else "Stop pressed on site" if paused() else ""
+                if not why and now - last_code > 600:
+                    last_code = now
+                    if _code_updated():
+                        why = "new code pushed"
+                        deadline = now  # leave the loop; the chained run starts on the new code
                 if why:
                     print(f"run: stopping bot ({why})")
                     heartbeat(False, started, log_path, why, "stopping")
