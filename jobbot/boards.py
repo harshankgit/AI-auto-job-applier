@@ -92,6 +92,11 @@ def _candidates() -> dict[str, list[tuple[str, str]]]:
     # SR company ids are often the brand plus a suffix (BoschGroup, ...India)
     sr += [(t + suf, n) for t, n in list(sr) for suf in ("Group", "India", "Inc", "Technologies")]
     sr += _sr_search_tokens()
+    # Companies currently hiring on LinkedIn for the candidates' stack: try
+    # their own ATS boards (we apply on the company's own careers form).
+    li = [(t, n) for n in _linkedin_companies() for t in _tokens(n)]
+    pairs += [p for p in li if p not in pairs]
+    sr += [(t, n) for t, n in li if t == n.replace(" ", "").replace(".", "")]
     return {
         "smartrecruiters": sr,
         "ashby": pairs,
@@ -136,6 +141,82 @@ def _sr_search_tokens() -> list[tuple[str, str]]:
     return list(found.items())
 
 
+LINKEDIN_CACHE = DATA_DIR / "linkedin_companies.yaml"
+_LI_KEYWORDS = (
+    "react developer", "react.js developer", "node.js developer", "full stack developer",
+    "mern stack developer", "frontend developer", "next.js developer", "javascript developer",
+    "software engineer react", "backend developer node", "typescript developer", "web developer",
+)
+# (location, extra params): India-wide, the candidates' cities, and remote
+# roles open worldwide (f_WT=2 = remote).
+_LI_PLACES = (
+    ("India", {}), ("Gurugram, Haryana, India", {}), ("Delhi, India", {}),
+    ("Pune, Maharashtra, India", {}), ("Mumbai, Maharashtra, India", {}),
+    ("Bengaluru, Karnataka, India", {}), ("Indore, Madhya Pradesh, India", {}),
+    ("India", {"f_WT": "2"}), ("Worldwide", {"f_WT": "2"}),
+)
+
+
+def _linkedin_companies(budget_s: float = 900) -> list[str]:
+    """Company names behind LinkedIn job posts from the last week for the
+    candidates' stack (public guest search, no login, gently paced). Names
+    accumulate in data/linkedin_companies.yaml across runs."""
+    import html
+    import random
+    import re
+
+    import httpx
+
+    names: dict[str, str] = {}
+    if LINKEDIN_CACHE.exists():
+        try:
+            names.update(yaml.safe_load(LINKEDIN_CACHE.read_text()) or {})
+        except Exception:
+            pass
+    ua = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
+                        "(KHTML, like Gecko) Chrome/131.0 Safari/537.36",
+          "Accept-Language": "en-US,en;q=0.9"}
+    deadline = time.time() + budget_s
+    throttled = 0
+    try:
+        with httpx.Client(headers=ua, timeout=20) as c:
+            for kw in _LI_KEYWORDS:
+                for loc, extra in _LI_PLACES:
+                    for start in range(0, 100, 25):
+                        if time.time() > deadline or throttled >= 4:
+                            raise TimeoutError
+                        time.sleep(2.0 + random.random() * 2)
+                        r = c.get("https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search",
+                                  params={"keywords": kw, "location": loc, "f_TPR": "r604800",
+                                          "start": start, **extra})
+                        if r.status_code == 429:
+                            throttled += 1
+                            time.sleep(30 * throttled)
+                            break
+                        throttled = 0
+                        if r.status_code != 200 or "base-search-card" not in r.text:
+                            break
+                        for card in r.text.split("<li")[1:]:
+                            co = re.search(r'base-search-card__subtitle">\s*(?:<a[^>]*>)?\s*([^<]+?)\s*<', card)
+                            lo = re.search(r'job-search-card__location">\s*([^<]+?)\s*<', card)
+                            if co:
+                                names[html.unescape(co.group(1)).strip()] = html.unescape(lo.group(1)).strip() if lo else ""
+    except (TimeoutError, httpx.HTTPError):
+        pass
+    try:
+        LINKEDIN_CACHE.parent.mkdir(parents=True, exist_ok=True)
+        LINKEDIN_CACHE.write_text(yaml.safe_dump(names, sort_keys=True, allow_unicode=True))
+    except Exception:
+        pass
+    # Strip legal suffixes so 'Virtana Corp.' -> 'Virtana'.
+    out = []
+    for n in names:
+        n = re.sub(r"[,.]?\s+(pvt\.?|private|ltd\.?|limited|inc\.?|llc|llp|corp\.?|corporation|gmbh|plc|technologies|solutions)\b.*$", "", n, flags=re.I).strip()
+        if 2 <= len(n) <= 40:
+            out.append(n)
+    return list(dict.fromkeys(out))
+
+
 def _known(cfg: dict[str, Any]) -> dict[str, set[str]]:
     known: dict[str, set[str]] = {}
     for src, entries in cfg.items():
@@ -144,11 +225,16 @@ def _known(cfg: dict[str, Any]) -> dict[str, set[str]]:
     return known
 
 
+import re as _re
+
+_WORLDWIDE = _re.compile(r"\b(worldwide|anywhere|global(ly)?|any location|work from anywhere)\b", _re.I)
+
+
 def probe(workers: int = 32, progress=None) -> dict[str, list[dict[str, Any]]]:
     """Probe candidate tokens; return {source: [{token, name, ai, india_jobs}]}."""
     from . import sources
     from .config import load_companies
-    from .matcher import GEO_INDIA, classify_geo
+    from .matcher import GEO_INDIA, GEO_REMOTE_OPEN, classify_geo
 
     base = load_companies(include_discovered=False)
     known = _known(base)
@@ -171,6 +257,9 @@ def probe(workers: int = 32, progress=None) -> dict[str, list[dict[str, Any]]]:
         except Exception:
             return task, 0, 0
         india = sum(1 for j in jobs if classify_geo(j)[0] == GEO_INDIA)
+        # Remote roles explicitly open worldwide also count (India included).
+        india += sum(1 for j in jobs if classify_geo(j)[0] == GEO_REMOTE_OPEN
+                     and _WORLDWIDE.search(f"{j.location} {j.title}"))
         return task, len(jobs), india
 
     with cf.ThreadPoolExecutor(max_workers=workers) as pool:
