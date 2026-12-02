@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02 11:32:55",
+ "generated_at": "2026-12-02 11:54:57",
  "candidates": {
   "harshank": {
    "submitted": 188,
@@ -9455,9 +9455,9 @@
   "divya": {
    "submitted": 176,
    "submitted_companies": 163,
-   "failed": 894,
+   "failed": 895,
    "reasons": {
-    "needs_answer": 461,
+    "needs_answer": 462,
     "captcha": 199,
     "form_rejected": 110,
     "error": 62,
@@ -11277,6 +11277,22 @@
     }
    ],
    "failures": [
+    {
+     "company": "Secfix",
+     "title": "Backend Engineer – GTM Engineering (Fresh grad, India)",
+     "location": "Remote - India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-02 11:35:13",
+     "url": "https://jobs.ashbyhq.com/secfix/583140f4-b26c-47b4-a9be-c7a88dc3c0f5",
+     "source": "ashby",
+     "score": 64.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "What is your final bachelor CGPA? Please convert it to the 10-point scale (e.g. 9.2 / 10). If you haven't graduated yet, state your current CGPA. (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
     {
      "company": "Sia",
      "title": "Generative AI Engineer",
@@ -17171,20 +17187,6 @@
       "Which additional language(s) do you speak at a professional level? (Select all that apply) ✱ - Portuguese — conversational only"
      ],
      "company_later_succeeded": false
-    },
-    {
-     "company": "Warner Music Group",
-     "title": "Software Engineer",
-     "location": "Bangalore",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-20 12:38:13",
-     "url": "https://jobs.lever.co/wmg/23de721a-6770-4f63-8287-6b45c1719415",
-     "source": "lever",
-     "score": 55.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
@@ -18595,6 +18597,10 @@
      "count": 6
     },
     {
+     "question": "What is your final bachelor CGPA? Please convert it to the 10-point scale (e.g. 9.2 / 10). If you haven't graduated yet, state your current CGPA.",
+     "count": 5
+    },
+    {
      "question": "I acknowledge that I have read Rubrik’s Candidate Privacy Notice and understand that the information I submit as part of this application will be used in accordance with this policy.*",
      "count": 5
     },
@@ -18604,10 +18610,6 @@
     },
     {
      "question": "What's APP Number",
-     "count": 4
-    },
-    {
-     "question": "What is your final bachelor CGPA? Please convert it to the 10-point scale (e.g. 9.2 / 10). If you haven't graduated yet, state your current CGPA.",
      "count": 4
     },
     {

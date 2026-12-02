@@ -1,10 +1,10 @@
 # AI Job Application Report
 
-**Report updated (UTC):** 2026-12-02 11:32:55
-**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-02 11:10:48
+**Report updated (UTC):** 2026-12-02 11:54:57
+**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-02 11:35:13
 **Companies applied to (all candidates):** 343
 **Applications submitted (page-confirmed):** 364
-**Total attempts logged:** 2347
+**Total attempts logged:** 2348
 
 > Only applications the job site itself confirmed are counted as done.
 > Every form value came from the candidate's own resume or their
@@ -15,7 +15,7 @@
 | Candidate | Companies done | Applications submitted | Total attempts | Not gone through | Dry runs |
 | --- | --- | --- | --- | --- | --- |
 | **Harshank Kanungo** | **175** | 188 | 1262 | 1058 | 10 |
-| **Divya Kanungo** | **168** | 176 | 1085 | 894 | 10 |
+| **Divya Kanungo** | **168** | 176 | 1086 | 895 | 10 |
 
 ## Every company applied to - full details
 
@@ -369,7 +369,7 @@
 
 | Outcome | Count | Meaning |
 | --- | --- | --- |
-| [INCOMPLETE] FAILED_VALIDATION | 1292 | Form asked something we had no resume fact for - not submitted |
+| [INCOMPLETE] FAILED_VALIDATION | 1293 | Form asked something we had no resume fact for - not submitted |
 | [CAPTCHA] CAPTCHA_BLOCKED | 381 | Form was filled but a captcha needs a human to clear it |
 | [APPLIED] SUBMITTED | 364 | Application sent and confirmed by the company's site |
 | [ERROR] ERROR | 234 | Technical failure - not submitted |
@@ -2467,7 +2467,7 @@
 | Experience | 1 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2026) |
 
-### Companies done: 168 (181 applications out of 1085 attempts)
+### Companies done: 168 (181 applications out of 1086 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3016,7 +3016,7 @@
 - **Telliant Systems India Private Limited**: C#, Angular JS, SQL, Jquery, JavaScript Application submitted! Your application for Software Engineer - C#, Angular JS, SQL, Jquery, JavaScript at Telliant Systems India Private Limited has been subm
 - **Vyapar.in**: , Karnataka, India Javascript Engineer Application submitted! Your application for Javascript Engineer at Vyapar.in has been submitted successfully. You’ll receive a confirmation email shortly. pow
 
-### Attempts that did not go through (904)
+### Attempts that did not go through (905)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3924,6 +3924,7 @@
 | 2026-12-02 11:10:29 | MicroStrategy | AI Engineer I | Pune, MAHĀRĀSHTRA, India | [ERROR] ERROR | no form fields found on the apply page (form found in embedded frame: https://geo.captcha-delivery.com/captcha/?initialCid=AHrlqAAAAAMA9YVgaVCumF8ArLbVCA%3D%3D& | 0 | - | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/MicroStrategy1/744000164740909) | noform-MicroStrategy1.png |
 | 2026-12-02 11:10:30 | Sia | Generative AI Engineer | Mumbai, Maharashtra, India | [ERROR] ERROR | no form fields found on the apply page (form found in embedded frame: https://geo.captcha-delivery.com/captcha/?initialCid=AHrlqAAAAAMA8ceOxtEzxYcArLbVCA%3D%3D& | 0 | - | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Sia/744000152082359) | noform-Sia.png |
 | 2026-12-02 11:10:44 | Sia | Generative AI Engineer | Mumbai, Maharashtra, India | [ERROR] ERROR | no form fields found on the apply page (form found in embedded frame: https://geo.captcha-delivery.com/captcha/?initialCid=AHrlqAAAAAMA8ceOxtEzxYcArLbVCA%3D%3D& | 0 | - | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Sia/744000152082359) | noform-Sia.png |
+| 2026-12-02 11:35:13 | Secfix | Backend Engineer – GTM Engineering (Fresh grad, India) | Remote - India | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: What is your final bachelor CGPA? Please convert it to the 10-point scale (e.g. 9.2 / 10). If | 8 | What is your final bachelor CGPA? Please convert it to the 10-point scale (e.g. 9.2 / 10). If you haven't graduated yet, state your current CGPA. (could not set) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/secfix/583140f4-b26c-47b4-a9be-c7a88dc3c0f5/application) | missing-secfix.png |
 
 ### Companies touched for this candidate
 
@@ -3944,6 +3945,7 @@
 | Alan | ashby | no | 9 | 1 | DONE |
 | Bitgo | greenhouse | no | 8 | 0 | not yet |
 | Cardboard | ashby | no | 8 | 0 | not yet |
+| Secfix | ashby | no | 7 | 0 | not yet |
 | SPAN | ashby | no | 7 | 1 | DONE |
 | Handshake | ashby | no | 7 | 1 | DONE |
 | Horizon3 AI | ashby | no | 7 | 1 | DONE |
@@ -3954,7 +3956,6 @@
 | Atlys | ashby | no | 6 | 0 | not yet |
 | Plotline | ashby | no | 6 | 0 | not yet |
 | Anyone AI | ashby | no | 6 | 2 | DONE |
-| Secfix | ashby | no | 6 | 0 | not yet |
 | CUBE | ashby | no | 6 | 2 | DONE |
 | Protegrity | ashby | no | 6 | 0 | not yet |
 | Talkiatry | ashby | no | 6 | 0 | not yet |
