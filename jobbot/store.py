@@ -348,6 +348,20 @@ def submitted_companies(candidate_id: str) -> set[str]:
     return {r["c"] for r in rows if r["c"]}
 
 
+def done_companies(candidate_id: str) -> set[str]:
+    """Companies already handled for good: SUBMITTED, or the site said this
+    candidate had already applied (no point queueing them every round)."""
+    with closing(_connect()) as conn:
+        rows = conn.execute(
+            "SELECT DISTINCT lower(trim(company)) AS c FROM attempts WHERE candidate_id=? "
+            "AND status IN ('SUBMITTED','ALREADY_APPLIED')",
+            (candidate_id,),
+        ).fetchall()
+    names = {r["c"] for r in rows if r["c"]}
+    # 'BoschGroup' and 'Bosch Group' are the same employer
+    return names | {n.replace(" ", "") for n in names}
+
+
 def blocked_companies(candidate_id: str, min_fails: int = 2, since_utc: str | None = None) -> set[str]:
     """Companies (lower-cased names) where this candidate hit >= min_fails
     failed/captcha/error attempts and never submitted - the same blocker

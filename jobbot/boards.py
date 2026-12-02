@@ -91,6 +91,7 @@ def _candidates() -> dict[str, list[tuple[str, str]]]:
     sr = [(t, n) for t, n in pairs if t == n.replace(" ", "").replace(".", "")]
     # SR company ids are often the brand plus a suffix (BoschGroup, ...India)
     sr += [(t + suf, n) for t, n in list(sr) for suf in ("Group", "India", "Inc", "Technologies")]
+    sr += _sr_search_tokens()
     return {
         "smartrecruiters": sr,
         "ashby": pairs,
@@ -98,6 +99,41 @@ def _candidates() -> dict[str, list[tuple[str, str]]]:
         "workable": [(t, n) for t, n in pairs if t.islower()],
         "lever": [(t, n) for t, n in pairs if t.islower()],
     }
+
+
+_SR_KEYWORDS = (
+    "react", "node.js", "full stack", "frontend", "backend", "javascript",
+    "typescript", "next.js", "mern", "web developer", "software engineer india",
+    "react india", "developer bengaluru", "developer gurugram", "developer pune",
+    "developer hyderabad", "developer noida", "developer mumbai", "developer indore",
+)
+
+
+def _sr_search_tokens() -> list[tuple[str, str]]:
+    """Company ids that currently post India jobs on SmartRecruiters' public
+    job search - grows the board list without guessing names."""
+    import httpx
+
+    found: dict[str, str] = {}
+    try:
+        with httpx.Client(headers={"User-Agent": "Mozilla/5.0"}, timeout=20) as c:
+            for kw in _SR_KEYWORDS:
+                for off in range(0, 1000, 100):
+                    r = c.get("https://jobs.smartrecruiters.com/sr-jobs/search",
+                              params={"keyword": kw, "limit": 100, "offset": off})
+                    if r.status_code != 200:
+                        break
+                    content = r.json().get("content") or []
+                    for x in content:
+                        if (x.get("location") or {}).get("country") == "in":
+                            co = x.get("company") or {}
+                            if co.get("identifier"):
+                                found.setdefault(co["identifier"], co.get("name") or co["identifier"])
+                    if len(content) < 100:
+                        break
+    except Exception:
+        pass
+    return list(found.items())
 
 
 def _known(cfg: dict[str, Any]) -> dict[str, set[str]]:
@@ -114,13 +150,15 @@ def probe(workers: int = 32, progress=None) -> dict[str, list[dict[str, Any]]]:
     from .config import load_companies
     from .matcher import GEO_INDIA, classify_geo
 
-    known = _known(load_companies(include_discovered=False))
+    base = load_companies(include_discovered=False)
+    known = _known(base)
+    bad = {str(t).lower() for t in base.get("blacklist_tokens") or []}
     tasks = []
     for src, pairs in _candidates().items():
         if src not in sources.FETCHERS:
             continue
         for token, name in pairs:
-            if token.lower() in known.get(src, set()):
+            if token.lower() in known.get(src, set()) or token.lower() in bad:
                 continue
             tasks.append((src, token, name))
 

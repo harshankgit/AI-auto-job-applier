@@ -220,7 +220,7 @@ def cmd_apply(args) -> int:
         per: dict[str, list] = {}
         for m in ranked:
             co = (m.job.company or "").strip().lower()
-            if not co or co in skip_companies:
+            if not co or co in skip_companies or co.replace(" ", "") in skip_companies:
                 continue
             per.setdefault(co, []).append(m)
 
@@ -279,7 +279,7 @@ def cmd_apply(args) -> int:
                 pool, cand, min_score=min_score, require_ai=args.ai_only,
                 india_or_remote_only=args.india_remote_only,
             )
-            done_cos = store.submitted_companies(cid)
+            done_cos = store.done_companies(cid)
             # form failures expire after 3 days: the filler keeps learning answers,
             # so a company that failed last week deserves a fresh try (captcha
             # blocks never expire)

@@ -5,6 +5,10 @@ blacklist_tokens:
 - ashbydemo
 - example
 - testcompany
+# spam / mass-posting boards seen on SmartRecruiters search (not real employers)
+- webleetechnologies
+- endeavoritsolution
+- jobsforhumanity
 blacklist_title_words:
 - test
 - testing
