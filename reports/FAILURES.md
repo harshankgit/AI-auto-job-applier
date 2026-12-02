@@ -1,18 +1,18 @@
 # Why applications failed
 
-_Generated 2026-12-02 11:54:57_
+_Generated 2026-12-02 12:27:17_
 
 ## Harshank
 
-Submitted: **188** (169 companies) | Failed: **1058**
+Submitted: **188** (169 companies) | Failed: **1060**
 
 | Reason | Count |
 |---|---|
-| Needs an answer from you | 565 |
+| Needs an answer from you | 566 |
 | Captcha | 182 |
 | Form rejected | 156 |
 | Page error | 89 |
-| No confirmation / OTP | 42 |
+| No confirmation / OTP | 43 |
 | Job closed | 24 |
 
 ### Questions waiting for your answer
@@ -29,13 +29,13 @@ Submitted: **188** (169 companies) | Failed: **1058**
 - (9x) University Name ✱ - ION Group -> answered (saved privately)
 - (8x) Cover Letter - Reteam
 - (6x) Are you on location (BLR) or willing to move? - Rox Data Corp -> answered (saved privately)
+- (6x) Please check any of the boxes that describe your skill set: - Experience building AI agents - Crux
+- (6x) Please check any of the boxes that describe your skill set: - Experience building engineering teams from 0 to 1 - Crux
+- (6x) Please check any of the boxes that describe your skill set: - Familiarity with modern AI tooling & frameworks (LangChain, LlamaIndex, etc.) - Crux
 - (6x) Which industries are you interested in? - Consumer - SignalFire
 - (6x) Which industries are you interested in? - Cyber - SignalFire
 - (6x) Which industries are you interested in? - Enterprise SaaS - SignalFire
 - (5x) Are you currently able to legally work for any employer in either France, Belgium or Spain? - Alan -> answered (saved privately)
-- (5x) Please check any of the boxes that describe your skill set: - Experience building AI agents - Crux
-- (5x) Please check any of the boxes that describe your skill set: - Experience building engineering teams from 0 to 1 - Crux
-- (5x) Please check any of the boxes that describe your skill set: - Familiarity with modern AI tooling & frameworks (LangChain, LlamaIndex, etc.) - Crux
 - (5x) What color is the sky - Blue - Protegrity
 - (5x) What color is the sky - Orange - Protegrity
 - (4x) Do you have a minimum of 3 years of experience as a Software Engineer? - Alan -> answered (saved privately)

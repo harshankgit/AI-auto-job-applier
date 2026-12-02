@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-02 11:54:57",
+ "generated_at": "2026-12-02 12:27:17",
  "candidates": {
   "harshank": {
    "submitted": 188,
    "submitted_companies": 169,
-   "failed": 1058,
+   "failed": 1060,
    "reasons": {
-    "needs_answer": 565,
+    "needs_answer": 566,
     "captcha": 182,
     "form_rejected": 156,
     "error": 89,
-    "unconfirmed": 42,
+    "unconfirmed": 43,
     "closed": 24
    },
    "successes": [
@@ -1956,6 +1956,38 @@
     }
    ],
    "failures": [
+    {
+     "company": "Crux",
+     "title": "AI Product Engineer",
+     "location": "Remote (US)",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-02 11:59:55",
+     "url": "https://jobs.ashbyhq.com/cruxclimate/de7fb381-026b-420a-8366-f04dffd64f61",
+     "source": "ashby",
+     "score": 70.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "Please check any of the boxes that describe your skill set: - Experience building AI agents",
+      "Please check any of the boxes that describe your skill set: - Experience building engineering teams from 0 to 1",
+      "Please check any of the boxes that describe your skill set: - Familiarity with modern AI tooling & frameworks (LangChain, LlamaIndex, etc.)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "CRUX",
+     "title": "Full Stack Developer .Net + React",
+     "location": "Chennai, Tamil Nadu, India",
+     "status": "ERROR",
+     "applied_at": "2026-12-02 11:59:18",
+     "url": "https://jobs.smartrecruiters.com/CRUX1/744000111370615",
+     "source": "smartrecruiters",
+     "score": 60.0,
+     "category": "unconfirmed",
+     "why": "Submit was clicked but the site never showed a confirmation (often an email security code / OTP step).",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Sia",
      "title": "Generative AI Engineer",
@@ -7886,36 +7918,6 @@
      "why": "The form refused the submission because a required field was still empty.",
      "blocking": [],
      "company_later_succeeded": false
-    },
-    {
-     "company": "ElevenLabs",
-     "title": "Full-Stack Engineer - Creative Agents ",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 09:15:21",
-     "url": "https://jobs.ashbyhq.com/ElevenLabs/35813150-a851-4821-b732-a037b4e6c4fe",
-     "source": "ashby",
-     "score": 72.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "What is your current notice period?"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Warner Music Group",
-     "title": "Backend Engineer",
-     "location": "Bangalore",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-26 09:15:02",
-     "url": "https://jobs.lever.co/wmg/bd93e552-e497-44a2-bbae-4f2dc318b2f4",
-     "source": "lever",
-     "score": 60.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
@@ -8047,6 +8049,33 @@
      "maybe_not_eligible": false
     },
     {
+     "question": "Please check any of the boxes that describe your skill set: - Experience building AI agents",
+     "count": 6,
+     "companies": [
+      "Crux"
+     ],
+     "learned": false,
+     "maybe_not_eligible": false
+    },
+    {
+     "question": "Please check any of the boxes that describe your skill set: - Experience building engineering teams from 0 to 1",
+     "count": 6,
+     "companies": [
+      "Crux"
+     ],
+     "learned": false,
+     "maybe_not_eligible": false
+    },
+    {
+     "question": "Please check any of the boxes that describe your skill set: - Familiarity with modern AI tooling & frameworks (LangChain, LlamaIndex, etc.)",
+     "count": 6,
+     "companies": [
+      "Crux"
+     ],
+     "learned": false,
+     "maybe_not_eligible": false
+    },
+    {
      "question": "Which industries are you interested in? - Consumer",
      "count": 6,
      "companies": [
@@ -8081,33 +8110,6 @@
      ],
      "learned": true,
      "maybe_not_eligible": true
-    },
-    {
-     "question": "Please check any of the boxes that describe your skill set: - Experience building AI agents",
-     "count": 5,
-     "companies": [
-      "Crux"
-     ],
-     "learned": false,
-     "maybe_not_eligible": false
-    },
-    {
-     "question": "Please check any of the boxes that describe your skill set: - Experience building engineering teams from 0 to 1",
-     "count": 5,
-     "companies": [
-      "Crux"
-     ],
-     "learned": false,
-     "maybe_not_eligible": false
-    },
-    {
-     "question": "Please check any of the boxes that describe your skill set: - Familiarity with modern AI tooling & frameworks (LangChain, LlamaIndex, etc.)",
-     "count": 5,
-     "companies": [
-      "Crux"
-     ],
-     "learned": false,
-     "maybe_not_eligible": false
     },
     {
      "question": "What color is the sky - Blue",

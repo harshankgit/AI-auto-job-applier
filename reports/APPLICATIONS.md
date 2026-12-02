@@ -1,10 +1,10 @@
 # AI Job Application Report
 
-**Report updated (UTC):** 2026-12-02 11:54:57
-**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-02 11:35:13
+**Report updated (UTC):** 2026-12-02 12:27:17
+**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-02 11:59:55
 **Companies applied to (all candidates):** 343
 **Applications submitted (page-confirmed):** 364
-**Total attempts logged:** 2348
+**Total attempts logged:** 2350
 
 > Only applications the job site itself confirmed are counted as done.
 > Every form value came from the candidate's own resume or their
@@ -14,7 +14,7 @@
 
 | Candidate | Companies done | Applications submitted | Total attempts | Not gone through | Dry runs |
 | --- | --- | --- | --- | --- | --- |
-| **Harshank Kanungo** | **175** | 188 | 1262 | 1058 | 10 |
+| **Harshank Kanungo** | **175** | 188 | 1264 | 1060 | 10 |
 | **Divya Kanungo** | **168** | 176 | 1086 | 895 | 10 |
 
 ## Every company applied to - full details
@@ -369,10 +369,10 @@
 
 | Outcome | Count | Meaning |
 | --- | --- | --- |
-| [INCOMPLETE] FAILED_VALIDATION | 1293 | Form asked something we had no resume fact for - not submitted |
+| [INCOMPLETE] FAILED_VALIDATION | 1294 | Form asked something we had no resume fact for - not submitted |
 | [CAPTCHA] CAPTCHA_BLOCKED | 381 | Form was filled but a captcha needs a human to clear it |
 | [APPLIED] SUBMITTED | 364 | Application sent and confirmed by the company's site |
-| [ERROR] ERROR | 234 | Technical failure - not submitted |
+| [ERROR] ERROR | 235 | Technical failure - not submitted |
 | [CLOSED] CLOSED | 45 | Posting was closed by the time we opened it |
 | [DRY RUN] SKIPPED | 20 | Dry run - filled but deliberately not submitted |
 | [DUPLICATE] ALREADY_APPLIED | 11 | Company site says this candidate already applied |
@@ -397,7 +397,7 @@
 | Experience | 3 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2024) |
 
-### Companies done: 175 (194 applications out of 1262 attempts)
+### Companies done: 175 (194 applications out of 1264 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -983,7 +983,7 @@
 - **Telliant Systems India Private Limited**: C#, Angular JS, SQL, Jquery, JavaScript Application submitted! Your application for Software Engineer - C#, Angular JS, SQL, Jquery, JavaScript at Telliant Systems India Private Limited has been subm
 - **Vyapar.in**: , Karnataka, India Javascript Engineer Application submitted! Your application for Javascript Engineer at Vyapar.in has been submitted successfully. You’ll receive a confirmation email shortly. pow
 
-### Attempts that did not go through (1068)
+### Attempts that did not go through (1070)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2055,6 +2055,8 @@
 | 2026-12-02 11:10:26 | NECSWS | Frontend Developer - Angular | Mumbai, MH, India | [ERROR] ERROR | no form fields found on the apply page (form found in embedded frame: https://geo.captcha-delivery.com/captcha/?initialCid=AHrlqAAAAAMAPTGK7-xg8t8ArLbVCA%3D%3D& | 0 | - | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/NECSWS/744000152342390) | noform-NECSWS.png |
 | 2026-12-02 11:10:40 | Sia | Generative AI Engineer | Mumbai, Maharashtra, India | [ERROR] ERROR | no form fields found on the apply page (form found in embedded frame: https://geo.captcha-delivery.com/captcha/?initialCid=AHrlqAAAAAMAPTGK7-xg8t8ArLbVCA%3D%3D& | 0 | - | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/Sia/744000152082359) | noform-Sia.png |
 | 2026-12-02 11:10:48 | Sia | Generative AI Engineer | Mumbai, Maharashtra, India | [ERROR] ERROR | no form fields found on the apply page (form found in embedded frame: https://geo.captcha-delivery.com/captcha/?initialCid=AHrlqAAAAAMAPTGK7-xg8t8ArLbVCA%3D%3D& | 0 | - | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/Sia/744000152082359) | noform-Sia.png |
+| 2026-12-02 11:59:18 | CRUX | Full Stack Developer .Net + React | Chennai, Tamil Nadu, India | [ERROR] ERROR | clicked submit but the page never confirmed - treating as NOT submitted | 11 | Upload profile image (photo/image upload - the resume PDF does not belong here), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/CRUX1/744000111370615) | after-CRUX1-744000111370615.png |
+| 2026-12-02 11:59:55 | Crux | AI Product Engineer | Remote (US) | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: Please check any of the boxes that describe your skill set: - Experience building AI agents,  | 9 | Please check any of the boxes that describe your skill set: - Experience building AI agents (brain: no resume fact or job fact grounds this question), Please check any of the boxes that describe your skill set: - Experience building engineering teams from 0 to 1 (brain: no resume fact or job fact grounds this question), Please check any of the boxes that describe your skill set: - Familiarity with modern AI tooling & frameworks (LangChain, LlamaIndex, etc.) (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/cruxclimate/de7fb381-026b-420a-8366-f04dffd64f61/application) | missing-cruxclimate.png |
 
 ### Companies touched for this candidate
 
@@ -2084,6 +2086,7 @@
 | Phantom | ashby | no | 7 | 1 | DONE |
 | Secfix | ashby | no | 7 | 0 | not yet |
 | Ncontracts | ashby | no | 7 | 2 | DONE |
+| Crux | ashby | no | 7 | 0 | not yet |
 | Neural Concept | ashby | no | 7 | 2 | DONE |
 | OpenAI | ashby | no | 6 | 3 | DONE |
 | Quora | ashby | no | 6 | 0 | not yet |
@@ -2095,7 +2098,6 @@
 | Protegrity | ashby | no | 6 | 0 | not yet |
 | Talkiatry | ashby | no | 6 | 0 | not yet |
 | MultiplyMii | ashby | no | 6 | 0 | not yet |
-| Crux | ashby | no | 6 | 0 | not yet |
 | Second Front Systems | ashby | no | 6 | 2 | DONE |
 | SignalFire | ashby | no | 6 | 0 | not yet |
 | webAI | ashby | no | 6 | 2 | DONE |
@@ -2446,6 +2448,7 @@
 | Telliant Systems India Private Limited | smartrecruiters | no | 1 | 1 | DONE |
 | Vyapar.in | smartrecruiters | no | 1 | 1 | DONE |
 | H&M Group | smartrecruiters | no | 1 | 0 | not yet |
+| CRUX | smartrecruiters | no | 1 | 0 | not yet |
 
 ---
 
