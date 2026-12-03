@@ -1,19 +1,29 @@
 {
- "generated_at": "2026-12-03 10:10:51",
+ "generated_at": "2026-12-03 10:22:20",
  "candidates": {
   "harshank": {
-   "submitted": 195,
-   "submitted_companies": 176,
-   "failed": 1068,
+   "submitted": 196,
+   "submitted_companies": 177,
+   "failed": 1070,
    "reasons": {
     "needs_answer": 568,
     "captcha": 183,
-    "form_rejected": 156,
+    "form_rejected": 158,
     "error": 89,
     "unconfirmed": 48,
     "closed": 24
    },
    "successes": [
+    {
+     "company": "METRO/MAKRO",
+     "title": "Backend Engineer",
+     "location": "Pune, Maharsahtra, India",
+     "status": "SUBMITTED",
+     "applied_at": "2026-12-03 10:16:33",
+     "url": "https://jobs.smartrecruiters.com/METROMAKRO/744000147959339",
+     "source": "smartrecruiters",
+     "score": 55.0
+    },
     {
      "company": "WCube",
      "title": "WCube Solutions - Frontend Developer - React.js/Javascript",
@@ -2026,6 +2036,34 @@
     }
    ],
    "failures": [
+    {
+     "company": "Informa Group Plc.",
+     "title": "Full Stack Engineer",
+     "location": "Bengaluru, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-03 10:18:45",
+     "url": "https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Informa Group Plc.",
+     "title": "Full Stack Engineer",
+     "location": "Bengaluru, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-03 10:16:12",
+     "url": "https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "CertifyOS",
      "title": "Technical Support Engineer - Contract",
@@ -7958,36 +7996,6 @@
      "why": "The site showed a captcha (robot check) that only a human can solve.",
      "blocking": [],
      "company_later_succeeded": false
-    },
-    {
-     "company": "NETGEAR",
-     "title": "  SASE Firewall QA Automation Engineer",
-     "location": "Bengaluru, India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 09:31:09",
-     "url": "https://jobs.ashbyhq.com/netgear/b272ca70-fb78-4db1-87d7-ef5852394544",
-     "source": "ashby",
-     "score": 50.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "Rox Data Corp",
-     "title": "Backend Platform Engineer (BLR)",
-     "location": "Bengaluru",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 09:30:55",
-     "url": "https://jobs.ashbyhq.com/Rox-Data-Corp/6e6b44f9-8bc2-4dfa-9432-5a0d2931a113",
-     "source": "ashby",
-     "score": 69.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Are you on location (BLR) or willing to move?"
-     ],
-     "company_later_succeeded": true
     }
    ],
    "questions": [
@@ -9525,18 +9533,28 @@
    ]
   },
   "divya": {
-   "submitted": 183,
-   "submitted_companies": 170,
-   "failed": 902,
+   "submitted": 184,
+   "submitted_companies": 171,
+   "failed": 904,
    "reasons": {
     "needs_answer": 465,
     "captcha": 200,
-    "form_rejected": 110,
+    "form_rejected": 112,
     "error": 62,
     "unconfirmed": 44,
     "closed": 21
    },
    "successes": [
+    {
+     "company": "METRO/MAKRO",
+     "title": "Backend Engineer",
+     "location": "Pune, Maharsahtra, India",
+     "status": "SUBMITTED",
+     "applied_at": "2026-12-03 10:16:33",
+     "url": "https://jobs.smartrecruiters.com/METROMAKRO/744000147959339",
+     "source": "smartrecruiters",
+     "score": 55.0
+    },
     {
      "company": "Increasingly",
      "title": "Java Full Stack Developer",
@@ -11419,6 +11437,34 @@
     }
    ],
    "failures": [
+    {
+     "company": "Informa Group Plc.",
+     "title": "Full Stack Engineer",
+     "location": "Bengaluru, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-03 10:18:44",
+     "url": "https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Informa Group Plc.",
+     "title": "Full Stack Engineer",
+     "location": "Bengaluru, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-03 10:16:12",
+     "url": "https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "CertifyOS",
      "title": "Technical Support Engineer - Contract",
@@ -17286,36 +17332,6 @@
      "category": "captcha",
      "why": "The site showed a captcha (robot check) that only a human can solve.",
      "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Warner Music Group",
-     "title": "Software Engineer",
-     "location": "Bangalore",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-20 12:45:42",
-     "url": "https://jobs.lever.co/wmg/4a5ad353-6b27-46b2-b9a0-6fde3f73c7e4",
-     "source": "lever",
-     "score": 55.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Paytm Payments Services",
-     "title": "KAM - Associate - QR - Chennai",
-     "location": "Chennai, Tamil Nadu",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-20 12:45:24",
-     "url": "https://jobs.lever.co/paytmpayments/66f515a0-082b-4d82-bbb0-2f1a4dfb3cc9",
-     "source": "lever",
-     "score": 44.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Do you have prior experience in POS and EDC Sales? ✱"
-     ],
      "company_later_succeeded": false
     }
    ],

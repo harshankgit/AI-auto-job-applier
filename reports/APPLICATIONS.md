@@ -1,10 +1,10 @@
 # AI Job Application Report
 
-**Report updated (UTC):** 2026-12-03 10:10:51
-**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-03 09:40:09
-**Companies applied to (all candidates):** 357
-**Applications submitted (page-confirmed):** 378
-**Total attempts logged:** 2379
+**Report updated (UTC):** 2026-12-03 10:22:20
+**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-03 10:18:45
+**Companies applied to (all candidates):** 359
+**Applications submitted (page-confirmed):** 380
+**Total attempts logged:** 2385
 
 > Only applications the job site itself confirmed are counted as done.
 > Every form value came from the candidate's own resume or their
@@ -14,8 +14,8 @@
 
 | Candidate | Companies done | Applications submitted | Total attempts | Not gone through | Dry runs |
 | --- | --- | --- | --- | --- | --- |
-| **Harshank Kanungo** | **182** | 195 | 1279 | 1068 | 10 |
-| **Divya Kanungo** | **175** | 183 | 1100 | 902 | 10 |
+| **Harshank Kanungo** | **183** | 196 | 1282 | 1070 | 10 |
+| **Divya Kanungo** | **176** | 184 | 1103 | 904 | 10 |
 
 ## Every company applied to - full details
 
@@ -378,14 +378,16 @@
 | 355 | Harshank Kanungo | **Increasingly** | Java Full Stack Developer | Bengaluru, KA, India | Tech | 2026-12-03 06:31:18 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `Harshank_Kanungo_Full_Stack_Developer_ATS.pdf` (attached) | 11 | [APPLIED] SUBMITTED | [open](https://jobs.smartrecruiters.com/Increasingly/744000163811919) |
 | 356 | Divya Kanungo | **Increasingly** | Java Full Stack Developer | Bengaluru, KA, India | Tech | 2026-12-03 06:31:18 | divyakanungo008@gmail.com | +91 9109625701 | Gurugram, Haryana, India | https://linkedin.com/in/divya-kanungo-29b407339 | - | `Divya_Kanungo_MERN_Developer_Resume.pdf` (attached) | 11 | [APPLIED] SUBMITTED | [open](https://jobs.smartrecruiters.com/Increasingly/744000163811919) |
 | 357 | Harshank Kanungo | **WCube** | WCube Solutions - Frontend Developer - React.js/Javascript | Gurugram, HARYANA, India | Tech | 2026-12-03 09:40:09 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `Harshank_Kanungo_Full_Stack_Developer_ATS.pdf` (attached) | 11 | [APPLIED] SUBMITTED | [open](https://jobs.smartrecruiters.com/WCube/743999770682541) |
+| 358 | Harshank Kanungo | **METRO/MAKRO** | Backend Engineer | Pune, Maharsahtra, India | Tech | 2026-12-03 10:16:33 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `Harshank_Kanungo_Full_Stack_Developer_ATS.pdf` (attached) | 15 | [APPLIED] SUBMITTED | [open](https://jobs.smartrecruiters.com/METROMAKRO/744000147959339) |
+| 359 | Divya Kanungo | **METRO/MAKRO** | Backend Engineer | Pune, Maharsahtra, India | Tech | 2026-12-03 10:16:33 | divyakanungo008@gmail.com | +91 9109625701 | Gurugram, Haryana, India | https://linkedin.com/in/divya-kanungo-29b407339 | - | `Divya_Kanungo_MERN_Developer_Resume.pdf` (attached) | 15 | [APPLIED] SUBMITTED | [open](https://jobs.smartrecruiters.com/METROMAKRO/744000147959339) |
 
 ## Outcome summary (all runs)
 
 | Outcome | Count | Meaning |
 | --- | --- | --- |
-| [INCOMPLETE] FAILED_VALIDATION | 1299 | Form asked something we had no resume fact for - not submitted |
+| [INCOMPLETE] FAILED_VALIDATION | 1303 | Form asked something we had no resume fact for - not submitted |
 | [CAPTCHA] CAPTCHA_BLOCKED | 383 | Form was filled but a captcha needs a human to clear it |
-| [APPLIED] SUBMITTED | 378 | Application sent and confirmed by the company's site |
+| [APPLIED] SUBMITTED | 380 | Application sent and confirmed by the company's site |
 | [ERROR] ERROR | 243 | Technical failure - not submitted |
 | [CLOSED] CLOSED | 45 | Posting was closed by the time we opened it |
 | [DRY RUN] SKIPPED | 20 | Dry run - filled but deliberately not submitted |
@@ -393,7 +395,7 @@
 
 ---
 
-## Harshank Kanungo - 182 companies done
+## Harshank Kanungo - 183 companies done
 
 ### Contact details used on every form
 
@@ -411,7 +413,7 @@
 | Experience | 3 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2024) |
 
-### Companies done: 182 (201 applications out of 1279 attempts)
+### Companies done: 183 (202 applications out of 1282 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -616,6 +618,7 @@
 | 199 | 2026-12-03 03:14:44 | **Sia** | Generative AI Engineer | Mumbai, Maharashtra, India | smartrecruiters | Tech | 44 | attached | 21 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.smartrecruiters.com/Sia/744000152082359) |
 | 200 | 2026-12-03 06:31:18 | **Increasingly** | Java Full Stack Developer | Bengaluru, KA, India | smartrecruiters | Tech | 55 | attached | 11 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.smartrecruiters.com/Increasingly/744000163811919) |
 | 201 | 2026-12-03 09:40:09 | **WCube** | WCube Solutions - Frontend Developer - React.js/Javascript | Gurugram, HARYANA, India | smartrecruiters | Tech | 80 | attached | 11 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.smartrecruiters.com/WCube/743999770682541) |
+| 202 | 2026-12-03 10:16:33 | **METRO/MAKRO** | Backend Engineer | Pune, Maharsahtra, India | smartrecruiters | Tech | 55 | attached | 15 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.smartrecruiters.com/METROMAKRO/744000147959339) |
 
 #### Why each of those jobs was chosen
 
@@ -820,6 +823,7 @@
 199. **Sia - Generative AI Engineer** (score 44): adjacent role 'ai engineer'; AI role keyword 'ai'; India location (Mumbai, Maharashtra, India)
 200. **Increasingly - Java Full Stack Developer** (score 55): core role match 'full stack'; India location (Bengaluru, KA, India)
 201. **WCube - WCube Solutions - Frontend Developer - React.js/Javascript** (score 80): 
+202. **METRO/MAKRO - Backend Engineer** (score 55): core role match 'backend'; India location (Pune, Maharsahtra, India)
 
 #### Confirmation text shown by the company site
 
@@ -1016,8 +1020,9 @@
 - **Fastjobs.io**: Ahemdabad, MH, India Backend Developer Application submitted! Your application for Backend Developer at Fastjobs.io has been submitted successfully. You’ll receive a confirmation email shortly. pow
 - **Sia**: arashtra, India Generative AI Engineer Application submitted! Your application for Generative AI Engineer at Sia has been submitted successfully. You’ll receive a confirmation email shortly. powere
 - **Increasingly**: 60066, India Java Full Stack Developer Application submitted! Your application for Java Full Stack Developer at Increasingly has been submitted successfully. You’ll receive a confirmation email shor
+- **METRO/MAKRO**: e, Maharsahtra, India Backend Engineer Application submitted! Your application for Backend Engineer at METRO Global Solution Center IN has been submitted successfully. You’ll receive a confirmation
 
-### Attempts that did not go through (1078)
+### Attempts that did not go through (1080)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2099,6 +2104,8 @@
 | 2026-12-03 03:13:07 | LinkedIn | Software Engineer - Fullstack (GTM) | Bengaluru, KA, India | [INCOMPLETE] FAILED_VALIDATION | step 2: required questions we have no resume fact or confirmed answer for: Do you currently or have you previously worked at LinkedIn or Microsoft in any capaci | 16 | Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Do you currently or have you previously worked at LinkedIn or Microsoft in any capacity? (Select all that apply) (could not set) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/LinkedIn3/744000164722739) | missing-LinkedIn3.png |
 | 2026-12-03 06:31:00 | BlueOptima | Full Stack Developer | Bangalore, , India | [ERROR] ERROR | clicked submit but the page never confirmed - treating as NOT submitted | 17 | Upload profile image (photo/image upload - the resume PDF does not belong here), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/BlueOptima/744000154410554) | after-BlueOptima-744000154410554.png |
 | 2026-12-03 07:33:35 | CertifyOS | Technical Support Engineer - Contract | Bengaluru, India | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (recaptcha challenge visible (400x580)) - a human must clear it | 14 | - | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/certifyos/79b35720-5220-4847-8773-6c1d3f5cb60e/application) | after-certifyos-79b35720-5220-4847-8773-6c1d3f5cb60e.png |
+| 2026-12-03 10:16:12 | Informa Group Plc. | Full Stack Engineer | Bengaluru, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 18 | Upload profile image (photo/image upload - the resume PDF does not belong here), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259) | after-InformaGroupPlc-744000163624259.png |
+| 2026-12-03 10:18:45 | Informa Group Plc. | Full Stack Engineer | Bengaluru, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 18 | Upload profile image (photo/image upload - the resume PDF does not belong here), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259) | after-InformaGroupPlc-744000163624259.png |
 
 ### Companies touched for this candidate
 
@@ -2371,6 +2378,7 @@
 | Cyberhaven | ashby | no | 2 | 2 | DONE |
 | WCube | smartrecruiters | no | 2 | 1 | DONE |
 | MicroStrategy | smartrecruiters | no | 2 | 0 | not yet |
+| Informa Group Plc. | smartrecruiters | no | 2 | 0 | not yet |
 | LangChain | ashby | no | 1 | 1 | DONE |
 | Baseten | ashby | no | 1 | 0 | not yet |
 | Mercury | greenhouse | no | 1 | 0 | not yet |
@@ -2493,10 +2501,11 @@
 | CRUX | smartrecruiters | no | 1 | 0 | not yet |
 | BlueOptima | smartrecruiters | no | 1 | 0 | not yet |
 | Increasingly | smartrecruiters | no | 1 | 1 | DONE |
+| METRO/MAKRO | smartrecruiters | no | 1 | 1 | DONE |
 
 ---
 
-## Divya Kanungo - 175 companies done
+## Divya Kanungo - 176 companies done
 
 ### Contact details used on every form
 
@@ -2514,7 +2523,7 @@
 | Experience | 1 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2026) |
 
-### Companies done: 175 (188 applications out of 1100 attempts)
+### Companies done: 176 (189 applications out of 1103 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2706,6 +2715,7 @@
 | 186 | 2026-12-03 03:06:14 | **Fastjobs.io** | Backend Developer | Ahemdabad, MH, India | smartrecruiters | Tech | 55 | attached | 11 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.smartrecruiters.com/Fastjobsio1/743999833232548) |
 | 187 | 2026-12-03 03:12:33 | **Sia** | Generative AI Engineer | Mumbai, Maharashtra, India | smartrecruiters | Tech | 44 | attached | 21 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.smartrecruiters.com/Sia/744000152082359) |
 | 188 | 2026-12-03 06:31:18 | **Increasingly** | Java Full Stack Developer | Bengaluru, KA, India | smartrecruiters | Tech | 55 | attached | 11 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.smartrecruiters.com/Increasingly/744000163811919) |
+| 189 | 2026-12-03 10:16:33 | **METRO/MAKRO** | Backend Engineer | Pune, Maharsahtra, India | smartrecruiters | Tech | 55 | attached | 15 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.smartrecruiters.com/METROMAKRO/744000147959339) |
 
 #### Why each of those jobs was chosen
 
@@ -2897,6 +2907,7 @@
 186. **Fastjobs.io - Backend Developer** (score 55): core role match 'backend'; India location (Ahemdabad, MH, India)
 187. **Sia - Generative AI Engineer** (score 44): adjacent role 'ai engineer'; AI role keyword 'ai'; India location (Mumbai, Maharashtra, India)
 188. **Increasingly - Java Full Stack Developer** (score 55): core role match 'full stack'; India location (Bengaluru, KA, India)
+189. **METRO/MAKRO - Backend Engineer** (score 55): core role match 'backend'; India location (Pune, Maharsahtra, India)
 
 #### Confirmation text shown by the company site
 
@@ -3083,8 +3094,9 @@
 - **Fastjobs.io**: Ahemdabad, MH, India Backend Developer Application submitted! Your application for Backend Developer at Fastjobs.io has been submitted successfully. You’ll receive a confirmation email shortly. pow
 - **Sia**: arashtra, India Generative AI Engineer Application submitted! Your application for Generative AI Engineer at Sia has been submitted successfully. You’ll receive a confirmation email shortly. powere
 - **Increasingly**: 60066, India Java Full Stack Developer Application submitted! Your application for Java Full Stack Developer at Increasingly has been submitted successfully. You’ll receive a confirmation email shor
+- **METRO/MAKRO**: e, Maharsahtra, India Backend Engineer Application submitted! Your application for Backend Engineer at METRO Global Solution Center IN has been submitted successfully. You’ll receive a confirmation
 
-### Attempts that did not go through (912)
+### Attempts that did not go through (914)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4000,6 +4012,8 @@
 | 2026-12-03 03:11:14 | LinkedIn | Software Engineer - Fullstack (GTM) | Bengaluru, KA, India | [INCOMPLETE] FAILED_VALIDATION | step 2: required questions we have no resume fact or confirmed answer for: Do you currently or have you previously worked at LinkedIn or Microsoft in any capaci | 16 | Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Do you currently or have you previously worked at LinkedIn or Microsoft in any capacity? (Select all that apply) (could not set) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/LinkedIn3/744000164722739) | missing-LinkedIn3.png |
 | 2026-12-03 06:30:59 | BlueOptima | Full Stack Developer | Bangalore, , India | [ERROR] ERROR | clicked submit but the page never confirmed - treating as NOT submitted | 17 | Upload profile image (photo/image upload - the resume PDF does not belong here), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/BlueOptima/744000154410554) | after-BlueOptima-744000154410554.png |
 | 2026-12-03 07:33:35 | CertifyOS | Technical Support Engineer - Contract | Bengaluru, India | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (recaptcha challenge visible (400x580)) - a human must clear it | 14 | - | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/certifyos/79b35720-5220-4847-8773-6c1d3f5cb60e/application) | after-certifyos-79b35720-5220-4847-8773-6c1d3f5cb60e.png |
+| 2026-12-03 10:16:12 | Informa Group Plc. | Full Stack Engineer | Bengaluru, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 18 | Upload profile image (photo/image upload - the resume PDF does not belong here), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259) | after-InformaGroupPlc-744000163624259.png |
+| 2026-12-03 10:18:44 | Informa Group Plc. | Full Stack Engineer | Bengaluru, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 18 | Upload profile image (photo/image upload - the resume PDF does not belong here), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259) | after-InformaGroupPlc-744000163624259.png |
 
 ### Companies touched for this candidate
 
@@ -4251,6 +4265,7 @@
 | Shipsy | smartrecruiters | no | 2 | 1 | DONE |
 | Cyberhaven | ashby | no | 2 | 1 | DONE |
 | MicroStrategy | smartrecruiters | no | 2 | 0 | not yet |
+| Informa Group Plc. | smartrecruiters | no | 2 | 0 | not yet |
 | Baseten | ashby | yes | 1 | 1 | DONE |
 | Planetscale | greenhouse | no | 1 | 0 | not yet |
 | Adyen | greenhouse | no | 1 | 1 | DONE |
@@ -4372,6 +4387,7 @@
 | H&M Group | smartrecruiters | no | 1 | 0 | not yet |
 | BlueOptima | smartrecruiters | no | 1 | 0 | not yet |
 | Increasingly | smartrecruiters | no | 1 | 1 | DONE |
+| METRO/MAKRO | smartrecruiters | no | 1 | 1 | DONE |
 
 ---
 
