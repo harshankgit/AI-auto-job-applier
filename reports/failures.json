@@ -1,19 +1,160 @@
 {
- "generated_at": "2026-12-03 15:33:35",
+ "generated_at": "2026-12-03 16:03:42",
  "candidates": {
   "harshank": {
-   "submitted": 196,
-   "submitted_companies": 177,
-   "failed": 1078,
+   "submitted": 210,
+   "submitted_companies": 191,
+   "failed": 1081,
    "reasons": {
-    "needs_answer": 573,
+    "needs_answer": 575,
     "captcha": 183,
     "form_rejected": 161,
     "error": 89,
     "unconfirmed": 48,
-    "closed": 24
+    "closed": 24,
+    "other": 1
    },
    "successes": [
+    {
+     "company": "TexAu",
+     "title": "Frontend Developer",
+     "location": "Mira Bhayandar, MH, India (Remote)",
+     "status": "SUBMITTED",
+     "applied_at": "2026-12-03 15:50:22",
+     "url": "https://jobs.smartrecruiters.com/TexAu/743999745077971",
+     "source": "smartrecruiters",
+     "score": 55.0
+    },
+    {
+     "company": "Team Pumpkin",
+     "title": "Full Stack Developer",
+     "location": "Mumbai, Maharashtra, India (Remote)",
+     "status": "SUBMITTED",
+     "applied_at": "2026-12-03 15:49:59",
+     "url": "https://jobs.smartrecruiters.com/TeamPumpkin/743999807661914",
+     "source": "smartrecruiters",
+     "score": 55.0
+    },
+    {
+     "company": "Smarter.Codes",
+     "title": "Full-Stack Engineer - REMOTE",
+     "location": "Bengaluru, KA, India (Remote)",
+     "status": "SUBMITTED",
+     "applied_at": "2026-12-03 15:45:31",
+     "url": "https://jobs.smartrecruiters.com/SmarterCodes/743999723128040",
+     "source": "smartrecruiters",
+     "score": 55.0
+    },
+    {
+     "company": "Luceats",
+     "title": "Full Stack Developer",
+     "location": "Pune / Remote, , India",
+     "status": "SUBMITTED",
+     "applied_at": "2026-12-03 15:45:13",
+     "url": "https://jobs.smartrecruiters.com/Luceats/743999830181561",
+     "source": "smartrecruiters",
+     "score": 55.0
+    },
+    {
+     "company": "Lov.Cash",
+     "title": "Fullstack Software Engineer",
+     "location": "Bengaluru, KA, India (Remote)",
+     "status": "SUBMITTED",
+     "applied_at": "2026-12-03 15:45:11",
+     "url": "https://jobs.smartrecruiters.com/LovCash/744000041920205",
+     "source": "smartrecruiters",
+     "score": 55.0
+    },
+    {
+     "company": "Esyconnect",
+     "title": "React js Developer",
+     "location": "Navi Mumbai, MH, India (Remote)",
+     "status": "SUBMITTED",
+     "applied_at": "2026-12-03 15:44:53",
+     "url": "https://jobs.smartrecruiters.com/Esyconnect/744000070195445",
+     "source": "smartrecruiters",
+     "score": 60.0
+    },
+    {
+     "company": "Interview Mocha",
+     "title": "Full stack developer",
+     "location": "Pune, MH, India (Remote)",
+     "status": "SUBMITTED",
+     "applied_at": "2026-12-03 15:44:51",
+     "url": "https://jobs.smartrecruiters.com/InterviewMocha/743999820201196",
+     "source": "smartrecruiters",
+     "score": 55.0
+    },
+    {
+     "company": "Coditation Systems",
+     "title": "Software Developer (Node.js)",
+     "location": "Pune, MH, India (Remote)",
+     "status": "SUBMITTED",
+     "applied_at": "2026-12-03 15:44:34",
+     "url": "https://jobs.smartrecruiters.com/CoditationSystems/743999717028860",
+     "source": "smartrecruiters",
+     "score": 60.0
+    },
+    {
+     "company": "Contxt.io",
+     "title": "Software developer [Full stack]",
+     "location": "Bengaluru, KA, India (Remote)",
+     "status": "SUBMITTED",
+     "applied_at": "2026-12-03 15:44:15",
+     "url": "https://jobs.smartrecruiters.com/Contxtio/743999808460817",
+     "source": "smartrecruiters",
+     "score": 55.0
+    },
+    {
+     "company": "Cami.AI",
+     "title": "Full Stack Developer - Trainee",
+     "location": "Kochi, Kerala, India",
+     "status": "SUBMITTED",
+     "applied_at": "2026-12-03 15:44:14",
+     "url": "https://jobs.smartrecruiters.com/CamiAI/743999832631889",
+     "source": "smartrecruiters",
+     "score": 63.0
+    },
+    {
+     "company": "Captain Fresh",
+     "title": "SDE-III Frontend, Mobile",
+     "location": "Bengaluru, KA, India (Remote)",
+     "status": "SUBMITTED",
+     "applied_at": "2026-12-03 15:43:52",
+     "url": "https://jobs.smartrecruiters.com/CaptainFresh/743999748402544",
+     "source": "smartrecruiters",
+     "score": 55.0
+    },
+    {
+     "company": "Knimbus",
+     "title": "UI Developer",
+     "location": "New Delhi, DL, India (Remote)",
+     "status": "SUBMITTED",
+     "applied_at": "2026-12-03 15:43:48",
+     "url": "https://jobs.smartrecruiters.com/Knimbus/743999847953191",
+     "source": "smartrecruiters",
+     "score": 55.0
+    },
+    {
+     "company": "BigBinary",
+     "title": "React Native Engineer",
+     "location": "Pune, Maharashtra, India (Remote)",
+     "status": "SUBMITTED",
+     "applied_at": "2026-12-03 15:43:12",
+     "url": "https://jobs.smartrecruiters.com/BigBinary/743999775465854",
+     "source": "smartrecruiters",
+     "score": 60.0
+    },
+    {
+     "company": "The Intect",
+     "title": "SE/SSE (React)",
+     "location": "Noida, UP, India (Remote)",
+     "status": "SUBMITTED",
+     "applied_at": "2026-12-03 15:43:12",
+     "url": "https://jobs.smartrecruiters.com/TheIntect/743999787308359",
+     "source": "smartrecruiters",
+     "score": 60.0
+    },
     {
      "company": "METRO/MAKRO",
      "title": "Backend Engineer",
@@ -2036,6 +2177,52 @@
     }
    ],
    "failures": [
+    {
+     "company": "Medfar",
+     "title": "Software Engineer",
+     "location": "Visakhapatnam, Andhra Pradesh, India (Remote)",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-03 15:54:54",
+     "url": "https://jobs.smartrecruiters.com/MEDFAR/744000157988585",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "Postal code / zip code* (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Medfar",
+     "title": "Software Engineer",
+     "location": "Visakhapatnam, Andhra Pradesh, India (Remote)",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-03 15:49:40",
+     "url": "https://jobs.smartrecruiters.com/MEDFAR/744000157988585",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "Postal code / zip code* (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "HackerRank",
+     "title": "Software Engineer",
+     "location": "Kurnool, AP, India (Remote)",
+     "status": "LOGIN_REQUIRED",
+     "applied_at": "2026-12-03 15:44:30",
+     "url": "https://jobs.smartrecruiters.com/HackerRank/743999791095679",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "other",
+     "why": "needs an online assessment on a partner site (e.g. a HackerRank test) before the application can be submitted - the candidate must do it",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "SignalFire",
      "title": "Forward Deployed Engineer (FDE) - VC Backed Startups",
@@ -7974,50 +8161,6 @@
      "why": "The site showed a captcha (robot check) that only a human can solve.",
      "blocking": [],
      "company_later_succeeded": false
-    },
-    {
-     "company": "NETGEAR",
-     "title": "  SASE Firewall QA Automation Engineer",
-     "location": "Bengaluru, India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 09:35:09",
-     "url": "https://jobs.ashbyhq.com/netgear/b272ca70-fb78-4db1-87d7-ef5852394544",
-     "source": "ashby",
-     "score": 50.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "SurveyMonkey",
-     "title": "Software Engineer II - Mobile Engineering - Android",
-     "location": "Bengaluru",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 09:34:05",
-     "url": "https://jobs.ashbyhq.com/surveymonkey/f6222e24-96f9-4515-b519-2ab2cd38449d",
-     "source": "ashby",
-     "score": 84.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "What is your notice period?"
-     ],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "ShyftLabs",
-     "title": "Software Developer",
-     "location": "Noida, Uttar Pradesh",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-26 09:33:39",
-     "url": "https://jobs.lever.co/shyftlabs/4547a228-9cd7-4af6-9588-5cd4c8ae1612",
-     "source": "lever",
-     "score": 55.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
@@ -9505,6 +9648,10 @@
      "count": 3
     },
     {
+     "question": "Postal code / zip code*",
+     "count": 2
+    },
+    {
      "question": "What is your notice period? (We are looking for candidates who can join within 30 days) *",
      "count": 2
     },
@@ -9546,10 +9693,6 @@
     },
     {
      "question": "What is your expected compensation per year in USD?",
-     "count": 2
-    },
-    {
-     "question": "What is the minimum annual base compensation you would accept for this role",
      "count": 2
     }
    ]
