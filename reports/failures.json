@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03 14:33:34",
+ "generated_at": "2026-12-03 15:03:34",
  "candidates": {
   "harshank": {
    "submitted": 196,
@@ -9555,18 +9555,89 @@
    ]
   },
   "divya": {
-   "submitted": 191,
-   "submitted_companies": 178,
-   "failed": 907,
+   "submitted": 198,
+   "submitted_companies": 185,
+   "failed": 910,
    "reasons": {
-    "needs_answer": 466,
+    "needs_answer": 467,
     "captcha": 200,
-    "form_rejected": 114,
+    "form_rejected": 115,
     "error": 62,
     "unconfirmed": 44,
-    "closed": 21
+    "closed": 21,
+    "other": 1
    },
    "successes": [
+    {
+     "company": "TexAu",
+     "title": "Frontend Developer",
+     "location": "Mira Bhayandar, MH, India (Remote)",
+     "status": "SUBMITTED",
+     "applied_at": "2026-12-03 14:48:07",
+     "url": "https://jobs.smartrecruiters.com/TexAu/743999745077971",
+     "source": "smartrecruiters",
+     "score": 55.0
+    },
+    {
+     "company": "Team Pumpkin",
+     "title": "Full Stack Developer",
+     "location": "Mumbai, Maharashtra, India (Remote)",
+     "status": "SUBMITTED",
+     "applied_at": "2026-12-03 14:47:47",
+     "url": "https://jobs.smartrecruiters.com/TeamPumpkin/743999807661914",
+     "source": "smartrecruiters",
+     "score": 55.0
+    },
+    {
+     "company": "Smarter.Codes",
+     "title": "Full-Stack Engineer - REMOTE",
+     "location": "Bengaluru, KA, India (Remote)",
+     "status": "SUBMITTED",
+     "applied_at": "2026-12-03 14:45:06",
+     "url": "https://jobs.smartrecruiters.com/SmarterCodes/743999723128040",
+     "source": "smartrecruiters",
+     "score": 55.0
+    },
+    {
+     "company": "Lov.Cash",
+     "title": "Fullstack Software Engineer",
+     "location": "Bengaluru, KA, India (Remote)",
+     "status": "SUBMITTED",
+     "applied_at": "2026-12-03 14:44:44",
+     "url": "https://jobs.smartrecruiters.com/LovCash/744000041920205",
+     "source": "smartrecruiters",
+     "score": 55.0
+    },
+    {
+     "company": "Interview Mocha",
+     "title": "Full stack developer",
+     "location": "Pune, MH, India (Remote)",
+     "status": "SUBMITTED",
+     "applied_at": "2026-12-03 14:44:27",
+     "url": "https://jobs.smartrecruiters.com/InterviewMocha/743999820201196",
+     "source": "smartrecruiters",
+     "score": 55.0
+    },
+    {
+     "company": "Contxt.io",
+     "title": "Software developer [Full stack]",
+     "location": "Bengaluru, KA, India (Remote)",
+     "status": "SUBMITTED",
+     "applied_at": "2026-12-03 14:43:50",
+     "url": "https://jobs.smartrecruiters.com/Contxtio/743999808460817",
+     "source": "smartrecruiters",
+     "score": 55.0
+    },
+    {
+     "company": "BigBinary",
+     "title": "React Native Engineer",
+     "location": "Pune, Maharashtra, India (Remote)",
+     "status": "SUBMITTED",
+     "applied_at": "2026-12-03 14:43:30",
+     "url": "https://jobs.smartrecruiters.com/BigBinary/743999775465854",
+     "source": "smartrecruiters",
+     "score": 60.0
+    },
     {
      "company": "Luceats",
      "title": "Full Stack Developer",
@@ -11529,6 +11600,50 @@
     }
    ],
    "failures": [
+    {
+     "company": "Medfar",
+     "title": "Software Engineer",
+     "location": "Visakhapatnam, Andhra Pradesh, India (Remote)",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-03 14:47:29",
+     "url": "https://jobs.smartrecruiters.com/MEDFAR/744000157988585",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "Postal code / zip code* (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Sutherland",
+     "title": "Platform Engineer & Cloud Ops Engineer",
+     "location": "Hyderabad, //TS, India (Remote)",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-03 14:47:03",
+     "url": "https://jobs.smartrecruiters.com/Sutherland/744000152885943",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "HackerRank",
+     "title": "Software Engineer",
+     "location": "Kurnool, AP, India (Remote)",
+     "status": "LOGIN_REQUIRED",
+     "applied_at": "2026-12-03 14:44:07",
+     "url": "https://jobs.smartrecruiters.com/HackerRank/743999791095679",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "other",
+     "why": "needs an online assessment on a partner site (e.g. a HackerRank test) before the application can be submitted - the candidate must do it",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Talkiatry",
      "title": "Software Engineer DOLCE",
@@ -17372,56 +17487,6 @@
       "Social Network and Web Links"
      ],
      "company_later_succeeded": true
-    },
-    {
-     "company": "Stable Money",
-     "title": "Business Associate - Growth & Retention",
-     "location": "Bengaluru",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-20 12:48:23",
-     "url": "https://jobs.lever.co/stable-money1/9feab72d-99fa-4a88-abef-2ea1c7c64047",
-     "source": "lever",
-     "score": 41.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Do you have experience in business operations OR consulting OR analytics OR strategy? ✱",
-      "What tools have you worked on? ✱ - SQL",
-      "What tools have you worked on? ✱ - Mixpanel",
-      "What tools have you worked on? ✱ - GA",
-      "What tools have you worked on? ✱ - Tableau"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Bjak",
-     "title": "Backend Developer",
-     "location": "India",
-     "status": "ERROR",
-     "applied_at": "2026-11-20 12:47:41",
-     "url": "https://jobs.ashbyhq.com/bjakcareer/91d1eff2-5941-4842-be80-568701debc16",
-     "source": "ashby",
-     "score": 55.0,
-     "category": "unconfirmed",
-     "why": "Submit was clicked but the site never showed a confirmation (often an email security code / OTP step).",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Zeta",
-     "title": "Technical Support Engineer I",
-     "location": "Hyderabad",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-20 12:47:10",
-     "url": "https://jobs.lever.co/zeta/d7608271-a46f-4783-b5a9-05737398d320",
-     "source": "lever",
-     "score": 42.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Are you currently living in Hyderabad? ✱"
-     ],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
@@ -18900,6 +18965,10 @@
      "count": 3
     },
     {
+     "question": "Postal code / zip code*",
+     "count": 2
+    },
+    {
      "question": "Notice period",
      "count": 2
     },
@@ -18953,10 +19022,6 @@
     },
     {
      "question": "Are you currently employed by a Vista portfolio company? Or have you ever taken a pre-employment assessment with a Vista portfolio company? Here is a list of current Vista portfolio companies: https://www.vistaequitypartners.com/companies/*",
-     "count": 2
-    },
-    {
-     "question": "Are you legally permitted to work in the country where the job is located?*",
      "count": 2
     }
    ]
