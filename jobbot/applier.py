@@ -269,7 +269,10 @@ def _wait_for_outcome(page, timeout_s: float = 20.0) -> str:
         last = text
         if _has_phrase(text, CONFIRM_PHRASES):
             return text
-        if page.url != start_url and "confirmation" in page.url.lower():
+        url = page.url.lower()
+        if url != start_url.lower() and ("confirmation" in url or "/success" in url):
+            return text or "application submitted"
+        if _bot_wall(page):  # DataDome wall after submit: waiting will not help
             return text
     return last
 
@@ -604,6 +607,17 @@ def apply_to_job(
                 resume_attached=resume_ok, screenshot=post_shot,
             )
 
+        if "/success" in (page.url or "").lower() and job.source == "smartrecruiters":
+            return build(
+                SUBMITTED, "confirmed by the page (SmartRecruiters success page)",
+                fields_filled=filled, fields_skipped=skipped, resume_attached=resume_ok,
+                screenshot=post_shot, confirmation_text=page.url,
+            )
+        if _bot_wall(page):
+            # Not the company's form failing: the ATS' bot wall challenged this IP.
+            # Not recorded as a failure, so the company is retried after a cooldown.
+            return build(SKIPPED, RATE_LIMITED + f" ({job.source} bot protection challenged the submit - retry later)")
+
         still_blocked, why2 = forms.captcha_present(page)
         if still_blocked:
             return build(
@@ -621,10 +635,20 @@ def apply_to_job(
                 resume_attached=resume_ok, screenshot=post_shot,
             )
 
+        _sr_errors = _sr_field_errors(page) if job.source == "smartrecruiters" else ""
+        if _sr_errors:
+            return build(
+                FAILED_VALIDATION, f"form rejected the submission ({_sr_errors[:160]})",
+                fields_filled=filled, fields_skipped=skipped,
+                resume_attached=resume_ok, screenshot=post_shot,
+                confirmation_text=_diag(page, final),
+            )
+
         return build(
             ERROR, "clicked submit but the page never confirmed - treating as NOT submitted",
             fields_filled=filled, fields_skipped=skipped,
             resume_attached=resume_ok, screenshot=post_shot,
+            confirmation_text=_diag(page, final),
         )
 
     except Exception as exc:
@@ -663,6 +687,42 @@ def _excerpt(text: str, needle: str, width: int = 200) -> str:
         return text.strip()[:width]
     start = max(0, i - 40)
     return " ".join(text[start : start + width].split())
+
+
+_DEEP_ERRORS_JS = r"""() => {
+  const out = new Set();
+  const walk = (root) => {
+    for (const el of root.querySelectorAll('*')) {
+      const cls = (el.getAttribute('class') || '') + ' ' + (el.getAttribute('role') || '') + ' ' + (el.getAttribute('data-test') || '');
+      if (/error|invalid|alert/i.test(cls) && el.getClientRects().length) {
+        const t = (el.innerText || el.textContent || '').trim().replace(/\s+/g, ' ');
+        if (t && t.length > 3 && t.length < 160) out.add(t);
+      }
+      if (el.shadowRoot) walk(el.shadowRoot);
+    }
+  };
+  walk(document);
+  return [...out].slice(0, 6);
+}"""
+
+
+def _sr_field_errors(page) -> str:
+    """Visible inline errors on a SmartRecruiters form (they live in shadow DOM)."""
+    try:
+        errs = page.evaluate(_DEEP_ERRORS_JS) or []
+    except Exception:
+        return ""
+    return "; ".join(e for e in errs if "cookie" not in e.lower())
+
+
+def _diag(page, text: str) -> str:
+    """Short post-mortem kept in the DB so cloud-run failures can be debugged."""
+    try:
+        frames = [f.url[:80] for f in page.frames[1:4]]
+    except Exception:
+        frames = []
+    tail = " ".join((text or "").split())[-300:]
+    return f"url={page.url[:140]} frames={frames} text=...{tail}"
 
 
 RATE_LIMITED = "rate-limited"

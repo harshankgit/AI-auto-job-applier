@@ -133,7 +133,7 @@ _LOC_FOREIGN = _TITLE_FOREIGN + (
     "hong kong", "malaysia", "thailand", "bangladesh", "sri lanka",
     "nepal", "belgium", "denmark", "finland", "norway", "czech",
     "hungary", "greece", "bulgaria", "serbia", "croatia", "estonia",
-    "latvia", "lithuania", "costa rica", "uruguay", "morocco",
+    "latvia", "lithuania", "costa rica", "uruguay", "morocco", "ecuador", "venezuela", "guatemala", "panama", "bolivia", "paraguay", "dominican republic", "jamaica", "ghana", "tunisia", "jordan", "qatar", "kuwait", "oman", "bahrain",
 )
 
 
@@ -222,6 +222,48 @@ def _title_seniority_blocked(title: str, blocked) -> str | None:
     return None
 
 
+# Title names a primary stack neither resume has -> recruiters reject on sight.
+OTHER_STACK = (
+    ".net", "c#", "asp.net", "java", "j2ee", "spring", "springboot", "sap", "hybris", "abap",
+    "salesforce", "php", "laravel", "ruby", "rails", "golang", "rust", "android", "ios",
+    "flutter", "kotlin", "swift", "angular", "angularjs", "vue", "vue.js", "scala", "c++",
+    "cobol", "mainframe", "pega", "magento", "wordpress", "shopify", "unity", "unreal",
+    "servicenow", "dynamics", "sharepoint", "power bi", "tableau", "oracle", "etl",
+    "snowflake", "databricks", "solidity", "blockchain", "drupal", "odoo", "guidewire",
+    "mulesoft", "workday", "qa", "sdet", "tester", "testing", "test engineer", "django",
+    "elixir", "clojure", "perl", "embedded", "plc", "scada", "aem", "sitecore", "appian",
+    "outsystems", "mendix", "uipath", "rpa", "tibco", "informatica", "siebel", "peoplesoft", "go",
+)
+# Front-end frameworks that are fine when the title also names React/Node/JS.
+_SOFT_STACK = {"angular", "angularjs", "vue", "vue.js"}
+_OUR_STACK = ("react", "node", "node.js", "nodejs", "mern", "next.js", "nextjs", "javascript", "typescript")
+
+_YEARS_RE = re.compile(
+    r"(\d{1,2})\s*(?:\+|plus)?\s*(?:-|to|–)?\s*(?:\d{1,2})?\s*\+?\s*(?:years|yrs|year)\b[^.\n]{0,40}?(?:experience|exp\b)"
+    r"|(?:experience|exp)\s*(?:of|:)?\s*(?:minimum|min\.?|at least)?\s*(\d{1,2})\s*\+?\s*(?:years|yrs)",
+    re.I,
+)
+
+
+def required_years(desc: str) -> int | None:
+    """Smallest 'N+ years of experience' the posting asks for (None if unstated)."""
+    found = []
+    for m in _YEARS_RE.finditer(desc or ""):
+        n = m.group(1) or m.group(2)
+        if n and 0 < int(n) <= 20:
+            found.append(int(n))
+    return min(found) if found else None
+
+
+def stack_mismatch(title: str) -> str | None:
+    other = _has_word(title, OTHER_STACK)
+    if not other:
+        return None
+    if other in _SOFT_STACK and _has_word(title, _OUR_STACK):
+        return None
+    return other
+
+
 def score_job(job: Job, cand: dict) -> Match:
     title = (job.title or "").lower()
     desc = (job.description or "").lower()
@@ -246,6 +288,15 @@ def score_job(job: Job, cand: dict) -> Match:
     over = _has(title, ROLE_OVERREACH)
     if over:
         return Match(job, cand["id"], 0.0, 0, 0, 0, [f"requires specialist background ('{over}')"])
+
+    stack = stack_mismatch(title)
+    if stack:
+        return Match(job, cand["id"], 0.0, 0, 0, 0, [f"title asks for a stack not on the resume ('{stack}')"])
+
+    have = float(cand.get("years_experience") or 0)
+    need = required_years(desc)
+    if have and need is not None and need > have + 1:
+        return Match(job, cand["id"], 0.0, 0, 0, 0, [f"posting asks {need}+ years, candidate has {have:g}"])
 
     # ---------- role fit (0-45) ----------
     core = _has(title, ROLE_CORE)
@@ -280,6 +331,8 @@ def score_job(job: Job, cand: dict) -> Match:
     if hits:
         skill_score = min(25.0, 5.0 * len(hits))
         reasons.append(f"{len(hits)} resume skills in posting ({', '.join(hits[:5])})")
+    if len(desc) >= 400 and len(hits) < 2:
+        return Match(job, cand["id"], 0.0, 0, 0, 0, ["posting barely mentions the candidate's stack"])
 
     # ---------- AI signal (0-20) ----------
     if job.company_is_ai:
