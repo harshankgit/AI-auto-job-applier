@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-03 16:33:44",
+ "generated_at": "2026-12-03 17:03:45",
  "candidates": {
   "harshank": {
-   "submitted": 210,
-   "submitted_companies": 191,
+   "submitted": 211,
+   "submitted_companies": 192,
    "failed": 1081,
    "reasons": {
     "needs_answer": 575,
@@ -15,6 +15,16 @@
     "other": 1
    },
    "successes": [
+    {
+     "company": "Vultr",
+     "title": "Software Engineer, Developer Relations",
+     "location": "Remote - India",
+     "status": "SUBMITTED",
+     "applied_at": "2026-12-03 16:52:37",
+     "url": "https://jobs.ashbyhq.com/Vultr/2a5aad17-aad6-40e2-8708-c791fd833a78",
+     "source": "ashby",
+     "score": 70.0
+    },
     {
      "company": "TexAu",
      "title": "Frontend Developer",

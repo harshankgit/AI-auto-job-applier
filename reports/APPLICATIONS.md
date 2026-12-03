@@ -1,10 +1,10 @@
 # AI Job Application Report
 
-**Report updated (UTC):** 2026-12-03 16:33:44
-**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-03 15:54:54
-**Companies applied to (all candidates):** 387
-**Applications submitted (page-confirmed):** 408
-**Total attempts logged:** 2430
+**Report updated (UTC):** 2026-12-03 17:03:45
+**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-03 16:52:37
+**Companies applied to (all candidates):** 388
+**Applications submitted (page-confirmed):** 409
+**Total attempts logged:** 2431
 
 > Only applications the job site itself confirmed are counted as done.
 > Every form value came from the candidate's own resume or their
@@ -14,7 +14,7 @@
 
 | Candidate | Companies done | Applications submitted | Total attempts | Not gone through | Dry runs |
 | --- | --- | --- | --- | --- | --- |
-| **Harshank Kanungo** | **197** | 210 | 1307 | 1081 | 10 |
+| **Harshank Kanungo** | **198** | 211 | 1308 | 1081 | 10 |
 | **Divya Kanungo** | **190** | 198 | 1123 | 910 | 10 |
 
 ## Every company applied to - full details
@@ -408,13 +408,14 @@
 | 385 | Harshank Kanungo | **Smarter.Codes** | Full-Stack Engineer - REMOTE | Bengaluru, KA, India (Remote) | Tech | 2026-12-03 15:45:31 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `Harshank_Kanungo_Full_Stack_Developer_ATS.pdf` (attached) | 11 | [APPLIED] SUBMITTED | [open](https://jobs.smartrecruiters.com/SmarterCodes/743999723128040) |
 | 386 | Harshank Kanungo | **Team Pumpkin** | Full Stack Developer | Mumbai, Maharashtra, India (Remote) | Tech | 2026-12-03 15:49:59 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `Harshank_Kanungo_Full_Stack_Developer_ATS.pdf` (attached) | 11 | [APPLIED] SUBMITTED | [open](https://jobs.smartrecruiters.com/TeamPumpkin/743999807661914) |
 | 387 | Harshank Kanungo | **TexAu** | Frontend Developer | Mira Bhayandar, MH, India (Remote) | Tech | 2026-12-03 15:50:22 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `Harshank_Kanungo_Full_Stack_Developer_ATS.pdf` (attached) | 12 | [APPLIED] SUBMITTED | [open](https://jobs.smartrecruiters.com/TexAu/743999745077971) |
+| 388 | Harshank Kanungo | **Vultr** | Software Engineer, Developer Relations | Remote - India | Tech | 2026-12-03 16:52:37 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `Harshank_Kanungo_Full_Stack_Developer_ATS.pdf` (attached) | 9 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/Vultr/2a5aad17-aad6-40e2-8708-c791fd833a78/application) |
 
 ## Outcome summary (all runs)
 
 | Outcome | Count | Meaning |
 | --- | --- | --- |
 | [INCOMPLETE] FAILED_VALIDATION | 1318 | Form asked something we had no resume fact for - not submitted |
-| [APPLIED] SUBMITTED | 408 | Application sent and confirmed by the company's site |
+| [APPLIED] SUBMITTED | 409 | Application sent and confirmed by the company's site |
 | [CAPTCHA] CAPTCHA_BLOCKED | 383 | Form was filled but a captcha needs a human to clear it |
 | [ERROR] ERROR | 243 | Technical failure - not submitted |
 | [CLOSED] CLOSED | 45 | Posting was closed by the time we opened it |
@@ -424,7 +425,7 @@
 
 ---
 
-## Harshank Kanungo - 197 companies done
+## Harshank Kanungo - 198 companies done
 
 ### Contact details used on every form
 
@@ -442,7 +443,7 @@
 | Experience | 3 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2024) |
 
-### Companies done: 197 (216 applications out of 1307 attempts)
+### Companies done: 198 (217 applications out of 1308 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -662,6 +663,7 @@
 | 214 | 2026-12-03 15:45:31 | **Smarter.Codes** | Full-Stack Engineer - REMOTE | Bengaluru, KA, India (Remote) | smartrecruiters | Tech | 55 | attached | 11 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.smartrecruiters.com/SmarterCodes/743999723128040) |
 | 215 | 2026-12-03 15:49:59 | **Team Pumpkin** | Full Stack Developer | Mumbai, Maharashtra, India (Remote) | smartrecruiters | Tech | 55 | attached | 11 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.smartrecruiters.com/TeamPumpkin/743999807661914) |
 | 216 | 2026-12-03 15:50:22 | **TexAu** | Frontend Developer | Mira Bhayandar, MH, India (Remote) | smartrecruiters | Tech | 55 | attached | 12 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.smartrecruiters.com/TexAu/743999745077971) |
+| 217 | 2026-12-03 16:52:37 | **Vultr** | Software Engineer, Developer Relations | Remote - India | ashby | Tech | 70 | attached | 9 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.ashbyhq.com/Vultr/2a5aad17-aad6-40e2-8708-c791fd833a78/application) |
 
 #### Why each of those jobs was chosen
 
@@ -881,6 +883,7 @@
 214. **Smarter.Codes - Full-Stack Engineer - REMOTE** (score 55): core role match 'full-stack'; remote within India (Bengaluru, KA, India (Remote))
 215. **Team Pumpkin - Full Stack Developer** (score 55): core role match 'full stack'; remote within India (Mumbai, Maharashtra, India (Remote))
 216. **TexAu - Frontend Developer** (score 55): core role match 'frontend'; remote within India (Mira Bhayandar, MH, India (Remote))
+217. **Vultr - Software Engineer, Developer Relations** (score 70): core role match 'software engineer'; 3 resume skills in posting (git, javascript, next.js); remote within India (Remote - India)
 
 #### Confirmation text shown by the company site
 
@@ -1092,6 +1095,7 @@
 - **Smarter.Codes**: ka, India Full-Stack Engineer - REMOTE Application submitted! Your application for Full-Stack Engineer - REMOTE at Smarter.Codes has been submitted successfully. You’ll receive a confirmation email
 - **Team Pumpkin**: aharashtra, India Full Stack Developer Application submitted! Your application for Full Stack Developer at Team Pumpkin has been submitted successfully. You’ll receive a confirmation email shortly.
 - **TexAu**: shtra 401107, India Frontend Developer Application submitted! Your application for Frontend Developer at TexAu has been submitted successfully. You’ll receive a confirmation email shortly. powered
+- **Vultr**: plication Success Your application was successfully submitted. Powered by Privacy PolicySecurityVulnerability Disclosure
 
 ### Attempts that did not go through (1091)
 
@@ -2600,6 +2604,7 @@
 | Smarter.Codes | smartrecruiters | no | 1 | 1 | DONE |
 | Team Pumpkin | smartrecruiters | no | 1 | 1 | DONE |
 | TexAu | smartrecruiters | no | 1 | 1 | DONE |
+| Vultr | ashby | no | 1 | 1 | DONE |
 
 ---
 
