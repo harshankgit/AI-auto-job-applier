@@ -97,6 +97,28 @@ export interface RunStatus {
   source: RunSource | null;
   /** Set once a dashboard-launched run has finished, so the UI can report it. */
   lastRun: LastRunInfo | null;
+  /** Live job-scan numbers from the latest discovery round (data/scan_stats.json). */
+  scan?: ScanStats | null;
+}
+
+export interface ScanCandidateStats {
+  matched?: number;
+  open?: number;
+  applied?: number;
+}
+
+export interface ScanStats {
+  scannedAt?: string;
+  updatedAt?: string;
+  boards?: number;
+  boardsFailed?: number;
+  raw?: number;
+  real?: number;
+  skipped?: Record<string, number>;
+  appliable?: number;
+  india?: number;
+  remoteOpen?: number;
+  candidates?: Record<string, ScanCandidateStats>;
 }
 
 export interface CandidateMeta {

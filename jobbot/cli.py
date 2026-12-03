@@ -27,6 +27,37 @@ def log(msg: str = "") -> None:
     print(msg, flush=True)
 
 
+SCAN_FILE = DATA_DIR / "scan_stats.json"
+_scan_lock = threading.Lock()
+
+
+def _scan_update(**fields) -> None:
+    """Merge live job-scan numbers into data/scan_stats.json (shown on the dashboard)."""
+    import json
+    from datetime import datetime, timezone
+
+    with _scan_lock:
+        try:
+            cur = json.loads(SCAN_FILE.read_text()) if SCAN_FILE.exists() else {}
+        except Exception:
+            cur = {}
+        cands = fields.pop("candidates", None)
+        cur.update(fields)
+        if cands:
+            merged = dict(cur.get("candidates") or {})
+            for cid, row in cands.items():
+                merged[cid] = {**(merged.get(cid) or {}), **row}
+            cur["candidates"] = merged
+        cur["updatedAt"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+        try:
+            SCAN_FILE.parent.mkdir(parents=True, exist_ok=True)
+            tmp = SCAN_FILE.with_suffix(".tmp")
+            tmp.write_text(json.dumps(cur, indent=1))
+            tmp.replace(SCAN_FILE)
+        except Exception:
+            pass
+
+
 def _identities(which: str) -> dict:
     ids = {}
     for cid in (ALL_CANDIDATES if which == "both" else (which,)):
@@ -38,10 +69,42 @@ def _discover(args) -> tuple[list, dict]:
     log("Searching company job boards for real openings...")
     jobs, stats = sources.discover(include_aggregators=not args.no_aggregators, progress=None)
     skip_ats = {s.strip().lower() for s in (getattr(args, "skip_ats", "") or "").split(",") if s.strip()}
+    skipped: dict[str, int] = {}
     if skip_ats:
         before = len(jobs)
+        for j in jobs:
+            src = (j.source or "").lower()
+            if src in skip_ats:
+                skipped[src] = skipped.get(src, 0) + 1
         jobs = [j for j in jobs if (j.source or "").lower() not in skip_ats]
         log(f"  skipping ATS {sorted(skip_ats)}: dropped {before - len(jobs)} postings")
+    try:
+        india = remote = 0
+        by_source: dict[str, int] = {}
+        for j in jobs:
+            by_source[j.source] = by_source.get(j.source, 0) + 1
+            geo = matcher.classify_geo(j)[0]
+            if geo == matcher.GEO_INDIA:
+                india += 1
+            elif geo == matcher.GEO_REMOTE_OPEN:
+                remote += 1
+        from datetime import datetime, timezone
+
+        _scan_update(
+            scannedAt=datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+            boards=stats.get("boards_queried", 0),
+            boardsFailed=len(stats.get("failures") or []),
+            raw=stats.get("raw_jobs", 0),
+            real=stats.get("real_jobs", 0),
+            fake=stats.get("rejected_fake", 0),
+            skipped=skipped,
+            appliable=len(jobs),
+            india=india,
+            remoteOpen=remote,
+            bySource=by_source,
+        )
+    except Exception as exc:  # never let stats break applying
+        log(f"  (scan stats not saved: {exc})")
     log(f"  boards queried      : {stats['boards_queried']}")
     log(f"  raw postings        : {stats['raw_jobs']}")
     log(f"  real postings kept  : {stats['real_jobs']}")
@@ -297,6 +360,17 @@ def cmd_apply(args) -> int:
             except Exception:
                 pass
             ordered = _ordered(ranked, done_cos | blocked)
+            try:
+                _scan_update(candidates={cid: {
+                    "matched": len(ranked),
+                    "open": len(ordered),
+                    "openCompanies": len({m.job.company for m in ordered}),
+                    "blocked": len(blocked),
+                    "applied": len(done_cos),
+                    "minScore": min_score,
+                }})
+            except Exception:
+                pass
             if n > 1:
                 ordered = [m for m in ordered
                            if zlib.crc32((m.job.company or "").strip().lower().encode()) % n == k]

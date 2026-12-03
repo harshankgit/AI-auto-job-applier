@@ -7,7 +7,7 @@ import { LogPanel } from "@/components/log-panel";
 import { ErrorNote, Spinner, StatCard } from "@/components/ui";
 import { candidateIds, candidateMeta } from "@/lib/candidates";
 import { formatUtc } from "@/lib/format";
-import type { Application, ApplicationsPayload, RunStatus } from "@/lib/types";
+import type { Application, ApplicationsPayload, RunStatus, ScanStats } from "@/lib/types";
 import { isRemoteHost } from "@/lib/remote-fetch";
 
 type LoadState = "loading" | "ready" | "error";
@@ -208,6 +208,8 @@ export function Dashboard() {
         </div>
       ) : null}
 
+      {status?.scan && (status.scan.raw ?? 0) > 0 ? <ScanCard scan={status.scan} /> : null}
+
       {/* Error banner */}
       {error ? <ErrorNote title="Error" body={error} /> : null}
 
@@ -248,6 +250,71 @@ export function Dashboard() {
           onClose={() => setShowLog(false)}
         />
       ) : null}
+    </div>
+  );
+}
+
+function n(v: number | undefined): string {
+  return typeof v === "number" ? v.toLocaleString("en-IN") : "—";
+}
+
+function ago(iso: string | undefined): string {
+  if (!iso) return "";
+  const s = Math.max(0, (Date.now() - Date.parse(iso)) / 1000);
+  if (!Number.isFinite(s)) return "";
+  if (s < 90) return "just now";
+  if (s < 5400) return `${Math.round(s / 60)} min ago`;
+  return `${Math.round(s / 3600)} h ago`;
+}
+
+function ScanCard({ scan }: { scan: ScanStats }) {
+  const skipped = Object.entries(scan.skipped ?? {});
+  const skippedTotal = skipped.reduce((a, [, v]) => a + v, 0);
+  const cands = Object.entries(scan.candidates ?? {});
+  return (
+    <section className="card px-4 py-4">
+      <div className="flex flex-wrap items-baseline justify-between gap-2">
+        <p className="label-caps">Live job scan · real company career pages</p>
+        <p className="text-xs text-zinc-500">scanned {ago(scan.scannedAt)}</p>
+      </div>
+      <div className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
+        <Num label="Live postings" value={n(scan.raw)} hint={`from ${n(scan.boards)} company boards`} big />
+        <Num label="Real (fake/test removed)" value={n(scan.real)} />
+        <Num
+          label="Skipped ATS"
+          value={n(skippedTotal)}
+          hint={skipped.map(([k, v]) => `${k} ${v.toLocaleString("en-IN")}`).join(" · ") || "none"}
+        />
+        <Num label="On supported forms" value={n(scan.appliable)} />
+        <Num label="Located in India" value={n(scan.india)} />
+        <Num label="Remote (open to India)" value={n(scan.remoteOpen)} />
+      </div>
+      {cands.length ? (
+        <div className="mt-3 grid gap-2 sm:grid-cols-2">
+          {cands.map(([cid, c]) => (
+            <div key={cid} className="rounded-md border border-zinc-800 px-3 py-2 text-sm text-zinc-300">
+              <span className="font-medium capitalize text-zinc-100">{cid}</span>: {n(c.matched)} jobs match the
+              resume · {n(c.applied)} companies applied · {n(c.open)} left to try now
+            </div>
+          ))}
+        </div>
+      ) : null}
+      <p className="mt-2 text-xs text-zinc-500">
+        Every round the bot re-reads all boards. It only applies to India / India-open remote roles that fit the
+        resume, one role per company, and never on Greenhouse (Lever is skipped because of its captcha).
+      </p>
+    </section>
+  );
+}
+
+function Num({ label, value, hint, big }: { label: string; value: string; hint?: string; big?: boolean }) {
+  return (
+    <div>
+      <p className="text-[11px] uppercase tracking-wide text-zinc-500">{label}</p>
+      <p className={big ? "num text-2xl font-semibold text-zinc-50" : "num text-lg font-semibold text-zinc-100"}>
+        {value}
+      </p>
+      {hint ? <p className="text-[11px] text-zinc-500">{hint}</p> : null}
     </div>
   );
 }

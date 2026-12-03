@@ -254,10 +254,23 @@ def _tail(path: Path, n: int = 40) -> list[str]:
         ln = re.sub(r"[\w.+-]+@[\w-]+\.[\w.]+", "<email>", ln)
         ln = re.sub(r"[\x00-\x08\x0b-\x1f\x7f]", "", ln)[:220]
         size += len(ln) + 1
-        if size > 2600:
+        if size > 2200:
             break
         out.append(ln)
     return out[::-1]
+
+def _scan() -> dict:
+    """Compact copy of data/scan_stats.json (live job-scan numbers) for the heartbeat."""
+    try:
+        s = json.loads((DATA / "scan_stats.json").read_text())
+    except Exception:
+        return {}
+    keep = ("scannedAt", "boards", "boardsFailed", "raw", "real", "skipped", "appliable", "india", "remoteOpen")
+    out = {k: s[k] for k in keep if k in s}
+    cands = s.get("candidates") or {}
+    out["candidates"] = {cid: {k: v for k, v in row.items() if k in ("matched", "open", "applied")}
+                         for cid, row in cands.items()}
+    return out
 
 
 def heartbeat(running: bool, started: float, log_path: Path, note: str = "", state: str = "") -> None:
@@ -267,7 +280,7 @@ def heartbeat(running: bool, started: float, log_path: Path, note: str = "", sta
         "startedAt": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(started)),
         "at": int(time.time()), "note": note,
         "run": os.environ.get("JOBBOT_RUN_URL", ""),
-        "submittedCompanies": _counts(), "tail": _tail(log_path),
+        "submittedCompanies": _counts(), "scan": _scan(), "tail": _tail(log_path),
     }, separators=(",", ":"))
     _publish(f"{_topic()}-cloud", f"{body}\n{_sig(body)}")
 

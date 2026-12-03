@@ -1,4 +1,5 @@
 import { rootIsPresent } from "@/lib/paths";
+import type { ScanStats } from "@/lib/types";
 
 /**
  * Hosted (Vercel) side of the Mac link.
@@ -192,6 +193,7 @@ type Heartbeat = {
   state?: string;
   run?: string;
   submittedCompanies?: Record<string, number>;
+  scan?: ScanStats;
   tail?: string[];
 };
 const HEARTBEAT_FRESH_S = 7 * 60; // runner heartbeats every 2 min and on each submission
@@ -317,6 +319,7 @@ async function cloudState(key: string): Promise<CloudState> {
     candidate: "both",
     source: running ? "cloud" : null,
     lastRun: null,
+    scan: hb?.scan ?? null,
     cloud: hb
       ? {
           at: hb.at,
@@ -339,6 +342,12 @@ function cloudLogs(c: CloudState): string[] {
   if (hb)
     return [`[GitHub runner ${hb.note ?? ""} · ${new Date(hb.at * 1000).toISOString()} — log lines arrive with the next heartbeat (~2 min)]`];
   return ["[GitHub runner has not reported yet — a run starts within ~5 min]"];
+}
+
+function newerScan(a?: ScanStats | null, b?: ScanStats | null): ScanStats | null {
+  if (!a) return b ?? null;
+  if (!b) return a;
+  return (b.scannedAt ?? "") > (a.scannedAt ?? "") ? b : a;
 }
 
 type Handler = (req: Request) => Response | Promise<Response>;
@@ -365,13 +374,17 @@ export function withMac(handler: Handler): (req: Request) => Promise<Response> {
       if ((isApply || isStop) && res.ok) await publishControl(isStop ? "stop" : "start", key);
       if (req.method === "GET" && (path === "/api/status" || (path === "/api/logs" && url.searchParams.has("tail")))) {
         try {
-          const body = (await res.clone().json()) as { running?: boolean; status?: { running?: boolean } };
+          const body = (await res.clone().json()) as {
+            running?: boolean;
+            scan?: ScanStats | null;
+            status?: { running?: boolean };
+          };
           const macRunning = path === "/api/status" ? !!body.running : !!body.status?.running;
           if (!macRunning) {
             const c = await cloudState(key);
             if (c.running)
               return path === "/api/status"
-                ? json(c.status, c.link)
+                ? json({ ...c.status, scan: newerScan(c.status.scan as ScanStats | null, body.scan) }, c.link)
                 : json({ lines: cloudLogs(c), running: true, status: c.status }, c.link);
           }
         } catch {
