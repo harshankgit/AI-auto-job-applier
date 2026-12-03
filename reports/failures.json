@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-03 18:34:53",
+ "generated_at": "2026-12-03 19:05:07",
  "candidates": {
   "harshank": {
    "submitted": 211,
    "submitted_companies": 192,
-   "failed": 1081,
+   "failed": 1082,
    "reasons": {
     "needs_answer": 575,
     "captcha": 183,
     "form_rejected": 161,
     "error": 89,
-    "unconfirmed": 48,
+    "unconfirmed": 49,
     "closed": 24,
     "other": 1
    },
@@ -2187,6 +2187,20 @@
     }
    ],
    "failures": [
+    {
+     "company": "Allium",
+     "title": "Solutions Engineering Associate",
+     "location": "Remote",
+     "status": "ERROR",
+     "applied_at": "2026-12-03 18:49:44",
+     "url": "https://jobs.ashbyhq.com/allium/4f05bef8-d46c-4d93-8d8d-f03030bc9065",
+     "source": "ashby",
+     "score": 49.0,
+     "category": "unconfirmed",
+     "why": "Submit was clicked but the site never showed a confirmation (often an email security code / OTP step).",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Medfar",
      "title": "Software Engineer",
@@ -8156,20 +8170,6 @@
      "blocking": [
       "What is your current notice period?"
      ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Warner Music Group",
-     "title": "Backend Engineer",
-     "location": "Bangalore",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-26 09:35:37",
-     "url": "https://jobs.lever.co/wmg/bd93e552-e497-44a2-bbae-4f2dc318b2f4",
-     "source": "lever",
-     "score": 60.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
      "company_later_succeeded": false
     }
    ],

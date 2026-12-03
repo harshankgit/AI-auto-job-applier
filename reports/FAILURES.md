@@ -1,10 +1,10 @@
 # Why applications failed
 
-_Generated 2026-12-03 18:34:53_
+_Generated 2026-12-03 19:05:07_
 
 ## Harshank
 
-Submitted: **211** (192 companies) | Failed: **1081**
+Submitted: **211** (192 companies) | Failed: **1082**
 
 | Reason | Count |
 |---|---|
@@ -12,7 +12,7 @@ Submitted: **211** (192 companies) | Failed: **1081**
 | Captcha | 183 |
 | Form rejected | 161 |
 | Page error | 89 |
-| No confirmation / OTP | 48 |
+| No confirmation / OTP | 49 |
 | Job closed | 24 |
 | Other | 1 |
 

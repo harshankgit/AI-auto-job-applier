@@ -1,10 +1,10 @@
 # AI Job Application Report
 
-**Report updated (UTC):** 2026-12-03 18:34:52
-**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-03 16:52:37
+**Report updated (UTC):** 2026-12-03 19:05:07
+**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-03 18:49:44
 **Companies applied to (all candidates):** 388
 **Applications submitted (page-confirmed):** 409
-**Total attempts logged:** 2431
+**Total attempts logged:** 2432
 
 > Only applications the job site itself confirmed are counted as done.
 > Every form value came from the candidate's own resume or their
@@ -14,7 +14,7 @@
 
 | Candidate | Companies done | Applications submitted | Total attempts | Not gone through | Dry runs |
 | --- | --- | --- | --- | --- | --- |
-| **Harshank Kanungo** | **198** | 211 | 1308 | 1081 | 10 |
+| **Harshank Kanungo** | **198** | 211 | 1309 | 1082 | 10 |
 | **Divya Kanungo** | **190** | 198 | 1123 | 910 | 10 |
 
 ## Every company applied to - full details
@@ -417,7 +417,7 @@
 | [INCOMPLETE] FAILED_VALIDATION | 1318 | Form asked something we had no resume fact for - not submitted |
 | [APPLIED] SUBMITTED | 409 | Application sent and confirmed by the company's site |
 | [CAPTCHA] CAPTCHA_BLOCKED | 383 | Form was filled but a captcha needs a human to clear it |
-| [ERROR] ERROR | 243 | Technical failure - not submitted |
+| [ERROR] ERROR | 244 | Technical failure - not submitted |
 | [CLOSED] CLOSED | 45 | Posting was closed by the time we opened it |
 | [DRY RUN] SKIPPED | 20 | Dry run - filled but deliberately not submitted |
 | [DUPLICATE] ALREADY_APPLIED | 11 | Company site says this candidate already applied |
@@ -443,7 +443,7 @@
 | Experience | 3 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2024) |
 
-### Companies done: 198 (217 applications out of 1308 attempts)
+### Companies done: 198 (217 applications out of 1309 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1097,7 +1097,7 @@
 - **TexAu**: shtra 401107, India Frontend Developer Application submitted! Your application for Frontend Developer at TexAu has been submitted successfully. You’ll receive a confirmation email shortly. powered
 - **Vultr**: plication Success Your application was successfully submitted. Powered by Privacy PolicySecurityVulnerability Disclosure
 
-### Attempts that did not go through (1091)
+### Attempts that did not go through (1092)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2192,6 +2192,7 @@
 | 2026-12-03 15:44:30 | HackerRank | Software Engineer | Kurnool, AP, India (Remote) | [LOGIN] LOGIN_REQUIRED | needs an online assessment on a partner site (e.g. a HackerRank test) before the application can be submitted - the candidate must do it | 0 | - | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/HackerRank/743999791095679) | assessment-HackerRank.png |
 | 2026-12-03 15:49:40 | Medfar | Software Engineer | Visakhapatnam, Andhra Pradesh, India (Remote) | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: Postal code / zip code* | 7 | Upload profile image (photo/image upload - the resume PDF does not belong here), Postal code / zip code* (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/MEDFAR/744000157988585) | missing-MEDFAR.png |
 | 2026-12-03 15:54:54 | Medfar | Software Engineer | Visakhapatnam, Andhra Pradesh, India (Remote) | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: Postal code / zip code* | 7 | Upload profile image (photo/image upload - the resume PDF does not belong here), Postal code / zip code* (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/MEDFAR/744000157988585) | missing-MEDFAR.png |
+| 2026-12-03 18:49:44 | Allium | Solutions Engineering Associate | Remote | [ERROR] ERROR | clicked submit but the page never confirmed - treating as NOT submitted | 8 | - | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/allium/4f05bef8-d46c-4d93-8d8d-f03030bc9065/application) | after-allium-4f05bef8-d46c-4d93-8d8d-f03030bc9065.png |
 
 ### Companies touched for this candidate
 
@@ -2438,6 +2439,7 @@
 | Growly | ashby | no | 2 | 0 | not yet |
 | Egen | lever | no | 2 | 0 | not yet |
 | Zeely Inc. | ashby | no | 2 | 0 | not yet |
+| Allium | ashby | no | 2 | 0 | not yet |
 | Entefy | lever | no | 2 | 0 | not yet |
 | MCA Connect | lever | no | 2 | 0 | not yet |
 | Realm | ashby | no | 2 | 1 | DONE |
@@ -2543,7 +2545,6 @@
 | Gravie | ashby | no | 1 | 1 | DONE |
 | Partisia Blockchain Applications | ashby | no | 1 | 1 | DONE |
 | Reliable Robotics Corporation | ashby | no | 1 | 1 | DONE |
-| Allium | ashby | no | 1 | 0 | not yet |
 | Marqeta | ashby | no | 1 | 1 | DONE |
 | AeroVect | ashby | no | 1 | 1 | DONE |
 | SGNL.ai | ashby | no | 1 | 1 | DONE |
