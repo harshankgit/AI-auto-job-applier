@@ -14,6 +14,7 @@ rules:
   - {match: ["primary skillset", "primary skill set", "primary stack", "primary tech stack", "core skillset"], answer: "Fullstack"}
   - {match: ["associates from", "connected with any", "associated with", "worked with us earlier", "applied to us earlier", "employed with us earlier"], answer: "No"}
   - {match: ["other offer", "offer in hand", "offers in hand", "holding any offer", "holding an offer"], answer: "No"}
+  - {match: ["prior applications", "prior application", "previously applied", "applied before", "applied with us", "applied for a position with us", "submitted any applications"], answer: "No"}
   - {match: ["pan card", "pan number", "aadhaar", "aadhar", "passport number", "national id"], answer: "Will share during onboarding"}
   - {match: ["consent to", "automated solution", "automated decision"], answer: "Yes"}
   - {match: ["your qualification", "qualification?", "qualification"], answer: "ANSWER_EDUCATION"}
