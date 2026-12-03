@@ -94,7 +94,7 @@ def _candidates() -> dict[str, list[tuple[str, str]]]:
     sr += _sr_search_tokens()
     # Companies currently hiring on LinkedIn for the candidates' stack: try
     # their own ATS boards (we apply on the company's own careers form).
-    li = [(t, n) for n in _linkedin_companies() for t in _tokens(n)]
+    li = [(t, n) for n in _linkedin_companies() + _himalayas_companies() for t in _tokens(n)]
     pairs += [p for p in li if p not in pairs]
     sr += [(t, n) for t, n in li if t == n.replace(" ", "").replace(".", "")]
     return {
@@ -209,6 +209,46 @@ def _linkedin_companies(budget_s: float = 900) -> list[str]:
     except Exception:
         pass
     # Strip legal suffixes so 'Virtana Corp.' -> 'Virtana'.
+    out = []
+    for n in names:
+        n = re.sub(r"[,.]?\s+(pvt\.?|private|ltd\.?|limited|inc\.?|llc|llp|corp\.?|corporation|gmbh|plc|technologies|solutions)\b.*$", "", n, flags=re.I).strip()
+        if 2 <= len(n) <= 40:
+            out.append(n)
+    return list(dict.fromkeys(out))
+
+
+_HIM_KEYWORDS = (
+    "react", "node", "full stack", "frontend", "javascript", "typescript",
+    "next.js", "mern", "web developer", "software engineer", "backend",
+)
+
+
+def _himalayas_companies(pages: int = 8) -> list[str]:
+    """Companies with remote jobs open to India on Himalayas' public job API
+    (no login). Their job pages sit behind Cloudflare, so we only take the
+    company names and look for their own ATS boards."""
+    import re
+
+    import httpx
+
+    names: dict[str, None] = {}
+    try:
+        with httpx.Client(headers={"User-Agent": "Mozilla/5.0"}, timeout=20) as c:
+            for kw in _HIM_KEYWORDS:
+                for page in range(1, pages + 1):
+                    r = c.get("https://himalayas.app/jobs/api/search",
+                              params={"q": kw, "country": "India", "page": page})
+                    if r.status_code != 200:
+                        break
+                    jobs = r.json().get("jobs") or []
+                    for j in jobs:
+                        if j.get("companyName"):
+                            names[j["companyName"].strip()] = None
+                    if len(jobs) < 20:
+                        break
+                    time.sleep(0.3)
+    except Exception:
+        pass
     out = []
     for n in names:
         n = re.sub(r"[,.]?\s+(pvt\.?|private|ltd\.?|limited|inc\.?|llc|llp|corp\.?|corporation|gmbh|plc|technologies|solutions)\b.*$", "", n, flags=re.I).strip()
