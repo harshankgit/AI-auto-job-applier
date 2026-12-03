@@ -1,10 +1,10 @@
 # AI Job Application Report
 
-**Report updated (UTC):** 2026-12-03 02:58:02
-**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-02 11:59:55
-**Companies applied to (all candidates):** 343
-**Applications submitted (page-confirmed):** 364
-**Total attempts logged:** 2350
+**Report updated (UTC):** 2026-12-03 03:29:01
+**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-03 03:14:44
+**Companies applied to (all candidates):** 354
+**Applications submitted (page-confirmed):** 375
+**Total attempts logged:** 2372
 
 > Only applications the job site itself confirmed are counted as done.
 > Every form value came from the candidate's own resume or their
@@ -14,8 +14,8 @@
 
 | Candidate | Companies done | Applications submitted | Total attempts | Not gone through | Dry runs |
 | --- | --- | --- | --- | --- | --- |
-| **Harshank Kanungo** | **175** | 188 | 1264 | 1060 | 10 |
-| **Divya Kanungo** | **168** | 176 | 1086 | 895 | 10 |
+| **Harshank Kanungo** | **180** | 193 | 1275 | 1066 | 10 |
+| **Divya Kanungo** | **174** | 182 | 1097 | 900 | 10 |
 
 ## Every company applied to - full details
 
@@ -364,22 +364,33 @@
 | 341 | Divya Kanungo | **Telliant Systems India Private Limited** | Software Engineer -  C#, Angular JS, SQL, Jquery, JavaScript | Chennai, TN, India | Tech | 2026-12-02 11:08:46 | divyakanungo008@gmail.com | +91 9109625701 | Gurugram, Haryana, India | https://linkedin.com/in/divya-kanungo-29b407339 | - | `Divya_Kanungo_MERN_Stack_Developer.pdf` (attached) | 11 | [APPLIED] SUBMITTED | [open](https://jobs.smartrecruiters.com/TelliantSystemsIndiaPrivateLimited/743999667139399) |
 | 342 | Harshank Kanungo | **Vyapar.in** | Javascript Engineer | Bangalore, Karnataka, India | Tech | 2026-12-02 11:09:07 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `Harshank_Kanungo_Full_Stack_Developer_ATS.pdf` (attached) | 11 | [APPLIED] SUBMITTED | [open](https://jobs.smartrecruiters.com/Vyaparin/743999699379255) |
 | 343 | Divya Kanungo | **Vyapar.in** | Javascript Engineer | Bangalore, Karnataka, India | Tech | 2026-12-02 11:09:07 | divyakanungo008@gmail.com | +91 9109625701 | Gurugram, Haryana, India | https://linkedin.com/in/divya-kanungo-29b407339 | - | `Divya_Kanungo_MERN_Stack_Developer.pdf` (attached) | 11 | [APPLIED] SUBMITTED | [open](https://jobs.smartrecruiters.com/Vyaparin/743999699379255) |
+| 344 | Harshank Kanungo | **QAD, Inc.** | Software / Full Stack Engineer (Extension Platform) | Pune, , India | Tech | 2026-12-03 03:03:11 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `Harshank_Kanungo_Full_Stack_Developer_ATS.pdf` (attached) | 16 | [APPLIED] SUBMITTED | [open](https://jobs.smartrecruiters.com/QADInc/744000160141899) |
+| 345 | Divya Kanungo | **R.S.Consultants** | Frontend Developer - Vue.JS | Pune, MH, India | Tech | 2026-12-03 03:03:25 | divyakanungo008@gmail.com | +91 9109625701 | Gurugram, Haryana, India | https://linkedin.com/in/divya-kanungo-29b407339 | - | `Divya_Kanungo_MERN_Developer_Resume.pdf` (attached) | 11 | [APPLIED] SUBMITTED | [open](https://jobs.smartrecruiters.com/RSConsultants/743999890489004) |
+| 346 | Divya Kanungo | **Smiths Group** | Software Engineer | Bengaluru, KA, India | Tech | 2026-12-03 03:04:11 | divyakanungo008@gmail.com | +91 9109625701 | Gurugram, Haryana, India | https://linkedin.com/in/divya-kanungo-29b407339 | - | `Divya_Kanungo_MERN_Developer_Resume.pdf` (attached) | 20 | [APPLIED] SUBMITTED | [open](https://jobs.smartrecruiters.com/SmithsGroup2/744000155409179) |
+| 347 | Divya Kanungo | **QAD, Inc.** | Software / Full Stack Engineer (Extension Platform) | Pune, , India | Tech | 2026-12-03 03:04:37 | divyakanungo008@gmail.com | +91 9109625701 | Gurugram, Haryana, India | https://linkedin.com/in/divya-kanungo-29b407339 | - | `Divya_Kanungo_MERN_Developer_Resume.pdf` (attached) | 16 | [APPLIED] SUBMITTED | [open](https://jobs.smartrecruiters.com/QADInc/744000160141899) |
+| 348 | Divya Kanungo | **HAMMOQ** | MERN Stack Developer | Indore, MP, India | Tech | 2026-12-03 03:04:58 | divyakanungo008@gmail.com | +91 9109625701 | Gurugram, Haryana, India | https://linkedin.com/in/divya-kanungo-29b407339 | - | `Divya_Kanungo_MERN_Developer_Resume.pdf` (attached) | 11 | [APPLIED] SUBMITTED | [open](https://jobs.smartrecruiters.com/HAMMOQ/744000156763224) |
+| 349 | Harshank Kanungo | **R.S.Consultants** | Frontend Developer - Vue.JS | Pune, MH, India | Tech | 2026-12-03 03:05:17 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `Harshank_Kanungo_Full_Stack_Developer_ATS.pdf` (attached) | 11 | [APPLIED] SUBMITTED | [open](https://jobs.smartrecruiters.com/RSConsultants/743999890489004) |
+| 350 | Harshank Kanungo | **Smiths Group** | Software Engineer | Bengaluru, KA, India | Tech | 2026-12-03 03:06:03 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `Harshank_Kanungo_Full_Stack_Developer_ATS.pdf` (attached) | 20 | [APPLIED] SUBMITTED | [open](https://jobs.smartrecruiters.com/SmithsGroup2/744000155409179) |
+| 351 | Divya Kanungo | **Fastjobs.io** | Backend Developer | Ahemdabad, MH, India | Tech | 2026-12-03 03:06:14 | divyakanungo008@gmail.com | +91 9109625701 | Gurugram, Haryana, India | https://linkedin.com/in/divya-kanungo-29b407339 | - | `Divya_Kanungo_MERN_Developer_Resume.pdf` (attached) | 11 | [APPLIED] SUBMITTED | [open](https://jobs.smartrecruiters.com/Fastjobsio1/743999833232548) |
+| 352 | Harshank Kanungo | **Fastjobs.io** | Backend Developer | Ahemdabad, MH, India | Tech | 2026-12-03 03:09:48 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `Harshank_Kanungo_Full_Stack_Developer_ATS.pdf` (attached) | 11 | [APPLIED] SUBMITTED | [open](https://jobs.smartrecruiters.com/Fastjobsio1/743999833232548) |
+| 353 | Divya Kanungo | **Sia** | Generative AI Engineer | Mumbai, Maharashtra, India | Tech | 2026-12-03 03:12:33 | divyakanungo008@gmail.com | +91 9109625701 | Gurugram, Haryana, India | https://linkedin.com/in/divya-kanungo-29b407339 | - | `Divya_Kanungo_MERN_Developer_Resume.pdf` (attached) | 21 | [APPLIED] SUBMITTED | [open](https://jobs.smartrecruiters.com/Sia/744000152082359) |
+| 354 | Harshank Kanungo | **Sia** | Generative AI Engineer | Mumbai, Maharashtra, India | Tech | 2026-12-03 03:14:44 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `Harshank_Kanungo_Full_Stack_Developer_ATS.pdf` (attached) | 21 | [APPLIED] SUBMITTED | [open](https://jobs.smartrecruiters.com/Sia/744000152082359) |
 
 ## Outcome summary (all runs)
 
 | Outcome | Count | Meaning |
 | --- | --- | --- |
-| [INCOMPLETE] FAILED_VALIDATION | 1294 | Form asked something we had no resume fact for - not submitted |
+| [INCOMPLETE] FAILED_VALIDATION | 1299 | Form asked something we had no resume fact for - not submitted |
 | [CAPTCHA] CAPTCHA_BLOCKED | 381 | Form was filled but a captcha needs a human to clear it |
-| [APPLIED] SUBMITTED | 364 | Application sent and confirmed by the company's site |
-| [ERROR] ERROR | 235 | Technical failure - not submitted |
+| [APPLIED] SUBMITTED | 375 | Application sent and confirmed by the company's site |
+| [ERROR] ERROR | 241 | Technical failure - not submitted |
 | [CLOSED] CLOSED | 45 | Posting was closed by the time we opened it |
 | [DRY RUN] SKIPPED | 20 | Dry run - filled but deliberately not submitted |
 | [DUPLICATE] ALREADY_APPLIED | 11 | Company site says this candidate already applied |
 
 ---
 
-## Harshank Kanungo - 175 companies done
+## Harshank Kanungo - 180 companies done
 
 ### Contact details used on every form
 
@@ -397,7 +408,7 @@
 | Experience | 3 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2024) |
 
-### Companies done: 175 (194 applications out of 1264 attempts)
+### Companies done: 180 (199 applications out of 1275 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -595,6 +606,11 @@
 | 192 | 2026-12-02 11:08:25 | **Vivify Healthcare Pvt. Ltd.** | Software Engineer - Trainee | VISAKHAPATNAM, ANDHRA PRADESH, India | smartrecruiters | Tech | 63 | attached | 17 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.smartrecruiters.com/VivifyHealthcarePvtLtd/744000062986529) |
 | 193 | 2026-12-02 11:08:46 | **Telliant Systems India Private Limited** | Software Engineer -  C#, Angular JS, SQL, Jquery, JavaScript | Chennai, TN, India | smartrecruiters | Tech | 60 | attached | 11 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.smartrecruiters.com/TelliantSystemsIndiaPrivateLimited/743999667139399) |
 | 194 | 2026-12-02 11:09:07 | **Vyapar.in** | Javascript Engineer | Bangalore, Karnataka, India | smartrecruiters | Tech | 60 | attached | 11 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.smartrecruiters.com/Vyaparin/743999699379255) |
+| 195 | 2026-12-03 03:03:11 | **QAD, Inc.** | Software / Full Stack Engineer (Extension Platform) | Pune, , India | smartrecruiters | Tech | 55 | attached | 16 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.smartrecruiters.com/QADInc/744000160141899) |
+| 196 | 2026-12-03 03:05:17 | **R.S.Consultants** | Frontend Developer - Vue.JS | Pune, MH, India | smartrecruiters | Tech | 55 | attached | 11 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.smartrecruiters.com/RSConsultants/743999890489004) |
+| 197 | 2026-12-03 03:06:03 | **Smiths Group** | Software Engineer | Bengaluru, KA, India | smartrecruiters | Tech | 55 | attached | 20 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.smartrecruiters.com/SmithsGroup2/744000155409179) |
+| 198 | 2026-12-03 03:09:48 | **Fastjobs.io** | Backend Developer | Ahemdabad, MH, India | smartrecruiters | Tech | 55 | attached | 11 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.smartrecruiters.com/Fastjobsio1/743999833232548) |
+| 199 | 2026-12-03 03:14:44 | **Sia** | Generative AI Engineer | Mumbai, Maharashtra, India | smartrecruiters | Tech | 44 | attached | 21 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.smartrecruiters.com/Sia/744000152082359) |
 
 #### Why each of those jobs was chosen
 
@@ -792,6 +808,11 @@
 192. **Vivify Healthcare Pvt. Ltd. - Software Engineer - Trainee** (score 63): core role match 'software engineer'; AI role keyword 'ai'; India location (VISAKHAPATNAM, ANDHRA PRADESH, India)
 193. **Telliant Systems India Private Limited - Software Engineer -  C#, Angular JS, SQL, Jquery, JavaScript** (score 60): core role match 'software engineer'; 1 resume skills in posting (javascript); India location (Chennai, TN, India)
 194. **Vyapar.in - Javascript Engineer** (score 60): core role match 'javascript'; 1 resume skills in posting (javascript); India location (Bangalore, Karnataka, India)
+195. **QAD, Inc. - Software / Full Stack Engineer (Extension Platform)** (score 55): core role match 'full stack'; India location (Pune, , India)
+196. **R.S.Consultants - Frontend Developer - Vue.JS** (score 55): core role match 'frontend'; India location (Pune, MH, India)
+197. **Smiths Group - Software Engineer** (score 55): core role match 'software engineer'; India location (Bengaluru, KA, India)
+198. **Fastjobs.io - Backend Developer** (score 55): core role match 'backend'; India location (Ahemdabad, MH, India)
+199. **Sia - Generative AI Engineer** (score 44): adjacent role 'ai engineer'; AI role keyword 'ai'; India location (Mumbai, Maharashtra, India)
 
 #### Confirmation text shown by the company site
 
@@ -982,8 +1003,13 @@
 - **Vivify Healthcare Pvt. Ltd.**: RADESH, in Software Engineer - Trainee Application submitted! Your application for Software Engineer - Trainee at Vivify Healthcare Pvt. Ltd. has been submitted successfully. You’ll receive a confir
 - **Telliant Systems India Private Limited**: C#, Angular JS, SQL, Jquery, JavaScript Application submitted! Your application for Software Engineer - C#, Angular JS, SQL, Jquery, JavaScript at Telliant Systems India Private Limited has been subm
 - **Vyapar.in**: , Karnataka, India Javascript Engineer Application submitted! Your application for Javascript Engineer at Vyapar.in has been submitted successfully. You’ll receive a confirmation email shortly. pow
+- **QAD, Inc.**: ull Stack Engineer (Extension Platform) Application submitted! Your application for Software / Full Stack Engineer (Extension Platform) at QAD, Inc. has been submitted successfully. You’ll receive a
+- **R.S.Consultants**: tra, India Frontend Developer - Vue.JS Application submitted! Your application for Frontend Developer - Vue.JS at R.S.Consultants has been submitted successfully. You’ll receive a confirmation email
+- **Smiths Group**: ru, Karnataka, India Software Engineer Application submitted! Your application for Software Engineer at Smiths Detection has been submitted successfully. You’ll receive a confirmation email shortly.
+- **Fastjobs.io**: Ahemdabad, MH, India Backend Developer Application submitted! Your application for Backend Developer at Fastjobs.io has been submitted successfully. You’ll receive a confirmation email shortly. pow
+- **Sia**: arashtra, India Generative AI Engineer Application submitted! Your application for Generative AI Engineer at Sia has been submitted successfully. You’ll receive a confirmation email shortly. powere
 
-### Attempts that did not go through (1070)
+### Attempts that did not go through (1076)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2057,6 +2083,12 @@
 | 2026-12-02 11:10:48 | Sia | Generative AI Engineer | Mumbai, Maharashtra, India | [ERROR] ERROR | no form fields found on the apply page (form found in embedded frame: https://geo.captcha-delivery.com/captcha/?initialCid=AHrlqAAAAAMAPTGK7-xg8t8ArLbVCA%3D%3D& | 0 | - | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/Sia/744000152082359) | noform-Sia.png |
 | 2026-12-02 11:59:18 | CRUX | Full Stack Developer .Net + React | Chennai, Tamil Nadu, India | [ERROR] ERROR | clicked submit but the page never confirmed - treating as NOT submitted | 11 | Upload profile image (photo/image upload - the resume PDF does not belong here), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/CRUX1/744000111370615) | after-CRUX1-744000111370615.png |
 | 2026-12-02 11:59:55 | Crux | AI Product Engineer | Remote (US) | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: Please check any of the boxes that describe your skill set: - Experience building AI agents,  | 9 | Please check any of the boxes that describe your skill set: - Experience building AI agents (brain: no resume fact or job fact grounds this question), Please check any of the boxes that describe your skill set: - Experience building engineering teams from 0 to 1 (brain: no resume fact or job fact grounds this question), Please check any of the boxes that describe your skill set: - Familiarity with modern AI tooling & frameworks (LangChain, LlamaIndex, etc.) (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/cruxclimate/de7fb381-026b-420a-8366-f04dffd64f61/application) | missing-cruxclimate.png |
+| 2026-12-03 03:01:36 | KITS Pvt Ltd | Full Stack Developer with Laravel + Angular - Goa - 2.5 - 8 years | Margaon \| Mumbai, Goa, India (Remote) | [ERROR] ERROR | clicked submit but the page never confirmed - treating as NOT submitted | 11 | Upload profile image (photo/image upload - the resume PDF does not belong here), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/KITSPvtLtd/743999725932952) | after-KITSPvtLtd-743999725932952.png |
+| 2026-12-03 03:01:37 | HAMMOQ | MERN Stack Developer | Indore, MP, India | [ERROR] ERROR | clicked submit but the page never confirmed - treating as NOT submitted | 11 | Upload profile image (photo/image upload - the resume PDF does not belong here), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/HAMMOQ/744000156763224) | after-HAMMOQ-744000156763224.png |
+| 2026-12-03 03:04:57 | LinkedIn | Software Engineer - Fullstack (GTM) | Bengaluru, KA, India | [INCOMPLETE] FAILED_VALIDATION | step 2: required questions we have no resume fact or confirmed answer for: Do you currently or have you previously worked at LinkedIn or Microsoft in any capaci | 16 | Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Do you currently or have you previously worked at LinkedIn or Microsoft in any capacity? (Select all that apply) (could not set) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/LinkedIn3/744000164722739) | missing-LinkedIn3.png |
+| 2026-12-03 03:07:46 | SAP IT Business Systeme | Application Engineering Specialist - AI & Full Stack ( 4 to 7 Years ) | Bangalore, , India | [ERROR] ERROR | clicked submit but the page never confirmed - treating as NOT submitted | 19 | Upload profile image (photo/image upload - the resume PDF does not belong here), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Please enter SAP Program Code (brain: no resume fact or job fact grounds this question), Do you need any accommodations for the interview process? (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000161065388) | after-SAPITBusinessSysteme-744000161065388.png |
+| 2026-12-03 03:09:28 | NECSWS | Software Engineer - Full Stack Developer (Java+React) | Pune, MH, India | [ERROR] ERROR | clicked submit but the page never confirmed - treating as NOT submitted | 14 | Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Do you have a valid passport? (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/NECSWS/744000152589569) | after-NECSWS-744000152589569.png |
+| 2026-12-03 03:13:07 | LinkedIn | Software Engineer - Fullstack (GTM) | Bengaluru, KA, India | [INCOMPLETE] FAILED_VALIDATION | step 2: required questions we have no resume fact or confirmed answer for: Do you currently or have you previously worked at LinkedIn or Microsoft in any capaci | 16 | Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Do you currently or have you previously worked at LinkedIn or Microsoft in any capacity? (Select all that apply) (could not set) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/LinkedIn3/744000164722739) | missing-LinkedIn3.png |
 
 ### Companies touched for this candidate
 
@@ -2149,6 +2181,10 @@
 | Vesta Innovations Inc. | ashby | no | 4 | 0 | not yet |
 | Breakmark | ashby | no | 4 | 1 | DONE |
 | HackerRank | smartrecruiters | no | 4 | 0 | not yet |
+| Fastjobs.io | smartrecruiters | no | 4 | 1 | DONE |
+| SAP IT Business Systeme | smartrecruiters | no | 4 | 0 | not yet |
+| NECSWS | smartrecruiters | no | 4 | 0 | not yet |
+| LinkedIn | smartrecruiters | no | 4 | 0 | not yet |
 | Dust | ashby | no | 3 | 0 | not yet |
 | Scale AI | greenhouse | no | 3 | 0 | not yet |
 | Unstructured | ashby | no | 3 | 1 | DONE |
@@ -2186,9 +2222,12 @@
 | Atlan | ashby | no | 3 | 0 | not yet |
 | Wonderful | ashby | no | 3 | 0 | not yet |
 | Poncho Hospitality Pvt. Ltd. | recruitee | no | 3 | 0 | not yet |
-| Fastjobs.io | smartrecruiters | no | 3 | 0 | not yet |
-| SAP IT Business Systeme | smartrecruiters | no | 3 | 0 | not yet |
-| NECSWS | smartrecruiters | no | 3 | 0 | not yet |
+| KITS Pvt Ltd | smartrecruiters | no | 3 | 0 | not yet |
+| R.S.Consultants | smartrecruiters | no | 3 | 1 | DONE |
+| Smiths Group | smartrecruiters | no | 3 | 1 | DONE |
+| HAMMOQ | smartrecruiters | no | 3 | 0 | not yet |
+| QAD, Inc. | smartrecruiters | no | 3 | 1 | DONE |
+| Sia | smartrecruiters | no | 3 | 1 | DONE |
 | Starburst | greenhouse | no | 2 | 0 | not yet |
 | Coinbase | greenhouse | no | 2 | 0 | not yet |
 | Databricks | greenhouse | no | 2 | 0 | not yet |
@@ -2320,14 +2359,7 @@
 | Eurofins | smartrecruiters | no | 2 | 1 | DONE |
 | OakNorth | ashby | no | 2 | 1 | DONE |
 | Cyberhaven | ashby | no | 2 | 2 | DONE |
-| KITS Pvt Ltd | smartrecruiters | no | 2 | 0 | not yet |
-| LinkedIn | smartrecruiters | no | 2 | 0 | not yet |
-| R.S.Consultants | smartrecruiters | no | 2 | 0 | not yet |
-| Smiths Group | smartrecruiters | no | 2 | 0 | not yet |
-| HAMMOQ | smartrecruiters | no | 2 | 0 | not yet |
-| QAD, Inc. | smartrecruiters | no | 2 | 0 | not yet |
 | MicroStrategy | smartrecruiters | no | 2 | 0 | not yet |
-| Sia | smartrecruiters | no | 2 | 0 | not yet |
 | LangChain | ashby | no | 1 | 1 | DONE |
 | Baseten | ashby | no | 1 | 0 | not yet |
 | Mercury | greenhouse | no | 1 | 0 | not yet |
@@ -2452,7 +2484,7 @@
 
 ---
 
-## Divya Kanungo - 168 companies done
+## Divya Kanungo - 174 companies done
 
 ### Contact details used on every form
 
@@ -2470,7 +2502,7 @@
 | Experience | 1 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2026) |
 
-### Companies done: 168 (181 applications out of 1086 attempts)
+### Companies done: 174 (187 applications out of 1097 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2655,6 +2687,12 @@
 | 179 | 2026-12-02 11:07:23 | **Cogitate Technology** | Dotnet Fullstack Developer-With Product based Company | Navi Mumbai, MH, India | smartrecruiters | Tech | 55 | attached | 15 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.smartrecruiters.com/CogitateTechnology/743999990837475) |
 | 180 | 2026-12-02 11:08:46 | **Telliant Systems India Private Limited** | Software Engineer -  C#, Angular JS, SQL, Jquery, JavaScript | Chennai, TN, India | smartrecruiters | Tech | 60 | attached | 11 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.smartrecruiters.com/TelliantSystemsIndiaPrivateLimited/743999667139399) |
 | 181 | 2026-12-02 11:09:07 | **Vyapar.in** | Javascript Engineer | Bangalore, Karnataka, India | smartrecruiters | Tech | 60 | attached | 11 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.smartrecruiters.com/Vyaparin/743999699379255) |
+| 182 | 2026-12-03 03:03:25 | **R.S.Consultants** | Frontend Developer - Vue.JS | Pune, MH, India | smartrecruiters | Tech | 55 | attached | 11 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.smartrecruiters.com/RSConsultants/743999890489004) |
+| 183 | 2026-12-03 03:04:11 | **Smiths Group** | Software Engineer | Bengaluru, KA, India | smartrecruiters | Tech | 55 | attached | 20 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.smartrecruiters.com/SmithsGroup2/744000155409179) |
+| 184 | 2026-12-03 03:04:37 | **QAD, Inc.** | Software / Full Stack Engineer (Extension Platform) | Pune, , India | smartrecruiters | Tech | 55 | attached | 16 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.smartrecruiters.com/QADInc/744000160141899) |
+| 185 | 2026-12-03 03:04:58 | **HAMMOQ** | MERN Stack Developer | Indore, MP, India | smartrecruiters | Tech | 55 | attached | 11 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.smartrecruiters.com/HAMMOQ/744000156763224) |
+| 186 | 2026-12-03 03:06:14 | **Fastjobs.io** | Backend Developer | Ahemdabad, MH, India | smartrecruiters | Tech | 55 | attached | 11 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.smartrecruiters.com/Fastjobsio1/743999833232548) |
+| 187 | 2026-12-03 03:12:33 | **Sia** | Generative AI Engineer | Mumbai, Maharashtra, India | smartrecruiters | Tech | 44 | attached | 21 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.smartrecruiters.com/Sia/744000152082359) |
 
 #### Why each of those jobs was chosen
 
@@ -2839,6 +2877,12 @@
 179. **Cogitate Technology - Dotnet Fullstack Developer-With Product based Company** (score 55): core role match 'fullstack'; India location (Navi Mumbai, MH, India)
 180. **Telliant Systems India Private Limited - Software Engineer -  C#, Angular JS, SQL, Jquery, JavaScript** (score 60): core role match 'software engineer'; 1 resume skills in posting (javascript); India location (Chennai, TN, India)
 181. **Vyapar.in - Javascript Engineer** (score 60): core role match 'javascript'; 1 resume skills in posting (javascript); India location (Bangalore, Karnataka, India)
+182. **R.S.Consultants - Frontend Developer - Vue.JS** (score 55): core role match 'frontend'; India location (Pune, MH, India)
+183. **Smiths Group - Software Engineer** (score 55): core role match 'software engineer'; India location (Bengaluru, KA, India)
+184. **QAD, Inc. - Software / Full Stack Engineer (Extension Platform)** (score 55): core role match 'full stack'; India location (Pune, , India)
+185. **HAMMOQ - MERN Stack Developer** (score 55): core role match 'mern'; India location (Indore, MP, India)
+186. **Fastjobs.io - Backend Developer** (score 55): core role match 'backend'; India location (Ahemdabad, MH, India)
+187. **Sia - Generative AI Engineer** (score 44): adjacent role 'ai engineer'; AI role keyword 'ai'; India location (Mumbai, Maharashtra, India)
 
 #### Confirmation text shown by the company site
 
@@ -3018,8 +3062,14 @@
 - **Cogitate Technology**: ck Developer-With Product based Company Application submitted! Your application for Dotnet Fullstack Developer-With Product based Company at Cogitate Technology has been submitted successfully. You’l
 - **Telliant Systems India Private Limited**: C#, Angular JS, SQL, Jquery, JavaScript Application submitted! Your application for Software Engineer - C#, Angular JS, SQL, Jquery, JavaScript at Telliant Systems India Private Limited has been subm
 - **Vyapar.in**: , Karnataka, India Javascript Engineer Application submitted! Your application for Javascript Engineer at Vyapar.in has been submitted successfully. You’ll receive a confirmation email shortly. pow
+- **R.S.Consultants**: tra, India Frontend Developer - Vue.JS Application submitted! Your application for Frontend Developer - Vue.JS at R.S.Consultants has been submitted successfully. You’ll receive a confirmation email
+- **Smiths Group**: ru, Karnataka, India Software Engineer Application submitted! Your application for Software Engineer at Smiths Detection has been submitted successfully. You’ll receive a confirmation email shortly.
+- **QAD, Inc.**: ull Stack Engineer (Extension Platform) Application submitted! Your application for Software / Full Stack Engineer (Extension Platform) at QAD, Inc. has been submitted successfully. You’ll receive a
+- **HAMMOQ**: ya Pradesh, India MERN Stack Developer Application submitted! Your application for MERN Stack Developer at HAMMOQ has been submitted successfully. You’ll receive a confirmation email shortly. power
+- **Fastjobs.io**: Ahemdabad, MH, India Backend Developer Application submitted! Your application for Backend Developer at Fastjobs.io has been submitted successfully. You’ll receive a confirmation email shortly. pow
+- **Sia**: arashtra, India Generative AI Engineer Application submitted! Your application for Generative AI Engineer at Sia has been submitted successfully. You’ll receive a confirmation email shortly. powere
 
-### Attempts that did not go through (905)
+### Attempts that did not go through (910)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3928,6 +3978,11 @@
 | 2026-12-02 11:10:30 | Sia | Generative AI Engineer | Mumbai, Maharashtra, India | [ERROR] ERROR | no form fields found on the apply page (form found in embedded frame: https://geo.captcha-delivery.com/captcha/?initialCid=AHrlqAAAAAMA8ceOxtEzxYcArLbVCA%3D%3D& | 0 | - | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Sia/744000152082359) | noform-Sia.png |
 | 2026-12-02 11:10:44 | Sia | Generative AI Engineer | Mumbai, Maharashtra, India | [ERROR] ERROR | no form fields found on the apply page (form found in embedded frame: https://geo.captcha-delivery.com/captcha/?initialCid=AHrlqAAAAAMA8ceOxtEzxYcArLbVCA%3D%3D& | 0 | - | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Sia/744000152082359) | noform-Sia.png |
 | 2026-12-02 11:35:13 | Secfix | Backend Engineer – GTM Engineering (Fresh grad, India) | Remote - India | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: What is your final bachelor CGPA? Please convert it to the 10-point scale (e.g. 9.2 / 10). If | 8 | What is your final bachelor CGPA? Please convert it to the 10-point scale (e.g. 9.2 / 10). If you haven't graduated yet, state your current CGPA. (could not set) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/secfix/583140f4-b26c-47b4-a9be-c7a88dc3c0f5/application) | missing-secfix.png |
+| 2026-12-03 03:03:02 | LinkedIn | Software Engineer - Fullstack (GTM) | Bengaluru, KA, India | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: City* | 9 | City* (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/LinkedIn3/744000164722739) | missing-LinkedIn3.png |
+| 2026-12-03 03:03:03 | HAMMOQ | MERN Stack Developer | Indore, MP, India | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: City* | 10 | Upload profile image (photo/image upload - the resume PDF does not belong here), City* (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/HAMMOQ/744000156763224) | missing-HAMMOQ.png |
+| 2026-12-03 03:05:54 | NECSWS | Software Engineer - Full Stack Developer (Java+React) | Pune, MH, India | [ERROR] ERROR | clicked submit but the page never confirmed - treating as NOT submitted | 14 | Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Do you have a valid passport? (brain: no resume fact or job fact grounds this question) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/NECSWS/744000152589569) | after-NECSWS-744000152589569.png |
+| 2026-12-03 03:07:57 | SAP IT Business Systeme | Platform Engineering Expert | Bangalore, , India | [ERROR] ERROR | clicked submit but the page never confirmed - treating as NOT submitted | 19 | Upload profile image (photo/image upload - the resume PDF does not belong here), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Please enter SAP Program Code (brain: no resume fact or job fact grounds this question), Do you need any accommodations for the interview process? (brain: no resume fact or job fact grounds this question) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000164732279) | after-SAPITBusinessSysteme-744000164732279.png |
+| 2026-12-03 03:11:14 | LinkedIn | Software Engineer - Fullstack (GTM) | Bengaluru, KA, India | [INCOMPLETE] FAILED_VALIDATION | step 2: required questions we have no resume fact or confirmed answer for: Do you currently or have you previously worked at LinkedIn or Microsoft in any capaci | 16 | Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Do you currently or have you previously worked at LinkedIn or Microsoft in any capacity? (Select all that apply) (could not set) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/LinkedIn3/744000164722739) | missing-LinkedIn3.png |
 
 ### Companies touched for this candidate
 
@@ -4013,6 +4068,11 @@
 | PAR Technology | ashby | no | 4 | 0 | not yet |
 | Neural Concept | ashby | no | 4 | 1 | DONE |
 | Snowflake | ashby | no | 4 | 0 | not yet |
+| Fastjobs.io | smartrecruiters | no | 4 | 1 | DONE |
+| NECSWS | smartrecruiters | no | 4 | 0 | not yet |
+| SAP IT Business Systeme | smartrecruiters | no | 4 | 0 | not yet |
+| LinkedIn | smartrecruiters | no | 4 | 0 | not yet |
+| HAMMOQ | smartrecruiters | no | 4 | 1 | DONE |
 | Starburst | greenhouse | no | 3 | 0 | not yet |
 | Smallest AI | ashby | yes | 3 | 0 | not yet |
 | Agoda | greenhouse | no | 3 | 0 | not yet |
@@ -4053,9 +4113,10 @@
 | Wonderful | ashby | no | 3 | 0 | not yet |
 | Bosch Group | smartrecruiters | no | 3 | 1 | DONE |
 | Poncho Hospitality Pvt. Ltd. | recruitee | no | 3 | 0 | not yet |
-| Fastjobs.io | smartrecruiters | no | 3 | 0 | not yet |
-| NECSWS | smartrecruiters | no | 3 | 0 | not yet |
-| SAP IT Business Systeme | smartrecruiters | no | 3 | 0 | not yet |
+| R.S.Consultants | smartrecruiters | no | 3 | 1 | DONE |
+| Smiths Group | smartrecruiters | no | 3 | 1 | DONE |
+| QAD, Inc. | smartrecruiters | no | 3 | 1 | DONE |
+| Sia | smartrecruiters | no | 3 | 1 | DONE |
 | Scale AI | greenhouse | yes | 2 | 0 | not yet |
 | Suno | ashby | yes | 2 | 0 | not yet |
 | Databricks | greenhouse | yes | 2 | 0 | not yet |
@@ -4172,13 +4233,7 @@
 | Shipsy | smartrecruiters | no | 2 | 1 | DONE |
 | Eurofins | smartrecruiters | no | 2 | 1 | DONE |
 | Cyberhaven | ashby | no | 2 | 1 | DONE |
-| LinkedIn | smartrecruiters | no | 2 | 0 | not yet |
-| R.S.Consultants | smartrecruiters | no | 2 | 0 | not yet |
-| Smiths Group | smartrecruiters | no | 2 | 0 | not yet |
-| HAMMOQ | smartrecruiters | no | 2 | 0 | not yet |
-| QAD, Inc. | smartrecruiters | no | 2 | 0 | not yet |
 | MicroStrategy | smartrecruiters | no | 2 | 0 | not yet |
-| Sia | smartrecruiters | no | 2 | 0 | not yet |
 | Baseten | ashby | yes | 1 | 1 | DONE |
 | Planetscale | greenhouse | no | 1 | 0 | not yet |
 | Adyen | greenhouse | no | 1 | 1 | DONE |
