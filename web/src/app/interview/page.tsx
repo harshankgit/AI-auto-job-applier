@@ -1,15 +1,19 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import type { Question } from "@/lib/interview/bank";
+import type { Question, Topic } from "@/lib/interview/bank";
 import {
   PROFILES,
+  TOPIC_LABELS,
   buildInterview,
   gradeAnswer,
   rememberQuestions,
+  topicsFor,
   verdictFor,
+  type Difficulty,
   type Graded,
   type InterviewCandidate,
+  type InterviewMode,
   type Verdict,
 } from "@/lib/interview/engine";
 
@@ -46,16 +50,44 @@ function recognizerCtor(): (new () => Recognizer) | null {
   return w.SpeechRecognition ?? w.webkitSpeechRecognition ?? null;
 }
 
-function pickVoice(): SpeechSynthesisVoice | null {
-  if (typeof window === "undefined" || !window.speechSynthesis) return null;
-  const voices = window.speechSynthesis.getVoices();
-  return (
-    voices.find((v) => v.lang === "en-IN") ??
-    voices.find((v) => /google.*english/i.test(v.name) && v.lang.startsWith("en")) ??
-    voices.find((v) => v.lang.startsWith("en-GB")) ??
-    voices.find((v) => v.lang.startsWith("en")) ??
-    null
-  );
+const JUNK_VOICE = /compact|novelty|bells|boing|bubbles|cellos|whisper|zarvox|trinoids|bad news|good news|organ|jester|superstar|albert|fred|junior|ralph|kathy|wobble|grandma|grandpa|eddy|flo|reed|rocko|sandy|shelley/i;
+
+/** English voices, best-sounding first (natural/online voices, then Google, then Indian English). */
+function englishVoices(): SpeechSynthesisVoice[] {
+  if (typeof window === "undefined" || !window.speechSynthesis) return [];
+  const score = (v: SpeechSynthesisVoice) => {
+    let s = 0;
+    if (/natural|online|neural|premium|enhanced/i.test(v.name)) s += 40;
+    if (/google/i.test(v.name)) s += 25;
+    if (v.lang === "en-IN") s += 20;
+    if (/^en-(US|GB)/i.test(v.lang)) s += 10;
+    if (JUNK_VOICE.test(v.name)) s -= 100;
+    return s;
+  };
+  return window.speechSynthesis
+    .getVoices()
+    .filter((v) => v.lang.toLowerCase().startsWith("en"))
+    .sort((a, b) => score(b) - score(a));
+}
+
+function pickVoice(name?: string): SpeechSynthesisVoice | null {
+  const voices = englishVoices();
+  return (name ? voices.find((v) => v.name === name) : undefined) ?? voices[0] ?? null;
+}
+
+/** Chrome cuts long utterances off after ~15 s, so speak sentence by sentence. */
+function splitSpeech(text: string): string[] {
+  const sentences = text.replace(/\s+/g, " ").trim().split(/(?<=[.!?])\s+/);
+  const out: string[] = [];
+  let cur = "";
+  for (const s of sentences) {
+    if (cur && (cur + " " + s).length > 170) {
+      out.push(cur);
+      cur = s;
+    } else cur = cur ? `${cur} ${s}` : s;
+  }
+  if (cur) out.push(cur);
+  return out.length ? out : [text];
 }
 
 function loadHistory(): HistoryRow[] {
@@ -81,12 +113,24 @@ export default function InterviewPage() {
   const [toast, setToast] = useState<string | null>(null);
   const [speaking, setSpeaking] = useState(false);
   const [listening, setListening] = useState(false);
-  const [left, setLeft] = useState(0);
+  const [elapsed, setElapsed] = useState(0);
   const [error, setError] = useState<string | null>(null);
   const [terminated, setTerminated] = useState(false);
   const [history, setHistory] = useState<HistoryRow[]>([]);
   const [fullscreen, setFullscreen] = useState(false);
   const [micSupported, setMicSupported] = useState(true);
+  const [mode, setMode] = useState<InterviewMode>("mixed");
+  const [difficulty, setDifficulty] = useState<Difficulty>("auto");
+  const [timeLimit, setTimeLimit] = useState(-1); // -1 = suggested per question, 0 = no limit
+  const [topics, setTopics] = useState<Topic[]>([]);
+  const [voiceOn, setVoiceOn] = useState(true);
+  const [rate, setRate] = useState(0.95);
+  const [voiceName, setVoiceName] = useState("");
+  const [voiceList, setVoiceList] = useState<SpeechSynthesisVoice[]>([]);
+  const [lang, setLang] = useState("en-IN");
+  const [micTest, setMicTest] = useState<{ on: boolean; text: string; err?: string }>({ on: false, text: "" });
+  const [level, setLevel] = useState(0);
+  const [confirmSkip, setConfirmSkip] = useState(false);
 
   const videoRef = useRef<HTMLVideoElement | null>(null);
   const streamRef = useRef<MediaStream | null>(null);
@@ -99,6 +143,14 @@ export default function InterviewPage() {
   const startedAtRef = useRef(0);
   const warnCountRef = useRef(0);
   const finishRef = useRef<(early?: boolean) => void>(() => {});
+  const voiceRef = useRef(true);
+  const rateRef = useRef(0.95);
+  const voiceNameRef = useRef("");
+  const langRef = useRef("en-IN");
+  const speakTokenRef = useRef(0);
+  const interimRef = useRef("");
+  const confirmSkipRef = useRef(false);
+  const testRecRef = useRef<Recognizer | null>(null);
 
   useEffect(() => {
     stageRef.current = stage;
@@ -110,9 +162,23 @@ export default function InterviewPage() {
     answerRef.current = answer;
   }, [answer]);
   useEffect(() => {
+    voiceRef.current = voiceOn;
+    rateRef.current = rate;
+    voiceNameRef.current = voiceName;
+    langRef.current = lang;
+  }, [voiceOn, rate, voiceName, lang]);
+  useEffect(() => {
+    interimRef.current = interim;
+  }, [interim]);
+  useEffect(() => {
     setHistory(loadHistory());
     setMicSupported(!!recognizerCtor());
-    window.speechSynthesis?.getVoices();
+    const synth = window.speechSynthesis;
+    if (!synth) return;
+    const load = () => setVoiceList(englishVoices());
+    load();
+    synth.addEventListener?.("voiceschanged", load);
+    return () => synth.removeEventListener?.("voiceschanged", load);
   }, []);
 
   // ------------------------------------------------------------- speech ---
@@ -164,13 +230,19 @@ export default function InterviewPage() {
       rec.onerror = (e) => {
         if (e.error === "not-allowed" || e.error === "service-not-allowed") {
           wantListenRef.current = false;
-          setError("Microphone speech-to-text is blocked - type your answers in the box instead.");
+          setError("Microphone speech-to-text is blocked - allow the microphone for this site, or type your answers in the box.");
+        } else if (e.error === "audio-capture") {
+          setError("No microphone found - plug one in or type your answers.");
+        } else if (e.error === "network") {
+          setError("Speech-to-text needs internet (Chrome sends audio to Google). Check the connection, or type your answer.");
         }
       };
       recRef.current = rec;
     }
     try {
+      recRef.current.lang = langRef.current;
       recRef.current.start();
+      setError(null);
       setListening(true);
     } catch {
       /* already running */
@@ -181,32 +253,86 @@ export default function InterviewPage() {
     (text: string, then?: () => void) => {
       const synth = typeof window !== "undefined" ? window.speechSynthesis : null;
       stopListening();
-      if (!synth) {
+      const token = ++speakTokenRef.current;
+      if (!synth || !voiceRef.current) {
+        setSpeaking(false);
         then?.();
         return;
       }
       synth.cancel();
-      const u = new SpeechSynthesisUtterance(text);
-      const v = pickVoice();
-      if (v) u.voice = v;
-      u.rate = 1;
-      u.pitch = 1;
-      let done = false;
-      const finish = () => {
-        if (done) return;
-        done = true;
+      const parts = splitSpeech(text);
+      const voice = pickVoice(voiceNameRef.current);
+      let i = 0;
+      let finished = false;
+      const done = () => {
+        if (finished || token !== speakTokenRef.current) return;
+        finished = true;
         setSpeaking(false);
         then?.();
       };
-      u.onstart = () => setSpeaking(true);
-      u.onend = finish;
-      u.onerror = finish;
-      // Safety net: some browsers never fire onend.
-      setTimeout(finish, Math.min(30000, 2500 + text.length * 75));
-      synth.speak(u);
+      const next = () => {
+        if (token !== speakTokenRef.current) return;
+        const part = parts[i++];
+        if (part === undefined) {
+          done();
+          return;
+        }
+        const u = new SpeechSynthesisUtterance(part);
+        if (voice) {
+          u.voice = voice;
+          u.lang = voice.lang;
+        } else u.lang = "en-IN";
+        u.rate = rateRef.current;
+        u.pitch = 1;
+        u.volume = 1;
+        let moved = false;
+        let watch: ReturnType<typeof setInterval> | undefined;
+        const go = () => {
+          if (moved) return;
+          moved = true;
+          if (watch) clearInterval(watch);
+          setTimeout(next, 150);
+        };
+        let started = false;
+        u.onstart = () => {
+          started = true;
+        };
+        u.onend = go;
+        u.onerror = go;
+        const began = Date.now();
+        const words = part.split(/\s+/).length;
+        // Watchdog: some voices never fire onend - move on once the speech engine is idle.
+        watch = setInterval(() => {
+          if (token !== speakTokenRef.current) {
+            if (watch) clearInterval(watch);
+            return;
+          }
+          const age = Date.now() - began;
+          const idle = !synth.speaking && !synth.pending;
+          // Never strand the candidate: a voice that never starts, or runs far past its
+          // natural length, is skipped and the question stays on screen.
+          if ((idle && age > 1500) || (!started && age > 4000) || age > 4000 + (words * 650) / rateRef.current) {
+            synth.cancel();
+            go();
+          }
+        }, 300);
+        synth.resume();
+        synth.speak(u);
+      };
+      setSpeaking(true);
+      // Chrome sometimes drops an utterance queued in the same tick as cancel().
+      setTimeout(next, 80);
     },
     [stopListening],
   );
+
+  // Lets the candidate cut the voice short and start answering straight away.
+  const stopSpeaking = useCallback(() => {
+    speakTokenRef.current += 1;
+    window.speechSynthesis?.cancel();
+    setSpeaking(false);
+    setTimeout(startListening, 200);
+  }, [startListening]);
 
   // ----------------------------------------------------------- warnings ---
   const warn = useCallback(
@@ -222,9 +348,9 @@ export default function InterviewPage() {
       setTimeout(() => setToast(null), 4500);
       if (n === 1) {
         const synth = window.speechSynthesis;
-        if (synth && !synth.speaking) {
+        if (synth && !synth.speaking && voiceRef.current) {
           const u = new SpeechSynthesisUtterance("Warning. Please stay on the interview and do not use outside help.");
-          const v = pickVoice();
+          const v = pickVoice(voiceNameRef.current);
           if (v) u.voice = v;
           synth.speak(u);
         }
@@ -345,13 +471,17 @@ export default function InterviewPage() {
       if (!q) return;
       setIdx(i);
       setAnswer("");
+      answerRef.current = "";
       setInterim("");
-      setLeft(q.seconds ?? 120);
+      interimRef.current = "";
+      setElapsed(0);
+      setConfirmSkip(false);
+      confirmSkipRef.current = false;
       startedAtRef.current = Date.now();
-      const intro = i === 0 ? `Hello ${PROFILES[cid].name.split(" ")[0]}. I am your AI interviewer. ` : "";
+      const intro = i === 0 ? `Hello ${PROFILES[cid].name.split(" ")[0]}. I am your AI interviewer. Take your time, and click Answer done when you finish each answer. ` : "Thank you. ";
       speak(`${intro}Question ${i + 1}. ${q.text}`, () => {
         startedAtRef.current = Date.now();
-        startListening();
+        setTimeout(startListening, 300);
       });
     },
     [cid, speak, startListening],
@@ -392,29 +522,32 @@ export default function InterviewPage() {
           const msg = early
             ? `The interview was stopped because of ${MAX_WARNINGS} integrity warnings. Your result is flagged.`
             : `The interview is complete. Your score is ${percent} percent. Result: ${verdict.toLowerCase()}.`;
-          const u = new SpeechSynthesisUtterance(msg);
-          const v = pickVoice();
-          if (v) u.voice = v;
-          window.speechSynthesis?.speak(u);
+          speak(msg);
         }, 400);
         return all;
       });
       releaseMedia();
       setStage("done");
     },
-    [cid, questions, releaseMedia, stopListening],
+    [cid, questions, releaseMedia, speak, stopListening],
   );
 
   useEffect(() => {
     finishRef.current = finish;
   }, [finish]);
 
+  // Moves on ONLY when the candidate clicks "Answer done" - never on a timer.
   const submitAnswer = useCallback(() => {
     if (stageRef.current !== "room") return;
     const q = questions[idxRef.current];
     if (!q) return;
+    const text = `${answerRef.current} ${interimRef.current}`.trim();
+    if (!text && !confirmSkipRef.current) {
+      confirmSkipRef.current = true;
+      setConfirmSkip(true);
+      return;
+    }
     stopListening();
-    const text = `${answerRef.current} ${interim}`.trim();
     const graded = gradeAnswer(q, text);
     setAnswers((prev) => [...prev.filter((a) => a.q.id !== q.id), { q, text, graded, seconds: Math.round((Date.now() - startedAtRef.current) / 1000) }]);
     if (idxRef.current + 1 >= questions.length) {
@@ -423,22 +556,44 @@ export default function InterviewPage() {
     } else {
       askQuestion(questions, idxRef.current + 1);
     }
-  }, [askQuestion, interim, questions, stopListening]);
+  }, [askQuestion, questions, stopListening]);
 
-  // per-question countdown (starts once the AI finished speaking)
+  // Answer clock (starts once the AI finished speaking). Informational only.
   useEffect(() => {
     if (stage !== "room" || speaking) return;
-    if (left <= 0) {
-      submitAnswer();
-      return;
-    }
-    const t = setTimeout(() => setLeft((s) => s - 1), 1000);
-    return () => clearTimeout(t);
-  }, [stage, speaking, left, submitAnswer]);
+    const t = setInterval(() => setElapsed((s) => s + 1), 1000);
+    return () => clearInterval(t);
+  }, [stage, speaking, idx]);
+
+  // Live microphone level so the candidate can see they are being heard.
+  useEffect(() => {
+    if (stage !== "room") return;
+    const stream = streamRef.current;
+    if (!stream || !stream.getAudioTracks().length) return;
+    const AC = window.AudioContext ?? (window as unknown as { webkitAudioContext?: typeof AudioContext }).webkitAudioContext;
+    if (!AC) return;
+    const ctx = new AC();
+    const src = ctx.createMediaStreamSource(stream);
+    const an = ctx.createAnalyser();
+    an.fftSize = 512;
+    src.connect(an);
+    const buf = new Uint8Array(an.fftSize);
+    const t = setInterval(() => {
+      an.getByteTimeDomainData(buf);
+      let peak = 0;
+      for (const b of buf) peak = Math.max(peak, Math.abs(b - 128));
+      setLevel(Math.min(1, peak / 50));
+    }, 120);
+    return () => {
+      clearInterval(t);
+      src.disconnect();
+      ctx.close().catch(() => {});
+    };
+  }, [stage]);
 
   useEffect(() => () => releaseMedia(), [releaseMedia]);
 
-  const start = async () => {
+  const start = async (reuse?: Question[]) => {
     setError(null);
     try {
       const stream = await navigator.mediaDevices.getUserMedia({ video: { width: 640, height: 480, facingMode: "user" }, audio: true });
@@ -453,7 +608,12 @@ export default function InterviewPage() {
     } catch {
       setFullscreen(false);
     }
-    const qs = buildInterview(cid, count);
+    const qs = reuse && reuse.length ? reuse : buildInterview(cid, count, { mode, difficulty, topics });
+    if (!qs.length) {
+      streamRef.current?.getTracks().forEach((t) => t.stop());
+      setError("No questions match these options - pick more topics or another difficulty.");
+      return;
+    }
     setQuestions(qs);
     setAnswers([]);
     setWarnings([]);
@@ -469,6 +629,71 @@ export default function InterviewPage() {
       }
       askQuestion(qs, 0);
     }, 150);
+  };
+
+  const testVoice = () => {
+    const was = voiceRef.current;
+    voiceRef.current = true;
+    speak(`Hello ${profile.name.split(" ")[0]}. This is how your AI interviewer sounds. Question one. Can you explain how the React useEffect hook works?`);
+    voiceRef.current = was;
+  };
+
+  const testMic = () => {
+    const Ctor = recognizerCtor();
+    if (!Ctor) return;
+    if (testRecRef.current) {
+      testRecRef.current.stop();
+      return;
+    }
+    const r = new Ctor();
+    r.lang = lang;
+    r.continuous = true;
+    r.interimResults = true;
+    let finalText = "";
+    r.onresult = (e) => {
+      let interimText = "";
+      for (let i = e.resultIndex; i < e.results.length; i++) {
+        const x = e.results[i]!;
+        if (x.isFinal) finalText += `${x[0].transcript} `;
+        else interimText += x[0].transcript;
+      }
+      setMicTest({ on: true, text: `${finalText}${interimText}`.trim() });
+    };
+    r.onerror = (e) =>
+      setMicTest((m) => ({
+        ...m,
+        err:
+          e.error === "not-allowed" || e.error === "service-not-allowed"
+            ? "Microphone permission is blocked - allow it in the browser address bar."
+            : e.error === "no-speech"
+              ? "No speech heard - speak a little louder or closer to the mic."
+              : e.error === "network"
+                ? "Speech-to-text needs internet."
+                : `Speech error: ${e.error}`,
+      }));
+    r.onend = () => {
+      testRecRef.current = null;
+      setMicTest((m) => ({ ...m, on: false }));
+    };
+    testRecRef.current = r;
+    setMicTest({ on: true, text: "" });
+    try {
+      r.start();
+    } catch {
+      testRecRef.current = null;
+      setMicTest({ on: false, text: "", err: "Could not start the microphone." });
+      return;
+    }
+    setTimeout(() => testRecRef.current?.stop(), 10000);
+  };
+
+  const practiceWeak = () => {
+    const weak = Array.from(
+      new Set(answers.filter((a) => a.graded.score < 6 && !["intro", "resume", "behavioral"].includes(a.q.topic)).map((a) => a.q.topic as Topic)),
+    );
+    setMode("technical");
+    setTopics(weak);
+    setStage("setup");
   };
 
   const onType = (e: React.ChangeEvent<HTMLTextAreaElement>) => {
@@ -528,13 +753,171 @@ export default function InterviewPage() {
           </div>
 
           <div>
-            <div className="label-caps mb-2">Number of questions</div>
-            <div className="flex gap-2">
-              {[5, 8, 10].map((n) => (
-                <button key={n} type="button" onClick={() => setCount(n)} className={count === n ? "btn bg-zinc-100 text-zinc-900" : "btn-ghost"}>
-                  {n} questions
-                </button>
+            <div className="label-caps mb-2">Interview type</div>
+            <div className="flex flex-wrap gap-2">
+              {(
+                [
+                  ["mixed", "Mixed (resume + technical + HR)"],
+                  ["technical", "Technical only"],
+                  ["resume", "Resume & projects"],
+                  ["hr", "HR & behavioral"],
+                ] as const
+              ).map(([m, label]) => (
+                <Chip key={m} on={mode === m} onClick={() => setMode(m)}>
+                  {label}
+                </Chip>
               ))}
+            </div>
+          </div>
+
+          <div>
+            <div className="label-caps mb-2">Difficulty</div>
+            <div className="flex flex-wrap gap-2">
+              {(
+                [
+                  ["auto", `Auto (${profile.years})`],
+                  ["easy", "Easy"],
+                  ["medium", "Medium"],
+                  ["hard", "Hard"],
+                ] as const
+              ).map(([d, label]) => (
+                <Chip key={d} on={difficulty === d} onClick={() => setDifficulty(d)}>
+                  {label}
+                </Chip>
+              ))}
+            </div>
+          </div>
+
+          <div>
+            <div className="label-caps mb-2">Number of questions</div>
+            <div className="flex flex-wrap items-center gap-2">
+              {[3, 5, 8, 10, 15, 20, 25, 30].map((n) => (
+                <Chip key={n} on={count === n} onClick={() => setCount(n)}>
+                  {n}
+                </Chip>
+              ))}
+              <label className="ml-1 flex items-center gap-2 text-xs text-zinc-400">
+                custom
+                <input
+                  type="number"
+                  min={1}
+                  max={40}
+                  value={count}
+                  onChange={(e) => setCount(Math.max(1, Math.min(40, Math.round(Number(e.target.value)) || 1)))}
+                  className="field w-20 py-1"
+                />
+              </label>
+            </div>
+          </div>
+
+          <div>
+            <div className="label-caps mb-2">Time per answer (a guide only - you move on when you click Answer done)</div>
+            <div className="flex flex-wrap gap-2">
+              {(
+                [
+                  [-1, "Suggested"],
+                  [0, "No limit"],
+                  [60, "1 min"],
+                  [120, "2 min"],
+                  [180, "3 min"],
+                  [300, "5 min"],
+                ] as const
+              ).map(([s, label]) => (
+                <Chip key={s} on={timeLimit === s} onClick={() => setTimeLimit(s)}>
+                  {label}
+                </Chip>
+              ))}
+            </div>
+          </div>
+
+          {mode !== "hr" && (
+            <div>
+              <div className="label-caps mb-2">Focus topics {topics.length ? `(${topics.length} picked)` : "(all)"}</div>
+              <div className="flex flex-wrap gap-2">
+                <Chip on={!topics.length} onClick={() => setTopics([])}>
+                  All topics
+                </Chip>
+                {topicsFor(cid).map((t) => (
+                  <Chip key={t} on={topics.includes(t)} onClick={() => setTopics((cur) => (cur.includes(t) ? cur.filter((x) => x !== t) : [...cur, t]))}>
+                    {TOPIC_LABELS[t] ?? t}
+                  </Chip>
+                ))}
+              </div>
+            </div>
+          )}
+
+          <div className="grid gap-4 sm:grid-cols-2">
+            <div className="space-y-2">
+              <div className="label-caps">AI voice</div>
+              <div className="flex flex-wrap gap-2">
+                <Chip on={voiceOn} onClick={() => setVoiceOn(true)}>
+                  Voice on
+                </Chip>
+                <Chip on={!voiceOn} onClick={() => setVoiceOn(false)}>
+                  Text only
+                </Chip>
+              </div>
+              {voiceOn && (
+                <>
+                  <select value={voiceName} onChange={(e) => setVoiceName(e.target.value)} className="field w-full py-1.5 text-sm">
+                    <option value="">Best available voice{voiceList[0] ? ` (${voiceList[0].name})` : ""}</option>
+                    {voiceList.map((v) => (
+                      <option key={v.name} value={v.name}>
+                        {v.name} · {v.lang}
+                      </option>
+                    ))}
+                  </select>
+                  <div className="flex flex-wrap items-center gap-2">
+                    {(
+                      [
+                        [0.8, "Slow"],
+                        [0.95, "Normal"],
+                        [1.1, "Fast"],
+                      ] as const
+                    ).map(([r, label]) => (
+                      <Chip key={r} on={rate === r} onClick={() => setRate(r)}>
+                        {label}
+                      </Chip>
+                    ))}
+                    <button type="button" className="btn-ghost py-1 text-xs" onClick={testVoice}>
+                      🔊 Test voice
+                    </button>
+                  </div>
+                </>
+              )}
+            </div>
+            <div className="space-y-2">
+              <div className="label-caps">Your answers (speech-to-text)</div>
+              <div className="flex flex-wrap gap-2">
+                {(
+                  [
+                    ["en-IN", "English (India)"],
+                    ["en-US", "English (US)"],
+                    ["en-GB", "English (UK)"],
+                  ] as const
+                ).map(([l, label]) => (
+                  <Chip key={l} on={lang === l} onClick={() => setLang(l)}>
+                    {label}
+                  </Chip>
+                ))}
+              </div>
+              {micSupported && (
+                <div className="space-y-1">
+                  <button type="button" className="btn-ghost py-1 text-xs" onClick={testMic}>
+                    {micTest.on ? "■ Stop mic test" : "🎙 Test microphone"}
+                  </button>
+                  {(micTest.on || micTest.text || micTest.err) && (
+                    <div className="rounded-lg border border-zinc-800 bg-zinc-950/60 p-2 text-xs">
+                      {micTest.text ? (
+                        <span className="text-emerald-300">Heard: “{micTest.text}”</span>
+                      ) : micTest.on ? (
+                        <span className="text-zinc-400">Listening… say a sentence.</span>
+                      ) : null}
+                      {micTest.err && <div className="text-amber-300">{micTest.err}</div>}
+                    </div>
+                  )}
+                </div>
+              )}
             </div>
           </div>
 
@@ -551,7 +934,7 @@ export default function InterviewPage() {
           )}
           {error && <div className="rounded-lg border border-red-500/40 bg-red-500/10 p-3 text-sm text-red-200">{error}</div>}
 
-          <button type="button" onClick={start} className={`btn w-full py-3 text-base ${accent === "teal" ? "bg-teal-500 text-zinc-950 hover:bg-teal-400" : "bg-indigo-500 text-white hover:bg-indigo-400"}`}>
+          <button type="button" onClick={() => start()} className={`btn w-full py-3 text-base ${accent === "teal" ? "bg-teal-500 text-zinc-950 hover:bg-teal-400" : "bg-indigo-500 text-white hover:bg-indigo-400"}`}>
             Start interview for {profile.name.split(" ")[0]}
           </button>
         </div>
@@ -591,9 +974,15 @@ export default function InterviewPage() {
               {terminated && " · stopped early for cheating warnings"}
             </div>
           </div>
-          <div className="ml-auto flex gap-2 print:hidden">
+          <div className="ml-auto flex flex-wrap gap-2 print:hidden">
             <button type="button" className="btn-ghost" onClick={() => window.print()}>
               Print / save PDF
+            </button>
+            <button type="button" className="btn-ghost" onClick={() => start(questions)}>
+              Retry same questions
+            </button>
+            <button type="button" className="btn-ghost" onClick={practiceWeak}>
+              Practice weak topics
             </button>
             <button type="button" className="btn bg-zinc-100 text-zinc-900 hover:bg-white" onClick={() => setStage("setup")}>
               New interview (new questions)
@@ -656,7 +1045,10 @@ export default function InterviewPage() {
   }
 
   // ---------------------------------------------------------------- room ---
-  const lowTime = left <= 20;
+  const limit = timeLimit === -1 ? (q?.seconds ?? 120) : timeLimit;
+  const remaining = limit ? limit - elapsed : elapsed;
+  const overTime = limit > 0 && elapsed >= limit;
+  const lowTime = limit > 0 && remaining <= 20;
   return (
     <div className="fixed inset-0 z-50 flex flex-col bg-zinc-950 p-4 select-none">
       <div className="mb-3 flex items-center gap-3">
@@ -664,7 +1056,7 @@ export default function InterviewPage() {
         <span className="pill bg-zinc-800 text-zinc-300 ring-zinc-700">
           Question {idx + 1} / {questions.length}
         </span>
-        <span className={`pill num ${lowTime ? "bg-red-500/15 text-red-300 ring-red-500/30" : "bg-zinc-800 text-zinc-300 ring-zinc-700"}`}>⏱ {fmt(left)}</span>
+        <span className={`pill num ${lowTime ? "bg-red-500/15 text-red-300 ring-red-500/30" : "bg-zinc-800 text-zinc-300 ring-zinc-700"}`}>⏱ {overTime ? `time up +${fmt(elapsed - limit)}` : fmt(remaining)}</span>
         <span className={`pill ${warnings.length ? "bg-red-500/15 text-red-300 ring-red-500/30" : "bg-emerald-500/10 text-emerald-300 ring-emerald-500/25"}`}>
           {warnings.length ? `⚠ ${warnings.length}/${MAX_WARNINGS} warnings` : "✓ No warnings"}
         </span>
@@ -684,6 +1076,11 @@ export default function InterviewPage() {
           <div className="flex flex-1 flex-col items-center justify-center gap-4">
             <AiAvatar speaking={speaking} accent={accent} />
             <div className="text-xs text-zinc-500">{speaking ? "AI interviewer is speaking…" : listening ? "Listening to your answer…" : "Your turn - answer below"}</div>
+            {speaking && (
+              <button type="button" className="btn-ghost py-1 text-xs" onClick={stopSpeaking}>
+                ⏭ Stop voice &amp; answer now
+              </button>
+            )}
           </div>
           <div className={`rounded-xl border p-4 ${accent === "teal" ? "border-teal-500/30 bg-teal-500/5" : "border-indigo-500/30 bg-indigo-500/5"}`}>
             <div className="label-caps mb-1">
@@ -691,7 +1088,7 @@ export default function InterviewPage() {
             </div>
             <div className="text-lg leading-snug text-zinc-100">{q?.text}</div>
           </div>
-          <button type="button" className="btn-ghost mt-3 self-start py-1 text-xs" onClick={() => q && speak(q.text, startListening)}>
+          <button type="button" className="btn-ghost mt-3 self-start py-1 text-xs" onClick={() => q && speak(`${q.text}`, () => setTimeout(startListening, 300))} disabled={!voiceOn}>
             🔊 Repeat question
           </button>
         </div>
@@ -703,10 +1100,17 @@ export default function InterviewPage() {
             <span className="pill absolute left-3 top-3 bg-red-600/90 text-white ring-red-400/40">
               <span className="live-dot h-1.5 w-1.5 rounded-full bg-white" /> REC · {profile.name.split(" ")[0]}
             </span>
-            {listening && <span className="pill absolute right-3 top-3 bg-emerald-600/90 text-white ring-emerald-400/40">🎙 mic on</span>}
+            {listening && (
+              <span className="pill absolute right-3 top-3 bg-emerald-600/90 text-white ring-emerald-400/40">
+                🎙 mic on
+                <span className="ml-1 inline-block h-1.5 w-12 overflow-hidden rounded-full bg-emerald-950">
+                  <span className="block h-full bg-white transition-[width] duration-100" style={{ width: `${Math.round(level * 100)}%` }} />
+                </span>
+              </span>
+            )}
           </div>
           <div className="mt-3 flex min-h-0 flex-1 flex-col">
-            <div className="label-caps mb-1">Your answer (speak - it is transcribed live - or type)</div>
+            <div className="label-caps mb-1">Your answer - speak (transcribed live) or type, then click Answer done</div>
             <textarea
               value={answer}
               onChange={onType}
@@ -720,13 +1124,31 @@ export default function InterviewPage() {
               className="min-h-28 flex-1 resize-none rounded-lg border border-zinc-800 bg-zinc-900 p-3 text-sm text-zinc-100 outline-none select-text focus:border-zinc-600"
               placeholder={speaking ? "Wait for the question…" : "Start speaking, or type your answer here…"}
             />
-            {interim && <div className="mt-1 text-sm italic text-zinc-500">{interim}</div>}
-            <div className="mt-3 flex items-center gap-2">
+            {interim && <div className="mt-1 text-sm italic text-zinc-400">… {interim}</div>}
+            {overTime && <div className="mt-1 text-xs text-amber-300">Suggested time is over - wrap up and click Answer done when you are ready.</div>}
+            {confirmSkip && (
+              <div className="mt-1 text-xs text-amber-300">No answer captured yet. Speak or type your answer - or click Answer done again to skip this question (scores 0).</div>
+            )}
+            {listening && level > 0.25 && !interim && !answer && elapsed > 4 && (
+              <div className="mt-1 text-xs text-zinc-500">The mic hears you but no words yet - speak clearly; the text appears in a moment.</div>
+            )}
+            <div className="mt-3 flex flex-wrap items-center gap-2">
               {micSupported && (
                 <button type="button" className="btn-ghost" onClick={() => (listening ? stopListening() : startListening())} disabled={speaking}>
                   {listening ? "Pause mic" : "Resume mic"}
                 </button>
               )}
+              <button
+                type="button"
+                className="btn-ghost"
+                disabled={speaking || !answer}
+                onClick={() => {
+                  setAnswer("");
+                  answerRef.current = "";
+                }}
+              >
+                Clear
+              </button>
               <span className="text-xs text-zinc-500 num">{answer.trim() ? answer.trim().split(/\s+/).length : 0} words</span>
               <button
                 type="button"
@@ -734,7 +1156,7 @@ export default function InterviewPage() {
                 disabled={speaking}
                 className={`btn ml-auto ${accent === "teal" ? "bg-teal-500 text-zinc-950 hover:bg-teal-400" : "bg-indigo-500 text-white hover:bg-indigo-400"}`}
               >
-                {idx + 1 >= questions.length ? "Submit & finish" : "Submit answer →"}
+                {confirmSkip ? "Skip this question →" : idx + 1 >= questions.length ? "Answer done · finish interview" : "Answer done · next question →"}
               </button>
             </div>
           </div>
@@ -761,6 +1183,20 @@ function VerdictPill({ verdict, big = false }: { verdict: Verdict; big?: boolean
           ? "bg-red-600/20 text-red-200 ring-red-500/40"
           : "bg-red-500/10 text-red-300 ring-red-500/25";
   return <span className={`pill ${cls} ${big ? "px-3 py-1 text-sm" : ""}`}>{verdict}</span>;
+}
+
+function Chip({ on, onClick, children }: { on: boolean; onClick: () => void; children: React.ReactNode }) {
+  return (
+    <button
+      type="button"
+      onClick={onClick}
+      className={`rounded-lg border px-3 py-1.5 text-sm transition-colors ${
+        on ? "border-zinc-100 bg-zinc-100 text-zinc-900" : "border-zinc-800 bg-zinc-900 text-zinc-300 hover:border-zinc-600"
+      }`}
+    >
+      {children}
+    </button>
+  );
 }
 
 function AiAvatar({ speaking, accent }: { speaking: boolean; accent: "teal" | "indigo" }) {

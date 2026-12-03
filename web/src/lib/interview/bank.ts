@@ -320,6 +320,22 @@ const BEHAVIORAL: [string, string, [string, string][], string][] = [
   ["beh-review", "How do you give and receive code review feedback?",
     [["Receives feedback openly", "open|accept|learn|feedback|improve"], ["Gives specific, kind, actionable comments", "specific|actionable|suggest|kind|respect|explain why"], ["Checks readability, bugs, tests, performance", "readab|bug|test|performance|edge case|naming"]],
     "Treat review as shared ownership: accept feedback without ego, ask questions, and when reviewing give specific, kind, actionable comments covering correctness, edge cases, readability, tests and performance."],
+  ["hr-strengths", "What are your biggest strengths and one weakness you are actively working on?",
+    [["A real strength with an example", "strength|good at|example|for example|project"], ["An honest weakness", "weakness|improve|working on|struggle"], ["What you are doing about it", "practice|course|learn|feedback|plan|now i"]],
+    "Name one or two strengths backed by a concrete example from your work, then a genuine (not fake) weakness and the specific steps you are taking to improve it."],
+  ["hr-5years", "Where do you see yourself in the next three to five years?",
+    [["Technical growth", "senior|architect|full stack|expert|deeper|system design|grow"], ["Ownership or leadership", "lead|own|mentor|responsib|team"], ["Fit with this company", "company|product|here|team|contribute"]],
+    "Show ambition that fits the role: becoming a stronger engineer (system design, ownership of features), mentoring others, and growing with the company's product."],
+  ["hr-pressure", "Tell me about a time you worked under pressure or with an unclear requirement. What did you do?",
+    [["Situation", "situation|when|project|client|deadline"], ["Clarified / asked questions", "clarif|ask|question|discuss|confirm|requirement"], ["Prioritised and acted", "priorit|plan|break|focus|first"], ["Result", "result|deliver|outcome|finished|on time"]],
+    "Use STAR: describe the pressure or ambiguity, how you clarified requirements with the stakeholder, prioritised the critical parts, communicated progress, and the result."],
+  ["hr-teamwork", "How do you work with designers, testers and backend or frontend teammates to ship a feature?",
+    [["Communication / sync", "communicat|meeting|standup|sync|discuss|slack"], ["Shared contract (API, design)", "api|contract|figma|design|spec|document"], ["Testing / QA collaboration", "test|qa|bug|review"], ["Delivery", "deliver|ship|release|deploy"]],
+    "Agree the API contract and design early, keep regular syncs, share work-in-progress builds with QA, fix bugs fast and coordinate the release."],
+  ["hr-why-hire", "Why should we hire you for this role?",
+    [["Relevant skills", "react|node|mern|next|full stack|frontend|backend|skill"], ["Proof from experience/projects", "project|built|experience|deliver|company"], ["Attitude / value you add", "learn|ownership|team|quick|value|contribute"]],
+    "Match your skills to the role, prove them with one or two projects you actually built, and close with the attitude you bring (ownership, fast learning, teamwork)."],
+
 ];
 
 const LEAD: [string, string, [string, string][], string] = [

@@ -204,36 +204,91 @@ function resumeQuestion(p: Profile, avoid: Set<string>): Question {
   };
 }
 
-export function buildInterview(cid: InterviewCandidate, count: number): Question[] {
-  const p = PROFILES[cid];
-  const avoid = recentIds();
-  const out: Question[] = [introQuestion(p), resumeQuestion(p, avoid)];
+export type InterviewMode = "mixed" | "technical" | "resume" | "hr";
+export type Difficulty = "easy" | "medium" | "hard" | "auto";
+export type InterviewOptions = { mode?: InterviewMode; difficulty?: Difficulty; topics?: Topic[] };
 
-  const behavioral = shuffle(p.lead ? [...BEHAVIORAL_BANK, LEAD_QUESTION] : BEHAVIORAL_BANK);
-  const beh = behavioral.find((q) => !avoid.has(q.id)) ?? behavioral[0];
+function levelOk(level: number, p: Profile, d: Difficulty): boolean {
+  if (d === "easy") return level === 1;
+  if (d === "medium") return level <= 2;
+  if (d === "hard") return level >= 2;
+  return level <= p.maxLevel;
+}
 
-  const techSlots = Math.max(1, count - 3);
-  const pool = shuffle(TECH_BANK.filter((q) => p.topics.includes(q.topic as Topic) && q.level <= p.maxLevel));
+function techQuestions(p: Profile, n: number, avoid: Set<string>, d: Difficulty, topics?: Topic[]): Question[] {
+  const wanted = topics && topics.length ? topics : p.topics;
+  let pool = shuffle(TECH_BANK.filter((q) => wanted.includes(q.topic as Topic) && levelOk(q.level, p, d)));
+  // too few questions at that level/topic mix -> relax the level, never the topics
+  if (pool.length < n) pool = [...pool, ...shuffle(TECH_BANK.filter((q) => wanted.includes(q.topic as Topic) && !pool.includes(q)))];
   const fresh = pool.filter((q) => !avoid.has(q.id));
   const ordered = [...fresh, ...pool.filter((q) => avoid.has(q.id))];
   const usedTopics = new Set<string>();
   const tech: Question[] = [];
   for (const q of ordered) {
-    if (tech.length >= techSlots) break;
+    if (tech.length >= n) break;
     if (usedTopics.has(q.topic)) continue;
     usedTopics.add(q.topic);
     tech.push(q);
   }
   for (const q of ordered) {
-    if (tech.length >= techSlots) break;
+    if (tech.length >= n) break;
     if (!tech.includes(q)) tech.push(q);
   }
   // easier questions first, then harder
-  tech.sort((a, b) => a.level - b.level);
+  return tech.sort((a, b) => a.level - b.level);
+}
 
-  out.push(...tech);
-  if (count >= 4 && beh) out.push(beh);
+function behavioralQuestions(p: Profile, n: number, avoid: Set<string>): Question[] {
+  const all = shuffle(p.lead ? [...BEHAVIORAL_BANK, LEAD_QUESTION] : BEHAVIORAL_BANK);
+  return [...all.filter((q) => !avoid.has(q.id)), ...all.filter((q) => avoid.has(q.id))].slice(0, n);
+}
+
+function resumeQuestions(p: Profile, n: number, avoid: Set<string>): Question[] {
+  const seen = new Set(avoid);
+  const out: Question[] = [];
+  const usedProjects = new Set<string>();
+  for (let i = 0; i < n * 4 && out.length < n; i++) {
+    const q = resumeQuestion(p, seen);
+    seen.add(q.id);
+    const project = q.id.split("-")[1] ?? "";
+    // spread across projects before asking a second angle on the same one
+    if (usedProjects.has(project) && usedProjects.size < p.projects.length) continue;
+    usedProjects.add(project);
+    if (!out.some((x) => x.id === q.id)) out.push(q);
+  }
+  return out;
+}
+
+export function buildInterview(cid: InterviewCandidate, count: number, opts: InterviewOptions = {}): Question[] {
+  const p = PROFILES[cid];
+  const avoid = recentIds();
+  const mode = opts.mode ?? "mixed";
+  const d = opts.difficulty ?? "auto";
+  let out: Question[];
+  if (mode === "technical") {
+    out = techQuestions(p, count, avoid, d, opts.topics);
+  } else if (mode === "resume") {
+    out = [introQuestion(p), ...resumeQuestions(p, count - 1, avoid)];
+    if (out.length < count) out.push(...techQuestions(p, count - out.length, avoid, d, opts.topics));
+  } else if (mode === "hr") {
+    out = [introQuestion(p), ...behavioralQuestions(p, count - 1, avoid)];
+  } else {
+    const beh = count >= 4 ? behavioralQuestions(p, count >= 10 ? 2 : 1, avoid) : [];
+    const resume = resumeQuestions(p, count >= 10 ? 2 : 1, avoid);
+    const techN = Math.max(1, count - 1 - resume.length - beh.length);
+    out = [introQuestion(p), ...resume, ...techQuestions(p, techN, avoid, d, opts.topics), ...beh];
+  }
   return out.slice(0, count).map((q) => ({ ...q, pitfalls: [...(q.pitfalls ?? []), ...(PITFALLS[q.id] ?? [])] }));
+}
+
+export const TOPIC_LABELS: Record<string, string> = {
+  javascript: "JavaScript", react: "React", nextjs: "Next.js", node: "Node.js", express: "Express", mongodb: "MongoDB",
+  typescript: "TypeScript", redux: "Redux", rest: "REST APIs", auth: "Auth & security", performance: "Performance",
+  css: "CSS / Tailwind", git: "Git", forms: "Forms", python: "Python", design: "System design", realtime: "Real-time", testing: "Testing",
+};
+
+export function topicsFor(cid: InterviewCandidate): Topic[] {
+  return PROFILES[cid].topics.filter((t) => TECH_BANK.some((q) => q.topic === t));
 }
 
 // ---------------------------------------------------------------- grading ---
