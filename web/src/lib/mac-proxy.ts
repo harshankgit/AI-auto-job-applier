@@ -194,8 +194,8 @@ type Heartbeat = {
   submittedCompanies?: Record<string, number>;
   tail?: string[];
 };
-const HEARTBEAT_FRESH_S = 15 * 60;
-const PENDING_S = 35 * 60;
+const HEARTBEAT_FRESH_S = 7 * 60; // runner heartbeats every 2 min and on each submission
+const PENDING_S = 10 * 60;
 
 function accessKey(req: Request): string {
   return (
@@ -337,8 +337,8 @@ function cloudLogs(c: CloudState): string[] {
   if (hb?.tail?.length)
     return [`[GitHub runner${hb.run ? " " + hb.run : ""} · heartbeat ${new Date(hb.at * 1000).toISOString()}]`, ...hb.tail];
   if (hb)
-    return [`[GitHub runner ${hb.note ?? ""} · ${new Date(hb.at * 1000).toISOString()} — log lines arrive with the next heartbeat (~5 min)]`];
-  return ["[GitHub runner has not reported yet — it starts on the next schedule (every 30 min)]"];
+    return [`[GitHub runner ${hb.note ?? ""} · ${new Date(hb.at * 1000).toISOString()} — log lines arrive with the next heartbeat (~2 min)]`];
+  return ["[GitHub runner has not reported yet — a run starts within ~5 min]"];
 }
 
 type Handler = (req: Request) => Response | Promise<Response>;
@@ -395,7 +395,7 @@ export function withMac(handler: Handler): (req: Request) => Promise<Response> {
           candidate: "both",
           candidateLabel: "Both (GitHub runner)",
           limit: 0,
-          command: "GitHub Actions runner — resumes within a minute if a run is active, otherwise on the next 30-min schedule",
+          command: "GitHub Actions runner — starts now: the standby run resumes within ~10 s, or a new run starts within ~5 min",
           status: { ...c.status, running: true, source: "cloud", startedAt: c.status.startedAt ?? new Date().toISOString() },
         },
         "cloud",

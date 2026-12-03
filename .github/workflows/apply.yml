@@ -1,13 +1,13 @@
 name: auto-apply (GitHub runner)
 
 # Primary job-apply runner. Works with the Mac switched off.
-# Every 30 min the gate checks whether another GitHub run is already
+# Every 5 min (fallback; runs also chain themselves) the gate checks whether another GitHub run is already
 # heartbeating (then skip). Otherwise it restores the shared encrypted state,
 # applies for up to ~5 h (idling while Stop is pressed on the website),
 # commits fresh reports every ~30 min (Vercel redeploys) and pushes state.
 on:
   schedule:
-    - cron: "*/30 * * * *"
+    - cron: "*/5 * * * *"
   workflow_dispatch:
     inputs:
       minutes:

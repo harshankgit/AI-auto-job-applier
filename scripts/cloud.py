@@ -38,11 +38,11 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import state_sync  # noqa: E402
 
 TUNNEL_RE = re.compile(r"^https://[a-z0-9-]+\.trycloudflare\.com$")
-HEARTBEAT_S = 300
+HEARTBEAT_S = 120  # ntfy.sh allows 250 messages/IP/day; a 5 h run sends ~150 + one per submission
 FRESH_S = 2 * HEARTBEAT_S + 180
-STATE_PUSH_S = 1800
+STATE_PUSH_S = 600
 REPORT_S = 1800
-PAUSE_POLL_S = 30
+PAUSE_POLL_S = 10
 RUN_MINUTES = int(os.environ.get("JOBBOT_RUN_MINUTES", "300"))
 BOT_CMD = [sys.executable, "-u", "-m", "jobbot.cli", "apply", "--candidate", "both", "--continuous",
            "--workers", "2", "--india-remote-only", "--min-score", "50", "--min-score-floor", "40",
@@ -395,9 +395,15 @@ def run() -> int:
         print(f"run: bot started (pid {bot.pid})")
         heartbeat(True, started, log_path, "started")
         last_hb = last_check = last_code = time.time()
+        last_counts = _counts()
         while bot.poll() is None:
             time.sleep(15)
             now = time.time()
+            counts = _counts()
+            if counts != last_counts and now - last_hb > 30:
+                # a new company was submitted -> tell the site right away
+                last_counts, last_hb = counts, now
+                heartbeat(True, started, log_path, "submitted")
             if now - last_check > 45:
                 last_check = now
                 why = "time limit" if now > deadline else "Stop pressed on site" if paused() else ""
