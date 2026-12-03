@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-03 10:00:06",
+ "generated_at": "2026-12-03 10:10:51",
  "candidates": {
   "harshank": {
-   "submitted": 194,
-   "submitted_companies": 175,
+   "submitted": 195,
+   "submitted_companies": 176,
    "failed": 1068,
    "reasons": {
     "needs_answer": 568,
@@ -14,6 +14,16 @@
     "closed": 24
    },
    "successes": [
+    {
+     "company": "WCube",
+     "title": "WCube Solutions - Frontend Developer - React.js/Javascript",
+     "location": "Gurugram, HARYANA, India",
+     "status": "SUBMITTED",
+     "applied_at": "2026-12-03 09:40:09",
+     "url": "https://jobs.smartrecruiters.com/WCube/743999770682541",
+     "source": "smartrecruiters",
+     "score": 80.0
+    },
     {
      "company": "Increasingly",
      "title": "Java Full Stack Developer",
@@ -2542,7 +2552,7 @@
      "category": "unconfirmed",
      "why": "Submit was clicked but the site never showed a confirmation (often an email security code / OTP step).",
      "blocking": [],
-     "company_later_succeeded": false
+     "company_later_succeeded": true
     },
     {
      "company": "Secfix",

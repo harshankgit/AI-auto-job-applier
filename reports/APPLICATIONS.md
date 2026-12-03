@@ -1,10 +1,10 @@
 # AI Job Application Report
 
-**Report updated (UTC):** 2026-12-03 10:00:06
-**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-03 07:33:35
-**Companies applied to (all candidates):** 356
-**Applications submitted (page-confirmed):** 377
-**Total attempts logged:** 2378
+**Report updated (UTC):** 2026-12-03 10:10:51
+**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-03 09:40:09
+**Companies applied to (all candidates):** 357
+**Applications submitted (page-confirmed):** 378
+**Total attempts logged:** 2379
 
 > Only applications the job site itself confirmed are counted as done.
 > Every form value came from the candidate's own resume or their
@@ -14,7 +14,7 @@
 
 | Candidate | Companies done | Applications submitted | Total attempts | Not gone through | Dry runs |
 | --- | --- | --- | --- | --- | --- |
-| **Harshank Kanungo** | **181** | 194 | 1278 | 1068 | 10 |
+| **Harshank Kanungo** | **182** | 195 | 1279 | 1068 | 10 |
 | **Divya Kanungo** | **175** | 183 | 1100 | 902 | 10 |
 
 ## Every company applied to - full details
@@ -377,6 +377,7 @@
 | 354 | Harshank Kanungo | **Sia** | Generative AI Engineer | Mumbai, Maharashtra, India | Tech | 2026-12-03 03:14:44 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `Harshank_Kanungo_Full_Stack_Developer_ATS.pdf` (attached) | 21 | [APPLIED] SUBMITTED | [open](https://jobs.smartrecruiters.com/Sia/744000152082359) |
 | 355 | Harshank Kanungo | **Increasingly** | Java Full Stack Developer | Bengaluru, KA, India | Tech | 2026-12-03 06:31:18 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `Harshank_Kanungo_Full_Stack_Developer_ATS.pdf` (attached) | 11 | [APPLIED] SUBMITTED | [open](https://jobs.smartrecruiters.com/Increasingly/744000163811919) |
 | 356 | Divya Kanungo | **Increasingly** | Java Full Stack Developer | Bengaluru, KA, India | Tech | 2026-12-03 06:31:18 | divyakanungo008@gmail.com | +91 9109625701 | Gurugram, Haryana, India | https://linkedin.com/in/divya-kanungo-29b407339 | - | `Divya_Kanungo_MERN_Developer_Resume.pdf` (attached) | 11 | [APPLIED] SUBMITTED | [open](https://jobs.smartrecruiters.com/Increasingly/744000163811919) |
+| 357 | Harshank Kanungo | **WCube** | WCube Solutions - Frontend Developer - React.js/Javascript | Gurugram, HARYANA, India | Tech | 2026-12-03 09:40:09 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `Harshank_Kanungo_Full_Stack_Developer_ATS.pdf` (attached) | 11 | [APPLIED] SUBMITTED | [open](https://jobs.smartrecruiters.com/WCube/743999770682541) |
 
 ## Outcome summary (all runs)
 
@@ -384,7 +385,7 @@
 | --- | --- | --- |
 | [INCOMPLETE] FAILED_VALIDATION | 1299 | Form asked something we had no resume fact for - not submitted |
 | [CAPTCHA] CAPTCHA_BLOCKED | 383 | Form was filled but a captcha needs a human to clear it |
-| [APPLIED] SUBMITTED | 377 | Application sent and confirmed by the company's site |
+| [APPLIED] SUBMITTED | 378 | Application sent and confirmed by the company's site |
 | [ERROR] ERROR | 243 | Technical failure - not submitted |
 | [CLOSED] CLOSED | 45 | Posting was closed by the time we opened it |
 | [DRY RUN] SKIPPED | 20 | Dry run - filled but deliberately not submitted |
@@ -392,7 +393,7 @@
 
 ---
 
-## Harshank Kanungo - 181 companies done
+## Harshank Kanungo - 182 companies done
 
 ### Contact details used on every form
 
@@ -410,7 +411,7 @@
 | Experience | 3 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2024) |
 
-### Companies done: 181 (200 applications out of 1278 attempts)
+### Companies done: 182 (201 applications out of 1279 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -614,6 +615,7 @@
 | 198 | 2026-12-03 03:09:48 | **Fastjobs.io** | Backend Developer | Ahemdabad, MH, India | smartrecruiters | Tech | 55 | attached | 11 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.smartrecruiters.com/Fastjobsio1/743999833232548) |
 | 199 | 2026-12-03 03:14:44 | **Sia** | Generative AI Engineer | Mumbai, Maharashtra, India | smartrecruiters | Tech | 44 | attached | 21 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.smartrecruiters.com/Sia/744000152082359) |
 | 200 | 2026-12-03 06:31:18 | **Increasingly** | Java Full Stack Developer | Bengaluru, KA, India | smartrecruiters | Tech | 55 | attached | 11 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.smartrecruiters.com/Increasingly/744000163811919) |
+| 201 | 2026-12-03 09:40:09 | **WCube** | WCube Solutions - Frontend Developer - React.js/Javascript | Gurugram, HARYANA, India | smartrecruiters | Tech | 80 | attached | 11 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.smartrecruiters.com/WCube/743999770682541) |
 
 #### Why each of those jobs was chosen
 
@@ -817,6 +819,7 @@
 198. **Fastjobs.io - Backend Developer** (score 55): core role match 'backend'; India location (Ahemdabad, MH, India)
 199. **Sia - Generative AI Engineer** (score 44): adjacent role 'ai engineer'; AI role keyword 'ai'; India location (Mumbai, Maharashtra, India)
 200. **Increasingly - Java Full Stack Developer** (score 55): core role match 'full stack'; India location (Bengaluru, KA, India)
+201. **WCube - WCube Solutions - Frontend Developer - React.js/Javascript** (score 80): 
 
 #### Confirmation text shown by the company site
 
@@ -2366,6 +2369,7 @@
 | Eurofins | smartrecruiters | no | 2 | 1 | DONE |
 | OakNorth | ashby | no | 2 | 1 | DONE |
 | Cyberhaven | ashby | no | 2 | 2 | DONE |
+| WCube | smartrecruiters | no | 2 | 1 | DONE |
 | MicroStrategy | smartrecruiters | no | 2 | 0 | not yet |
 | LangChain | ashby | no | 1 | 1 | DONE |
 | Baseten | ashby | no | 1 | 0 | not yet |
@@ -2475,7 +2479,6 @@
 | Unacademy | smartrecruiters | no | 1 | 0 | not yet |
 | Lendingkart | smartrecruiters | no | 1 | 0 | not yet |
 | ServiceNow | smartrecruiters | no | 1 | 0 | not yet |
-| WCube | smartrecruiters | no | 1 | 0 | not yet |
 | KoiReader Technologies | smartrecruiters | no | 1 | 1 | DONE |
 | ASSYSTEM | smartrecruiters | no | 1 | 1 | DONE |
 | Miratech | smartrecruiters | no | 1 | 1 | DONE |
