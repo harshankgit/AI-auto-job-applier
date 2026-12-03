@@ -1,10 +1,10 @@
 # AI Job Application Report
 
-**Report updated (UTC):** 2026-12-03 10:22:20
-**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-03 10:18:45
+**Report updated (UTC):** 2026-12-03 10:53:18
+**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-03 10:49:36
 **Companies applied to (all candidates):** 359
 **Applications submitted (page-confirmed):** 380
-**Total attempts logged:** 2385
+**Total attempts logged:** 2386
 
 > Only applications the job site itself confirmed are counted as done.
 > Every form value came from the candidate's own resume or their
@@ -14,7 +14,7 @@
 
 | Candidate | Companies done | Applications submitted | Total attempts | Not gone through | Dry runs |
 | --- | --- | --- | --- | --- | --- |
-| **Harshank Kanungo** | **183** | 196 | 1282 | 1070 | 10 |
+| **Harshank Kanungo** | **183** | 196 | 1283 | 1071 | 10 |
 | **Divya Kanungo** | **176** | 184 | 1103 | 904 | 10 |
 
 ## Every company applied to - full details
@@ -385,7 +385,7 @@
 
 | Outcome | Count | Meaning |
 | --- | --- | --- |
-| [INCOMPLETE] FAILED_VALIDATION | 1303 | Form asked something we had no resume fact for - not submitted |
+| [INCOMPLETE] FAILED_VALIDATION | 1304 | Form asked something we had no resume fact for - not submitted |
 | [CAPTCHA] CAPTCHA_BLOCKED | 383 | Form was filled but a captcha needs a human to clear it |
 | [APPLIED] SUBMITTED | 380 | Application sent and confirmed by the company's site |
 | [ERROR] ERROR | 243 | Technical failure - not submitted |
@@ -413,7 +413,7 @@
 | Experience | 3 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2024) |
 
-### Companies done: 183 (202 applications out of 1282 attempts)
+### Companies done: 183 (202 applications out of 1283 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1022,7 +1022,7 @@
 - **Increasingly**: 60066, India Java Full Stack Developer Application submitted! Your application for Java Full Stack Developer at Increasingly has been submitted successfully. You’ll receive a confirmation email shor
 - **METRO/MAKRO**: e, Maharsahtra, India Backend Engineer Application submitted! Your application for Backend Engineer at METRO Global Solution Center IN has been submitted successfully. You’ll receive a confirmation
 
-### Attempts that did not go through (1080)
+### Attempts that did not go through (1081)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2106,6 +2106,7 @@
 | 2026-12-03 07:33:35 | CertifyOS | Technical Support Engineer - Contract | Bengaluru, India | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (recaptcha challenge visible (400x580)) - a human must clear it | 14 | - | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/certifyos/79b35720-5220-4847-8773-6c1d3f5cb60e/application) | after-certifyos-79b35720-5220-4847-8773-6c1d3f5cb60e.png |
 | 2026-12-03 10:16:12 | Informa Group Plc. | Full Stack Engineer | Bengaluru, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 18 | Upload profile image (photo/image upload - the resume PDF does not belong here), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259) | after-InformaGroupPlc-744000163624259.png |
 | 2026-12-03 10:18:45 | Informa Group Plc. | Full Stack Engineer | Bengaluru, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 18 | Upload profile image (photo/image upload - the resume PDF does not belong here), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259) | after-InformaGroupPlc-744000163624259.png |
+| 2026-12-03 10:49:36 | NielsenIQ | Software Engineer (Core Python, PLSQL) | Chennai, TN, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 20 | Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Have you worked with Nielsen in the past ? (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/NielsenIQ/744000164863204) | after-NielsenIQ-744000164863204.png |
 
 ### Companies touched for this candidate
 
@@ -2153,6 +2154,7 @@
 | Universe | ashby | no | 6 | 0 | not yet |
 | Applied | ashby | no | 6 | 0 | not yet |
 | Array Behavioral Care | ashby | no | 6 | 0 | not yet |
+| NielsenIQ | smartrecruiters | no | 6 | 0 | not yet |
 | Endava | smartrecruiters | no | 6 | 0 | not yet |
 | Sutherland | smartrecruiters | no | 6 | 0 | not yet |
 | Stripe | greenhouse | no | 5 | 0 | not yet |
@@ -2166,7 +2168,6 @@
 | Horizon3 AI | ashby | no | 5 | 1 | DONE |
 | Rain | ashby | no | 5 | 1 | DONE |
 | Hopper | ashby | no | 5 | 0 | not yet |
-| NielsenIQ | smartrecruiters | no | 5 | 0 | not yet |
 | Shipsy | smartrecruiters | no | 5 | 1 | DONE |
 | Quest Global Technologies | smartrecruiters | no | 5 | 1 | DONE |
 | InterviewBit | smartrecruiters | no | 5 | 1 | DONE |
