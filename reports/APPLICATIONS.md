@@ -1,10 +1,10 @@
 # AI Job Application Report
 
-**Report updated (UTC):** 2026-12-03 14:03:33
-**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-03 14:02:40
+**Report updated (UTC):** 2026-12-03 14:33:34
+**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-03 14:30:29
 **Companies applied to (all candidates):** 366
 **Applications submitted (page-confirmed):** 387
-**Total attempts logged:** 2402
+**Total attempts logged:** 2403
 
 > Only applications the job site itself confirmed are counted as done.
 > Every form value came from the candidate's own resume or their
@@ -14,7 +14,7 @@
 
 | Candidate | Companies done | Applications submitted | Total attempts | Not gone through | Dry runs |
 | --- | --- | --- | --- | --- | --- |
-| **Harshank Kanungo** | **183** | 196 | 1289 | 1077 | 10 |
+| **Harshank Kanungo** | **183** | 196 | 1290 | 1078 | 10 |
 | **Divya Kanungo** | **183** | 191 | 1113 | 907 | 10 |
 
 ## Every company applied to - full details
@@ -392,7 +392,7 @@
 
 | Outcome | Count | Meaning |
 | --- | --- | --- |
-| [INCOMPLETE] FAILED_VALIDATION | 1313 | Form asked something we had no resume fact for - not submitted |
+| [INCOMPLETE] FAILED_VALIDATION | 1314 | Form asked something we had no resume fact for - not submitted |
 | [APPLIED] SUBMITTED | 387 | Application sent and confirmed by the company's site |
 | [CAPTCHA] CAPTCHA_BLOCKED | 383 | Form was filled but a captcha needs a human to clear it |
 | [ERROR] ERROR | 243 | Technical failure - not submitted |
@@ -420,7 +420,7 @@
 | Experience | 3 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2024) |
 
-### Companies done: 183 (202 applications out of 1289 attempts)
+### Companies done: 183 (202 applications out of 1290 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1029,7 +1029,7 @@
 - **Increasingly**: 60066, India Java Full Stack Developer Application submitted! Your application for Java Full Stack Developer at Increasingly has been submitted successfully. You’ll receive a confirmation email shor
 - **METRO/MAKRO**: e, Maharsahtra, India Backend Engineer Application submitted! Your application for Backend Engineer at METRO Global Solution Center IN has been submitted successfully. You’ll receive a confirmation
 
-### Attempts that did not go through (1087)
+### Attempts that did not go through (1088)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2120,6 +2120,7 @@
 | 2026-12-03 13:27:57 | SignalFire | Forward Deployed Engineer (FDE) - VC Backed Startups | Remote - No Preference | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: Which industries are you interested in? - Consumer, Which industries are you interested in? - | 14 | Which industries are you interested in? - Consumer (brain: no resume fact or job fact grounds this question), Which industries are you interested in? - Cyber (brain: no resume fact or job fact grounds this question), Which industries are you interested in? - Enterprise SaaS (brain: no resume fact or job fact grounds this question), Which industries are you interested in? - FinTech (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/SignalFire/ecfd70ab-44a8-4e78-a7ae-5a4efe187e4d/application) | missing-signalfire.png |
 | 2026-12-03 13:58:46 | Secfix | Backend Engineer – GTM Engineering (Fresh grad, India) | Remote - India | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: What is your final bachelor CGPA? Please convert it to the 10-point scale (e.g. 9.2 / 10). If | 8 | What is your final bachelor CGPA? Please convert it to the 10-point scale (e.g. 9.2 / 10). If you haven't graduated yet, state your current CGPA. (could not set) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/secfix/583140f4-b26c-47b4-a9be-c7a88dc3c0f5/application) | missing-secfix.png |
 | 2026-12-03 13:59:22 | Talkiatry | Software Engineer DOLCE | Remote | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission ('required field') | 12 | Are you happy for Metaview to transcribe your interviews? (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/talkiatry/4343b2d6-b89f-4534-b208-515963523015/application) | after-talkiatry-4343b2d6-b89f-4534-b208-515963523015.png |
+| 2026-12-03 14:30:29 | SignalFire | Forward Deployed Engineer (FDE) - VC Backed Startups | Remote - No Preference | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: Which industries are you interested in? - Consumer, Which industries are you interested in? - | 14 | Which industries are you interested in? - Consumer (brain: no resume fact or job fact grounds this question), Which industries are you interested in? - Cyber (brain: no resume fact or job fact grounds this question), Which industries are you interested in? - Enterprise SaaS (brain: no resume fact or job fact grounds this question), Which industries are you interested in? - FinTech (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/SignalFire/ecfd70ab-44a8-4e78-a7ae-5a4efe187e4d/application) | missing-signalfire.png |
 
 ### Companies touched for this candidate
 
@@ -2147,11 +2148,11 @@
 | Supabase | ashby | no | 8 | 4 | DONE |
 | Secfix | ashby | no | 8 | 0 | not yet |
 | Talkiatry | ashby | no | 8 | 0 | not yet |
+| SignalFire | ashby | no | 8 | 0 | not yet |
 | Reteam | ashby | no | 8 | 0 | not yet |
 | Phantom | ashby | no | 7 | 1 | DONE |
 | Ncontracts | ashby | no | 7 | 2 | DONE |
 | Crux | ashby | no | 7 | 0 | not yet |
-| SignalFire | ashby | no | 7 | 0 | not yet |
 | Neural Concept | ashby | no | 7 | 2 | DONE |
 | OpenAI | ashby | no | 6 | 3 | DONE |
 | Quora | ashby | no | 6 | 0 | not yet |
