@@ -440,6 +440,8 @@ def apply_to_job(
         container, frame_reason = forms.form_container(page)
 
         plans = forms.plan_fields(container, identity, job.title, job.company, job)
+        if not plans and _bot_wall(page, frame_reason):
+            return build(SKIPPED, RATE_LIMITED + f" ({job.source} bot protection blocked this IP - retry later)")
         if not plans:
             return build(ERROR, f"no form fields found on the apply page ({frame_reason})", screenshot=browser.shoot(page, f"noform-{job.company_token}"))
 
@@ -663,6 +665,25 @@ def _excerpt(text: str, needle: str, width: int = 200) -> str:
     return " ".join(text[start : start + width].split())
 
 
+RATE_LIMITED = "rate-limited"
+_BOT_WALLS = ("captcha-delivery.com", "datadome")
+# source -> unix time until which that ATS is left alone (its bot wall flagged us).
+_SOURCE_COOLDOWN: dict[str, float] = {}
+COOLDOWN_S = 45 * 60
+
+
+def _bot_wall(page, frame_reason: str = "") -> bool:
+    """DataDome-style IP block (not a per-form captcha): every form on that ATS
+    shows the same wall for a while, so it says nothing about the company."""
+    urls = [frame_reason or "", getattr(page, "url", "") or ""]
+    try:
+        urls += [f.url or "" for f in page.frames]
+    except Exception:
+        pass
+    low = " ".join(urls).lower()
+    return any(w in low for w in _BOT_WALLS)
+
+
 def run_batch(
     session: browser.BrowserSession,
     matches: list[Match],
@@ -705,6 +726,9 @@ def run_batch(
         if max_tries_per_company and company_tries.get(token, 0) >= max_tries_per_company:
             continue
 
+        if _SOURCE_COOLDOWN.get(job.source, 0) > time.time():
+            continue
+
         if not is_appliable(job):
             # Aggregator listing - no fillable form on the other end.
             continue
@@ -731,6 +755,12 @@ def run_batch(
             progress(f"[{done + 1}/{limit}] {identity.full_name} -> {job.company}: {job.title}")
 
         result = apply_to_job(session, match, identity, answers, dry_run=dry_run)
+        if result.status == SKIPPED and (result.detail or "").startswith(RATE_LIMITED):
+            # Not the company's fault: pause this ATS and keep going elsewhere.
+            _SOURCE_COOLDOWN[job.source] = time.time() + COOLDOWN_S
+            if progress:
+                progress(f"    -> {job.source} bot protection blocked us; pausing {job.source} for {COOLDOWN_S // 60} min")
+            continue
         store.record(result)
         tried_this_run.add(role_id)
         results.append(result)

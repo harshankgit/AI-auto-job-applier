@@ -190,7 +190,8 @@ def failed_attempts_since(candidate_id: str, job_key: str, since_utc: str) -> in
     """Attempts at one role recorded after `since_utc` ('YYYY-MM-DD HH:MM:SS')."""
     with closing(_connect()) as conn:
         row = conn.execute(
-            "SELECT COUNT(*) AS n FROM attempts WHERE candidate_id=? AND job_key=? AND applied_at>=?",
+            "SELECT COUNT(*) AS n FROM attempts WHERE candidate_id=? AND job_key=? AND applied_at>=?"
+            " AND coalesce(detail,'') NOT LIKE '%captcha-delivery%'",
             (candidate_id, job_key, since_utc),
         ).fetchone()
     return int(row["n"]) if row else 0
@@ -377,7 +378,8 @@ def blocked_companies(candidate_id: str, min_fails: int = 2, since_utc: str | No
     with closing(_connect()) as conn:
         rows = conn.execute(
             "SELECT lower(trim(company)) AS co, "
-            "SUM(status IN ('FAILED_VALIDATION','ERROR') AND (? IS NULL OR applied_at>=?)) "
+            "SUM(status IN ('FAILED_VALIDATION','ERROR') AND (? IS NULL OR applied_at>=?)"
+            " AND coalesce(detail,'') NOT LIKE '%captcha-delivery%') "
             "+ SUM(status='CAPTCHA_BLOCKED') AS bad, "
             "SUM(status='SUBMITTED') AS ok FROM attempts WHERE candidate_id=? GROUP BY co",
             (since_utc, since_utc, candidate_id),
@@ -392,7 +394,8 @@ def recently_failed_companies(candidate_id: str, since_utc: str, min_fails: int 
     with closing(_connect()) as conn:
         rows = conn.execute(
             "SELECT lower(trim(company)) AS co, "
-            "SUM(status IN ('FAILED_VALIDATION','CAPTCHA_BLOCKED','ERROR')) AS bad, "
+            "SUM(status IN ('FAILED_VALIDATION','CAPTCHA_BLOCKED','ERROR')"
+            " AND coalesce(detail,'') NOT LIKE '%captcha-delivery%') AS bad, "
             "SUM(status='SUBMITTED') AS ok FROM attempts WHERE candidate_id=? AND applied_at>=? GROUP BY co",
             (candidate_id, since_utc),
         ).fetchall()
