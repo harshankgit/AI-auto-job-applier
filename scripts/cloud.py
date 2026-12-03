@@ -350,13 +350,27 @@ def _push_state() -> None:
         print(f"run: state push failed: {exc}")
 
 
+_BOOT_REV: str = ""
+
+
+def _boot_rev() -> str:
+    """Commit the bot's code was loaded from (publish_reports later rebases HEAD onto origin/main,
+    which would hide newly pushed code from a HEAD..origin/main diff)."""
+    try:
+        return subprocess.run(["git", "rev-parse", "HEAD"], cwd=ROOT, timeout=30, capture_output=True,
+                              text=True).stdout.strip()
+    except Exception:
+        return ""
+
+
 def _code_updated() -> bool:
-    """True when main has new commits outside reports/ (a fix was pushed) -> hand over to a fresh run."""
+    """True when main has new commits outside reports/ since this run started -> hand over to a fresh run."""
     if not os.environ.get("GITHUB_ACTIONS"):
         return False
     try:
         subprocess.run(["git", "fetch", "-q", "origin", "main"], cwd=ROOT, timeout=60, check=True)
-        out = subprocess.run(["git", "diff", "--name-only", "HEAD", "origin/main", "--", ".", ":(exclude)reports"],
+        base = _BOOT_REV or "HEAD"
+        out = subprocess.run(["git", "diff", "--name-only", base, "origin/main", "--", ".", ":(exclude)reports"],
                              cwd=ROOT, timeout=60, capture_output=True, text=True).stdout
         return bool(out.strip())
     except Exception as exc:
@@ -368,6 +382,8 @@ def run() -> int:
     LOGS.mkdir(exist_ok=True)
     DATA.mkdir(exist_ok=True)
     os.environ.setdefault("JOBBOT_SITE", "cloud")
+    global _BOOT_REV
+    _BOOT_REV = _boot_rev()
     state_sync.pull()
     apply_inbox()
     log_path = LOGS / "cloud-run.log"
