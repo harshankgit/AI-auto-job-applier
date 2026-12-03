@@ -1,10 +1,10 @@
 # AI Job Application Report
 
-**Report updated (UTC):** 2026-12-03 13:33:33
-**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-03 13:32:58
-**Companies applied to (all candidates):** 359
-**Applications submitted (page-confirmed):** 380
-**Total attempts logged:** 2391
+**Report updated (UTC):** 2026-12-03 14:03:33
+**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-03 14:02:40
+**Companies applied to (all candidates):** 366
+**Applications submitted (page-confirmed):** 387
+**Total attempts logged:** 2402
 
 > Only applications the job site itself confirmed are counted as done.
 > Every form value came from the candidate's own resume or their
@@ -14,8 +14,8 @@
 
 | Candidate | Companies done | Applications submitted | Total attempts | Not gone through | Dry runs |
 | --- | --- | --- | --- | --- | --- |
-| **Harshank Kanungo** | **183** | 196 | 1287 | 1075 | 10 |
-| **Divya Kanungo** | **176** | 184 | 1104 | 905 | 10 |
+| **Harshank Kanungo** | **183** | 196 | 1289 | 1077 | 10 |
+| **Divya Kanungo** | **183** | 191 | 1113 | 907 | 10 |
 
 ## Every company applied to - full details
 
@@ -380,14 +380,21 @@
 | 357 | Harshank Kanungo | **WCube** | WCube Solutions - Frontend Developer - React.js/Javascript | Gurugram, HARYANA, India | Tech | 2026-12-03 09:40:09 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `Harshank_Kanungo_Full_Stack_Developer_ATS.pdf` (attached) | 11 | [APPLIED] SUBMITTED | [open](https://jobs.smartrecruiters.com/WCube/743999770682541) |
 | 358 | Harshank Kanungo | **METRO/MAKRO** | Backend Engineer | Pune, Maharsahtra, India | Tech | 2026-12-03 10:16:33 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `Harshank_Kanungo_Full_Stack_Developer_ATS.pdf` (attached) | 15 | [APPLIED] SUBMITTED | [open](https://jobs.smartrecruiters.com/METROMAKRO/744000147959339) |
 | 359 | Divya Kanungo | **METRO/MAKRO** | Backend Engineer | Pune, Maharsahtra, India | Tech | 2026-12-03 10:16:33 | divyakanungo008@gmail.com | +91 9109625701 | Gurugram, Haryana, India | https://linkedin.com/in/divya-kanungo-29b407339 | - | `Divya_Kanungo_MERN_Developer_Resume.pdf` (attached) | 15 | [APPLIED] SUBMITTED | [open](https://jobs.smartrecruiters.com/METROMAKRO/744000147959339) |
+| 360 | Divya Kanungo | **The Intect** | SE/SSE (React) | Noida, UP, India (Remote) | Tech | 2026-12-03 13:55:41 | divyakanungo008@gmail.com | +91 9109625701 | Gurugram, Haryana, India | https://linkedin.com/in/divya-kanungo-29b407339 | - | `Divya_Kanungo_MERN_Developer_Resume.pdf` (attached) | 11 | [APPLIED] SUBMITTED | [open](https://jobs.smartrecruiters.com/TheIntect/743999787308359) |
+| 361 | Divya Kanungo | **Knimbus** | UI Developer | New Delhi, DL, India (Remote) | Tech | 2026-12-03 13:56:00 | divyakanungo008@gmail.com | +91 9109625701 | Gurugram, Haryana, India | https://linkedin.com/in/divya-kanungo-29b407339 | - | `Divya_Kanungo_MERN_Developer_Resume.pdf` (attached) | 11 | [APPLIED] SUBMITTED | [open](https://jobs.smartrecruiters.com/Knimbus/743999847953191) |
+| 362 | Divya Kanungo | **Cami.AI** | Full Stack Developer - Trainee | Kochi, Kerala, India | Tech | 2026-12-03 13:56:18 | divyakanungo008@gmail.com | +91 9109625701 | Gurugram, Haryana, India | https://linkedin.com/in/divya-kanungo-29b407339 | - | `Divya_Kanungo_MERN_Developer_Resume.pdf` (attached) | 11 | [APPLIED] SUBMITTED | [open](https://jobs.smartrecruiters.com/CamiAI/743999832631889) |
+| 363 | Divya Kanungo | **Coditation Systems** | Software Developer (Node.js) | Pune, MH, India (Remote) | Tech | 2026-12-03 13:56:37 | divyakanungo008@gmail.com | +91 9109625701 | Gurugram, Haryana, India | https://linkedin.com/in/divya-kanungo-29b407339 | - | `Divya_Kanungo_MERN_Developer_Resume.pdf` (attached) | 11 | [APPLIED] SUBMITTED | [open](https://jobs.smartrecruiters.com/CoditationSystems/743999717028860) |
+| 364 | Divya Kanungo | **Esyconnect** | React js Developer | Navi Mumbai, MH, India (Remote) | Tech | 2026-12-03 13:56:59 | divyakanungo008@gmail.com | +91 9109625701 | Gurugram, Haryana, India | https://linkedin.com/in/divya-kanungo-29b407339 | - | `Divya_Kanungo_MERN_Developer_Resume.pdf` (attached) | 11 | [APPLIED] SUBMITTED | [open](https://jobs.smartrecruiters.com/Esyconnect/744000070195445) |
+| 365 | Divya Kanungo | **CRUX** | Full Stack Developer | Chennai, Tamil Nadu, India | Tech | 2026-12-03 13:57:17 | divyakanungo008@gmail.com | +91 9109625701 | Gurugram, Haryana, India | https://linkedin.com/in/divya-kanungo-29b407339 | - | `Divya_Kanungo_MERN_Developer_Resume.pdf` (attached) | 11 | [APPLIED] SUBMITTED | [open](https://jobs.smartrecruiters.com/CRUX1/744000163388419) |
+| 366 | Divya Kanungo | **Luceats** | Full Stack Developer | Pune / Remote, , India | Tech | 2026-12-03 13:57:36 | divyakanungo008@gmail.com | +91 9109625701 | Gurugram, Haryana, India | https://linkedin.com/in/divya-kanungo-29b407339 | - | `Divya_Kanungo_MERN_Developer_Resume.pdf` (attached) | 11 | [APPLIED] SUBMITTED | [open](https://jobs.smartrecruiters.com/Luceats/743999830181561) |
 
 ## Outcome summary (all runs)
 
 | Outcome | Count | Meaning |
 | --- | --- | --- |
-| [INCOMPLETE] FAILED_VALIDATION | 1309 | Form asked something we had no resume fact for - not submitted |
+| [INCOMPLETE] FAILED_VALIDATION | 1313 | Form asked something we had no resume fact for - not submitted |
+| [APPLIED] SUBMITTED | 387 | Application sent and confirmed by the company's site |
 | [CAPTCHA] CAPTCHA_BLOCKED | 383 | Form was filled but a captcha needs a human to clear it |
-| [APPLIED] SUBMITTED | 380 | Application sent and confirmed by the company's site |
 | [ERROR] ERROR | 243 | Technical failure - not submitted |
 | [CLOSED] CLOSED | 45 | Posting was closed by the time we opened it |
 | [DRY RUN] SKIPPED | 20 | Dry run - filled but deliberately not submitted |
@@ -413,7 +420,7 @@
 | Experience | 3 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2024) |
 
-### Companies done: 183 (202 applications out of 1287 attempts)
+### Companies done: 183 (202 applications out of 1289 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1022,7 +1029,7 @@
 - **Increasingly**: 60066, India Java Full Stack Developer Application submitted! Your application for Java Full Stack Developer at Increasingly has been submitted successfully. You’ll receive a confirmation email shor
 - **METRO/MAKRO**: e, Maharsahtra, India Backend Engineer Application submitted! Your application for Backend Engineer at METRO Global Solution Center IN has been submitted successfully. You’ll receive a confirmation
 
-### Attempts that did not go through (1085)
+### Attempts that did not go through (1087)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2111,6 +2118,8 @@
 | 2026-12-03 13:19:48 | CLANX | Conversational AI Engineer - Mumbai | Mumbai, Mahārāshtra, India | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: Are you willing to relocate to Mumbai and work from office? *, What is your notice period? (W | 17 | Select country calling code: India (could not set), Are you willing to relocate to Mumbai and work from office? * (could not set), What is your notice period? (We are looking for candidates who can join within 30 days) * (could not set), Are you a citizen of India and currently based in India? * (could not set) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.clanx.ai/o/conversational-ai-engineer-mumbai/c/new) | missing-clanx.png |
 | 2026-12-03 13:27:45 | Talkiatry | Software Engineer DOLCE | Remote | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission ('required field') | 12 | Are you happy for Metaview to transcribe your interviews? (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/talkiatry/4343b2d6-b89f-4534-b208-515963523015/application) | after-talkiatry-4343b2d6-b89f-4534-b208-515963523015.png |
 | 2026-12-03 13:27:57 | SignalFire | Forward Deployed Engineer (FDE) - VC Backed Startups | Remote - No Preference | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: Which industries are you interested in? - Consumer, Which industries are you interested in? - | 14 | Which industries are you interested in? - Consumer (brain: no resume fact or job fact grounds this question), Which industries are you interested in? - Cyber (brain: no resume fact or job fact grounds this question), Which industries are you interested in? - Enterprise SaaS (brain: no resume fact or job fact grounds this question), Which industries are you interested in? - FinTech (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/SignalFire/ecfd70ab-44a8-4e78-a7ae-5a4efe187e4d/application) | missing-signalfire.png |
+| 2026-12-03 13:58:46 | Secfix | Backend Engineer – GTM Engineering (Fresh grad, India) | Remote - India | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: What is your final bachelor CGPA? Please convert it to the 10-point scale (e.g. 9.2 / 10). If | 8 | What is your final bachelor CGPA? Please convert it to the 10-point scale (e.g. 9.2 / 10). If you haven't graduated yet, state your current CGPA. (could not set) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/secfix/583140f4-b26c-47b4-a9be-c7a88dc3c0f5/application) | missing-secfix.png |
+| 2026-12-03 13:59:22 | Talkiatry | Software Engineer DOLCE | Remote | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission ('required field') | 12 | Are you happy for Metaview to transcribe your interviews? (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/talkiatry/4343b2d6-b89f-4534-b208-515963523015/application) | after-talkiatry-4343b2d6-b89f-4534-b208-515963523015.png |
 
 ### Companies touched for this candidate
 
@@ -2136,10 +2145,10 @@
 | Rox Data Corp | ashby | no | 9 | 1 | DONE |
 | Writer | ashby | no | 8 | 0 | not yet |
 | Supabase | ashby | no | 8 | 4 | DONE |
+| Secfix | ashby | no | 8 | 0 | not yet |
+| Talkiatry | ashby | no | 8 | 0 | not yet |
 | Reteam | ashby | no | 8 | 0 | not yet |
 | Phantom | ashby | no | 7 | 1 | DONE |
-| Secfix | ashby | no | 7 | 0 | not yet |
-| Talkiatry | ashby | no | 7 | 0 | not yet |
 | Ncontracts | ashby | no | 7 | 2 | DONE |
 | Crux | ashby | no | 7 | 0 | not yet |
 | SignalFire | ashby | no | 7 | 0 | not yet |
@@ -2511,7 +2520,7 @@
 
 ---
 
-## Divya Kanungo - 176 companies done
+## Divya Kanungo - 183 companies done
 
 ### Contact details used on every form
 
@@ -2529,7 +2538,7 @@
 | Experience | 1 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2026) |
 
-### Companies done: 176 (189 applications out of 1104 attempts)
+### Companies done: 183 (196 applications out of 1113 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2722,6 +2731,13 @@
 | 187 | 2026-12-03 03:12:33 | **Sia** | Generative AI Engineer | Mumbai, Maharashtra, India | smartrecruiters | Tech | 44 | attached | 21 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.smartrecruiters.com/Sia/744000152082359) |
 | 188 | 2026-12-03 06:31:18 | **Increasingly** | Java Full Stack Developer | Bengaluru, KA, India | smartrecruiters | Tech | 55 | attached | 11 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.smartrecruiters.com/Increasingly/744000163811919) |
 | 189 | 2026-12-03 10:16:33 | **METRO/MAKRO** | Backend Engineer | Pune, Maharsahtra, India | smartrecruiters | Tech | 55 | attached | 15 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.smartrecruiters.com/METROMAKRO/744000147959339) |
+| 190 | 2026-12-03 13:55:41 | **The Intect** | SE/SSE (React) | Noida, UP, India (Remote) | smartrecruiters | Tech | 60 | attached | 11 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.smartrecruiters.com/TheIntect/743999787308359) |
+| 191 | 2026-12-03 13:56:00 | **Knimbus** | UI Developer | New Delhi, DL, India (Remote) | smartrecruiters | Tech | 55 | attached | 11 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.smartrecruiters.com/Knimbus/743999847953191) |
+| 192 | 2026-12-03 13:56:18 | **Cami.AI** | Full Stack Developer - Trainee | Kochi, Kerala, India | smartrecruiters | Tech | 63 | attached | 11 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.smartrecruiters.com/CamiAI/743999832631889) |
+| 193 | 2026-12-03 13:56:37 | **Coditation Systems** | Software Developer (Node.js) | Pune, MH, India (Remote) | smartrecruiters | Tech | 60 | attached | 11 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.smartrecruiters.com/CoditationSystems/743999717028860) |
+| 194 | 2026-12-03 13:56:59 | **Esyconnect** | React js Developer | Navi Mumbai, MH, India (Remote) | smartrecruiters | Tech | 60 | attached | 11 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.smartrecruiters.com/Esyconnect/744000070195445) |
+| 195 | 2026-12-03 13:57:17 | **CRUX** | Full Stack Developer | Chennai, Tamil Nadu, India | smartrecruiters | Tech | 55 | attached | 11 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.smartrecruiters.com/CRUX1/744000163388419) |
+| 196 | 2026-12-03 13:57:36 | **Luceats** | Full Stack Developer | Pune / Remote, , India | smartrecruiters | Tech | 55 | attached | 11 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.smartrecruiters.com/Luceats/743999830181561) |
 
 #### Why each of those jobs was chosen
 
@@ -2914,6 +2930,13 @@
 187. **Sia - Generative AI Engineer** (score 44): adjacent role 'ai engineer'; AI role keyword 'ai'; India location (Mumbai, Maharashtra, India)
 188. **Increasingly - Java Full Stack Developer** (score 55): core role match 'full stack'; India location (Bengaluru, KA, India)
 189. **METRO/MAKRO - Backend Engineer** (score 55): core role match 'backend'; India location (Pune, Maharsahtra, India)
+190. **The Intect - SE/SSE (React)** (score 60): core role match 'react'; 1 resume skills in posting (react); remote within India (Noida, UP, India (Remote))
+191. **Knimbus - UI Developer** (score 55): core role match 'ui developer'; remote within India (New Delhi, DL, India (Remote))
+192. **Cami.AI - Full Stack Developer - Trainee** (score 63): core role match 'full stack'; seniority suits candidate ('trainee'); AI role keyword 'ai'; India location (Kochi, Kerala, India)
+193. **Coditation Systems - Software Developer (Node.js)** (score 60): core role match 'software developer'; 1 resume skills in posting (node); remote within India (Pune, MH, India (Remote))
+194. **Esyconnect - React js Developer** (score 60): core role match 'react'; 1 resume skills in posting (react); remote within India (Navi Mumbai, MH, India (Remote))
+195. **CRUX - Full Stack Developer** (score 55): core role match 'full stack'; India location (Chennai, Tamil Nadu, India)
+196. **Luceats - Full Stack Developer** (score 55): core role match 'full stack'; remote within India (Pune / Remote, , India)
 
 #### Confirmation text shown by the company site
 
@@ -3101,8 +3124,15 @@
 - **Sia**: arashtra, India Generative AI Engineer Application submitted! Your application for Generative AI Engineer at Sia has been submitted successfully. You’ll receive a confirmation email shortly. powere
 - **Increasingly**: 60066, India Java Full Stack Developer Application submitted! Your application for Java Full Stack Developer at Increasingly has been submitted successfully. You’ll receive a confirmation email shor
 - **METRO/MAKRO**: e, Maharsahtra, India Backend Engineer Application submitted! Your application for Backend Engineer at METRO Global Solution Center IN has been submitted successfully. You’ll receive a confirmation
+- **The Intect**: a, Uttar Pradesh, India SE/SSE (React) Application submitted! Your application for SE/SSE (React) at The Intect has been submitted successfully. You’ll receive a confirmation email shortly. powered
+- **Knimbus**: elhi, Delhi 110017, India UI Developer Application submitted! Your application for UI Developer at Knimbus has been submitted successfully. You’ll receive a confirmation email shortly. powered by
+- **Cami.AI**: , India Full Stack Developer - Trainee Application submitted! Your application for Full Stack Developer - Trainee at Cami.AI has been submitted successfully. You’ll receive a confirmation email shor
+- **Coditation Systems**: 07, India Software Developer (Node.js) Application submitted! Your application for Software Developer (Node.js) at Coditation Systems has been submitted successfully. You’ll receive a confirmation e
+- **Esyconnect**: Maharashtra, India React js Developer Application submitted! Your application for React js Developer at Esyconnect has been submitted successfully. You’ll receive a confirmation email shortly. pow
+- **CRUX**: Tamil Nadu, India Full Stack Developer Application submitted! Your application for Full Stack Developer at CRUX has been submitted successfully. You’ll receive a confirmation email shortly. powered
+- **Luceats**: e / Remote, India Full Stack Developer Application submitted! Your application for Full Stack Developer at Luceats has been submitted successfully. You’ll receive a confirmation email shortly. powe
 
-### Attempts that did not go through (915)
+### Attempts that did not go through (917)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4021,6 +4051,8 @@
 | 2026-12-03 10:16:12 | Informa Group Plc. | Full Stack Engineer | Bengaluru, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 18 | Upload profile image (photo/image upload - the resume PDF does not belong here), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259) | after-InformaGroupPlc-744000163624259.png |
 | 2026-12-03 10:18:44 | Informa Group Plc. | Full Stack Engineer | Bengaluru, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 18 | Upload profile image (photo/image upload - the resume PDF does not belong here), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259) | after-InformaGroupPlc-744000163624259.png |
 | 2026-12-03 13:32:58 | Talkiatry | Software Engineer DOLCE | Remote | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission ('required field') | 12 | Are you happy for Metaview to transcribe your interviews? (brain: no resume fact or job fact grounds this question) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/talkiatry/4343b2d6-b89f-4534-b208-515963523015/application) | after-talkiatry-4343b2d6-b89f-4534-b208-515963523015.png |
+| 2026-12-03 14:02:01 | Medfar | Software Engineer | Visakhapatnam, Andhra Pradesh, India (Remote) | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: Postal code / zip code* | 7 | Upload profile image (photo/image upload - the resume PDF does not belong here), Postal code / zip code* (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/MEDFAR/744000157988585) | missing-MEDFAR.png |
+| 2026-12-03 14:02:40 | Talkiatry | Software Engineer DOLCE | Remote | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission ('required field') | 12 | Are you happy for Metaview to transcribe your interviews? (brain: no resume fact or job fact grounds this question) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/talkiatry/4343b2d6-b89f-4534-b208-515963523015/application) | after-talkiatry-4343b2d6-b89f-4534-b208-515963523015.png |
 
 ### Companies touched for this candidate
 
@@ -4041,10 +4073,10 @@
 | Alan | ashby | no | 9 | 1 | DONE |
 | Bitgo | greenhouse | no | 8 | 0 | not yet |
 | Cardboard | ashby | no | 8 | 0 | not yet |
+| Talkiatry | ashby | no | 8 | 0 | not yet |
 | Secfix | ashby | no | 7 | 0 | not yet |
 | SPAN | ashby | no | 7 | 1 | DONE |
 | Handshake | ashby | no | 7 | 1 | DONE |
-| Talkiatry | ashby | no | 7 | 0 | not yet |
 | Horizon3 AI | ashby | no | 7 | 1 | DONE |
 | Reteam | ashby | no | 7 | 1 | DONE |
 | webAI | ashby | no | 7 | 1 | DONE |
@@ -4395,6 +4427,14 @@
 | BlueOptima | smartrecruiters | no | 1 | 0 | not yet |
 | Increasingly | smartrecruiters | no | 1 | 1 | DONE |
 | METRO/MAKRO | smartrecruiters | no | 1 | 1 | DONE |
+| The Intect | smartrecruiters | no | 1 | 1 | DONE |
+| Knimbus | smartrecruiters | no | 1 | 1 | DONE |
+| Cami.AI | smartrecruiters | no | 1 | 1 | DONE |
+| Coditation Systems | smartrecruiters | no | 1 | 1 | DONE |
+| Esyconnect | smartrecruiters | no | 1 | 1 | DONE |
+| CRUX | smartrecruiters | no | 1 | 1 | DONE |
+| Luceats | smartrecruiters | no | 1 | 1 | DONE |
+| Medfar | smartrecruiters | no | 1 | 0 | not yet |
 
 ---
 

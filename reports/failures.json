@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-03 13:33:33",
+ "generated_at": "2026-12-03 14:03:33",
  "candidates": {
   "harshank": {
    "submitted": 196,
    "submitted_companies": 177,
-   "failed": 1075,
+   "failed": 1077,
    "reasons": {
-    "needs_answer": 571,
+    "needs_answer": 572,
     "captcha": 183,
-    "form_rejected": 160,
+    "form_rejected": 161,
     "error": 89,
     "unconfirmed": 48,
     "closed": 24
@@ -2036,6 +2036,36 @@
     }
    ],
    "failures": [
+    {
+     "company": "Talkiatry",
+     "title": "Software Engineer DOLCE",
+     "location": "Remote",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-03 13:59:22",
+     "url": "https://jobs.ashbyhq.com/talkiatry/4343b2d6-b89f-4534-b208-515963523015",
+     "source": "ashby",
+     "score": 72.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Secfix",
+     "title": "Backend Engineer – GTM Engineering (Fresh grad, India)",
+     "location": "Remote - India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-03 13:58:46",
+     "url": "https://jobs.ashbyhq.com/secfix/583140f4-b26c-47b4-a9be-c7a88dc3c0f5",
+     "source": "ashby",
+     "score": 69.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "What is your final bachelor CGPA? Please convert it to the 10-point scale (e.g. 9.2 / 10). If you haven't graduated yet, state your current CGPA. (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
     {
      "company": "SignalFire",
      "title": "Forward Deployed Engineer (FDE) - VC Backed Startups",
@@ -7982,36 +8012,6 @@
      "why": "The form refused the submission because a required field was still empty.",
      "blocking": [],
      "company_later_succeeded": true
-    },
-    {
-     "company": "Smart Working Solutions",
-     "title": "AI Trainer - Software Engineering (Remote, Full-Time) [MV001]",
-     "location": "India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 09:32:52",
-     "url": "https://jobs.lever.co/smart-working-solutions/b54f0d60-9226-4292-b0a3-9caec516a2fd",
-     "source": "lever",
-     "score": 63.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Please respond truthfully. How much hands-on experience do you have with MCP servers (such as GitHub MCP Server) and agent-based workflow automation? ✱ (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Turnkey",
-     "title": "Engineering - Backend",
-     "location": "Remote",
-     "status": "CLOSED",
-     "applied_at": "2026-11-26 09:32:42",
-     "url": "https://jobs.ashbyhq.com/turnkey/346afd67-a6b9-4fb4-b3fb-19e54baf71e0",
-     "source": "ashby",
-     "score": 57.0,
-     "category": "closed",
-     "why": "The job was already closed when the bot opened it.",
-     "blocking": [],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
@@ -9432,7 +9432,7 @@
     },
     {
      "question": "What is your final bachelor CGPA? Please convert it to the 10-point scale (e.g. 9.2 / 10). If you haven't graduated yet, state your current CGPA.",
-     "count": 4
+     "count": 5
     },
     {
      "question": "Які маєш фінансові очікування, на яку суму орієнтуєшся? ($ в gross, тобто до сплати податків)",
@@ -9549,18 +9549,88 @@
    ]
   },
   "divya": {
-   "submitted": 184,
-   "submitted_companies": 171,
-   "failed": 905,
+   "submitted": 191,
+   "submitted_companies": 178,
+   "failed": 907,
    "reasons": {
-    "needs_answer": 465,
+    "needs_answer": 466,
     "captcha": 200,
-    "form_rejected": 113,
+    "form_rejected": 114,
     "error": 62,
     "unconfirmed": 44,
     "closed": 21
    },
    "successes": [
+    {
+     "company": "Luceats",
+     "title": "Full Stack Developer",
+     "location": "Pune / Remote, , India",
+     "status": "SUBMITTED",
+     "applied_at": "2026-12-03 13:57:36",
+     "url": "https://jobs.smartrecruiters.com/Luceats/743999830181561",
+     "source": "smartrecruiters",
+     "score": 55.0
+    },
+    {
+     "company": "CRUX",
+     "title": "Full Stack Developer",
+     "location": "Chennai, Tamil Nadu, India",
+     "status": "SUBMITTED",
+     "applied_at": "2026-12-03 13:57:17",
+     "url": "https://jobs.smartrecruiters.com/CRUX1/744000163388419",
+     "source": "smartrecruiters",
+     "score": 55.0
+    },
+    {
+     "company": "Esyconnect",
+     "title": "React js Developer",
+     "location": "Navi Mumbai, MH, India (Remote)",
+     "status": "SUBMITTED",
+     "applied_at": "2026-12-03 13:56:59",
+     "url": "https://jobs.smartrecruiters.com/Esyconnect/744000070195445",
+     "source": "smartrecruiters",
+     "score": 60.0
+    },
+    {
+     "company": "Coditation Systems",
+     "title": "Software Developer (Node.js)",
+     "location": "Pune, MH, India (Remote)",
+     "status": "SUBMITTED",
+     "applied_at": "2026-12-03 13:56:37",
+     "url": "https://jobs.smartrecruiters.com/CoditationSystems/743999717028860",
+     "source": "smartrecruiters",
+     "score": 60.0
+    },
+    {
+     "company": "Cami.AI",
+     "title": "Full Stack Developer - Trainee",
+     "location": "Kochi, Kerala, India",
+     "status": "SUBMITTED",
+     "applied_at": "2026-12-03 13:56:18",
+     "url": "https://jobs.smartrecruiters.com/CamiAI/743999832631889",
+     "source": "smartrecruiters",
+     "score": 63.0
+    },
+    {
+     "company": "Knimbus",
+     "title": "UI Developer",
+     "location": "New Delhi, DL, India (Remote)",
+     "status": "SUBMITTED",
+     "applied_at": "2026-12-03 13:56:00",
+     "url": "https://jobs.smartrecruiters.com/Knimbus/743999847953191",
+     "source": "smartrecruiters",
+     "score": 55.0
+    },
+    {
+     "company": "The Intect",
+     "title": "SE/SSE (React)",
+     "location": "Noida, UP, India (Remote)",
+     "status": "SUBMITTED",
+     "applied_at": "2026-12-03 13:55:41",
+     "url": "https://jobs.smartrecruiters.com/TheIntect/743999787308359",
+     "source": "smartrecruiters",
+     "score": 60.0
+    },
     {
      "company": "METRO/MAKRO",
      "title": "Backend Engineer",
@@ -11458,6 +11528,36 @@
      "title": "Software Engineer DOLCE",
      "location": "Remote",
      "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-03 14:02:40",
+     "url": "https://jobs.ashbyhq.com/talkiatry/4343b2d6-b89f-4534-b208-515963523015",
+     "source": "ashby",
+     "score": 72.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Medfar",
+     "title": "Software Engineer",
+     "location": "Visakhapatnam, Andhra Pradesh, India (Remote)",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-03 14:02:01",
+     "url": "https://jobs.smartrecruiters.com/MEDFAR/744000157988585",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "Postal code / zip code* (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Talkiatry",
+     "title": "Software Engineer DOLCE",
+     "location": "Remote",
+     "status": "FAILED_VALIDATION",
      "applied_at": "2026-12-03 13:32:58",
      "url": "https://jobs.ashbyhq.com/talkiatry/4343b2d6-b89f-4534-b208-515963523015",
      "source": "ashby",
@@ -12144,7 +12244,7 @@
       "Please check any of the boxes that describe your skill set: - Experience building engineering teams from 0 to 1",
       "Please check any of the boxes that describe your skill set: - Familiarity with modern AI tooling & frameworks (LangChain, LlamaIndex, etc.)"
      ],
-     "company_later_succeeded": false
+     "company_later_succeeded": true
     },
     {
      "company": "Talkiatry",
@@ -12365,7 +12465,7 @@
      "category": "error",
      "why": "The page crashed or timed out: no form fields found on the apply page (form on main page)",
      "blocking": [],
-     "company_later_succeeded": false
+     "company_later_succeeded": true
     },
     {
      "company": "Talkiatry",
@@ -13125,7 +13225,7 @@
       "Please check any of the boxes that describe your skill set: - Experience building engineering teams from 0 to 1",
       "Please check any of the boxes that describe your skill set: - Familiarity with modern AI tooling & frameworks (LangChain, LlamaIndex, etc.)"
      ],
-     "company_later_succeeded": false
+     "company_later_succeeded": true
     },
     {
      "company": "Talkiatry",
@@ -13915,7 +14015,7 @@
      "category": "error",
      "why": "The page crashed or timed out: no form fields found on the apply page (form on main page)",
      "blocking": [],
-     "company_later_succeeded": false
+     "company_later_succeeded": true
     },
     {
      "company": "Ncontracts",
@@ -17315,39 +17415,6 @@
      "blocking": [
       "Are you currently living in Hyderabad? ✱"
      ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Bjak",
-     "title": "Android Software Engineer",
-     "location": "India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-20 12:46:41",
-     "url": "https://jobs.ashbyhq.com/bjakcareer/763c619d-c688-41e0-bf11-155220e86c03",
-     "source": "ashby",
-     "score": 60.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Have you shipped at least one production mobile app used by real users? (bot could not click/type it)",
-      "For iOS: Swift / iOS (bot could not click/type it)",
-      "Have you personally owned a mobile feature from development to production release? (bot could not click/type it)",
-      "Have you worked on improving mobile UX, app speed, crash rate, loading states, reliability or user journey after launch? (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Wahed",
-     "title": "AI and Automation Associate (Risk/Compliance)",
-     "location": "Mumbai",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-20 12:46:36",
-     "url": "https://jobs.lever.co/wahed.com/749b688a-b223-450d-8b78-09371e98b71f",
-     "source": "lever",
-     "score": 44.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
      "company_later_succeeded": false
     }
    ],
