@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-03 13:03:34",
+ "generated_at": "2026-12-03 13:33:33",
  "candidates": {
   "harshank": {
    "submitted": 196,
    "submitted_companies": 177,
-   "failed": 1071,
+   "failed": 1075,
    "reasons": {
-    "needs_answer": 568,
+    "needs_answer": 571,
     "captcha": 183,
-    "form_rejected": 159,
+    "form_rejected": 160,
     "error": 89,
     "unconfirmed": 48,
     "closed": 24
@@ -2036,6 +2036,78 @@
     }
    ],
    "failures": [
+    {
+     "company": "SignalFire",
+     "title": "Forward Deployed Engineer (FDE) - VC Backed Startups",
+     "location": "Remote - No Preference",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-03 13:27:57",
+     "url": "https://jobs.ashbyhq.com/SignalFire/ecfd70ab-44a8-4e78-a7ae-5a4efe187e4d",
+     "source": "ashby",
+     "score": 62.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "Which industries are you interested in? - Consumer",
+      "Which industries are you interested in? - Cyber",
+      "Which industries are you interested in? - Enterprise SaaS",
+      "Which industries are you interested in? - FinTech",
+      "Which industries are you interested in? - Health and PharmaTech"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Talkiatry",
+     "title": "Software Engineer DOLCE",
+     "location": "Remote",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-03 13:27:45",
+     "url": "https://jobs.ashbyhq.com/talkiatry/4343b2d6-b89f-4534-b208-515963523015",
+     "source": "ashby",
+     "score": 72.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "CLANX",
+     "title": "Conversational AI Engineer - Mumbai",
+     "location": "Mumbai, Mahārāshtra, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-03 13:19:48",
+     "url": "https://jobs.clanx.ai/o/conversational-ai-engineer-mumbai",
+     "source": "recruitee",
+     "score": 54.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "Are you willing to relocate to Mumbai and work from office? * (bot could not click/type it)",
+      "What is your notice period? (We are looking for candidates who can join within 30 days) * (bot could not click/type it)",
+      "Are you a citizen of India and currently based in India? * (bot could not click/type it)",
+      "What does your current or most recent company mainly do? * (bot could not click/type it)",
+      "What is your current annual CTC range? (INR) * (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "CLANX",
+     "title": "Backend Engineer (NodeJS/TypeScript/Python) - Bengaluru",
+     "location": "Bengaluru, Karnātaka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-03 13:18:24",
+     "url": "https://jobs.clanx.ai/o/backend-engineer-nodejstypescriptpython-bengaluru",
+     "source": "recruitee",
+     "score": 75.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "What is your notice period? (We are looking for candidates who can join within 30 days) * (bot could not click/type it)",
+      "Is your notice period negotiable? * (bot could not click/type it)",
+      "What is your current annual CTC range? (INR) * (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
     {
      "company": "NielsenIQ",
      "title": "Software Engineer (Core Python, PLSQL)",
@@ -7940,62 +8012,6 @@
      "why": "The job was already closed when the bot opened it.",
      "blocking": [],
      "company_later_succeeded": false
-    },
-    {
-     "company": "Cursor (Anysphere)",
-     "title": "Forward Deployed Engineer - India",
-     "location": "Bengaluru",
-     "status": "CLOSED",
-     "applied_at": "2026-11-26 09:32:39",
-     "url": "https://jobs.ashbyhq.com/cursor/5f17ee48-29e8-4f48-bbc4-dc250731250b",
-     "source": "ashby",
-     "score": 62.0,
-     "category": "closed",
-     "why": "The job was already closed when the bot opened it.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "NETGEAR",
-     "title": "SASE Desktop Client Software Developer",
-     "location": "Bengaluru, India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 09:32:39",
-     "url": "https://jobs.ashbyhq.com/netgear/42ed1416-702a-455e-a5ad-9e39cf489fc3",
-     "source": "ashby",
-     "score": 65.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "Mactores",
-     "title": "Full Stack Product Engineer, Agent Native",
-     "location": "Mumbai, MH",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-26 09:32:37",
-     "url": "https://jobs.lever.co/mactores/d928d43f-80ac-42f2-bb85-c717cefc83cb",
-     "source": "lever",
-     "score": 63.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "ShyftLabs",
-     "title": "Amazon Connect Fullstack Developer",
-     "location": "Noida, Uttar Pradesh",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-26 09:32:06",
-     "url": "https://jobs.lever.co/shyftlabs/f036b8ee-8e4b-4e3a-90d5-7d71683acd04",
-     "source": "lever",
-     "score": 65.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
@@ -8118,6 +8134,33 @@
      "maybe_not_eligible": false
     },
     {
+     "question": "Which industries are you interested in? - Consumer",
+     "count": 7,
+     "companies": [
+      "SignalFire"
+     ],
+     "learned": false,
+     "maybe_not_eligible": false
+    },
+    {
+     "question": "Which industries are you interested in? - Cyber",
+     "count": 7,
+     "companies": [
+      "SignalFire"
+     ],
+     "learned": false,
+     "maybe_not_eligible": false
+    },
+    {
+     "question": "Which industries are you interested in? - Enterprise SaaS",
+     "count": 7,
+     "companies": [
+      "SignalFire"
+     ],
+     "learned": false,
+     "maybe_not_eligible": false
+    },
+    {
      "question": "Are you on location (BLR) or willing to move?",
      "count": 6,
      "companies": [
@@ -8154,33 +8197,6 @@
      "maybe_not_eligible": false
     },
     {
-     "question": "Which industries are you interested in? - Consumer",
-     "count": 6,
-     "companies": [
-      "SignalFire"
-     ],
-     "learned": false,
-     "maybe_not_eligible": false
-    },
-    {
-     "question": "Which industries are you interested in? - Cyber",
-     "count": 6,
-     "companies": [
-      "SignalFire"
-     ],
-     "learned": false,
-     "maybe_not_eligible": false
-    },
-    {
-     "question": "Which industries are you interested in? - Enterprise SaaS",
-     "count": 6,
-     "companies": [
-      "SignalFire"
-     ],
-     "learned": false,
-     "maybe_not_eligible": false
-    },
-    {
      "question": "Are you currently able to legally work for any employer in either France, Belgium or Spain?",
      "count": 5,
      "companies": [
@@ -8203,6 +8219,24 @@
      "count": 5,
      "companies": [
       "Protegrity"
+     ],
+     "learned": false,
+     "maybe_not_eligible": false
+    },
+    {
+     "question": "Which industries are you interested in? - FinTech",
+     "count": 5,
+     "companies": [
+      "SignalFire"
+     ],
+     "learned": false,
+     "maybe_not_eligible": false
+    },
+    {
+     "question": "Which industries are you interested in? - Health and PharmaTech",
+     "count": 5,
+     "companies": [
+      "SignalFire"
      ],
      "learned": false,
      "maybe_not_eligible": false
@@ -8241,24 +8275,6 @@
       "IMC Trading"
      ],
      "learned": true,
-     "maybe_not_eligible": false
-    },
-    {
-     "question": "Which industries are you interested in? - FinTech",
-     "count": 4,
-     "companies": [
-      "SignalFire"
-     ],
-     "learned": false,
-     "maybe_not_eligible": false
-    },
-    {
-     "question": "Which industries are you interested in? - Health and PharmaTech",
-     "count": 4,
-     "companies": [
-      "SignalFire"
-     ],
-     "learned": false,
      "maybe_not_eligible": false
     },
     {
@@ -9483,6 +9499,14 @@
      "count": 3
     },
     {
+     "question": "What is your notice period? (We are looking for candidates who can join within 30 days) *",
+     "count": 2
+    },
+    {
+     "question": "What is your current annual CTC range? (INR) *",
+     "count": 2
+    },
+    {
      "question": "Do you currently or have you previously worked at LinkedIn or Microsoft in any capacity? (Select all that apply)",
      "count": 2
     },
@@ -9521,25 +9545,17 @@
     {
      "question": "What is the minimum annual base compensation you would accept for this role",
      "count": 2
-    },
-    {
-     "question": "What base compensation would make this an easy 'yes' for you?",
-     "count": 2
-    },
-    {
-     "question": "Tentative Salary",
-     "count": 2
     }
    ]
   },
   "divya": {
    "submitted": 184,
    "submitted_companies": 171,
-   "failed": 904,
+   "failed": 905,
    "reasons": {
     "needs_answer": 465,
     "captcha": 200,
-    "form_rejected": 112,
+    "form_rejected": 113,
     "error": 62,
     "unconfirmed": 44,
     "closed": 21
@@ -11437,6 +11453,20 @@
     }
    ],
    "failures": [
+    {
+     "company": "Talkiatry",
+     "title": "Software Engineer DOLCE",
+     "location": "Remote",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-03 13:32:58",
+     "url": "https://jobs.ashbyhq.com/talkiatry/4343b2d6-b89f-4534-b208-515963523015",
+     "source": "ashby",
+     "score": 72.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Informa Group Plc.",
      "title": "Full Stack Engineer",
@@ -17315,20 +17345,6 @@
      "url": "https://jobs.lever.co/wahed.com/749b688a-b223-450d-8b78-09371e98b71f",
      "source": "lever",
      "score": 44.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Warner Music Group",
-     "title": "Software Engineer  - .NET Core Backend",
-     "location": "Bangalore",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-20 12:46:28",
-     "url": "https://jobs.lever.co/wmg/9ddb5708-7ae8-4fbe-9179-331b1998a30e",
-     "source": "lever",
-     "score": 55.0,
      "category": "captcha",
      "why": "The site showed a captcha (robot check) that only a human can solve.",
      "blocking": [],

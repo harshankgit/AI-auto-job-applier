@@ -1,10 +1,10 @@
 # AI Job Application Report
 
-**Report updated (UTC):** 2026-12-03 13:03:34
-**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-03 10:49:36
+**Report updated (UTC):** 2026-12-03 13:33:33
+**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-03 13:32:58
 **Companies applied to (all candidates):** 359
 **Applications submitted (page-confirmed):** 380
-**Total attempts logged:** 2386
+**Total attempts logged:** 2391
 
 > Only applications the job site itself confirmed are counted as done.
 > Every form value came from the candidate's own resume or their
@@ -14,8 +14,8 @@
 
 | Candidate | Companies done | Applications submitted | Total attempts | Not gone through | Dry runs |
 | --- | --- | --- | --- | --- | --- |
-| **Harshank Kanungo** | **183** | 196 | 1283 | 1071 | 10 |
-| **Divya Kanungo** | **176** | 184 | 1103 | 904 | 10 |
+| **Harshank Kanungo** | **183** | 196 | 1287 | 1075 | 10 |
+| **Divya Kanungo** | **176** | 184 | 1104 | 905 | 10 |
 
 ## Every company applied to - full details
 
@@ -385,7 +385,7 @@
 
 | Outcome | Count | Meaning |
 | --- | --- | --- |
-| [INCOMPLETE] FAILED_VALIDATION | 1304 | Form asked something we had no resume fact for - not submitted |
+| [INCOMPLETE] FAILED_VALIDATION | 1309 | Form asked something we had no resume fact for - not submitted |
 | [CAPTCHA] CAPTCHA_BLOCKED | 383 | Form was filled but a captcha needs a human to clear it |
 | [APPLIED] SUBMITTED | 380 | Application sent and confirmed by the company's site |
 | [ERROR] ERROR | 243 | Technical failure - not submitted |
@@ -413,7 +413,7 @@
 | Experience | 3 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2024) |
 
-### Companies done: 183 (202 applications out of 1283 attempts)
+### Companies done: 183 (202 applications out of 1287 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1022,7 +1022,7 @@
 - **Increasingly**: 60066, India Java Full Stack Developer Application submitted! Your application for Java Full Stack Developer at Increasingly has been submitted successfully. You’ll receive a confirmation email shor
 - **METRO/MAKRO**: e, Maharsahtra, India Backend Engineer Application submitted! Your application for Backend Engineer at METRO Global Solution Center IN has been submitted successfully. You’ll receive a confirmation
 
-### Attempts that did not go through (1081)
+### Attempts that did not go through (1085)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2107,6 +2107,10 @@
 | 2026-12-03 10:16:12 | Informa Group Plc. | Full Stack Engineer | Bengaluru, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 18 | Upload profile image (photo/image upload - the resume PDF does not belong here), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259) | after-InformaGroupPlc-744000163624259.png |
 | 2026-12-03 10:18:45 | Informa Group Plc. | Full Stack Engineer | Bengaluru, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 18 | Upload profile image (photo/image upload - the resume PDF does not belong here), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259) | after-InformaGroupPlc-744000163624259.png |
 | 2026-12-03 10:49:36 | NielsenIQ | Software Engineer (Core Python, PLSQL) | Chennai, TN, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 20 | Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Have you worked with Nielsen in the past ? (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/NielsenIQ/744000164863204) | after-NielsenIQ-744000164863204.png |
+| 2026-12-03 13:18:24 | CLANX | Backend Engineer (NodeJS/TypeScript/Python) - Bengaluru | Bengaluru, Karnātaka, India | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: What is your notice period? (We are looking for candidates who can join within 30 days) *, Is | 16 | Select country calling code: India (could not set), What is your notice period? (We are looking for candidates who can join within 30 days) * (could not set), Is your notice period negotiable? * (could not set), What is your current annual CTC range? (INR) * (could not set) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.clanx.ai/o/backend-engineer-nodejstypescriptpython-bengaluru/c/new) | missing-clanx.png |
+| 2026-12-03 13:19:48 | CLANX | Conversational AI Engineer - Mumbai | Mumbai, Mahārāshtra, India | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: Are you willing to relocate to Mumbai and work from office? *, What is your notice period? (W | 17 | Select country calling code: India (could not set), Are you willing to relocate to Mumbai and work from office? * (could not set), What is your notice period? (We are looking for candidates who can join within 30 days) * (could not set), Are you a citizen of India and currently based in India? * (could not set) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.clanx.ai/o/conversational-ai-engineer-mumbai/c/new) | missing-clanx.png |
+| 2026-12-03 13:27:45 | Talkiatry | Software Engineer DOLCE | Remote | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission ('required field') | 12 | Are you happy for Metaview to transcribe your interviews? (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/talkiatry/4343b2d6-b89f-4534-b208-515963523015/application) | after-talkiatry-4343b2d6-b89f-4534-b208-515963523015.png |
+| 2026-12-03 13:27:57 | SignalFire | Forward Deployed Engineer (FDE) - VC Backed Startups | Remote - No Preference | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: Which industries are you interested in? - Consumer, Which industries are you interested in? - | 14 | Which industries are you interested in? - Consumer (brain: no resume fact or job fact grounds this question), Which industries are you interested in? - Cyber (brain: no resume fact or job fact grounds this question), Which industries are you interested in? - Enterprise SaaS (brain: no resume fact or job fact grounds this question), Which industries are you interested in? - FinTech (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/SignalFire/ecfd70ab-44a8-4e78-a7ae-5a4efe187e4d/application) | missing-signalfire.png |
 
 ### Companies touched for this candidate
 
@@ -2135,8 +2139,10 @@
 | Reteam | ashby | no | 8 | 0 | not yet |
 | Phantom | ashby | no | 7 | 1 | DONE |
 | Secfix | ashby | no | 7 | 0 | not yet |
+| Talkiatry | ashby | no | 7 | 0 | not yet |
 | Ncontracts | ashby | no | 7 | 2 | DONE |
 | Crux | ashby | no | 7 | 0 | not yet |
+| SignalFire | ashby | no | 7 | 0 | not yet |
 | Neural Concept | ashby | no | 7 | 2 | DONE |
 | OpenAI | ashby | no | 6 | 3 | DONE |
 | Quora | ashby | no | 6 | 0 | not yet |
@@ -2146,10 +2152,8 @@
 | Cardboard | ashby | no | 6 | 2 | DONE |
 | Certa | ashby | no | 6 | 2 | DONE |
 | Protegrity | ashby | no | 6 | 0 | not yet |
-| Talkiatry | ashby | no | 6 | 0 | not yet |
 | MultiplyMii | ashby | no | 6 | 0 | not yet |
 | Second Front Systems | ashby | no | 6 | 2 | DONE |
-| SignalFire | ashby | no | 6 | 0 | not yet |
 | webAI | ashby | no | 6 | 2 | DONE |
 | Universe | ashby | no | 6 | 0 | not yet |
 | Applied | ashby | no | 6 | 0 | not yet |
@@ -2380,6 +2384,7 @@
 | WCube | smartrecruiters | no | 2 | 1 | DONE |
 | MicroStrategy | smartrecruiters | no | 2 | 0 | not yet |
 | Informa Group Plc. | smartrecruiters | no | 2 | 0 | not yet |
+| CLANX | recruitee | no | 2 | 0 | not yet |
 | LangChain | ashby | no | 1 | 1 | DONE |
 | Baseten | ashby | no | 1 | 0 | not yet |
 | Mercury | greenhouse | no | 1 | 0 | not yet |
@@ -2524,7 +2529,7 @@
 | Experience | 1 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2026) |
 
-### Companies done: 176 (189 applications out of 1103 attempts)
+### Companies done: 176 (189 applications out of 1104 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3097,7 +3102,7 @@
 - **Increasingly**: 60066, India Java Full Stack Developer Application submitted! Your application for Java Full Stack Developer at Increasingly has been submitted successfully. You’ll receive a confirmation email shor
 - **METRO/MAKRO**: e, Maharsahtra, India Backend Engineer Application submitted! Your application for Backend Engineer at METRO Global Solution Center IN has been submitted successfully. You’ll receive a confirmation
 
-### Attempts that did not go through (914)
+### Attempts that did not go through (915)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4015,6 +4020,7 @@
 | 2026-12-03 07:33:35 | CertifyOS | Technical Support Engineer - Contract | Bengaluru, India | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (recaptcha challenge visible (400x580)) - a human must clear it | 14 | - | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/certifyos/79b35720-5220-4847-8773-6c1d3f5cb60e/application) | after-certifyos-79b35720-5220-4847-8773-6c1d3f5cb60e.png |
 | 2026-12-03 10:16:12 | Informa Group Plc. | Full Stack Engineer | Bengaluru, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 18 | Upload profile image (photo/image upload - the resume PDF does not belong here), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259) | after-InformaGroupPlc-744000163624259.png |
 | 2026-12-03 10:18:44 | Informa Group Plc. | Full Stack Engineer | Bengaluru, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 18 | Upload profile image (photo/image upload - the resume PDF does not belong here), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259) | after-InformaGroupPlc-744000163624259.png |
+| 2026-12-03 13:32:58 | Talkiatry | Software Engineer DOLCE | Remote | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission ('required field') | 12 | Are you happy for Metaview to transcribe your interviews? (brain: no resume fact or job fact grounds this question) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/talkiatry/4343b2d6-b89f-4534-b208-515963523015/application) | after-talkiatry-4343b2d6-b89f-4534-b208-515963523015.png |
 
 ### Companies touched for this candidate
 
@@ -4038,6 +4044,7 @@
 | Secfix | ashby | no | 7 | 0 | not yet |
 | SPAN | ashby | no | 7 | 1 | DONE |
 | Handshake | ashby | no | 7 | 1 | DONE |
+| Talkiatry | ashby | no | 7 | 0 | not yet |
 | Horizon3 AI | ashby | no | 7 | 1 | DONE |
 | Reteam | ashby | no | 7 | 1 | DONE |
 | webAI | ashby | no | 7 | 1 | DONE |
@@ -4048,7 +4055,6 @@
 | Anyone AI | ashby | no | 6 | 2 | DONE |
 | CUBE | ashby | no | 6 | 2 | DONE |
 | Protegrity | ashby | no | 6 | 0 | not yet |
-| Talkiatry | ashby | no | 6 | 0 | not yet |
 | Crux | ashby | no | 6 | 0 | not yet |
 | Techtorch | ashby | no | 6 | 0 | not yet |
 | TensorWave | ashby | no | 6 | 1 | DONE |

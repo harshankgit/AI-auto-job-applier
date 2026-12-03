@@ -1,16 +1,16 @@
 # Why applications failed
 
-_Generated 2026-12-03 13:03:34_
+_Generated 2026-12-03 13:33:33_
 
 ## Harshank
 
-Submitted: **196** (177 companies) | Failed: **1071**
+Submitted: **196** (177 companies) | Failed: **1075**
 
 | Reason | Count |
 |---|---|
-| Needs an answer from you | 568 |
+| Needs an answer from you | 571 |
 | Captcha | 183 |
-| Form rejected | 159 |
+| Form rejected | 160 |
 | Page error | 89 |
 | No confirmation / OTP | 48 |
 | Job closed | 24 |
@@ -28,22 +28,22 @@ Submitted: **196** (177 companies) | Failed: **1071**
 - (9x) Title* - Razorpay Software Private Limited, AiDASH, Inc., IMC Trading, Coinbase -> answered (saved privately)
 - (9x) University Name ✱ - ION Group -> answered (saved privately)
 - (8x) Cover Letter - Reteam
+- (7x) Which industries are you interested in? - Consumer - SignalFire
+- (7x) Which industries are you interested in? - Cyber - SignalFire
+- (7x) Which industries are you interested in? - Enterprise SaaS - SignalFire
 - (6x) Are you on location (BLR) or willing to move? - Rox Data Corp -> answered (saved privately)
 - (6x) Please check any of the boxes that describe your skill set: - Experience building AI agents - Crux
 - (6x) Please check any of the boxes that describe your skill set: - Experience building engineering teams from 0 to 1 - Crux
 - (6x) Please check any of the boxes that describe your skill set: - Familiarity with modern AI tooling & frameworks (LangChain, LlamaIndex, etc.) - Crux
-- (6x) Which industries are you interested in? - Consumer - SignalFire
-- (6x) Which industries are you interested in? - Cyber - SignalFire
-- (6x) Which industries are you interested in? - Enterprise SaaS - SignalFire
 - (5x) Are you currently able to legally work for any employer in either France, Belgium or Spain? - Alan -> answered (saved privately)
 - (5x) What color is the sky - Blue - Protegrity
 - (5x) What color is the sky - Orange - Protegrity
+- (5x) Which industries are you interested in? - FinTech - SignalFire
+- (5x) Which industries are you interested in? - Health and PharmaTech - SignalFire
 - (4x) Do you have a minimum of 3 years of experience as a Software Engineer? - Alan -> answered (saved privately)
 - (4x) Do you opt-in to receive WhatsApp messages from Stripe Recruiting?* - Stripe -> answered (saved privately)
 - (4x) What is your most recent bonus pay/unvested stock option? (in INR)* - IMC Trading
 - (4x) What is your non - compete period? (in months)* - IMC Trading -> answered (saved privately)
-- (4x) Which industries are you interested in? - FinTech - SignalFire
-- (4x) Which industries are you interested in? - Health and PharmaTech - SignalFire
 - (4x) Чи знав/-ла про Universe до подачі на цю роль? - Universe
 - (3x) If so, what type of visa are you currently on and when does it expire? - Kong
 - (3x) Total & Relevant Experience in Software Engineering? ✱ - Allata -> answered (saved privately)
@@ -60,13 +60,13 @@ Submitted: **196** (177 companies) | Failed: **1071**
 
 ## Divya
 
-Submitted: **184** (171 companies) | Failed: **904**
+Submitted: **184** (171 companies) | Failed: **905**
 
 | Reason | Count |
 |---|---|
 | Needs an answer from you | 465 |
 | Captcha | 200 |
-| Form rejected | 112 |
+| Form rejected | 113 |
 | Page error | 62 |
 | No confirmation / OTP | 44 |
 | Job closed | 21 |
