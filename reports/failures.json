@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-03 07:28:55",
+ "generated_at": "2026-12-03 07:59:08",
  "candidates": {
   "harshank": {
    "submitted": 194,
    "submitted_companies": 175,
-   "failed": 1067,
+   "failed": 1068,
    "reasons": {
     "needs_answer": 568,
-    "captcha": 182,
+    "captcha": 183,
     "form_rejected": 156,
     "error": 89,
     "unconfirmed": 48,
@@ -2016,6 +2016,20 @@
     }
    ],
    "failures": [
+    {
+     "company": "CertifyOS",
+     "title": "Technical Support Engineer - Contract",
+     "location": "Bengaluru, India",
+     "status": "CAPTCHA_BLOCKED",
+     "applied_at": "2026-12-03 07:33:35",
+     "url": "https://jobs.ashbyhq.com/certifyos/79b35720-5220-4847-8773-6c1d3f5cb60e",
+     "source": "ashby",
+     "score": 40.0,
+     "category": "captcha",
+     "why": "The site showed a captcha (robot check) that only a human can solve.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "BlueOptima",
      "title": "Full Stack Developer",
@@ -7964,22 +7978,6 @@
       "Are you on location (BLR) or willing to move?"
      ],
      "company_later_succeeded": true
-    },
-    {
-     "company": "SurveyMonkey",
-     "title": "Software Engineer II - Full Stack",
-     "location": "Bengaluru",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 09:30:49",
-     "url": "https://jobs.ashbyhq.com/surveymonkey/ef79b729-ceb3-4725-ab3c-1314c55c1cb2",
-     "source": "ashby",
-     "score": 84.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "What is your notice period?"
-     ],
-     "company_later_succeeded": true
     }
    ],
    "questions": [
@@ -9519,10 +9517,10 @@
   "divya": {
    "submitted": 183,
    "submitted_companies": 170,
-   "failed": 901,
+   "failed": 902,
    "reasons": {
     "needs_answer": 465,
-    "captcha": 199,
+    "captcha": 200,
     "form_rejected": 110,
     "error": 62,
     "unconfirmed": 44,
@@ -11411,6 +11409,20 @@
     }
    ],
    "failures": [
+    {
+     "company": "CertifyOS",
+     "title": "Technical Support Engineer - Contract",
+     "location": "Bengaluru, India",
+     "status": "CAPTCHA_BLOCKED",
+     "applied_at": "2026-12-03 07:33:35",
+     "url": "https://jobs.ashbyhq.com/certifyos/79b35720-5220-4847-8773-6c1d3f5cb60e",
+     "source": "ashby",
+     "score": 40.0,
+     "category": "captcha",
+     "why": "The site showed a captcha (robot check) that only a human can solve.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "BlueOptima",
      "title": "Full Stack Developer",
@@ -17293,26 +17305,6 @@
      "why": "Required questions that are not in the resume - answer them below once.",
      "blocking": [
       "Do you have prior experience in POS and EDC Sales? ✱"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Jeeves",
-     "title": "AI Engineer",
-     "location": "India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-20 12:45:15",
-     "url": "https://jobs.lever.co/tryjeeves/ded9e04e-f18e-4d4c-ae43-4b7882c6200b",
-     "source": "lever",
-     "score": 44.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "How would you rate your professional English fluency? ✱",
-      "Which additional language(s) do you speak at a professional level? (Select all that apply) ✱ - Spanish — professional / native fluency",
-      "Which additional language(s) do you speak at a professional level? (Select all that apply) ✱ - Portuguese — professional / native fluency",
-      "Which additional language(s) do you speak at a professional level? (Select all that apply) ✱ - Spanish — conversational only",
-      "Which additional language(s) do you speak at a professional level? (Select all that apply) ✱ - Portuguese — conversational only"
      ],
      "company_later_succeeded": false
     }

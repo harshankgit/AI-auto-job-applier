@@ -1,10 +1,10 @@
 # AI Job Application Report
 
-**Report updated (UTC):** 2026-12-03 07:28:55
-**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-03 06:31:18
+**Report updated (UTC):** 2026-12-03 07:59:08
+**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-03 07:33:35
 **Companies applied to (all candidates):** 356
 **Applications submitted (page-confirmed):** 377
-**Total attempts logged:** 2376
+**Total attempts logged:** 2378
 
 > Only applications the job site itself confirmed are counted as done.
 > Every form value came from the candidate's own resume or their
@@ -14,8 +14,8 @@
 
 | Candidate | Companies done | Applications submitted | Total attempts | Not gone through | Dry runs |
 | --- | --- | --- | --- | --- | --- |
-| **Harshank Kanungo** | **181** | 194 | 1277 | 1067 | 10 |
-| **Divya Kanungo** | **175** | 183 | 1099 | 901 | 10 |
+| **Harshank Kanungo** | **181** | 194 | 1278 | 1068 | 10 |
+| **Divya Kanungo** | **175** | 183 | 1100 | 902 | 10 |
 
 ## Every company applied to - full details
 
@@ -383,7 +383,7 @@
 | Outcome | Count | Meaning |
 | --- | --- | --- |
 | [INCOMPLETE] FAILED_VALIDATION | 1299 | Form asked something we had no resume fact for - not submitted |
-| [CAPTCHA] CAPTCHA_BLOCKED | 381 | Form was filled but a captcha needs a human to clear it |
+| [CAPTCHA] CAPTCHA_BLOCKED | 383 | Form was filled but a captcha needs a human to clear it |
 | [APPLIED] SUBMITTED | 377 | Application sent and confirmed by the company's site |
 | [ERROR] ERROR | 243 | Technical failure - not submitted |
 | [CLOSED] CLOSED | 45 | Posting was closed by the time we opened it |
@@ -410,7 +410,7 @@
 | Experience | 3 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2024) |
 
-### Companies done: 181 (200 applications out of 1277 attempts)
+### Companies done: 181 (200 applications out of 1278 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1014,7 +1014,7 @@
 - **Sia**: arashtra, India Generative AI Engineer Application submitted! Your application for Generative AI Engineer at Sia has been submitted successfully. You’ll receive a confirmation email shortly. powere
 - **Increasingly**: 60066, India Java Full Stack Developer Application submitted! Your application for Java Full Stack Developer at Increasingly has been submitted successfully. You’ll receive a confirmation email shor
 
-### Attempts that did not go through (1077)
+### Attempts that did not go through (1078)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2095,6 +2095,7 @@
 | 2026-12-03 03:09:28 | NECSWS | Software Engineer - Full Stack Developer (Java+React) | Pune, MH, India | [ERROR] ERROR | clicked submit but the page never confirmed - treating as NOT submitted | 14 | Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Do you have a valid passport? (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/NECSWS/744000152589569) | after-NECSWS-744000152589569.png |
 | 2026-12-03 03:13:07 | LinkedIn | Software Engineer - Fullstack (GTM) | Bengaluru, KA, India | [INCOMPLETE] FAILED_VALIDATION | step 2: required questions we have no resume fact or confirmed answer for: Do you currently or have you previously worked at LinkedIn or Microsoft in any capaci | 16 | Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Do you currently or have you previously worked at LinkedIn or Microsoft in any capacity? (Select all that apply) (could not set) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/LinkedIn3/744000164722739) | missing-LinkedIn3.png |
 | 2026-12-03 06:31:00 | BlueOptima | Full Stack Developer | Bangalore, , India | [ERROR] ERROR | clicked submit but the page never confirmed - treating as NOT submitted | 17 | Upload profile image (photo/image upload - the resume PDF does not belong here), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/BlueOptima/744000154410554) | after-BlueOptima-744000154410554.png |
+| 2026-12-03 07:33:35 | CertifyOS | Technical Support Engineer - Contract | Bengaluru, India | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (recaptcha challenge visible (400x580)) - a human must clear it | 14 | - | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/certifyos/79b35720-5220-4847-8773-6c1d3f5cb60e/application) | after-certifyos-79b35720-5220-4847-8773-6c1d3f5cb60e.png |
 
 ### Companies touched for this candidate
 
@@ -2172,6 +2173,7 @@
 | Parspec | ashby | no | 4 | 1 | DONE |
 | Kong | ashby | no | 4 | 1 | DONE |
 | SPAN | ashby | no | 4 | 1 | DONE |
+| CertifyOS | ashby | no | 4 | 0 | not yet |
 | Granica | ashby | no | 4 | 1 | DONE |
 | Glomopay | ashby | no | 4 | 2 | DONE |
 | SearchApi | ashby | no | 4 | 1 | DONE |
@@ -2208,7 +2210,6 @@
 | Litmus | ashby | no | 3 | 1 | DONE |
 | Allata | lever | no | 3 | 0 | not yet |
 | Nightfall AI | ashby | no | 3 | 0 | not yet |
-| CertifyOS | ashby | no | 3 | 0 | not yet |
 | The Job Sauce | ashby | no | 3 | 1 | DONE |
 | Wormhole Labs | ashby | no | 3 | 1 | DONE |
 | Constructor | ashby | no | 3 | 1 | DONE |
@@ -2510,7 +2511,7 @@
 | Experience | 1 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2026) |
 
-### Companies done: 175 (188 applications out of 1099 attempts)
+### Companies done: 175 (188 applications out of 1100 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3080,7 +3081,7 @@
 - **Sia**: arashtra, India Generative AI Engineer Application submitted! Your application for Generative AI Engineer at Sia has been submitted successfully. You’ll receive a confirmation email shortly. powere
 - **Increasingly**: 60066, India Java Full Stack Developer Application submitted! Your application for Java Full Stack Developer at Increasingly has been submitted successfully. You’ll receive a confirmation email shor
 
-### Attempts that did not go through (911)
+### Attempts that did not go through (912)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3995,6 +3996,7 @@
 | 2026-12-03 03:07:57 | SAP IT Business Systeme | Platform Engineering Expert | Bangalore, , India | [ERROR] ERROR | clicked submit but the page never confirmed - treating as NOT submitted | 19 | Upload profile image (photo/image upload - the resume PDF does not belong here), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Please enter SAP Program Code (brain: no resume fact or job fact grounds this question), Do you need any accommodations for the interview process? (brain: no resume fact or job fact grounds this question) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000164732279) | after-SAPITBusinessSysteme-744000164732279.png |
 | 2026-12-03 03:11:14 | LinkedIn | Software Engineer - Fullstack (GTM) | Bengaluru, KA, India | [INCOMPLETE] FAILED_VALIDATION | step 2: required questions we have no resume fact or confirmed answer for: Do you currently or have you previously worked at LinkedIn or Microsoft in any capaci | 16 | Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Do you currently or have you previously worked at LinkedIn or Microsoft in any capacity? (Select all that apply) (could not set) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/LinkedIn3/744000164722739) | missing-LinkedIn3.png |
 | 2026-12-03 06:30:59 | BlueOptima | Full Stack Developer | Bangalore, , India | [ERROR] ERROR | clicked submit but the page never confirmed - treating as NOT submitted | 17 | Upload profile image (photo/image upload - the resume PDF does not belong here), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/BlueOptima/744000154410554) | after-BlueOptima-744000154410554.png |
+| 2026-12-03 07:33:35 | CertifyOS | Technical Support Engineer - Contract | Bengaluru, India | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (recaptcha challenge visible (400x580)) - a human must clear it | 14 | - | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/certifyos/79b35720-5220-4847-8773-6c1d3f5cb60e/application) | after-certifyos-79b35720-5220-4847-8773-6c1d3f5cb60e.png |
 
 ### Companies touched for this candidate
 
@@ -4070,6 +4072,7 @@
 | SearchApi | ashby | no | 4 | 1 | DONE |
 | Ncontracts | ashby | no | 4 | 0 | not yet |
 | Oneleet | ashby | no | 4 | 0 | not yet |
+| CertifyOS | ashby | no | 4 | 0 | not yet |
 | Silver.dev | ashby | no | 4 | 1 | DONE |
 | Reliable Robotics Corporation | ashby | no | 4 | 0 | not yet |
 | Second Front Systems | ashby | no | 4 | 1 | DONE |
@@ -4102,7 +4105,6 @@
 | Nightfall AI | ashby | no | 3 | 1 | DONE |
 | Onehouse | lever | no | 3 | 0 | not yet |
 | Spellbook | ashby | no | 3 | 1 | DONE |
-| CertifyOS | ashby | no | 3 | 0 | not yet |
 | MultiplyMii | ashby | no | 3 | 0 | not yet |
 | The Job Sauce | ashby | no | 3 | 1 | DONE |
 | OpenRouter | ashby | no | 3 | 1 | DONE |
