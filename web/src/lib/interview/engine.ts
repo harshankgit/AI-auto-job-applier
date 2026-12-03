@@ -85,20 +85,41 @@ const pick = <T,>(items: T[]): T => items[rand(items.length)]!;
 
 const RECENT_KEY = "jobbot.interview.recent";
 
-function recentIds(): Set<string> {
+// Every question a candidate has been asked is remembered (per candidate), so the next
+// interview only uses questions they have not seen yet. Once the bank runs out, already
+// asked ones are reused.
+const recentKey = (cid?: string) => (cid ? `${RECENT_KEY}.${cid}` : RECENT_KEY);
+
+function recentIds(cid?: string): Set<string> {
   try {
-    return new Set(JSON.parse(localStorage.getItem(RECENT_KEY) || "[]") as string[]);
+    const own = JSON.parse(localStorage.getItem(recentKey(cid)) || "[]") as string[];
+    const legacy = cid ? (JSON.parse(localStorage.getItem(RECENT_KEY) || "[]") as string[]) : [];
+    return new Set([...own, ...legacy]);
   } catch {
     return new Set();
   }
 }
 
-export function rememberQuestions(ids: string[]) {
+export function rememberQuestions(ids: string[], cid?: string) {
   try {
-    const old = JSON.parse(localStorage.getItem(RECENT_KEY) || "[]") as string[];
-    localStorage.setItem(RECENT_KEY, JSON.stringify([...ids, ...old.filter((id) => !ids.includes(id))].slice(0, 40)));
+    const key = recentKey(cid);
+    const old = JSON.parse(localStorage.getItem(key) || "[]") as string[];
+    localStorage.setItem(key, JSON.stringify([...ids, ...old.filter((id) => !ids.includes(id))].slice(0, 1000)));
   } catch {
     /* storage disabled - fine */
+  }
+}
+
+export function askedCount(cid: string): number {
+  return recentIds(cid).size;
+}
+
+export function resetAsked(cid: string) {
+  try {
+    localStorage.removeItem(recentKey(cid));
+    localStorage.removeItem(RECENT_KEY);
+  } catch {
+    /* ignore */
   }
 }
 
@@ -261,7 +282,7 @@ function resumeQuestions(p: Profile, n: number, avoid: Set<string>): Question[] 
 
 export function buildInterview(cid: InterviewCandidate, count: number, opts: InterviewOptions = {}): Question[] {
   const p = PROFILES[cid];
-  const avoid = recentIds();
+  const avoid = recentIds(cid);
   const mode = opts.mode ?? "mixed";
   const d = opts.difficulty ?? "auto";
   let out: Question[];

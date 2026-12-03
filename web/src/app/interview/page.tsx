@@ -4,6 +4,8 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import type { Question, Topic } from "@/lib/interview/bank";
 import {
   PROFILES,
+  askedCount,
+  resetAsked,
   TOPIC_LABELS,
   buildInterview,
   gradeAnswer,
@@ -119,6 +121,10 @@ export default function InterviewPage() {
   const [history, setHistory] = useState<HistoryRow[]>([]);
   const [fullscreen, setFullscreen] = useState(false);
   const [micSupported, setMicSupported] = useState(true);
+  const [asked, setAsked] = useState(0);
+  useEffect(() => {
+    setAsked(askedCount(cid));
+  }, [cid, stage]);
   const [mode, setMode] = useState<InterviewMode>("mixed");
   const [difficulty, setDifficulty] = useState<Difficulty>("auto");
   const [timeLimit, setTimeLimit] = useState(-1); // -1 = suggested per question, 0 = no limit
@@ -517,7 +523,7 @@ export default function InterviewPage() {
           /* ignore */
         }
         setHistory(next);
-        rememberQuestions(questions.map((q) => q.id));
+        rememberQuestions(questions.map((q) => q.id), cid);
         setTimeout(() => {
           const msg = early
             ? `The interview was stopped because of ${MAX_WARNINGS} integrity warnings. Your result is flagged.`
@@ -934,6 +940,25 @@ export default function InterviewPage() {
           )}
           {error && <div className="rounded-lg border border-red-500/40 bg-red-500/10 p-3 text-sm text-red-200">{error}</div>}
 
+          <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-zinc-400">
+            <span>
+              {asked > 0
+                ? `${asked} questions already asked to ${profile.name.split(" ")[0]} - this interview uses new, different questions first.`
+                : "Questions are picked at random; every finished interview is remembered so the next one asks different questions."}
+            </span>
+            {asked > 0 && (
+              <button
+                type="button"
+                className="btn-ghost px-2 py-1 text-xs"
+                onClick={() => {
+                  resetAsked(cid);
+                  setAsked(0);
+                }}
+              >
+                Reset question memory
+              </button>
+            )}
+          </div>
           <button type="button" onClick={() => start()} className={`btn w-full py-3 text-base ${accent === "teal" ? "bg-teal-500 text-zinc-950 hover:bg-teal-400" : "bg-indigo-500 text-white hover:bg-indigo-400"}`}>
             Start interview for {profile.name.split(" ")[0]}
           </button>

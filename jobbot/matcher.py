@@ -122,6 +122,20 @@ _TITLE_FOREIGN = (
     "dubai", "saudi", "ksa", "philippines", "vietnam", "indonesia",
 )
 
+# Location words that tie a 'Remote' posting to a foreign country/region
+# ('Remote Philippines', 'Remote - Ontario', 'US/EU - Remote'). Whole-word.
+_LOC_FOREIGN = _TITLE_FOREIGN + (
+    "eu", "ontario", "quebec", "british columbia", "toronto", "vancouver",
+    "london", "berlin", "paris", "amsterdam", "pakistan", "karachi",
+    "lahore", "romania", "bucharest", "austria", "ukraine", "argentina",
+    "colombia", "chile", "peru", "egypt", "nigeria", "kenya",
+    "south africa", "turkey", "new zealand", "china", "taiwan",
+    "hong kong", "malaysia", "thailand", "bangladesh", "sri lanka",
+    "nepal", "belgium", "denmark", "finland", "norway", "czech",
+    "hungary", "greece", "bulgaria", "serbia", "croatia", "estonia",
+    "latvia", "lithuania", "costa rica", "uruguay", "morocco",
+)
+
 
 _GENDER_MARKER_RE = re.compile(r"\(\s*[mwfdx]\s*/\s*[mwfdx]\s*(?:/\s*(?:[mwfdx]|div)\s*)?\)", re.I)
 
@@ -156,6 +170,9 @@ def classify_geo(job) -> tuple[str, str]:
         return GEO_REMOTE_FOREIGN, f"title carries a DACH gender marker ({job.title})"
 
     if remote_word:
+        loc_tie = _has_word(loc, _LOC_FOREIGN)
+        if loc_tie:
+            return GEO_REMOTE_FOREIGN, f"remote but tied to '{loc_tie}' ({job.location})"
         if _has(loc, GLOBAL_WORDS):
             return GEO_REMOTE_OPEN, f"remote, globally open ({job.location})"
         restriction = _has(loc, FOREIGN_RESTRICTION) or _has(loc, US_ONLY_WORDS)
