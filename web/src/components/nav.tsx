@@ -17,7 +17,7 @@ export function Nav() {
 
   return (
     <header className="sticky top-0 z-30 border-b border-zinc-800 bg-zinc-950/85 backdrop-blur">
-      <div className="mx-auto flex w-full max-w-[1400px] items-center gap-4 px-4 py-3 sm:px-6 lg:px-8">
+      <div className="mx-auto flex w-full max-w-[1400px] flex-wrap items-center gap-x-4 gap-y-2 px-4 py-3 sm:px-6 lg:px-8">
         <Link href="/" className="flex min-w-0 items-center gap-2.5">
           <span
             aria-hidden
@@ -28,7 +28,7 @@ export function Nav() {
           </span>
         </Link>
 
-        <nav className="ml-auto flex items-center gap-1 overflow-x-auto whitespace-nowrap">
+        <nav className="scroll-thin order-last -mx-1 flex w-full items-center gap-1 overflow-x-auto whitespace-nowrap md:order-none md:mx-0 md:ml-auto md:w-auto">
           {LINKS.map((link) => {
             const active = link.href === "/" ? pathname === "/" : pathname.startsWith(link.href);
             return (
@@ -37,7 +37,7 @@ export function Nav() {
                 href={link.href}
                 aria-current={active ? "page" : undefined}
                 className={[
-                  "rounded-lg px-3 py-1.5 text-sm transition-colors",
+                  "rounded-lg px-2 py-1.5 text-[13px] transition-colors sm:px-3 sm:text-sm",
                   active
                     ? "bg-zinc-800/80 text-zinc-100"
                     : "text-zinc-400 hover:bg-zinc-900 hover:text-zinc-200",
@@ -48,7 +48,9 @@ export function Nav() {
             );
           })}
         </nav>
-        <LinkStatus />
+        <div className="ml-auto md:ml-0">
+          <LinkStatus />
+        </div>
       </div>
     </header>
   );

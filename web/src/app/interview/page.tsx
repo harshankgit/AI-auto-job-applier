@@ -1075,9 +1075,9 @@ export default function InterviewPage() {
   const overTime = limit > 0 && elapsed >= limit;
   const lowTime = limit > 0 && remaining <= 20;
   return (
-    <div className="fixed inset-0 z-50 flex flex-col bg-zinc-950 p-4 select-none">
-      <div className="mb-3 flex items-center gap-3">
-        <span className="text-sm font-semibold text-zinc-100">AI Interview · {profile.name}</span>
+    <div className="fixed inset-0 z-50 flex flex-col overflow-y-auto overscroll-contain bg-zinc-950 p-3 select-none sm:p-4 lg:overflow-hidden">
+      <div className="mb-3 flex flex-wrap items-center gap-2 sm:gap-3">
+        <span className="w-full text-sm font-semibold text-zinc-100 sm:w-auto">AI Interview · {profile.name}</span>
         <span className="pill bg-zinc-800 text-zinc-300 ring-zinc-700">
           Question {idx + 1} / {questions.length}
         </span>
@@ -1095,10 +1095,10 @@ export default function InterviewPage() {
         </button>
       </div>
 
-      <div className="grid min-h-0 flex-1 gap-4 lg:grid-cols-2">
+      <div className="grid gap-3 sm:gap-4 lg:min-h-0 lg:flex-1 lg:grid-cols-2">
         {/* AI side */}
-        <div className="card flex min-h-0 flex-col p-5">
-          <div className="flex flex-1 flex-col items-center justify-center gap-4">
+        <div className="card flex flex-col p-4 sm:p-5 lg:min-h-0">
+          <div className="flex flex-1 flex-col items-center justify-center gap-3 py-2 sm:gap-4">
             <AiAvatar speaking={speaking} accent={accent} />
             <div className="text-xs text-zinc-500">{speaking ? "AI interviewer is speaking…" : listening ? "Listening to your answer…" : "Your turn - answer below"}</div>
             {speaking && (
@@ -1111,7 +1111,7 @@ export default function InterviewPage() {
             <div className="label-caps mb-1">
               Question {idx + 1} · {q?.topic}
             </div>
-            <div className="text-lg leading-snug text-zinc-100">{q?.text}</div>
+            <div className="text-base leading-snug text-zinc-100 sm:text-lg">{q?.text}</div>
           </div>
           <button type="button" className="btn-ghost mt-3 self-start py-1 text-xs" onClick={() => q && speak(`${q.text}`, () => setTimeout(startListening, 300))} disabled={!voiceOn}>
             🔊 Repeat question
@@ -1119,9 +1119,9 @@ export default function InterviewPage() {
         </div>
 
         {/* Candidate side */}
-        <div className="card flex min-h-0 flex-col p-5">
+        <div className="card flex flex-col p-4 sm:p-5 lg:min-h-0">
           <div className="relative overflow-hidden rounded-xl bg-black">
-            <video ref={videoRef} muted playsInline autoPlay className="aspect-video w-full -scale-x-100 object-cover" />
+            <video ref={videoRef} muted playsInline autoPlay className="aspect-video max-h-[34vh] w-full -scale-x-100 object-cover lg:max-h-none" />
             <span className="pill absolute left-3 top-3 bg-red-600/90 text-white ring-red-400/40">
               <span className="live-dot h-1.5 w-1.5 rounded-full bg-white" /> REC · {profile.name.split(" ")[0]}
             </span>
@@ -1134,7 +1134,7 @@ export default function InterviewPage() {
               </span>
             )}
           </div>
-          <div className="mt-3 flex min-h-0 flex-1 flex-col">
+          <div className="mt-3 flex flex-1 flex-col lg:min-h-0">
             <div className="label-caps mb-1">Your answer - speak (transcribed live) or type, then click Answer done</div>
             <textarea
               value={answer}
@@ -1179,7 +1179,7 @@ export default function InterviewPage() {
                 type="button"
                 onClick={submitAnswer}
                 disabled={speaking}
-                className={`btn ml-auto ${accent === "teal" ? "bg-teal-500 text-zinc-950 hover:bg-teal-400" : "bg-indigo-500 text-white hover:bg-indigo-400"}`}
+                className={`btn w-full justify-center sm:ml-auto sm:w-auto ${accent === "teal" ? "bg-teal-500 text-zinc-950 hover:bg-teal-400" : "bg-indigo-500 text-white hover:bg-indigo-400"}`}
               >
                 {confirmSkip ? "Skip this question →" : idx + 1 >= questions.length ? "Answer done · finish interview" : "Answer done · next question →"}
               </button>
@@ -1189,7 +1189,7 @@ export default function InterviewPage() {
       </div>
 
       {toast && (
-        <div className="pointer-events-none fixed inset-x-0 top-16 z-[60] mx-auto w-fit max-w-xl rounded-xl border border-red-500/50 bg-red-950/95 px-5 py-3 text-sm font-medium text-red-100 shadow-2xl">
+        <div className="pointer-events-none fixed inset-x-3 top-16 z-[60] mx-auto w-fit max-w-xl rounded-xl border border-red-500/50 bg-red-950/95 px-5 py-3 text-sm font-medium text-red-100 shadow-2xl">
           ⚠ {toast}
         </div>
       )}
@@ -1229,9 +1229,9 @@ function AiAvatar({ speaking, accent }: { speaking: boolean; accent: "teal" | "i
   return (
     <div className="relative">
       <div className={`absolute inset-0 rounded-full bg-gradient-to-br ${ring} blur-2xl transition-opacity duration-300 ${speaking ? "opacity-60" : "opacity-20"}`} />
-      <div className={`relative flex h-40 w-40 items-center justify-center rounded-full bg-gradient-to-br ${ring} p-1`}>
-        <div className="flex h-full w-full flex-col items-center justify-center gap-4 rounded-full bg-zinc-950">
-          <div className="flex gap-7">
+      <div className={`relative flex h-24 w-24 items-center justify-center rounded-full bg-gradient-to-br sm:h-32 sm:w-32 lg:h-40 lg:w-40 ${ring} p-1`}>
+        <div className="flex h-full w-full flex-col items-center justify-center gap-2 rounded-full bg-zinc-950 sm:gap-4">
+          <div className="flex gap-4 sm:gap-7">
             <span className="h-3 w-3 animate-pulse rounded-full bg-zinc-100" />
             <span className="h-3 w-3 animate-pulse rounded-full bg-zinc-100" />
           </div>

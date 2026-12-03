@@ -53,7 +53,7 @@ export default function ReportPage() {
           <div className="text-xs text-zinc-500">
             Updated: {formatUtc(data.updatedAt)}
           </div>
-          <div className="prose prose-invert max-w-none rounded border border-zinc-800 bg-zinc-900/50 p-6">
+          <div className="prose prose-invert max-w-none overflow-x-auto break-words rounded border border-zinc-800 bg-zinc-900/50 p-3 sm:p-6 [&_code]:break-all [&_a]:break-all">
             <div
               dangerouslySetInnerHTML={{
                 __html: markdownToHtml(data.markdown),
