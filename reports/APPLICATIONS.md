@@ -1,10 +1,10 @@
 # AI Job Application Report
 
-**Report updated (UTC):** 2026-12-04 13:07:57
-**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-04 08:33:55
-**Companies applied to (all candidates):** 390
-**Applications submitted (page-confirmed):** 411
-**Total attempts logged:** 2449
+**Report updated (UTC):** 2026-12-04 13:38:12
+**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-04 13:36:52
+**Companies applied to (all candidates):** 392
+**Applications submitted (page-confirmed):** 413
+**Total attempts logged:** 2454
 
 > Only applications the job site itself confirmed are counted as done.
 > Every form value came from the candidate's own resume or their
@@ -14,8 +14,8 @@
 
 | Candidate | Companies done | Applications submitted | Total attempts | Not gone through | Dry runs |
 | --- | --- | --- | --- | --- | --- |
-| **Harshank Kanungo** | **199** | 212 | 1319 | 1091 | 10 |
-| **Divya Kanungo** | **191** | 199 | 1130 | 916 | 10 |
+| **Harshank Kanungo** | **200** | 213 | 1321 | 1092 | 10 |
+| **Divya Kanungo** | **192** | 200 | 1133 | 918 | 10 |
 
 ## Every company applied to - full details
 
@@ -411,13 +411,15 @@
 | 388 | Harshank Kanungo | **Vultr** | Software Engineer, Developer Relations | Remote - India | Tech | 2026-12-03 16:52:37 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `Harshank_Kanungo_Full_Stack_Developer_ATS.pdf` (attached) | 9 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/Vultr/2a5aad17-aad6-40e2-8708-c791fd833a78/application) |
 | 389 | Divya Kanungo | **MicroStrategy** | AI Engineer I | Pune, MAHĀRĀSHTRA, India | Tech | 2026-12-04 08:33:43 | divyakanungo008@gmail.com | +91 9109625701 | Gurugram, Haryana, India | https://linkedin.com/in/divya-kanungo-29b407339 | - | `divya-microstrategy-744000165181489.pdf` (attached) | 28 | [APPLIED] SUBMITTED | [open](https://jobs.smartrecruiters.com/MicroStrategy1/744000165181489) |
 | 390 | Harshank Kanungo | **MicroStrategy** | AI Engineer I | Pune, MAHĀRĀSHTRA, India | Tech | 2026-12-04 08:33:55 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `harshank-microstrategy-744000165181489.pdf` (attached) | 27 | [APPLIED] SUBMITTED | [open](https://jobs.smartrecruiters.com/MicroStrategy1/744000165181489) |
+| 391 | Divya Kanungo | **Hitachi Solutions** | AI Software Engineer | Chennai, CHENNAI, India | Tech | 2026-12-04 13:27:51 | divyakanungo008@gmail.com | +91 9109625701 | Gurugram, Haryana, India | https://linkedin.com/in/divya-kanungo-29b407339 | - | `divya-hitachi-solutions-744000152074039.pdf` (attached) | 27 | [APPLIED] SUBMITTED | [open](https://jobs.smartrecruiters.com/HitachiSolutions/744000152074039) |
+| 392 | Harshank Kanungo | **Hitachi Solutions** | AI Software Engineer | Chennai, CHENNAI, India | Tech | 2026-12-04 13:35:03 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `harshank-hitachi-solutions-744000152074039.pdf` (attached) | 27 | [APPLIED] SUBMITTED | [open](https://jobs.smartrecruiters.com/HitachiSolutions/744000152074039) |
 
 ## Outcome summary (all runs)
 
 | Outcome | Count | Meaning |
 | --- | --- | --- |
-| [INCOMPLETE] FAILED_VALIDATION | 1331 | Form asked something we had no resume fact for - not submitted |
-| [APPLIED] SUBMITTED | 411 | Application sent and confirmed by the company's site |
+| [INCOMPLETE] FAILED_VALIDATION | 1334 | Form asked something we had no resume fact for - not submitted |
+| [APPLIED] SUBMITTED | 413 | Application sent and confirmed by the company's site |
 | [CAPTCHA] CAPTCHA_BLOCKED | 385 | Form was filled but a captcha needs a human to clear it |
 | [ERROR] ERROR | 244 | Technical failure - not submitted |
 | [CLOSED] CLOSED | 45 | Posting was closed by the time we opened it |
@@ -427,7 +429,7 @@
 
 ---
 
-## Harshank Kanungo - 199 companies done
+## Harshank Kanungo - 200 companies done
 
 ### Contact details used on every form
 
@@ -445,7 +447,7 @@
 | Experience | 3 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2024) |
 
-### Companies done: 199 (218 applications out of 1319 attempts)
+### Companies done: 200 (219 applications out of 1321 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -667,6 +669,7 @@
 | 216 | 2026-12-03 15:50:22 | **TexAu** | Frontend Developer | Mira Bhayandar, MH, India (Remote) | smartrecruiters | Tech | 55 | attached | 12 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.smartrecruiters.com/TexAu/743999745077971) |
 | 217 | 2026-12-03 16:52:37 | **Vultr** | Software Engineer, Developer Relations | Remote - India | ashby | Tech | 70 | attached | 9 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.ashbyhq.com/Vultr/2a5aad17-aad6-40e2-8708-c791fd833a78/application) |
 | 218 | 2026-12-04 08:33:55 | **MicroStrategy** | AI Engineer I | Pune, MAHĀRĀSHTRA, India | smartrecruiters | Tech | 50 | attached | 27 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.smartrecruiters.com/MicroStrategy1/744000165181489) |
+| 219 | 2026-12-04 13:35:03 | **Hitachi Solutions** | AI Software Engineer | Chennai, CHENNAI, India | smartrecruiters | Tech | 63 | attached | 27 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.smartrecruiters.com/HitachiSolutions/744000152074039) |
 
 #### Why each of those jobs was chosen
 
@@ -888,6 +891,7 @@
 216. **TexAu - Frontend Developer** (score 55): core role match 'frontend'; remote within India (Mira Bhayandar, MH, India (Remote))
 217. **Vultr - Software Engineer, Developer Relations** (score 70): core role match 'software engineer'; 3 resume skills in posting (git, javascript, next.js); remote within India (Remote - India)
 218. **MicroStrategy - AI Engineer I** (score 50): adjacent role 'ai engineer'; seniority suits candidate ('i'); AI role keyword 'ai'; India location (Pune, MAHĀRĀSHTRA, India)
+219. **Hitachi Solutions - AI Software Engineer** (score 63): core role match 'software engineer'; AI role keyword 'ai'; India location (Chennai, CHENNAI, India)
 
 #### Confirmation text shown by the company site
 
@@ -1101,8 +1105,9 @@
 - **TexAu**: shtra 401107, India Frontend Developer Application submitted! Your application for Frontend Developer at TexAu has been submitted successfully. You’ll receive a confirmation email shortly. powered
 - **Vultr**: plication Success Your application was successfully submitted. Powered by Privacy PolicySecurityVulnerability Disclosure
 - **MicroStrategy**: Engineer I Pune, India AI Engineer I Application submitted! Your application for AI Engineer I at MicroStrategy India has been submitted successfully. You’ll receive a confirmation email shortly.
+- **Hitachi Solutions**: r Chennai, India AI Software Engineer Application submitted! Your application for AI Software Engineer at Hitachi Solutions India has been submitted successfully. You’ll receive a confirmation emai
 
-### Attempts that did not go through (1101)
+### Attempts that did not go through (1102)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2207,6 +2212,7 @@
 | 2026-12-04 04:31:30 | NielsenIQ | Software Engineer (Core Python, PLSQL) | Chennai, TN, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 20 | Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Have you worked with Nielsen in the past ? (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/NielsenIQ/744000164863204) | after-NielsenIQ-744000164863204.png |
 | 2026-12-04 04:42:18 | Array Behavioral Care | Automation Software Engineer | Nationwide Remote | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission ('required field') | 10 | What is your current age? (brain: no resume fact or job fact grounds this question), What is your gender identity? (EEO/demographic field - intentionally not answered), Do you identify as transgender? (EEO/demographic field - intentionally not answered), How do you identify your sexual orientation? Please select all that apply. - Bisexual (EEO/demographic field - intentionally not answered) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/array-behavioral-care/25961085-3e73-4dad-87b8-18bde439eb6a/application) | after-array-behavioral-care-25961085-3e73-4dad-87b8-18bde439eb6a.png |
 | 2026-12-04 04:42:55 | Array Behavioral Care | Automation Software Engineer | Nationwide Remote | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission ('required field') | 10 | What is your current age? (brain: no resume fact or job fact grounds this question), What is your gender identity? (EEO/demographic field - intentionally not answered), Do you identify as transgender? (EEO/demographic field - intentionally not answered), How do you identify your sexual orientation? Please select all that apply. - Bisexual (EEO/demographic field - intentionally not answered) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/array-behavioral-care/25961085-3e73-4dad-87b8-18bde439eb6a/application) | after-array-behavioral-care-25961085-3e73-4dad-87b8-18bde439eb6a.png |
+| 2026-12-04 13:36:44 | Coface | Software Engineer | Bengaluru, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 30 | City* (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/Coface/744000156467709) | after-Coface-744000156467709.png |
 
 ### Companies touched for this candidate
 
@@ -2620,10 +2626,12 @@
 | Team Pumpkin | smartrecruiters | no | 1 | 1 | DONE |
 | TexAu | smartrecruiters | no | 1 | 1 | DONE |
 | Vultr | ashby | no | 1 | 1 | DONE |
+| Hitachi Solutions | smartrecruiters | no | 1 | 1 | DONE |
+| Coface | smartrecruiters | no | 1 | 0 | not yet |
 
 ---
 
-## Divya Kanungo - 191 companies done
+## Divya Kanungo - 192 companies done
 
 ### Contact details used on every form
 
@@ -2641,7 +2649,7 @@
 | Experience | 1 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2026) |
 
-### Companies done: 191 (204 applications out of 1130 attempts)
+### Companies done: 192 (205 applications out of 1133 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2849,6 +2857,7 @@
 | 202 | 2026-12-03 14:47:47 | **Team Pumpkin** | Full Stack Developer | Mumbai, Maharashtra, India (Remote) | smartrecruiters | Tech | 55 | attached | 11 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.smartrecruiters.com/TeamPumpkin/743999807661914) |
 | 203 | 2026-12-03 14:48:07 | **TexAu** | Frontend Developer | Mira Bhayandar, MH, India (Remote) | smartrecruiters | Tech | 55 | attached | 12 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.smartrecruiters.com/TexAu/743999745077971) |
 | 204 | 2026-12-04 08:33:43 | **MicroStrategy** | AI Engineer I | Pune, MAHĀRĀSHTRA, India | smartrecruiters | Tech | 50 | attached | 28 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.smartrecruiters.com/MicroStrategy1/744000165181489) |
+| 205 | 2026-12-04 13:27:51 | **Hitachi Solutions** | AI Software Engineer | Chennai, CHENNAI, India | smartrecruiters | Tech | 63 | attached | 27 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.smartrecruiters.com/HitachiSolutions/744000152074039) |
 
 #### Why each of those jobs was chosen
 
@@ -3056,6 +3065,7 @@
 202. **Team Pumpkin - Full Stack Developer** (score 55): core role match 'full stack'; remote within India (Mumbai, Maharashtra, India (Remote))
 203. **TexAu - Frontend Developer** (score 55): core role match 'frontend'; remote within India (Mira Bhayandar, MH, India (Remote))
 204. **MicroStrategy - AI Engineer I** (score 50): adjacent role 'ai engineer'; seniority suits candidate ('i'); AI role keyword 'ai'; India location (Pune, MAHĀRĀSHTRA, India)
+205. **Hitachi Solutions - AI Software Engineer** (score 63): core role match 'software engineer'; AI role keyword 'ai'; India location (Chennai, CHENNAI, India)
 
 #### Confirmation text shown by the company site
 
@@ -3258,8 +3268,9 @@
 - **Team Pumpkin**: aharashtra, India Full Stack Developer Application submitted! Your application for Full Stack Developer at Team Pumpkin has been submitted successfully. You’ll receive a confirmation email shortly.
 - **TexAu**: shtra 401107, India Frontend Developer Application submitted! Your application for Frontend Developer at TexAu has been submitted successfully. You’ll receive a confirmation email shortly. powered
 - **MicroStrategy**: Engineer I Pune, India AI Engineer I Application submitted! Your application for AI Engineer I at MicroStrategy India has been submitted successfully. You’ll receive a confirmation email shortly.
+- **Hitachi Solutions**: r Chennai, India AI Software Engineer Application submitted! Your application for AI Software Engineer at Hitachi Solutions India has been submitted successfully. You’ll receive a confirmation emai
 
-### Attempts that did not go through (926)
+### Attempts that did not go through (928)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4189,6 +4200,8 @@
 | 2026-12-04 04:26:43 | Endava | Full Stack Developer | Bengaluru, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | step 2: required questions we have no resume fact or confirmed answer for: Do you currently have the legal right to work in the country where the job is based? | 21 | Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Do you currently have the legal right to work in the country where the job is based? (could not set) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Endava/744000163812389) | missing-Endava.png |
 | 2026-12-04 04:28:37 | Sutherland | Platform Engineer & Cloud Ops Engineer | Hyderabad, //TS, India (Remote) | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 12 | Upload profile image (photo/image upload - the resume PDF does not belong here), Have you cleared Intermediate (XII) or X plus 2 years diploma? (brain: no resume fact or job fact grounds this question), Have you worked for Sutherland before? (brain: no resume fact or job fact grounds this question) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Sutherland/744000152885943) | after-Sutherland-744000152885943.png |
 | 2026-12-04 04:29:31 | Endava | Full Stack Developer | Bengaluru, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | step 2: required questions we have no resume fact or confirmed answer for: Do you currently have the legal right to work in the country where the job is based? | 21 | Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Do you currently have the legal right to work in the country where the job is based? (could not set) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Endava/744000163812389) | missing-Endava.png |
+| 2026-12-04 13:34:53 | Avaloq | Software Engineer (AMS) | Pune, Maharashtra, India | [INCOMPLETE] FAILED_VALIDATION | step 3: required questions we have no resume fact or confirmed answer for: In Avaloq we are proud to have colleagues from over 70 different nationalities workin | 29 | Upload profile image (photo/image upload - the resume PDF does not belong here), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Avaloq1/744000164018794) | missing-Avaloq1.png |
+| 2026-12-04 13:36:52 | Coface | Software Engineer | Bengaluru, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 30 | City* (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Coface/744000156467709) | after-Coface-744000156467709.png |
 
 ### Companies touched for this candidate
 
@@ -4578,6 +4591,9 @@
 | Smarter.Codes | smartrecruiters | no | 1 | 1 | DONE |
 | Team Pumpkin | smartrecruiters | no | 1 | 1 | DONE |
 | TexAu | smartrecruiters | no | 1 | 1 | DONE |
+| Hitachi Solutions | smartrecruiters | no | 1 | 1 | DONE |
+| Avaloq | smartrecruiters | no | 1 | 0 | not yet |
+| Coface | smartrecruiters | no | 1 | 0 | not yet |
 
 ---
 

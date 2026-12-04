@@ -1,20 +1,30 @@
 {
- "generated_at": "2026-12-04 13:07:57",
+ "generated_at": "2026-12-04 13:38:12",
  "candidates": {
   "harshank": {
-   "submitted": 212,
-   "submitted_companies": 193,
-   "failed": 1091,
+   "submitted": 213,
+   "submitted_companies": 194,
+   "failed": 1092,
    "reasons": {
     "needs_answer": 577,
     "captcha": 184,
-    "form_rejected": 167,
+    "form_rejected": 168,
     "error": 89,
     "unconfirmed": 49,
     "closed": 24,
     "other": 1
    },
    "successes": [
+    {
+     "company": "Hitachi Solutions",
+     "title": "AI Software Engineer",
+     "location": "Chennai, CHENNAI, India",
+     "status": "SUBMITTED",
+     "applied_at": "2026-12-04 13:35:03",
+     "url": "https://jobs.smartrecruiters.com/HitachiSolutions/744000152074039",
+     "source": "smartrecruiters",
+     "score": 63.0
+    },
     {
      "company": "MicroStrategy",
      "title": "AI Engineer I",
@@ -2197,6 +2207,20 @@
     }
    ],
    "failures": [
+    {
+     "company": "Coface",
+     "title": "Software Engineer",
+     "location": "Bengaluru, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-04 13:36:44",
+     "url": "https://jobs.smartrecruiters.com/Coface/744000156467709",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Array Behavioral Care",
      "title": "Automation Software Engineer",
@@ -8157,22 +8181,6 @@
      "why": "The site showed a captcha (robot check) that only a human can solve.",
      "blocking": [],
      "company_later_succeeded": false
-    },
-    {
-     "company": "Smart Working Solutions",
-     "title": "AI Trainer - Software Engineering (Remote, Full-Time) [MV001]",
-     "location": "India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 09:47:57",
-     "url": "https://jobs.lever.co/smart-working-solutions/b54f0d60-9226-4292-b0a3-9caec516a2fd",
-     "source": "lever",
-     "score": 63.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Please respond truthfully. How much hands-on experience do you have with MCP servers (such as GitHub MCP Server) and agent-based workflow automation? ✱ (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
@@ -9710,19 +9718,29 @@
    ]
   },
   "divya": {
-   "submitted": 199,
-   "submitted_companies": 186,
-   "failed": 916,
+   "submitted": 200,
+   "submitted_companies": 187,
+   "failed": 918,
    "reasons": {
-    "needs_answer": 469,
+    "needs_answer": 470,
     "captcha": 201,
-    "form_rejected": 118,
+    "form_rejected": 119,
     "error": 62,
     "unconfirmed": 44,
     "closed": 21,
     "other": 1
    },
    "successes": [
+    {
+     "company": "Hitachi Solutions",
+     "title": "AI Software Engineer",
+     "location": "Chennai, CHENNAI, India",
+     "status": "SUBMITTED",
+     "applied_at": "2026-12-04 13:27:51",
+     "url": "https://jobs.smartrecruiters.com/HitachiSolutions/744000152074039",
+     "source": "smartrecruiters",
+     "score": 63.0
+    },
     {
      "company": "MicroStrategy",
      "title": "AI Engineer I",
@@ -11765,6 +11783,39 @@
     }
    ],
    "failures": [
+    {
+     "company": "Coface",
+     "title": "Software Engineer",
+     "location": "Bengaluru, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-04 13:36:52",
+     "url": "https://jobs.smartrecruiters.com/Coface/744000156467709",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Avaloq",
+     "title": "Software Engineer (AMS)",
+     "location": "Pune, Maharashtra, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-04 13:34:53",
+     "url": "https://jobs.smartrecruiters.com/Avaloq1/744000164018794",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "question",
+      "In Avaloq we are proud to have colleagues from over 70 different nationalities working with us as Avaloqers. We would love if you would let us know what nationality/nationalities you are by selecting from the list below: (bot could not click/type it)",
+      "Are you currently serving your notice? (bot could not click/type it)",
+      "Is your current Employer a Partner of Avaloq? Here is the list of our partners: https://www.avaloq.com/en/implementation#implementation-partners (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
     {
      "company": "Endava",
      "title": "Full Stack Developer",
@@ -17608,37 +17659,6 @@
      "why": "Required questions that are not in the resume - answer them below once.",
      "blocking": [
       "Are you currently living in Hyderabad? ✱"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Wahed",
-     "title": "AI and Automation Associate (Risk/Compliance)",
-     "location": "Mumbai",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-20 12:50:56",
-     "url": "https://jobs.lever.co/wahed.com/749b688a-b223-450d-8b78-09371e98b71f",
-     "source": "lever",
-     "score": 44.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Bjak",
-     "title": "Applied AI Engineer",
-     "location": "India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-20 12:50:13",
-     "url": "https://jobs.ashbyhq.com/bjakcareer/416c3505-bc04-4b6e-8c60-fae0ea8b947e",
-     "source": "ashby",
-     "score": 54.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Have you worked professionally with Large Language Models (LLMs) such as OpenAI, Anthropic, Gemini, or open-source models?",
-      "Have you worked with AI evaluation, A/B testing, or prompt evaluation frameworks?"
      ],
      "company_later_succeeded": false
     }
