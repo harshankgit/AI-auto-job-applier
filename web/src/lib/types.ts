@@ -133,3 +133,49 @@ export interface CandidateMeta {
   location: string;
   defaultResume: string;
 }
+
+/* ------------------------------------------------------------------- AI BDA */
+
+/**
+ * One business-development lead discovered by the AI BDA (jobbot/bda).
+ * Mirrors the `leads` table in data/bda_leads.db and data/bda_leads.csv.
+ * Every field comes from a real source (OpenStreetMap / gig feed) or is null —
+ * nothing is invented.
+ */
+export interface Lead {
+  leadKey: string | null;
+  /** "business" (local shop needing a site) or "gig" (freelance listing). */
+  kind: string | null;
+  name: string | null;
+  businessType: string | null;
+  city: string | null;
+  country: string | null;
+  address: string | null;
+  email: string | null;
+  phone: string | null;
+  website: string | null;
+  hasWebsite: boolean | null;
+  source: string | null;
+  sourceUrl: string | null;
+  why: string | null;
+  emailSubject: string | null;
+  emailBody: string | null;
+  status: string;
+  /** ISO-8601 UTC string, or null when the source had no parseable timestamp. */
+  foundAt: string | null;
+}
+
+export interface LeadsStats {
+  total: number;
+  byStatus: Record<string, number>;
+  byCountry: Record<string, number>;
+  byKind: Record<string, number>;
+}
+
+export interface LeadsPayload {
+  rows: Lead[];
+  stats: LeadsStats;
+  source: DataSource;
+  /** Populated when a source was present but unreadable; UI surfaces it. */
+  error: string | null;
+}

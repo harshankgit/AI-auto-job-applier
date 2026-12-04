@@ -514,6 +514,74 @@ def cmd_profiles(args) -> int:
     return 0
 
 
+def cmd_bda(args) -> int:
+    """AI BDA: find REAL businesses that need a website + freelance web gigs,
+    draft a tailored outreach email for each, store them, export CSV.
+    Draft-only: nothing is ever sent automatically."""
+    from .config import _load
+    from .bda import leads as bda_leads, gigs as bda_gigs, pitch as bda_pitch, store as bda_store
+
+    cfg = _load("bda.yaml")
+    if not cfg:
+        log("config/bda.yaml is missing or empty - cannot run AI BDA.")
+        return 1
+
+    only_gigs = getattr(args, "gigs_only", False)
+    only_biz = getattr(args, "businesses_only", False)
+    limit = getattr(args, "limit", 0) or 0
+
+    # Optional city scoping without mutating the on-disk config file.
+    if getattr(args, "india_only", False):
+        cfg = dict(cfg)
+        cfg["cities"] = {"india": (cfg.get("cities") or {}).get("india", [])}
+    elif getattr(args, "uk_only", False):
+        cfg = dict(cfg)
+        cfg["cities"] = {"uk": (cfg.get("cities") or {}).get("uk", [])}
+
+    bda_store.init()
+    found: list = []
+
+    if not only_gigs:
+        log("Searching for real local businesses that need a website...")
+        try:
+            found += bda_leads.find_businesses(cfg)
+        except Exception as exc:  # noqa: BLE001
+            log(f"  business search failed: {exc}")
+
+    if not only_biz:
+        log("Searching for online freelance web-dev projects...")
+        try:
+            found += bda_gigs.find_gigs(cfg)
+        except Exception as exc:  # noqa: BLE001
+            log(f"  gig search failed: {exc}")
+
+    if limit > 0:
+        found = found[:limit]
+
+    if not found:
+        log("No new leads found this run (sources may be rate-limited; try again later).")
+        return 0
+
+    log(f"Drafting outreach emails for {len(found)} leads (draft-only, nothing sent)...")
+    bda_pitch.draft_all(found, cfg)
+
+    counts = bda_store.upsert_all(found)
+    csv_path = bda_store.export_csv()
+    stats = bda_store.stats()
+
+    log("")
+    log("=== AI BDA summary ===")
+    log(f"  new leads this run : {counts.get('new', 0)}")
+    log(f"  already known      : {counts.get('existing', 0)}")
+    log(f"  total leads stored : {stats.get('total', 0)}")
+    by_country = stats.get("by_country") or {}
+    for country, n in sorted(by_country.items(), key=lambda kv: -kv[1]):
+        log(f"    {country:<18}: {n}")
+    log(f"  CSV exported       : {csv_path}")
+    log("  All emails are DRAFTS - review them in the dashboard, then send yourself.")
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     p = argparse.ArgumentParser(prog="jobbot", description="Find real AI-company jobs and apply with resume data only.")
     sub = p.add_subparsers(dest="cmd", required=True)
@@ -572,6 +640,14 @@ def build_parser() -> argparse.ArgumentParser:
     sub.add_parser("profiles", help="show the resume data that will be used").set_defaults(func=cmd_profiles)
     sub.add_parser("mcp", help="run the MCP server (stdio) for Claude Desktop / Claude Code").set_defaults(func=cmd_mcp)
     sub.add_parser("boards", help="probe for new company job boards with India openings").set_defaults(func=cmd_boards)
+
+    b = sub.add_parser("bda", help="AI BDA: find real businesses that need a website + web gigs, draft outreach emails (draft-only)")
+    b.add_argument("--india-only", action="store_true", help="only search India cities")
+    b.add_argument("--uk-only", action="store_true", help="only search UK cities")
+    b.add_argument("--businesses-only", action="store_true", help="skip freelance gig feeds")
+    b.add_argument("--gigs-only", action="store_true", help="skip local-business search")
+    b.add_argument("--limit", type=int, default=0, help="cap total leads this run (0 = no cap)")
+    b.set_defaults(func=cmd_bda)
     return p
 
 

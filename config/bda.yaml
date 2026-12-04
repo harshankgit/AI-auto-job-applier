@@ -1,0 +1,134 @@
+# AI BDA (Business Development Agent) configuration.
+#
+# What this does: find REAL local businesses + online web-dev gigs that need a
+# website, then DRAFT a tailored outreach email for each one. Nothing is sent
+# automatically -- every email is a draft for Harshank to review and send by
+# hand from his own Gmail.
+#
+# RULES (hard):
+#   * Real leads only. Every lead is a real business/listing found on a public
+#     source (OpenStreetMap, or Google Places when a key is set). Never invent.
+#   * Draft only. The agent NEVER sends mail and holds no credentials.
+#   * Sender is Harshank's personal Gmail, NOT Ethara AI.
+
+sender:
+  name: "Harshank Kanungo"
+  email: "harshankkanungo259@gmail.com"
+  phone: "+91 8109774968"
+  portfolio: "https://github.com/harshankgit"
+  linkedin: "https://linkedin.com/in/harshank-kanungo-a4b178251"
+  # A one-line pitch of who is reaching out.
+  tagline: "Full-stack web developer (React / Next.js / Node) who builds fast, modern business websites."
+
+# Cities to search. Each entry is geocoded by name via OpenStreetMap Nominatim
+# (free, no key). India first, then UK. Add/remove freely.
+cities:
+  india:
+    - "Gurugram, Haryana, India"
+    - "Indore, Madhya Pradesh, India"
+    - "Jaipur, Rajasthan, India"
+    - "Pune, Maharashtra, India"
+  uk:
+    - "Manchester, United Kingdom"
+    - "Leeds, United Kingdom"
+    - "Birmingham, United Kingdom"
+
+# Business types worth a website. OSM amenity/shop tags we treat as leads.
+# Only businesses WITHOUT a website (or with a weak/social-only link) are kept.
+categories:
+  - cafe
+  - restaurant
+  - bakery
+  - bar
+  - fast_food
+  - clothes
+  - shoes
+  - jewelry
+  - beauty
+  - hairdresser
+  - gym
+  - florist
+  - furniture
+  - electronics
+
+# How wide to search each city, in metres, and how many leads to keep per city.
+search_radius_m: 6000
+max_per_city: 40
+
+# Freelance / online web-project sources (public RSS or JSON only, legal fetch).
+# These are gig listings where someone is actively asking for a website.
+gig_feeds:
+  - name: "WeWorkRemotely (front-end / full-stack)"
+    url: "https://weworkremotely.com/categories/remote-front-end-programming-jobs.rss"
+  - name: "Remotive (software dev)"
+    url: "https://remotive.com/api/remote-jobs?category=software-dev&limit=50"
+  # Keyword filter applied to gig titles/descriptions so we only keep real
+  # website-build work.
+gig_keywords:
+  - website
+  - web design
+  - landing page
+  - frontend
+  - front-end
+  - react
+  - next.js
+  - wordpress
+  - shopify
+  - web developer
+  - webflow
+
+# Google Places (optional). Leave key empty to use OpenStreetMap only.
+# When you paste a key here, Places is used as an ADDITIONAL richer source.
+google_places:
+  api_key: ""
+  # Text-search queries run per city when a key is present.
+  queries:
+    - "cafe"
+    - "restaurant"
+    - "boutique"
+    - "salon"
+    - "gym"
+
+# The outreach email the agent drafts. Placeholders are filled from each lead
+# and from `sender` above. Keep it short, honest, and specific to the business.
+email:
+  subject: "A quick website idea for {business}"
+  body: |
+    Hi {business} team,
+
+    I came across {business} in {city} and loved what you do. I noticed you
+    don't have a website yet (or only a social page) -- a clean, fast website
+    can bring in a lot more local customers who search online before they
+    visit.
+
+    I'm {sender_name}, a {sender_tagline_short}. I'd be glad to build you a
+    simple, modern website -- menu/catalogue, photos, location, and a contact
+    or booking form -- so people find you on Google and can reach you easily.
+
+    If that's useful, reply to this email and I'll share a couple of quick
+    mockups, no obligation.
+
+    Best,
+    {sender_name}
+    {sender_phone}
+    {sender_portfolio}
+
+# For freelance gigs the pitch is slightly different (they already asked).
+gig_email:
+  subject: "Available to build: {title}"
+  body: |
+    Hi,
+
+    I saw your posting "{title}" and I'd love to help. I'm {sender_name}, a
+    {sender_tagline_short}. I build production websites and web apps with
+    React, Next.js and Node, and can start right away.
+
+    A few relevant things I've shipped: multi-vendor e-commerce, a real-time
+    auction marketplace, and admin dashboards with authentication and RBAC.
+    Portfolio: {sender_portfolio}
+
+    Happy to share more detail or a quick plan for your project.
+
+    Best,
+    {sender_name}
+    {sender_phone}

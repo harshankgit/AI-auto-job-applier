@@ -54,6 +54,8 @@ function pick(live: string, snapshotName: string): string {
 export const PATHS = {
   root: PROJECT_ROOT,
   db: path.join(PROJECT_ROOT, "data", "applications.db"),
+  leadsDb: path.join(PROJECT_ROOT, "data", "bda_leads.db"),
+  leadsCsv: pick(path.join(PROJECT_ROOT, "data", "bda_leads.csv"), "bda_leads.csv"),
   csv: pick(path.join(PROJECT_ROOT, "reports", "applications.csv"), "applications.csv"),
   markdown: pick(path.join(PROJECT_ROOT, "reports", "APPLICATIONS.md"), "APPLICATIONS.md"),
   log: path.join(PROJECT_ROOT, "logs", "realrun.log"),
