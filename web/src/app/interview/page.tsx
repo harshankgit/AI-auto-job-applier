@@ -19,6 +19,7 @@ import {
   type Verdict,
 } from "@/lib/interview/engine";
 import { loadWhisper, transcribe } from "@/lib/interview/whisper";
+import { loadJudge, semanticJudge } from "@/lib/interview/judge";
 
 const MAX_WARNINGS = 5;
 const HISTORY_KEY = "jobbot.interview.history";
@@ -139,6 +140,11 @@ export default function InterviewPage() {
   const [level, setLevel] = useState(0);
   const [confirmSkip, setConfirmSkip] = useState(false);
   const [transcribing, setTranscribing] = useState(false);
+  const [judgeKey, setJudgeKey] = useState(0);
+  const [judging, setJudging] = useState(false);
+  const [judgeNote, setJudgeNote] = useState<string | null>(null);
+  const answersRef = useRef<Answer[]>([]);
+  const lastRowAtRef = useRef<string | null>(null);
 
   const videoRef = useRef<HTMLVideoElement | null>(null);
   const streamRef = useRef<MediaStream | null>(null);
@@ -571,6 +577,7 @@ export default function InterviewPage() {
         const percent = Math.round((all.reduce((s, a) => s + a.graded.score, 0) / total) * 10);
         const verdict = verdictFor(percent, warnCountRef.current, MAX_WARNINGS);
         const row: HistoryRow = { at: new Date().toISOString(), cid, percent, verdict, warnings: warnCountRef.current, questions: total };
+        lastRowAtRef.current = row.at;
         const next = [row, ...loadHistory()].slice(0, 20);
         try {
           localStorage.setItem(HISTORY_KEY, JSON.stringify(next));
@@ -589,6 +596,7 @@ export default function InterviewPage() {
       });
       releaseMedia();
       setStage("done");
+      setJudgeKey((k) => k + 1);
     },
     [cid, questions, releaseMedia, speak, stopListening],
   );
@@ -596,6 +604,58 @@ export default function InterviewPage() {
   useEffect(() => {
     finishRef.current = finish;
   }, [finish]);
+
+  useEffect(() => {
+    answersRef.current = answers;
+  }, [answers]);
+
+  // After the interview: the on-device AI judge re-checks every answer by MEANING
+  // (not only keywords) and explains each score.
+  useEffect(() => {
+    if (!judgeKey) return;
+    let cancelled = false;
+    (async () => {
+      await new Promise((r) => setTimeout(r, 80));
+      const list = answersRef.current;
+      if (!list.some((a) => a.text.trim())) return;
+      setJudging(true);
+      setJudgeNote(null);
+      const out: Answer[] = [];
+      let used = 0;
+      for (const a of list) {
+        if (cancelled) return;
+        let sem = null;
+        if (a.text.trim()) {
+          try {
+            sem = await semanticJudge(a.q, a.text);
+          } catch {
+            sem = null;
+          }
+        }
+        if (sem) used += 1;
+        out.push(sem ? { ...a, graded: gradeAnswer(a.q, a.text, sem) } : a);
+      }
+      if (cancelled) return;
+      setAnswers(out);
+      if (!used) setJudgeNote("The AI judge model could not load in this browser, so answers were checked with the keyword rubric only.");
+      const total = questions.length || 1;
+      const percent = Math.round((out.reduce((s, a) => s + a.graded.score, 0) / total) * 10);
+      const verdict = verdictFor(percent, warnCountRef.current, MAX_WARNINGS);
+      const rows = loadHistory().map((r) => (r.at === lastRowAtRef.current ? { ...r, percent, verdict } : r));
+      try {
+        localStorage.setItem(HISTORY_KEY, JSON.stringify(rows));
+      } catch {
+        /* ignore */
+      }
+      setHistory(rows);
+      setJudging(false);
+    })();
+    return () => {
+      cancelled = true;
+      setJudging(false);
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [judgeKey]);
 
   // Moves on ONLY when the candidate clicks "Answer done" - never on a timer.
   const submitAnswer = useCallback(async () => {
@@ -703,6 +763,7 @@ export default function InterviewPage() {
     const qs = reuse && reuse.length ? reuse : buildInterview(cid, count, { mode, difficulty, topics });
     // Browsers without live speech-to-text (Firefox, Brave...) use Whisper: start the download now.
     if (!recognizerCtor()) loadWhisper().catch(() => {});
+    loadJudge().catch(() => {}); // AI judge model downloads in the background during the interview
     if (!qs.length) {
       streamRef.current?.getTracks().forEach((t) => t.stop());
       setError("No questions match these options - pick more topics or another difficulty.");
@@ -1103,6 +1164,42 @@ export default function InterviewPage() {
           </div>
         </div>
 
+        {judging && (
+          <div className="card flex items-center gap-3 border-indigo-500/30 p-4 text-sm text-indigo-200">
+            <span className="live-dot" /> AI judge is checking the meaning of every answer on this device… (first time downloads a ~23 MB model)
+          </div>
+        )}
+        {judgeNote && <div className="card border-amber-500/30 p-4 text-sm text-amber-200">{judgeNote}</div>}
+
+        <div className={`card p-5 ${summary.percent >= 60 ? "border-emerald-500/30" : "border-red-500/30"}`}>
+          <div className={`label-caps mb-2 ${summary.percent >= 60 ? "text-emerald-300" : "text-red-300"}`}>
+            {summary.verdict === "FLAGGED" ? "Why the result is flagged" : summary.percent >= 60 ? "Why you passed" : "Why you failed"}
+          </div>
+          <ul className="space-y-1 text-sm text-zinc-300">
+            <li>
+              Your average is <b className="num">{summary.percent}%</b> across {questions.length} question{questions.length === 1 ? "" : "s"}; the pass mark is 60% (80% = strong pass).
+            </li>
+            {questions.length - answers.filter((a) => a.text.trim()).length > 0 && (
+              <li>{questions.length - answers.filter((a) => a.text.trim()).length} question(s) had no answer recorded, and each of those counts as 0/10.</li>
+            )}
+            {summary.verdict === "FLAGGED" && <li>There were {warnings.length} integrity warnings (limit {MAX_WARNINGS}), so the result is flagged whatever the score.</li>}
+            {answers.filter((a) => a.graded.score < 6).length > 0 && (
+              <li>
+                Weakest answers:{" "}
+                {[...answers]
+                  .filter((a) => a.graded.score < 6)
+                  .sort((x, y) => x.graded.score - y.graded.score)
+                  .slice(0, 4)
+                  .map((a) => `Q${questions.findIndex((x) => x.id === a.q.id) + 1} (${a.graded.score}/10)`)
+                  .join(", ")}
+                . Each question below says exactly why it got that score and what the correct answer covers.
+              </li>
+            )}
+            <li className="text-zinc-500">
+              How it is judged: key points covered (keywords) plus an on-device AI model that compares the meaning of your answer with the correct answer, so your own wording still counts.
+            </li>
+          </ul>
+        </div>
         {warnings.length > 0 && (
           <div className="card border-red-500/30 p-5">
             <div className="label-caps mb-2 text-red-300">Integrity log</div>
@@ -1133,6 +1230,15 @@ export default function InterviewPage() {
                 <div className="label-caps mb-1">Your answer</div>
                 {a?.text ? a.text : <span className="text-zinc-500">No answer.</span>}
               </div>
+              {g?.reason && (
+                <div className="rounded-lg border border-zinc-800 p-3 text-sm text-zinc-300">
+                  <div className="label-caps mb-1">
+                    Why this score{g.judge === "ai" ? " · AI judge" : " · keyword check"}
+                    {typeof g.similarity === "number" && ` · meaning match ${g.similarity}%`}
+                  </div>
+                  {g.reason}
+                </div>
+              )}
               {g && (
                 <div className="grid gap-3 text-sm sm:grid-cols-2">
                   <div>
@@ -1146,9 +1252,19 @@ export default function InterviewPage() {
                   </div>
                 </div>
               )}
-              <details className="text-sm">
-                <summary className="cursor-pointer text-zinc-400 hover:text-zinc-200">Model answer</summary>
+              <details className="text-sm" open={score < 7}>
+                <summary className="cursor-pointer text-zinc-400 hover:text-zinc-200">Correct / model answer</summary>
                 <p className="mt-2 text-zinc-300">{qq.model}</p>
+                {qq.topic !== "intro" && qq.topic !== "behavioral" && qq.topic !== "resume" && (
+                  <a
+                    className="link mt-2 inline-block text-xs print:hidden"
+                    href={`https://www.google.com/search?q=${encodeURIComponent(qq.text)}`}
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    Check this answer on Google ↗
+                  </a>
+                )}
               </details>
             </div>
           );

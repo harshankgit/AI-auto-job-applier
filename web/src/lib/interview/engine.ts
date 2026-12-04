@@ -320,7 +320,15 @@ export type Graded = {
   missed: string[];
   mistakes: string[];
   words: number;
+  /** plain-language explanation of how the score was reached */
+  reason?: string;
+  /** 0..100 meaning match with the model answer (AI judge), when available */
+  similarity?: number;
+  judge?: "ai" | "keywords";
 };
+
+/** Optional semantic signal from the on-device AI judge (see judge.ts). */
+export type SemanticInput = { overall: number; perPoint: number[] };
 
 const FILLERS = ["um", "uh", "umm", "hmm", "like", "basically", "actually", "you know"];
 
@@ -364,55 +372,97 @@ function relevanceRatio(tokens: string[], q: Question): number {
   return hit / Math.min(ref.size, 25);
 }
 
-export function gradeAnswer(q: Question, raw: string): Graded {
+export function gradeAnswer(q: Question, raw: string, sem?: SemanticInput | null): Graded {
   const answer = normalize(raw);
   const squashed = answer.replace(/[^a-z0-9]/g, "");
   const tokens = answer.trim().split(" ").filter(Boolean);
   const words = tokens.length;
   const covered: string[] = [];
   const missed: string[] = [];
-  for (const point of q.points) {
-    (point.terms.some((t) => hasTerm(answer, squashed, t)) ? covered : missed).push(point.label);
-  }
+  q.points.forEach((point, i) => {
+    const byWord = point.terms.some((t) => hasTerm(answer, squashed, t));
+    const byMeaning = (sem?.perPoint[i] ?? 0) >= 0.5;
+    (byWord || byMeaning ? covered : missed).push(point.label);
+  });
   const mistakes: string[] = [];
+  const why: string[] = [];
   if (words === 0) {
-    return { score: 0, covered: [], missed: q.points.map((x) => x.label), mistakes: ["No answer given."], words };
+    return {
+      score: 0,
+      covered: [],
+      missed: q.points.map((x) => x.label),
+      mistakes: ["No answer given."],
+      words,
+      reason: "0/10 because no answer was recorded or typed for this question.",
+      judge: sem ? "ai" : "keywords",
+    };
   }
   const need = Math.max(1, Math.min(q.need ?? Math.min(q.points.length, 4), q.points.length));
   const coverage = Math.min(1, covered.length / need) * 10;
-  // Partial credit for relevant answers worded differently from the key points:
-  // share of the model answer's content words (stemmed) that the answer uses.
-  const relevance = relevanceRatio(tokens, q);
-  const relScore = Math.min(1, relevance / 0.35) * 7;
-  let score = Math.max(coverage, relScore);
+  why.push(`covered ${covered.length} of the ${need} key points needed (${Math.round(coverage * 10) / 10}/10)`);
+  let score: number;
+  let similarity: number | undefined;
+  if (sem) {
+    similarity = Math.round(Math.max(0, sem.overall) * 100);
+    const semScore = Math.max(0, Math.min(1, (sem.overall - 0.2) / 0.45)) * 10;
+    why.push(`AI judge: meaning matches the correct answer ${similarity}% (${Math.round(semScore * 10) / 10}/10)`);
+    score = Math.max(0.5 * coverage + 0.5 * semScore, coverage * 0.85);
+    if (sem.overall < 0.15 && covered.length === 0) {
+      score = Math.min(score, 1);
+      mistakes.push("The answer is not about this question.");
+      why.push("capped at 1 because the answer is off-topic");
+    }
+  } else {
+    // Partial credit for relevant answers worded differently from the key points:
+    // share of the model answer's content words (stemmed) that the answer uses.
+    const relScore = Math.min(1, relevanceRatio(tokens, q) / 0.35) * 7;
+    if (relScore > coverage) why.push(`uses the right vocabulary (${Math.round(relScore * 10) / 10}/10)`);
+    score = Math.max(coverage, relScore);
+  }
 
   const dontKnow = /\b(i don'?t know|i do not know|no idea|i have no idea|i am not sure|i'?m not sure)\b/.test(answer);
   if (dontKnow && words < 25 && covered.length === 0) {
     score = Math.min(score, 1);
     mistakes.push("Said they do not know - try to reason through what you do know.");
+    why.push("capped at 1: said 'I don't know'");
   }
   if (words < 15) {
     score = Math.min(score, 3);
     mistakes.push("Answer is too short - explain with an example.");
+    why.push(`capped at 3: only ${words} words (aim for 40+)`);
   } else if (words < 35 && score > 6) {
     score -= 1;
     mistakes.push("Answer is brief - add a concrete example from your projects.");
+    why.push("-1: brief answer, no example");
   }
   const fillers = tokens.filter((w) => FILLERS.includes(w)).length;
   if (words >= 20 && fillers / words > 0.08) {
     score -= 1;
     mistakes.push(`Too many filler words (${fillers}) - pause instead of saying um/like/basically.`);
+    why.push("-1: filler words");
   }
   for (const pit of q.pitfalls ?? []) {
     if (pit.terms.some((t) => answer.includes(t.toLowerCase()))) {
       score -= 2;
       mistakes.push(pit.note);
+      why.push("-2: factual mistake");
     }
   }
   if (missed.length && score < 10) {
     mistakes.push(`Did not cover: ${missed.slice(0, 3).join("; ")}.`);
   }
-  return { score: Math.max(0, Math.min(10, Math.round(score * 10) / 10)), covered, missed, mistakes, words };
+  const final = Math.max(0, Math.min(10, Math.round(score * 10) / 10));
+  const tail = missed.length ? ` To score higher, also explain: ${missed.slice(0, 3).join("; ")}.` : "";
+  return {
+    score: final,
+    covered,
+    missed,
+    mistakes,
+    words,
+    similarity,
+    judge: sem ? "ai" : "keywords",
+    reason: `${final}/10 - ${why.join("; ")}.${tail}`,
+  };
 }
 
 export type Verdict = "STRONG PASS" | "PASS" | "FAIL" | "FLAGGED";

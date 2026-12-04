@@ -61,7 +61,7 @@ export async function transcribe(blob: Blob): Promise<string> {
   const text = (Array.isArray(res) ? res.map((r) => r.text ?? "").join(" ") : res.text ?? "").trim();
   // drop Whisper's silence artefacts
   if (/^[\[(]?(blank_audio|silence|music|inaudible|no speech)[\])]?\.?$/i.test(text)) return "";
-  return fixTerms(text.replace(/\[[^\]]*\]|\([^)]*\)/g, " ").replace(/\s+/g, " ").trim());
+  return fixTerms(text.replace(/\[[^\]]*\]|\([^)]*\)|\*[^*]*\*|♪/g, " ").replace(/\s+/g, " ").trim());
 }
 
 // Whisper often mishears developer jargon; map the usual slips back.
