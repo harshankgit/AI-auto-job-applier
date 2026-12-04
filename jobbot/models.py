@@ -98,6 +98,7 @@ class ApplicationResult:
     portfolio: str = ""
     resume_file: str = ""
     match_reasons: str = ""
+    resume_tailored_for: str = ""
 
     @property
     def submitted(self) -> bool:
@@ -129,6 +130,7 @@ class ApplicationResult:
             self.github,
             self.portfolio,
             self.match_reasons[:300],
+            self.resume_tailored_for[:300],
             self.job.apply_url,
             self.screenshot,
         ]
@@ -156,6 +158,7 @@ SHEET_HEADERS = [
     "GitHub",
     "Portfolio",
     "Why Matched",
+    "Resume Tailored For",
     "Apply URL",
     "Screenshot",
 ]

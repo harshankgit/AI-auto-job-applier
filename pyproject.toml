@@ -9,6 +9,7 @@ authors = [
 requires-python = ">=3.12"
 dependencies = [
     "beautifulsoup4>=4.15.0",
+    "fpdf2>=2.9.0",
     "google-auth>=2.62.2",
     "gspread>=6.2.1",
     "httpx>=0.28.1",
@@ -16,6 +17,7 @@ dependencies = [
     "mcp>=1.9,<2",
     "playwright>=1.49",
     "pyyaml>=6.0.3",
+    "pypdf>=7.0.0",
     "rich>=15.0.0",
     "tenacity>=9.2.1",
 ]

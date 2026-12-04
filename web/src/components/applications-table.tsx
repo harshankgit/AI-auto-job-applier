@@ -85,7 +85,7 @@ export function ApplicationsTable({ payload, loading, error }: ApplicationsTable
   };
 
   const exportCsv = () => {
-    const headers = ["Applied", "Candidate", "Company", "Title", "Location", "Score", "Status", "Apply URL"];
+    const headers = ["Applied", "Candidate", "Company", "Title", "Location", "Score", "Status", "Resume Tailored For", "Apply URL"];
     const lines = [headers.join(",")];
     for (const row of sorted) {
       lines.push(
@@ -97,6 +97,7 @@ export function ApplicationsTable({ payload, loading, error }: ApplicationsTable
           row.jobLocation ?? "",
           row.score ?? "",
           row.status ?? "",
+          row.resumeTailoredFor ?? "",
           row.applyUrl ?? "",
         ]
           .map((v) => `"${String(v).replace(/"/g, '""')}"`)
@@ -255,12 +256,13 @@ export function ApplicationsTable({ payload, loading, error }: ApplicationsTable
                   Status {sortKey === "status" && (sortDir === "asc" ? "↑" : "↓")}
                 </button>
               </th>
+              <th className="px-4 py-2 text-left font-medium text-zinc-300">Tailored Resume</th>
             </tr>
           </thead>
           <tbody>
             {sorted.length === 0 ? (
               <tr>
-                <td colSpan={8} className="px-4 py-8 text-center text-sm text-zinc-500">
+                <td colSpan={9} className="px-4 py-8 text-center text-sm text-zinc-500">
                   No applications found.
                 </td>
               </tr>
@@ -312,6 +314,15 @@ export function ApplicationsTable({ payload, loading, error }: ApplicationsTable
                     >
                       {row.status ?? "—"}
                     </span>
+                  </td>
+                  <td className="px-4 py-2 text-zinc-400">
+                    {row.resumeTailoredFor ? (
+                      <span className="inline-block max-w-[320px] truncate align-bottom" title={row.resumeTailoredFor}>
+                        {row.resumeTailoredFor}
+                      </span>
+                    ) : (
+                      <span className="text-zinc-600">—</span>
+                    )}
                   </td>
                 </tr>
               ))

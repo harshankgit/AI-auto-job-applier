@@ -56,6 +56,7 @@ _EXTRA_COLUMNS = {
     "company_is_ai": "INTEGER",
     "job_url": "TEXT",
     "duration_s": "REAL",
+    "resume_tailored_for": "TEXT",
 }
 
 _LOCK = threading.Lock()
@@ -111,6 +112,7 @@ def record(result: ApplicationResult) -> None:
         "company_is_ai": 1 if result.job.company_is_ai else 0,
         "job_url": result.job.url,
         "duration_s": result.duration_s,
+        "resume_tailored_for": result.resume_tailored_for,
     }
     cols = ", ".join(values)
     marks = ",".join("?" for _ in values)

@@ -101,6 +101,7 @@ function emptyApplication(): Application {
     github: null,
     portfolio: null,
     matchReasons: null,
+    resumeTailoredFor: null,
     applyUrl: null,
     screenshot: null,
     confirmationText: null,
@@ -131,7 +132,7 @@ async function loadFromSqlite(): Promise<Application[] | null> {
           `SELECT id, job_key, candidate_id, candidate_name, email_used, phone_used, company,
                   title, job_location, source, status, detail, score, resume_file,
                   resume_attached, fields_filled, apply_url, screenshot, confirmation_text,
-                  match_reasons, applied_at
+                  match_reasons, resume_tailored_for, applied_at
              FROM attempts`,
         )
         .all() as Record<string, unknown>[];
@@ -158,6 +159,7 @@ async function loadFromSqlite(): Promise<Application[] | null> {
         screenshot: str(row.screenshot),
         confirmationText: str(row.confirmation_text),
         matchReasons: unmangleReasons(str(row.match_reasons)),
+        resumeTailoredFor: str(row.resume_tailored_for),
         appliedAt: toIsoUtc(row.applied_at),
       }));
     } finally {
@@ -193,6 +195,7 @@ const CSV_HEADERS = {
   github: "GitHub",
   portfolio: "Portfolio",
   matchReasons: "Why Matched",
+  resumeTailoredFor: "Resume Tailored For",
   applyUrl: "Apply URL",
   screenshot: "Screenshot",
 } as const;
@@ -241,6 +244,7 @@ async function loadFromCsv(): Promise<Application[] | null> {
       github: cell(row, CSV_HEADERS.github),
       portfolio: cell(row, CSV_HEADERS.portfolio),
       matchReasons: cell(row, CSV_HEADERS.matchReasons),
+      resumeTailoredFor: cell(row, CSV_HEADERS.resumeTailoredFor),
       applyUrl: cell(row, CSV_HEADERS.applyUrl),
       screenshot: cell(row, CSV_HEADERS.screenshot),
       appliedAt: toIsoUtc(cell(row, CSV_HEADERS.appliedAt)),

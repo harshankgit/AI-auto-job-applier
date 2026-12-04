@@ -375,6 +375,19 @@ def apply_to_job(
     started = time.time()
     snap = identity.contact_snapshot()
 
+    # Tailor the resume to THIS job's description (reorders/emphasizes real facts only,
+    # invents nothing). On any failure tailor_resume returns "" and we keep the base PDF.
+    tailored_for = ""
+    try:
+        from . import resume_tailor
+        tpath, thl = resume_tailor.tailor_resume(identity, job)
+        if tpath:
+            identity._resume_override = tpath
+            snap["resume_file"] = tpath
+            tailored_for = thl
+    except Exception:
+        tailored_for = ""
+
     def build(status: str, detail: str, **kw) -> ApplicationResult:
         return ApplicationResult(
             candidate_id=identity.id,
@@ -384,6 +397,7 @@ def apply_to_job(
             detail=detail,
             score=match.score,
             match_reasons=match.why,
+            resume_tailored_for=tailored_for,
             duration_s=round(time.time() - started, 1),
             email=snap["email"],
             phone=identity.phone_display,

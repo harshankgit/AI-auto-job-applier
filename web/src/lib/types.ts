@@ -42,6 +42,7 @@ export interface Application {
   github: string | null;
   portfolio: string | null;
   matchReasons: string | null;
+  resumeTailoredFor: string | null;
   applyUrl: string | null;
   screenshot: string | null;
   confirmationText: string | null;

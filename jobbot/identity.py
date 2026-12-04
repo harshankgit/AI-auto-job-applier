@@ -111,6 +111,10 @@ class Identity:
 
     @property
     def resume(self) -> str:
+        override = getattr(self, "_resume_override", "")
+        if override and os.path.isfile(override):
+            return override
+        raw = str(self._c["resume"]).strip()
         raw = str(self._c["resume"]).strip()
         if raw and not os.path.isfile(raw):
             # Portable fallback (cloud runner): same file name under data/resumes/.

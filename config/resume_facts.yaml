@@ -1,0 +1,140 @@
+# Source of truth for per-JD resume tailoring.
+# ONLY real facts extracted from each candidate's actual resume PDF.
+# The tailor may REORDER and EMPHASIZE these, but must NEVER invent new facts.
+
+harshank:
+  title: "Full Stack Developer | MERN Stack | React.js | Next.js | Node.js"
+  contact:
+    location: "Gurugram, Haryana, India"
+    phone: "+91 8109774968"
+    email: "harshankkanungo259@gmail.com"
+    linkedin: "linkedin.com/in/harshank-kanungo-a4b178251"
+    github: "github.com/harshankgit"
+  summary: >-
+    Full Stack Developer with 3+ years building MERN applications
+    (MongoDB, Express.js, React.js, Node.js) with Next.js, TypeScript,
+    JavaScript ES6+, Redux and REST APIs. Delivered multi-vendor
+    e-commerce, real-time bidding and project-management platforms for
+    UK clients, with reusable component architecture, authentication,
+    RBAC and frontend performance optimization. Former Project Team Lead
+    who mentored interns; now builds Python evaluation tooling for AI
+    coding-model benchmarks.
+  skills:
+    Frontend: [React.js, Next.js, Redux, "JavaScript (ES6+)", TypeScript, HTML5, CSS3, Responsive Web Design, Component-Based Architecture]
+    Backend: [Node.js, Express.js, RESTful API Design & Integration, Authentication & Authorization, RBAC]
+    Databases: [MongoDB, Supabase]
+    Languages: [JavaScript, TypeScript, Python]
+    Tools: [Git, GitHub, Vercel, VS Code, npm, CLI]
+    "AI-Assisted Dev": [Claude, ChatGPT, GitHub Copilot, Cursor, Windsurf]
+  experience:
+    - role: "Software Engineer"
+      company: "Ethara AI, Gurugram"
+      dates: "Jul 2026 - Present"
+      tech: [Python, CLI, AI]
+      bullets:
+        - "Build Python evaluation tooling for AI coding-model benchmarks (Anubis terminal benchmark)."
+        - "Author CLI benchmark task packages: instructions, rubrics, tests and reference solutions."
+        - "Write automated Python verification tests; evaluate Claude and GPT-5.3."
+    - role: "Software Developer"
+      company: "RainStreamWeb Technology, Ahmedabad"
+      dates: "Sep 2025 - Jul 2026"
+      tech: [React.js, Redux, REST API, JavaScript]
+      bullets:
+        - "Built the React.js frontend of a chat platform with a reusable component library."
+        - "Integrated REST APIs for messaging and managed app state with Redux."
+        - "Optimized rendering for smooth real-time message updates."
+    - role: "Associate Software Developer"
+      company: "IndiaNic Infotech Limited, Ahmedabad"
+      dates: "Apr 2024 - Aug 2025"
+      tech: [React.js, Redux, REST API]
+      bullets:
+        - "Led 2 interns as Project Team Lead."
+        - "Built responsive React.js apps with reusable modular UI."
+        - "Integrated REST APIs with Redux across multiple modules."
+    - role: "Frontend Developer Trainee"
+      company: "BasketHunt Pvt Ltd, Remote"
+      dates: "Sep 2023 - Mar 2024"
+      tech: [React.js, JavaScript, HTML5, CSS3, REST API]
+      bullets:
+        - "Built component-based UI with React.js, JavaScript, HTML5 and CSS3."
+        - "Consumed REST APIs and used Git/GitHub for version control."
+  projects:
+    - name: "Dboroll - Multi-Vendor E-Commerce & Live Auction (UK Client)"
+      tech: [React, Node, Express, MongoDB, Supabase, REST]
+      bullets:
+        - "Multi-vendor e-commerce with live auction built on the MERN stack and Supabase."
+    - name: "Auction Marketplace - Real-Time Bidding (UK Client)"
+      tech: [React, Node, Express, MongoDB, Redux, REST]
+      bullets:
+        - "Real-time bidding marketplace with Redux-managed live state."
+    - name: "Ecosystem - Project & Employee Management (IndiaNic)"
+      tech: [React, Node, Express, MongoDB, Redux, REST]
+      bullets:
+        - "Project and employee management platform on the MERN stack with Redux."
+    - name: "Car Selling Showroom Management System"
+      tech: [Next.js, React, Node, JavaScript, CSS3, Vercel]
+      bullets:
+        - "Auto-dealer platform with Buyer/Seller/Super Admin RBAC, deployed on Vercel."
+  education: "B.Tech Computer Science, Medicaps University Indore, Aug 2020 - Jun 2024, CGPA 8.76/10"
+  certifications: ["Front-End Web Dev (JS+React) Bootcamp", "HTML/CSS Open Weaver"]
+  languages: ["English", "Hindi"]
+
+divya:
+  title: "MERN Stack Developer"
+  contact:
+    location: "Gurugram, Haryana 122016, India"
+    phone: "+91 9109625701"
+    email: "divyakanungo008@gmail.com"
+    linkedin: "linkedin.com/in/divya-kanungo-29b407339"
+    github: ""
+  summary: >-
+    MERN Stack Developer with 1.5+ years building full-stack applications
+    with MongoDB, Express.js, React.js and Node.js. Strong in reusable
+    component architecture, RESTful API design, Redux / Redux Toolkit and
+    JWT authentication with RBAC. Works end to end from MongoDB schema
+    design and Express APIs to pixel-accurate React UI and Vercel
+    deployment. Seeking a MERN Stack Developer role.
+  skills:
+    Frontend: ["React.js (React 19)", Next.js, "JavaScript ES6+", TypeScript, HTML5, CSS3, Tailwind CSS, React Hooks, Vite, Responsive Web Design]
+    Backend: [Node.js, Express.js, RESTful API Development, JWT Authentication, bcrypt, RBAC, MVC Architecture]
+    Database: [MongoDB, Mongoose ODM, Schema Design, Indexing, CRUD]
+    "State & Forms": [Redux, Redux Toolkit, Context API, Formik, Yup]
+    "Libraries & Tools": [ApexCharts, FullCalendar, jsPDF, Axios, Git, GitHub, VS Code, Vercel, Postman, npm, Chrome DevTools]
+    "AI-Assisted Dev": [GitHub Copilot, Cursor, Windsurf, ChatGPT, Antigravity]
+    Practices: [Agile/Scrum, Code Review, Git Branching & PRs, Debugging, Performance Optimization]
+  experience:
+    - role: "Junior Software Developer"
+      company: "CMARIX Infotech, Ahmedabad (Onsite)"
+      dates: "Jul 2025 - Aug 2026"
+      tech: [React.js, Redux, REST API, Performance]
+      bullets:
+        - "Built client-facing React.js interfaces and a shared component library (forms, modals, data tables, message threads)."
+        - "Integrated REST APIs for messaging and user data with async loading, error and pagination handling."
+        - "Centralized a Redux store for messaging and improved rendering perf with React.memo/useCallback/useMemo and code splitting."
+        - "Worked in an Agile team with Git PR reviews."
+    - role: "Frontend Development Trainee"
+      company: "BasketHunt Pvt. Ltd., Jharkhand (Remote)"
+      dates: "Jan 2025 - Jun 2025"
+      tech: [React.js, Redux, REST API, JavaScript]
+      bullets:
+        - "Built dynamic React.js apps with reusable modular components."
+        - "Consumed REST APIs with Redux shared state; used JS ES6+, Git and responsive CSS (Flexbox + Grid)."
+  projects:
+    - name: "Fikamoja - Quick-Commerce (Zepto-inspired)"
+      tech: [React, Node, Express, MongoDB, Redux, Tailwind, JWT]
+      bullets:
+        - "Storefront with React hooks and a Redux cart store; Node/Express MVC endpoints."
+        - "Mongoose schemas (Users/Products/Categories/Carts/Orders) with indexing; JWT + bcrypt + RBAC (Customer/Admin)."
+        - "Admin dashboard order tracking (Placed -> Packed -> Out for Delivery -> Delivered), debounced search/filters, lazy loading and memoization."
+    - name: "Autocount - ERP Calculation & Reporting"
+      tech: [React 19, TypeScript, Redux Toolkit, Formik, Yup, Vite, ApexCharts, FullCalendar, jsPDF]
+      bullets:
+        - "40+ Redux slices with multi-step Formik + Yup invoice forms and route guards (RBAC)."
+        - "ApexCharts analytics, FullCalendar rosters and client-side PDF export with jsPDF."
+    - name: "Car Selling Showroom Management System"
+      tech: [Next.js, Node, JavaScript, HTML5, CSS3]
+      bullets:
+        - "Buyer/Seller/Super Admin RBAC with protected routing; Vercel + GitHub continuous deployment."
+  education: "B.Tech Computer Science, Medi-Caps University Indore, Aug 2022 - May 2026, CGPA 8.76/10"
+  certifications: ["Front-End Web Dev (JS+React) Bootcamp", "Instagram Clone HTML&CSS Bootcamp", "HTML/CSS OpenWeaver"]
+  languages: ["English (Professional)", "Hindi (Native)"]
