@@ -85,7 +85,7 @@ export function ApplicationsTable({ payload, loading, error }: ApplicationsTable
   };
 
   const exportCsv = () => {
-    const headers = ["Applied", "Candidate", "Company", "Title", "Location", "Score", "Status"];
+    const headers = ["Applied", "Candidate", "Company", "Title", "Location", "Score", "Status", "Apply URL"];
     const lines = [headers.join(",")];
     for (const row of sorted) {
       lines.push(
@@ -97,6 +97,7 @@ export function ApplicationsTable({ payload, loading, error }: ApplicationsTable
           row.jobLocation ?? "",
           row.score ?? "",
           row.status ?? "",
+          row.applyUrl ?? "",
         ]
           .map((v) => `"${String(v).replace(/"/g, '""')}"`)
           .join(","),
@@ -236,6 +237,7 @@ export function ApplicationsTable({ payload, loading, error }: ApplicationsTable
                 </button>
               </th>
               <th className="px-4 py-2 text-left font-medium text-zinc-300">Title</th>
+              <th className="px-4 py-2 text-left font-medium text-zinc-300">Apply</th>
               <th className="px-4 py-2 text-left font-medium text-zinc-300">Location</th>
               <th className="px-4 py-2 text-left font-medium text-zinc-300">
                 <button
@@ -258,7 +260,7 @@ export function ApplicationsTable({ payload, loading, error }: ApplicationsTable
           <tbody>
             {sorted.length === 0 ? (
               <tr>
-                <td colSpan={7} className="px-4 py-8 text-center text-sm text-zinc-500">
+                <td colSpan={8} className="px-4 py-8 text-center text-sm text-zinc-500">
                   No applications found.
                 </td>
               </tr>
@@ -270,7 +272,38 @@ export function ApplicationsTable({ payload, loading, error }: ApplicationsTable
                   </td>
                   <td className="px-4 py-2 text-zinc-300">{row.candidateId ?? "—"}</td>
                   <td className="px-4 py-2 text-zinc-300">{row.company ?? "—"}</td>
-                  <td className="px-4 py-2 text-zinc-300">{row.title ?? "—"}</td>
+                  <td className="px-4 py-2 text-zinc-300">
+                    {row.applyUrl ? (
+                      <a
+                        href={row.applyUrl}
+                        target="_blank"
+                        rel="noreferrer"
+                        title={row.title ?? row.applyUrl}
+                        className="inline-block max-w-[280px] truncate align-bottom text-indigo-300 underline decoration-dotted underline-offset-2 hover:text-indigo-200"
+                      >
+                        {row.title ?? "—"}
+                      </a>
+                    ) : (
+                      <span className="inline-block max-w-[280px] truncate align-bottom" title={row.title ?? undefined}>
+                        {row.title ?? "—"}
+                      </span>
+                    )}
+                  </td>
+                  <td className="px-4 py-2">
+                    {row.applyUrl ? (
+                      <a
+                        href={row.applyUrl}
+                        target="_blank"
+                        rel="noreferrer"
+                        title={row.applyUrl}
+                        className="inline-flex items-center gap-1 rounded border border-indigo-500/40 bg-indigo-500/10 px-2 py-1 text-xs font-medium text-indigo-200 hover:bg-indigo-500/20"
+                      >
+                        Open ↗
+                      </a>
+                    ) : (
+                      <span className="text-zinc-600">—</span>
+                    )}
+                  </td>
                   <td className="px-4 py-2 text-zinc-300">{row.jobLocation ?? "—"}</td>
                   <td className="px-4 py-2 text-zinc-300">{row.score ?? "—"}</td>
                   <td className="px-4 py-2">
