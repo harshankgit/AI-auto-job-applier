@@ -1997,6 +1997,11 @@ def apply_plan(page: Page, plans: list[FieldPlan]) -> dict[str, Any]:
             # A long composed sentence never matches a dropdown entry - typing
             # it just burns ~25s per attempt. Read the box's own list first.
             if manual is None and len(plan.value or "") > 40 and _has_time():
+                chosen = _discover_and_choose(page, plan, skip_typing=True)
+                if chosen and _fill_combobox(page, plan.locator, chosen):
+                    ok = True
+                    plan.reason = f"{plan.reason}; picked '{chosen}' from the form's own list (skip typing)"
+                    plan.value = chosen
                 chosen = _discover_and_choose(page, plan)
                 if chosen and _fill_combobox(page, plan.locator, chosen):
                     ok = True
@@ -2157,7 +2162,31 @@ def _combobox_fallbacks(plan: FieldPlan) -> list[str]:
 _DISCOVERY_PROBES = ("INR", "a", "e", "i", "o", "1", "2", "0", "Other", "Yes", "No")
 
 
-def _discover_options(page: Page, el: Locator, plan: FieldPlan) -> list[str]:
+def _discover_options(page: Page, el: Locator, plan: FieldPlan, skip_typing: bool = False) -> list[str]:
+    """Reveal a dropdown's list when it only appears after typing.
+
+    Ashby's salary/'how did you hear' boxes show nothing on click and nothing
+    for '14-15 LPA'; typing '1' or 'INR' reveals the real brackets. Collect the
+    texts the form itself offers so the answer can be chosen from them.
+
+    If skip_typing=True (long composed values like 'Answer to cover letter'),
+    just read the form's own listbox without typing probes (faster path).
+    """
+    scope = _select_scope(el) or _owned_listbox(page, el)
+    if skip_typing and scope is not None:
+        # For long values, the form usually has its own listbox scope;
+        # just read it without typing probes.
+        try:
+            (_control_root(el) or el).click(timeout=4000)
+            page.wait_for_timeout(300)
+            options: list[Locator] = _visible_options(page, scope)
+            found = [_option_text(o) for o in options if _option_text(o)]
+            _dismiss_menu(page, el)
+            return found[:25]
+        except Exception:
+            pass  # Fall through to full discovery
+    words = [w for w in re.split(r"[^A-Za-z0-9]+", plan.value or "") if len(w) >= 2][:3]
+    probes = [""] + words + list(_DISCOVERY_PROBES)
     """Reveal a dropdown's list when it only appears after typing.
 
     Ashby's salary/'how did you hear' boxes show nothing on click and nothing
@@ -2213,7 +2242,20 @@ def _discover_options(page: Page, el: Locator, plan: FieldPlan) -> list[str]:
     return found
 
 
-def _discover_and_choose(page: Page, plan: FieldPlan) -> str | None:
+def _discover_and_choose(page: Page, plan: FieldPlan, skip_typing: bool = False) -> str | None:
+    """Pick our answer from the options the box reveals (brain, then auto).
+
+    Places are never auto-guessed: a wrong city/school is worse than a gap.
+    If skip_typing=True, skip the typing probes and read the form's own listbox.
+    """
+    ctx = (plan.meta or {}).get("ctx")
+    if not ctx:
+        return None
+    identity, job = ctx
+    try:
+        opts = _discover_options(page, plan.locator, plan, skip_typing=skip_typing)
+    except Exception:
+        return None
     """Pick our answer from the options the box reveals (brain, then auto).
 
     Places are never auto-guessed: a wrong city/school is worse than a gap.
