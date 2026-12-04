@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-04 08:06:30",
+ "generated_at": "2026-12-04 08:36:43",
  "candidates": {
   "harshank": {
-   "submitted": 211,
-   "submitted_companies": 192,
+   "submitted": 212,
+   "submitted_companies": 193,
    "failed": 1091,
    "reasons": {
     "needs_answer": 577,
@@ -15,6 +15,16 @@
     "other": 1
    },
    "successes": [
+    {
+     "company": "MicroStrategy",
+     "title": "AI Engineer I",
+     "location": "Pune, MAHĀRĀSHTRA, India",
+     "status": "SUBMITTED",
+     "applied_at": "2026-12-04 08:33:55",
+     "url": "https://jobs.smartrecruiters.com/MicroStrategy1/744000165181489",
+     "source": "smartrecruiters",
+     "score": 50.0
+    },
     {
      "company": "Vultr",
      "title": "Software Engineer, Developer Relations",
@@ -2759,7 +2769,7 @@
      "category": "error",
      "why": "The page crashed or timed out: no form fields found on the apply page (form found in embedded frame: https://geo.captcha-delivery.com/captcha/?initialCid=AHrlqAAAAAMAfwyk5",
      "blocking": [],
-     "company_later_succeeded": false
+     "company_later_succeeded": true
     },
     {
      "company": "SAP IT Business Systeme",
@@ -2843,7 +2853,7 @@
      "category": "error",
      "why": "The page crashed or timed out: no form fields found on the apply page (form found in embedded frame: https://geo.captcha-delivery.com/captcha/?initialCid=AHrlqAAAAAMAfwyk5",
      "blocking": [],
-     "company_later_succeeded": false
+     "company_later_succeeded": true
     },
     {
      "company": "SAP IT Business Systeme",
@@ -9700,8 +9710,8 @@
    ]
   },
   "divya": {
-   "submitted": 198,
-   "submitted_companies": 185,
+   "submitted": 199,
+   "submitted_companies": 186,
    "failed": 916,
    "reasons": {
     "needs_answer": 469,
@@ -9713,6 +9723,16 @@
     "other": 1
    },
    "successes": [
+    {
+     "company": "MicroStrategy",
+     "title": "AI Engineer I",
+     "location": "Pune, MAHĀRĀSHTRA, India",
+     "status": "SUBMITTED",
+     "applied_at": "2026-12-04 08:33:43",
+     "url": "https://jobs.smartrecruiters.com/MicroStrategy1/744000165181489",
+     "source": "smartrecruiters",
+     "score": 50.0
+    },
     {
      "company": "TexAu",
      "title": "Frontend Developer",
@@ -12110,7 +12130,7 @@
      "category": "error",
      "why": "The page crashed or timed out: no form fields found on the apply page (form found in embedded frame: https://geo.captcha-delivery.com/captcha/?initialCid=AHrlqAAAAAMA9YVga",
      "blocking": [],
-     "company_later_succeeded": false
+     "company_later_succeeded": true
     },
     {
      "company": "HAMMOQ",
@@ -12180,7 +12200,7 @@
      "category": "error",
      "why": "The page crashed or timed out: no form fields found on the apply page (form found in embedded frame: https://geo.captcha-delivery.com/captcha/?initialCid=AHrlqAAAAAMA9YVga",
      "blocking": [],
-     "company_later_succeeded": false
+     "company_later_succeeded": true
     },
     {
      "company": "Fastjobs.io",

@@ -1,10 +1,10 @@
 # AI Job Application Report
 
-**Report updated (UTC):** 2026-12-04 08:06:30
-**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-04 04:42:55
-**Companies applied to (all candidates):** 388
-**Applications submitted (page-confirmed):** 409
-**Total attempts logged:** 2447
+**Report updated (UTC):** 2026-12-04 08:36:43
+**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-04 08:33:55
+**Companies applied to (all candidates):** 390
+**Applications submitted (page-confirmed):** 411
+**Total attempts logged:** 2449
 
 > Only applications the job site itself confirmed are counted as done.
 > Every form value came from the candidate's own resume or their
@@ -14,8 +14,8 @@
 
 | Candidate | Companies done | Applications submitted | Total attempts | Not gone through | Dry runs |
 | --- | --- | --- | --- | --- | --- |
-| **Harshank Kanungo** | **198** | 211 | 1318 | 1091 | 10 |
-| **Divya Kanungo** | **190** | 198 | 1129 | 916 | 10 |
+| **Harshank Kanungo** | **199** | 212 | 1319 | 1091 | 10 |
+| **Divya Kanungo** | **191** | 199 | 1130 | 916 | 10 |
 
 ## Every company applied to - full details
 
@@ -409,13 +409,15 @@
 | 386 | Harshank Kanungo | **Team Pumpkin** | Full Stack Developer | Mumbai, Maharashtra, India (Remote) | Tech | 2026-12-03 15:49:59 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `Harshank_Kanungo_Full_Stack_Developer_ATS.pdf` (attached) | 11 | [APPLIED] SUBMITTED | [open](https://jobs.smartrecruiters.com/TeamPumpkin/743999807661914) |
 | 387 | Harshank Kanungo | **TexAu** | Frontend Developer | Mira Bhayandar, MH, India (Remote) | Tech | 2026-12-03 15:50:22 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `Harshank_Kanungo_Full_Stack_Developer_ATS.pdf` (attached) | 12 | [APPLIED] SUBMITTED | [open](https://jobs.smartrecruiters.com/TexAu/743999745077971) |
 | 388 | Harshank Kanungo | **Vultr** | Software Engineer, Developer Relations | Remote - India | Tech | 2026-12-03 16:52:37 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `Harshank_Kanungo_Full_Stack_Developer_ATS.pdf` (attached) | 9 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/Vultr/2a5aad17-aad6-40e2-8708-c791fd833a78/application) |
+| 389 | Divya Kanungo | **MicroStrategy** | AI Engineer I | Pune, MAHĀRĀSHTRA, India | Tech | 2026-12-04 08:33:43 | divyakanungo008@gmail.com | +91 9109625701 | Gurugram, Haryana, India | https://linkedin.com/in/divya-kanungo-29b407339 | - | `divya-microstrategy-744000165181489.pdf` (attached) | 28 | [APPLIED] SUBMITTED | [open](https://jobs.smartrecruiters.com/MicroStrategy1/744000165181489) |
+| 390 | Harshank Kanungo | **MicroStrategy** | AI Engineer I | Pune, MAHĀRĀSHTRA, India | Tech | 2026-12-04 08:33:55 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `harshank-microstrategy-744000165181489.pdf` (attached) | 27 | [APPLIED] SUBMITTED | [open](https://jobs.smartrecruiters.com/MicroStrategy1/744000165181489) |
 
 ## Outcome summary (all runs)
 
 | Outcome | Count | Meaning |
 | --- | --- | --- |
 | [INCOMPLETE] FAILED_VALIDATION | 1331 | Form asked something we had no resume fact for - not submitted |
-| [APPLIED] SUBMITTED | 409 | Application sent and confirmed by the company's site |
+| [APPLIED] SUBMITTED | 411 | Application sent and confirmed by the company's site |
 | [CAPTCHA] CAPTCHA_BLOCKED | 385 | Form was filled but a captcha needs a human to clear it |
 | [ERROR] ERROR | 244 | Technical failure - not submitted |
 | [CLOSED] CLOSED | 45 | Posting was closed by the time we opened it |
@@ -425,7 +427,7 @@
 
 ---
 
-## Harshank Kanungo - 198 companies done
+## Harshank Kanungo - 199 companies done
 
 ### Contact details used on every form
 
@@ -443,7 +445,7 @@
 | Experience | 3 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2024) |
 
-### Companies done: 198 (217 applications out of 1318 attempts)
+### Companies done: 199 (218 applications out of 1319 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -664,6 +666,7 @@
 | 215 | 2026-12-03 15:49:59 | **Team Pumpkin** | Full Stack Developer | Mumbai, Maharashtra, India (Remote) | smartrecruiters | Tech | 55 | attached | 11 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.smartrecruiters.com/TeamPumpkin/743999807661914) |
 | 216 | 2026-12-03 15:50:22 | **TexAu** | Frontend Developer | Mira Bhayandar, MH, India (Remote) | smartrecruiters | Tech | 55 | attached | 12 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.smartrecruiters.com/TexAu/743999745077971) |
 | 217 | 2026-12-03 16:52:37 | **Vultr** | Software Engineer, Developer Relations | Remote - India | ashby | Tech | 70 | attached | 9 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.ashbyhq.com/Vultr/2a5aad17-aad6-40e2-8708-c791fd833a78/application) |
+| 218 | 2026-12-04 08:33:55 | **MicroStrategy** | AI Engineer I | Pune, MAHĀRĀSHTRA, India | smartrecruiters | Tech | 50 | attached | 27 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.smartrecruiters.com/MicroStrategy1/744000165181489) |
 
 #### Why each of those jobs was chosen
 
@@ -884,6 +887,7 @@
 215. **Team Pumpkin - Full Stack Developer** (score 55): core role match 'full stack'; remote within India (Mumbai, Maharashtra, India (Remote))
 216. **TexAu - Frontend Developer** (score 55): core role match 'frontend'; remote within India (Mira Bhayandar, MH, India (Remote))
 217. **Vultr - Software Engineer, Developer Relations** (score 70): core role match 'software engineer'; 3 resume skills in posting (git, javascript, next.js); remote within India (Remote - India)
+218. **MicroStrategy - AI Engineer I** (score 50): adjacent role 'ai engineer'; seniority suits candidate ('i'); AI role keyword 'ai'; India location (Pune, MAHĀRĀSHTRA, India)
 
 #### Confirmation text shown by the company site
 
@@ -1096,6 +1100,7 @@
 - **Team Pumpkin**: aharashtra, India Full Stack Developer Application submitted! Your application for Full Stack Developer at Team Pumpkin has been submitted successfully. You’ll receive a confirmation email shortly.
 - **TexAu**: shtra 401107, India Frontend Developer Application submitted! Your application for Frontend Developer at TexAu has been submitted successfully. You’ll receive a confirmation email shortly. powered
 - **Vultr**: plication Success Your application was successfully submitted. Powered by Privacy PolicySecurityVulnerability Disclosure
+- **MicroStrategy**: Engineer I Pune, India AI Engineer I Application submitted! Your application for AI Engineer I at MicroStrategy India has been submitted successfully. You’ll receive a confirmation email shortly.
 
 ### Attempts that did not go through (1101)
 
@@ -2340,6 +2345,7 @@
 | Smiths Group | smartrecruiters | no | 3 | 1 | DONE |
 | HAMMOQ | smartrecruiters | no | 3 | 0 | not yet |
 | QAD, Inc. | smartrecruiters | no | 3 | 1 | DONE |
+| MicroStrategy | smartrecruiters | no | 3 | 1 | DONE |
 | Sia | smartrecruiters | no | 3 | 1 | DONE |
 | Starburst | greenhouse | no | 2 | 0 | not yet |
 | Coinbase | greenhouse | no | 2 | 0 | not yet |
@@ -2474,7 +2480,6 @@
 | OakNorth | ashby | no | 2 | 1 | DONE |
 | Cyberhaven | ashby | no | 2 | 2 | DONE |
 | WCube | smartrecruiters | no | 2 | 1 | DONE |
-| MicroStrategy | smartrecruiters | no | 2 | 0 | not yet |
 | Informa Group Plc. | smartrecruiters | no | 2 | 0 | not yet |
 | CLANX | recruitee | no | 2 | 0 | not yet |
 | Medfar | smartrecruiters | no | 2 | 0 | not yet |
@@ -2618,7 +2623,7 @@
 
 ---
 
-## Divya Kanungo - 190 companies done
+## Divya Kanungo - 191 companies done
 
 ### Contact details used on every form
 
@@ -2636,7 +2641,7 @@
 | Experience | 1 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2026) |
 
-### Companies done: 190 (203 applications out of 1129 attempts)
+### Companies done: 191 (204 applications out of 1130 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2843,6 +2848,7 @@
 | 201 | 2026-12-03 14:45:06 | **Smarter.Codes** | Full-Stack Engineer - REMOTE | Bengaluru, KA, India (Remote) | smartrecruiters | Tech | 55 | attached | 11 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.smartrecruiters.com/SmarterCodes/743999723128040) |
 | 202 | 2026-12-03 14:47:47 | **Team Pumpkin** | Full Stack Developer | Mumbai, Maharashtra, India (Remote) | smartrecruiters | Tech | 55 | attached | 11 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.smartrecruiters.com/TeamPumpkin/743999807661914) |
 | 203 | 2026-12-03 14:48:07 | **TexAu** | Frontend Developer | Mira Bhayandar, MH, India (Remote) | smartrecruiters | Tech | 55 | attached | 12 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.smartrecruiters.com/TexAu/743999745077971) |
+| 204 | 2026-12-04 08:33:43 | **MicroStrategy** | AI Engineer I | Pune, MAHĀRĀSHTRA, India | smartrecruiters | Tech | 50 | attached | 28 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.smartrecruiters.com/MicroStrategy1/744000165181489) |
 
 #### Why each of those jobs was chosen
 
@@ -3049,6 +3055,7 @@
 201. **Smarter.Codes - Full-Stack Engineer - REMOTE** (score 55): core role match 'full-stack'; remote within India (Bengaluru, KA, India (Remote))
 202. **Team Pumpkin - Full Stack Developer** (score 55): core role match 'full stack'; remote within India (Mumbai, Maharashtra, India (Remote))
 203. **TexAu - Frontend Developer** (score 55): core role match 'frontend'; remote within India (Mira Bhayandar, MH, India (Remote))
+204. **MicroStrategy - AI Engineer I** (score 50): adjacent role 'ai engineer'; seniority suits candidate ('i'); AI role keyword 'ai'; India location (Pune, MAHĀRĀSHTRA, India)
 
 #### Confirmation text shown by the company site
 
@@ -3250,6 +3257,7 @@
 - **Smarter.Codes**: ka, India Full-Stack Engineer - REMOTE Application submitted! Your application for Full-Stack Engineer - REMOTE at Smarter.Codes has been submitted successfully. You’ll receive a confirmation email
 - **Team Pumpkin**: aharashtra, India Full Stack Developer Application submitted! Your application for Full Stack Developer at Team Pumpkin has been submitted successfully. You’ll receive a confirmation email shortly.
 - **TexAu**: shtra 401107, India Frontend Developer Application submitted! Your application for Frontend Developer at TexAu has been submitted successfully. You’ll receive a confirmation email shortly. powered
+- **MicroStrategy**: Engineer I Pune, India AI Engineer I Application submitted! Your application for AI Engineer I at MicroStrategy India has been submitted successfully. You’ll receive a confirmation email shortly.
 
 ### Attempts that did not go through (926)
 
@@ -4314,6 +4322,7 @@
 | R.S.Consultants | smartrecruiters | no | 3 | 1 | DONE |
 | Smiths Group | smartrecruiters | no | 3 | 1 | DONE |
 | QAD, Inc. | smartrecruiters | no | 3 | 1 | DONE |
+| MicroStrategy | smartrecruiters | no | 3 | 1 | DONE |
 | Sia | smartrecruiters | no | 3 | 1 | DONE |
 | Scale AI | greenhouse | yes | 2 | 0 | not yet |
 | Suno | ashby | yes | 2 | 0 | not yet |
@@ -4431,7 +4440,6 @@
 | Eurofins | smartrecruiters | no | 2 | 1 | DONE |
 | Shipsy | smartrecruiters | no | 2 | 1 | DONE |
 | Cyberhaven | ashby | no | 2 | 1 | DONE |
-| MicroStrategy | smartrecruiters | no | 2 | 0 | not yet |
 | Informa Group Plc. | smartrecruiters | no | 2 | 0 | not yet |
 | Medfar | smartrecruiters | no | 2 | 0 | not yet |
 | Baseten | ashby | yes | 1 | 1 | DONE |
