@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-04 04:37:26",
+ "generated_at": "2026-12-04 05:01:48",
  "candidates": {
   "harshank": {
    "submitted": 211,
    "submitted_companies": 192,
-   "failed": 1089,
+   "failed": 1091,
    "reasons": {
     "needs_answer": 577,
     "captcha": 184,
-    "form_rejected": 165,
+    "form_rejected": 167,
     "error": 89,
     "unconfirmed": 49,
     "closed": 24,
@@ -2187,6 +2187,34 @@
     }
    ],
    "failures": [
+    {
+     "company": "Array Behavioral Care",
+     "title": "Automation Software Engineer",
+     "location": "Nationwide Remote",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-04 04:42:55",
+     "url": "https://jobs.ashbyhq.com/array-behavioral-care/25961085-3e73-4dad-87b8-18bde439eb6a",
+     "source": "ashby",
+     "score": 67.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Array Behavioral Care",
+     "title": "Automation Software Engineer",
+     "location": "Nationwide Remote",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-04 04:42:18",
+     "url": "https://jobs.ashbyhq.com/array-behavioral-care/25961085-3e73-4dad-87b8-18bde439eb6a",
+     "source": "ashby",
+     "score": 67.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "NielsenIQ",
      "title": "Software Engineer (Core Python, PLSQL)",
@@ -8134,34 +8162,6 @@
      "blocking": [
       "Please respond truthfully. How much hands-on experience do you have with MCP servers (such as GitHub MCP Server) and agent-based workflow automation? ✱ (bot could not click/type it)"
      ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "NETGEAR",
-     "title": "SASE Desktop Client Software Developer",
-     "location": "Bengaluru, India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 09:47:43",
-     "url": "https://jobs.ashbyhq.com/netgear/42ed1416-702a-455e-a5ad-9e39cf489fc3",
-     "source": "ashby",
-     "score": 65.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "ShyftLabs",
-     "title": "Amazon Connect Fullstack Developer",
-     "location": "Noida, Uttar Pradesh",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-26 09:47:03",
-     "url": "https://jobs.lever.co/shyftlabs/f036b8ee-8e4b-4e3a-90d5-7d71683acd04",
-     "source": "lever",
-     "score": 65.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
      "company_later_succeeded": false
     }
    ],
