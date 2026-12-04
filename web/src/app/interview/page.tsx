@@ -18,6 +18,7 @@ import {
   type InterviewMode,
   type Verdict,
 } from "@/lib/interview/engine";
+import { loadWhisper, transcribe } from "@/lib/interview/whisper";
 
 const MAX_WARNINGS = 5;
 const HISTORY_KEY = "jobbot.interview.history";
@@ -137,6 +138,7 @@ export default function InterviewPage() {
   const [micTest, setMicTest] = useState<{ on: boolean; text: string; err?: string }>({ on: false, text: "" });
   const [level, setLevel] = useState(0);
   const [confirmSkip, setConfirmSkip] = useState(false);
+  const [transcribing, setTranscribing] = useState(false);
 
   const videoRef = useRef<HTMLVideoElement | null>(null);
   const streamRef = useRef<MediaStream | null>(null);
@@ -157,6 +159,10 @@ export default function InterviewPage() {
   const interimRef = useRef("");
   const confirmSkipRef = useRef(false);
   const testRecRef = useRef<Recognizer | null>(null);
+  const recorderRef = useRef<MediaRecorder | null>(null);
+  const chunksRef = useRef<Blob[]>([]);
+  const recStartRef = useRef(0);
+  const busyRef = useRef(false);
 
   useEffect(() => {
     stageRef.current = stage;
@@ -178,7 +184,8 @@ export default function InterviewPage() {
   }, [interim]);
   useEffect(() => {
     setHistory(loadHistory());
-    setMicSupported(!!recognizerCtor());
+    const live = !!recognizerCtor();
+    setMicSupported(live);
     const synth = window.speechSynthesis;
     if (!synth) return;
     const load = () => setVoiceList(englishVoices());
@@ -197,6 +204,49 @@ export default function InterviewPage() {
     }
     setListening(false);
     setInterim("");
+  }, []);
+
+  // Records every answer locally so it can be transcribed with free in-browser
+  // Whisper when the browser's live speech-to-text hears nothing.
+  const startRecording = useCallback(() => {
+    const stream = streamRef.current;
+    if (!stream || typeof MediaRecorder === "undefined") return;
+    const audio = stream.getAudioTracks().filter((t) => t.readyState === "live");
+    if (!audio.length) return;
+    try {
+      recorderRef.current?.state === "recording" && recorderRef.current.stop();
+    } catch {
+      /* ignore */
+    }
+    const mime = ["audio/webm;codecs=opus", "audio/webm", "audio/mp4", "audio/ogg"].find((m) => MediaRecorder.isTypeSupported?.(m));
+    try {
+      const rec = new MediaRecorder(new MediaStream(audio), mime ? { mimeType: mime } : undefined);
+      chunksRef.current = [];
+      rec.ondataavailable = (e) => {
+        if (e.data && e.data.size) chunksRef.current.push(e.data);
+      };
+      rec.start(1000);
+      recorderRef.current = rec;
+      recStartRef.current = Date.now();
+    } catch {
+      recorderRef.current = null;
+    }
+  }, []);
+
+  const stopRecording = useCallback((): Promise<Blob | null> => {
+    const rec = recorderRef.current;
+    recorderRef.current = null;
+    if (!rec || rec.state === "inactive") return Promise.resolve(null);
+    return new Promise((resolve) => {
+      const done = () => resolve(new Blob(chunksRef.current, { type: rec.mimeType || "audio/webm" }));
+      rec.onstop = done;
+      try {
+        rec.stop();
+      } catch {
+        done();
+      }
+      setTimeout(done, 1500);
+    });
   }, []);
 
   const startListening = useCallback(() => {
@@ -234,13 +284,16 @@ export default function InterviewPage() {
         }
       };
       rec.onerror = (e) => {
+        // Live recognition failed - the recorded audio will be transcribed by Whisper instead.
+        loadWhisper().catch(() => {});
         if (e.error === "not-allowed" || e.error === "service-not-allowed") {
           wantListenRef.current = false;
-          setError("Microphone speech-to-text is blocked - allow the microphone for this site, or type your answers in the box.");
+          setError("Live speech-to-text is blocked in this browser - your spoken answer is still recorded and transcribed when you click Answer done.");
         } else if (e.error === "audio-capture") {
           setError("No microphone found - plug one in or type your answers.");
         } else if (e.error === "network") {
-          setError("Speech-to-text needs internet (Chrome sends audio to Google). Check the connection, or type your answer.");
+          wantListenRef.current = false;
+          setError("Live speech-to-text is offline - keep speaking; your answer is recorded and transcribed when you click Answer done.");
         }
       };
       recRef.current = rec;
@@ -487,18 +540,20 @@ export default function InterviewPage() {
       const intro = i === 0 ? `Hello ${PROFILES[cid].name.split(" ")[0]}. I am your AI interviewer. Take your time, and click Answer done when you finish each answer. ` : "Thank you. ";
       speak(`${intro}Question ${i + 1}. ${q.text}`, () => {
         startedAtRef.current = Date.now();
+        startRecording();
         setTimeout(startListening, 300);
       });
     },
-    [cid, speak, startListening],
+    [cid, speak, startListening, startRecording],
   );
 
   const releaseMedia = useCallback(() => {
     stopListening();
+    void stopRecording();
     streamRef.current?.getTracks().forEach((t) => t.stop());
     streamRef.current = null;
     if (document.fullscreenElement) document.exitFullscreen().catch(() => {});
-  }, [stopListening]);
+  }, [stopListening, stopRecording]);
 
   const finish = useCallback(
     (early = false) => {
@@ -543,17 +598,48 @@ export default function InterviewPage() {
   }, [finish]);
 
   // Moves on ONLY when the candidate clicks "Answer done" - never on a timer.
-  const submitAnswer = useCallback(() => {
-    if (stageRef.current !== "room") return;
+  const submitAnswer = useCallback(async () => {
+    if (stageRef.current !== "room" || busyRef.current) return;
     const q = questions[idxRef.current];
     if (!q) return;
-    const text = `${answerRef.current} ${interimRef.current}`.trim();
+    let text = `${answerRef.current} ${interimRef.current}`.trim();
+    const liveWords = text ? text.split(/\s+/).length : 0;
+    const spokeFor = recStartRef.current ? (Date.now() - recStartRef.current) / 1000 : 0;
+    // Live speech-to-text missed the answer (or most of it): transcribe the recording.
+    if (recorderRef.current && (liveWords < 4 || liveWords < spokeFor * 0.4)) {
+      busyRef.current = true;
+      setTranscribing(true);
+      stopListening();
+      try {
+        const blob = await stopRecording();
+        if (blob && blob.size > 2000) {
+          const heard = await transcribe(blob);
+          const heardWords = heard ? heard.split(/\s+/).length : 0;
+          if (liveWords < 4) text = `${text} ${heard}`.trim();
+          else if (heardWords > liveWords * 1.2) text = heard;
+          if (text) {
+            setAnswer(text);
+            answerRef.current = text;
+          }
+        }
+      } catch {
+        setError("Could not transcribe the recording on this device - type your answer in the box, then click Answer done.");
+      } finally {
+        busyRef.current = false;
+        setTranscribing(false);
+      }
+      if (stageRef.current !== "room") return;
+    }
     if (!text && !confirmSkipRef.current) {
       confirmSkipRef.current = true;
       setConfirmSkip(true);
+      // keep capturing: the candidate may still speak
+      startRecording();
+      startListening();
       return;
     }
     stopListening();
+    void stopRecording();
     const graded = gradeAnswer(q, text);
     setAnswers((prev) => [...prev.filter((a) => a.q.id !== q.id), { q, text, graded, seconds: Math.round((Date.now() - startedAtRef.current) / 1000) }]);
     if (idxRef.current + 1 >= questions.length) {
@@ -562,7 +648,7 @@ export default function InterviewPage() {
     } else {
       askQuestion(questions, idxRef.current + 1);
     }
-  }, [askQuestion, questions, stopListening]);
+  }, [askQuestion, questions, startListening, startRecording, stopListening, stopRecording]);
 
   // Answer clock (starts once the AI finished speaking). Informational only.
   useEffect(() => {
@@ -615,6 +701,8 @@ export default function InterviewPage() {
       setFullscreen(false);
     }
     const qs = reuse && reuse.length ? reuse : buildInterview(cid, count, { mode, difficulty, topics });
+    // Browsers without live speech-to-text (Firefox, Brave...) use Whisper: start the download now.
+    if (!recognizerCtor()) loadWhisper().catch(() => {});
     if (!qs.length) {
       streamRef.current?.getTracks().forEach((t) => t.stop());
       setError("No questions match these options - pick more topics or another difficulty.");
@@ -1154,8 +1242,14 @@ export default function InterviewPage() {
             {confirmSkip && (
               <div className="mt-1 text-xs text-amber-300">No answer captured yet. Speak or type your answer - or click Answer done again to skip this question (scores 0).</div>
             )}
+            {transcribing && (
+              <div className="mt-1 text-xs text-sky-300">Transcribing your spoken answer on this device… (first time downloads the free speech model, ~1 minute)</div>
+            )}
+            {!micSupported && !transcribing && (
+              <div className="mt-1 text-xs text-zinc-500">This browser has no live captions - just speak; your answer is recorded and turned into text when you click Answer done.</div>
+            )}
             {listening && level > 0.25 && !interim && !answer && elapsed > 4 && (
-              <div className="mt-1 text-xs text-zinc-500">The mic hears you but no words yet - speak clearly; the text appears in a moment.</div>
+              <div className="mt-1 text-xs text-zinc-500">The mic hears you - keep talking. If no text appears, your recording is transcribed when you click Answer done.</div>
             )}
             <div className="mt-3 flex flex-wrap items-center gap-2">
               {micSupported && (
@@ -1177,11 +1271,11 @@ export default function InterviewPage() {
               <span className="text-xs text-zinc-500 num">{answer.trim() ? answer.trim().split(/\s+/).length : 0} words</span>
               <button
                 type="button"
-                onClick={submitAnswer}
-                disabled={speaking}
+                onClick={() => void submitAnswer()}
+                disabled={speaking || transcribing}
                 className={`btn w-full justify-center sm:ml-auto sm:w-auto ${accent === "teal" ? "bg-teal-500 text-zinc-950 hover:bg-teal-400" : "bg-indigo-500 text-white hover:bg-indigo-400"}`}
               >
-                {confirmSkip ? "Skip this question →" : idx + 1 >= questions.length ? "Answer done · finish interview" : "Answer done · next question →"}
+                {transcribing ? "Transcribing…" : confirmSkip ? "Skip this question →" : idx + 1 >= questions.length ? "Answer done · finish interview" : "Answer done · next question →"}
               </button>
             </div>
           </div>

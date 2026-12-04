@@ -336,6 +336,34 @@ function hasTerm(answer: string, squashed: string, term: string): boolean {
   return squashed.includes(t.replace(/[^a-z0-9]/g, ""));
 }
 
+const STOP = new Set(
+  ("a an the and or but if of to in on at by for with from as is are was were be been being it its this that these those " +
+    "i you we they he she my our your their me us them so do does did done have has had can could will would should may " +
+    "might must not no yes very also just than then there here when where which who whom what why how all any each " +
+    "more most some such only own same too into over under about after before between through during out up down off " +
+    "again once both few other because while until one two use used using like make makes made get gets got").split(" "),
+);
+
+function stems(words: string[]): Set<string> {
+  const out = new Set<string>();
+  for (const w of words) {
+    const clean = w.replace(/[^a-z0-9+#]/g, "");
+    if (clean.length < 3 || STOP.has(clean)) continue;
+    out.add(clean.slice(0, 5));
+  }
+  return out;
+}
+
+function relevanceRatio(tokens: string[], q: Question): number {
+  const reference = [q.model, ...q.points.flatMap((p) => [p.label, ...p.terms])].join(" ").toLowerCase();
+  const ref = stems(reference.replace(/[^a-z0-9+# ]+/g, " ").split(/\s+/));
+  if (!ref.size) return 0;
+  const mine = stems(tokens);
+  let hit = 0;
+  for (const s of mine) if (ref.has(s)) hit += 1;
+  return hit / Math.min(ref.size, 25);
+}
+
 export function gradeAnswer(q: Question, raw: string): Graded {
   const answer = normalize(raw);
   const squashed = answer.replace(/[^a-z0-9]/g, "");
@@ -351,10 +379,16 @@ export function gradeAnswer(q: Question, raw: string): Graded {
     return { score: 0, covered: [], missed: q.points.map((x) => x.label), mistakes: ["No answer given."], words };
   }
   const need = Math.max(1, Math.min(q.need ?? Math.min(q.points.length, 4), q.points.length));
-  let score = Math.min(1, covered.length / need) * 10;
+  const coverage = Math.min(1, covered.length / need) * 10;
+  // Partial credit for relevant answers worded differently from the key points:
+  // share of the model answer's content words (stemmed) that the answer uses.
+  const relevance = relevanceRatio(tokens, q);
+  const relScore = Math.min(1, relevance / 0.35) * 7;
+  let score = Math.max(coverage, relScore);
 
-  if (/\b(i don'?t know|no idea|not sure|i have no idea|pass)\b/.test(answer) && words < 25) {
-    score = 0;
+  const dontKnow = /\b(i don'?t know|i do not know|no idea|i have no idea|i am not sure|i'?m not sure)\b/.test(answer);
+  if (dontKnow && words < 25 && covered.length === 0) {
+    score = Math.min(score, 1);
     mistakes.push("Said they do not know - try to reason through what you do know.");
   }
   if (words < 15) {
