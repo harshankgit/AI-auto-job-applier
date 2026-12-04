@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-04 04:07:13",
+ "generated_at": "2026-12-04 04:37:26",
  "candidates": {
   "harshank": {
    "submitted": 211,
    "submitted_companies": 192,
-   "failed": 1082,
+   "failed": 1089,
    "reasons": {
-    "needs_answer": 575,
-    "captcha": 183,
-    "form_rejected": 161,
+    "needs_answer": 577,
+    "captcha": 184,
+    "form_rejected": 165,
     "error": 89,
     "unconfirmed": 49,
     "closed": 24,
@@ -2187,6 +2187,108 @@
     }
    ],
    "failures": [
+    {
+     "company": "NielsenIQ",
+     "title": "Software Engineer (Core Python, PLSQL)",
+     "location": "Chennai, TN, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-04 04:31:30",
+     "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000164863204",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "NielsenIQ",
+     "title": "Software Engineer (Python AND AI)",
+     "location": "Chennai, TN, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-04 04:28:34",
+     "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000165050019",
+     "source": "smartrecruiters",
+     "score": 63.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Sutherland",
+     "title": "Platform Engineer & Cloud Ops Engineer",
+     "location": "Hyderabad, //TS, India (Remote)",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-04 04:25:33",
+     "url": "https://jobs.smartrecruiters.com/Sutherland/744000152885943",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Endava",
+     "title": "Full Stack Developer",
+     "location": "Bengaluru, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-04 04:23:38",
+     "url": "https://jobs.smartrecruiters.com/Endava/744000163812389",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "Do you currently have the legal right to work in the country where the job is based? (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Sutherland",
+     "title": "Platform Engineer & Cloud Ops Engineer",
+     "location": "Hyderabad, //TS, India (Remote)",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-04 04:22:39",
+     "url": "https://jobs.smartrecruiters.com/Sutherland/744000152885943",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Bjak",
+     "title": "Applied AI Engineer",
+     "location": "India",
+     "status": "CAPTCHA_BLOCKED",
+     "applied_at": "2026-12-04 04:21:33",
+     "url": "https://jobs.ashbyhq.com/bjakcareer/416c3505-bc04-4b6e-8c60-fae0ea8b947e",
+     "source": "ashby",
+     "score": 54.0,
+     "category": "captcha",
+     "why": "The site showed a captcha (robot check) that only a human can solve.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Endava",
+     "title": "Full Stack Developer",
+     "location": "Bengaluru, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-04 04:20:43",
+     "url": "https://jobs.smartrecruiters.com/Endava/744000163812389",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "Do you currently have the legal right to work in the country where the job is based? (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
     {
      "company": "Allium",
      "title": "Solutions Engineering Associate",
@@ -8061,116 +8163,6 @@
      "why": "The site showed a captcha (robot check) that only a human can solve.",
      "blocking": [],
      "company_later_succeeded": false
-    },
-    {
-     "company": "PAR Technology",
-     "title": "Software Engineer II-Golang",
-     "location": "Gurugram",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 09:46:56",
-     "url": "https://jobs.ashbyhq.com/PAR%20Technology/0cc4109c-dfe0-44f9-9191-d2ed723a409c",
-     "source": "ashby",
-     "score": 70.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "ION Group",
-     "title": "Software Developer, 2027 Leadership Development Program, ION Group, India",
-     "location": "Noida",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 09:41:28",
-     "url": "https://jobs.lever.co/ion/6f66cbb4-c882-4234-b84e-68baea56e1ea",
-     "source": "lever",
-     "score": 55.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "University Name ✱"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "PAR Technology",
-     "title": "Software Engineer II-Golang",
-     "location": "Gurugram",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 09:39:55",
-     "url": "https://jobs.ashbyhq.com/PAR%20Technology/0cc4109c-dfe0-44f9-9191-d2ed723a409c",
-     "source": "ashby",
-     "score": 70.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "Wonderful",
-     "title": "Forward Deployed Engineer",
-     "location": "India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 09:39:22",
-     "url": "https://jobs.ashbyhq.com/wonderful/486126ff-8df1-485c-b136-f221968b4559",
-     "source": "ashby",
-     "score": 40.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Are you fluent in the local language?",
-      "Are you fluent in English?",
-      "Do you have client-facing experience?"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Wonderful",
-     "title": "Forward Deployed Engineer",
-     "location": "India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 09:38:09",
-     "url": "https://jobs.ashbyhq.com/wonderful/486126ff-8df1-485c-b136-f221968b4559",
-     "source": "ashby",
-     "score": 40.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Are you fluent in the local language?",
-      "Are you fluent in English?",
-      "Do you have client-facing experience?"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "ElevenLabs",
-     "title": "Full-Stack Engineer (Backend Leaning) - Payments Engineering",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 09:37:59",
-     "url": "https://jobs.ashbyhq.com/ElevenLabs/e4e0450f-d139-4f8e-b210-2f326a680d90",
-     "source": "ashby",
-     "score": 69.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "ElevenLabs",
-     "title": "Full-Stack Engineer - Creative Agents ",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 09:36:20",
-     "url": "https://jobs.ashbyhq.com/ElevenLabs/35813150-a851-4821-b732-a037b4e6c4fe",
-     "source": "ashby",
-     "score": 72.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "What is your current notice period?"
-     ],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
@@ -9578,12 +9570,12 @@
      "count": 10
     },
     {
-     "question": "Location (City)*",
+     "question": "Do you currently have the legal right to work in the country where the job is based?",
      "count": 8
     },
     {
-     "question": "Do you currently have the legal right to work in the country where the job is based?",
-     "count": 6
+     "question": "Location (City)*",
+     "count": 8
     },
     {
      "question": "What is your desired compensation?",
@@ -9710,11 +9702,11 @@
   "divya": {
    "submitted": 198,
    "submitted_companies": 185,
-   "failed": 910,
+   "failed": 916,
    "reasons": {
-    "needs_answer": 467,
-    "captcha": 200,
-    "form_rejected": 115,
+    "needs_answer": 469,
+    "captcha": 201,
+    "form_rejected": 118,
     "error": 62,
     "unconfirmed": 44,
     "closed": 21,
@@ -11753,6 +11745,94 @@
     }
    ],
    "failures": [
+    {
+     "company": "Endava",
+     "title": "Full Stack Developer",
+     "location": "Bengaluru, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-04 04:29:31",
+     "url": "https://jobs.smartrecruiters.com/Endava/744000163812389",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "Do you currently have the legal right to work in the country where the job is based? (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Sutherland",
+     "title": "Platform Engineer & Cloud Ops Engineer",
+     "location": "Hyderabad, //TS, India (Remote)",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-04 04:28:37",
+     "url": "https://jobs.smartrecruiters.com/Sutherland/744000152885943",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Endava",
+     "title": "Full Stack Developer",
+     "location": "Bengaluru, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-04 04:26:43",
+     "url": "https://jobs.smartrecruiters.com/Endava/744000163812389",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "Do you currently have the legal right to work in the country where the job is based? (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "NielsenIQ",
+     "title": "Software Engineer (Core Python, PLSQL)",
+     "location": "Chennai, TN, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-04 04:25:50",
+     "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000164863204",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Bjak",
+     "title": "Applied AI Engineer",
+     "location": "India",
+     "status": "CAPTCHA_BLOCKED",
+     "applied_at": "2026-12-04 04:24:31",
+     "url": "https://jobs.ashbyhq.com/bjakcareer/416c3505-bc04-4b6e-8c60-fae0ea8b947e",
+     "source": "ashby",
+     "score": 54.0,
+     "category": "captcha",
+     "why": "The site showed a captcha (robot check) that only a human can solve.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "NielsenIQ",
+     "title": "Software Engineer (Python AND AI)",
+     "location": "Chennai, TN, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-04 04:22:52",
+     "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000165050019",
+     "source": "smartrecruiters",
+     "score": 63.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Medfar",
      "title": "Software Engineer",
@@ -17541,105 +17621,6 @@
       "Have you worked with AI evaluation, A/B testing, or prompt evaluation frameworks?"
      ],
      "company_later_succeeded": false
-    },
-    {
-     "company": "Bjak",
-     "title": "Android Software Engineer",
-     "location": "India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-20 12:50:05",
-     "url": "https://jobs.ashbyhq.com/bjakcareer/763c619d-c688-41e0-bf11-155220e86c03",
-     "source": "ashby",
-     "score": 60.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Have you shipped at least one production mobile app used by real users? (bot could not click/type it)",
-      "For iOS: Swift / iOS (bot could not click/type it)",
-      "Have you personally owned a mobile feature from development to production release? (bot could not click/type it)",
-      "Have you worked on improving mobile UX, app speed, crash rate, loading states, reliability or user journey after launch? (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Paytm Payments Services",
-     "title": "KAM - Associate - QR - Chennai",
-     "location": "Chennai, Tamil Nadu",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-20 12:50:05",
-     "url": "https://jobs.lever.co/paytmpayments/66f515a0-082b-4d82-bbb0-2f1a4dfb3cc9",
-     "source": "lever",
-     "score": 44.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Do you have prior experience in POS and EDC Sales? ✱"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Warner Music Group",
-     "title": "Software Engineer",
-     "location": "Bangalore",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-20 12:49:58",
-     "url": "https://jobs.lever.co/wmg/4a5ad353-6b27-46b2-b9a0-6fde3f73c7e4",
-     "source": "lever",
-     "score": 55.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Alt Platform Inc",
-     "title": "Trading Card Pricing Associate (Weekend Coverage)",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-20 12:49:54",
-     "url": "https://jobs.ashbyhq.com/alt/3e32b1c6-3b4e-4375-8cfd-bf4ee565c56c",
-     "source": "ashby",
-     "score": 41.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Instagram or TikTok handels",
-      "Are you reasonably able to work a minimum of one weekend a month?",
-      "Describe your interest in the card market.",
-      "What price point of cards do you usually conduct transactions with and what is your largest deal value?",
-      "Does the listed salary meet your compensation requirements? (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Riveron",
-     "title": "Associate - Financial Due Diligence",
-     "location": "India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-20 12:49:16",
-     "url": "https://jobs.ashbyhq.com/riveron/c66d6b26-450c-4cb4-9229-d60eca042bd5",
-     "source": "ashby",
-     "score": 40.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Neural Concept",
-     "title": "Solutions Engineer - India",
-     "location": "Bangalore",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-20 12:48:41",
-     "url": "https://jobs.ashbyhq.com/neuralconcept/fee6925c-964f-45b9-92ce-5295415af216",
-     "source": "ashby",
-     "score": 40.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Social Network and Web Links"
-     ],
-     "company_later_succeeded": true
     }
    ],
    "questions": [
@@ -19038,12 +19019,12 @@
      "count": 11
     },
     {
-     "question": "Location (City)*",
+     "question": "Do you currently have the legal right to work in the country where the job is based?",
      "count": 9
     },
     {
-     "question": "Do you currently have the legal right to work in the country where the job is based?",
-     "count": 7
+     "question": "Location (City)*",
+     "count": 9
     },
     {
      "question": "Location",
