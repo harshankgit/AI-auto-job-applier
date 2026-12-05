@@ -1,10 +1,10 @@
 # AI Job Application Report
 
-**Report updated (UTC):** 2026-12-05 11:15:29
-**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-05 10:30:42
+**Report updated (UTC):** 2026-12-05 11:45:39
+**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-05 11:23:46
 **Companies applied to (all candidates):** 392
 **Applications submitted (page-confirmed):** 413
-**Total attempts logged:** 2460
+**Total attempts logged:** 2464
 
 > Only applications the job site itself confirmed are counted as done.
 > Every form value came from the candidate's own resume or their
@@ -14,8 +14,8 @@
 
 | Candidate | Companies done | Applications submitted | Total attempts | Not gone through | Dry runs |
 | --- | --- | --- | --- | --- | --- |
-| **Harshank Kanungo** | **200** | 213 | 1325 | 1096 | 10 |
-| **Divya Kanungo** | **192** | 200 | 1135 | 920 | 10 |
+| **Harshank Kanungo** | **200** | 213 | 1327 | 1098 | 10 |
+| **Divya Kanungo** | **192** | 200 | 1137 | 922 | 10 |
 
 ## Every company applied to - full details
 
@@ -418,7 +418,7 @@
 
 | Outcome | Count | Meaning |
 | --- | --- | --- |
-| [INCOMPLETE] FAILED_VALIDATION | 1340 | Form asked something we had no resume fact for - not submitted |
+| [INCOMPLETE] FAILED_VALIDATION | 1344 | Form asked something we had no resume fact for - not submitted |
 | [APPLIED] SUBMITTED | 413 | Application sent and confirmed by the company's site |
 | [CAPTCHA] CAPTCHA_BLOCKED | 385 | Form was filled but a captcha needs a human to clear it |
 | [ERROR] ERROR | 244 | Technical failure - not submitted |
@@ -447,7 +447,7 @@
 | Experience | 3 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2024) |
 
-### Companies done: 200 (219 applications out of 1325 attempts)
+### Companies done: 200 (219 applications out of 1327 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1107,7 +1107,7 @@
 - **MicroStrategy**: Engineer I Pune, India AI Engineer I Application submitted! Your application for AI Engineer I at MicroStrategy India has been submitted successfully. You’ll receive a confirmation email shortly.
 - **Hitachi Solutions**: r Chennai, India AI Software Engineer Application submitted! Your application for AI Software Engineer at Hitachi Solutions India has been submitted successfully. You’ll receive a confirmation emai
 
-### Attempts that did not go through (1106)
+### Attempts that did not go through (1108)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2217,6 +2217,8 @@
 | 2026-12-04 13:42:33 | Coface | Software Engineer | Bengaluru, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 31 | Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Description (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/Coface/744000156467709) | after-Coface-744000156467709.png |
 | 2026-12-04 13:47:58 | Avaloq | Software Engineer-ACP/Avaloq/PLSQL Developer | Pune, Maharashtra, India | [INCOMPLETE] FAILED_VALIDATION | step 3: required questions we have no resume fact or confirmed answer for: In Avaloq we are proud to have colleagues from over 70 different nationalities workin | 33 | Upload profile image (photo/image upload - the resume PDF does not belong here), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/Avaloq1/744000160143053) | missing-Avaloq1.png |
 | 2026-12-05 10:30:42 | Secfix | Backend Engineer – GTM Engineering (Fresh grad, India) | Remote - India | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: What is your final bachelor CGPA? Please convert it to the 10-point scale (e.g. 9.2 / 10). If | 8 | What is your final bachelor CGPA? Please convert it to the 10-point scale (e.g. 9.2 / 10). If you haven't graduated yet, state your current CGPA. (could not set) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/secfix/583140f4-b26c-47b4-a9be-c7a88dc3c0f5/application) | missing-secfix.png |
+| 2026-12-05 11:17:02 | SAP IT Business Systeme | AI Platform Engineering Expert- 12+ years | Bangalore, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 34 | Upload profile image (photo/image upload - the resume PDF does not belong here), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Description (optional free-text question with no grounded answer - left blank), question (brain: no question text to reason about) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165226128) | after-SAPITBusinessSysteme-744000165226128.png |
+| 2026-12-05 11:22:22 | SAP IT Business Systeme | AI Platform Engineering Specialist- 3- 6 yrs. | Bangalore, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 34 | Upload profile image (photo/image upload - the resume PDF does not belong here), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Description (optional free-text question with no grounded answer - left blank), question (brain: no question text to reason about) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165223584) | after-SAPITBusinessSysteme-744000165223584.png |
 
 ### Companies touched for this candidate
 
@@ -2267,6 +2269,7 @@
 | webAI | ashby | no | 6 | 2 | DONE |
 | Universe | ashby | no | 6 | 0 | not yet |
 | Applied | ashby | no | 6 | 0 | not yet |
+| SAP IT Business Systeme | smartrecruiters | no | 6 | 0 | not yet |
 | Stripe | greenhouse | no | 5 | 0 | not yet |
 | Sophos | ashby | no | 5 | 1 | DONE |
 | Ramp | ashby | no | 5 | 1 | DONE |
@@ -2311,7 +2314,6 @@
 | Vesta Innovations Inc. | ashby | no | 4 | 0 | not yet |
 | Breakmark | ashby | no | 4 | 1 | DONE |
 | Fastjobs.io | smartrecruiters | no | 4 | 1 | DONE |
-| SAP IT Business Systeme | smartrecruiters | no | 4 | 0 | not yet |
 | NECSWS | smartrecruiters | no | 4 | 0 | not yet |
 | LinkedIn | smartrecruiters | no | 4 | 0 | not yet |
 | Dust | ashby | no | 3 | 0 | not yet |
@@ -2654,7 +2656,7 @@
 | Experience | 1 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2026) |
 
-### Companies done: 192 (205 applications out of 1135 attempts)
+### Companies done: 192 (205 applications out of 1137 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3275,7 +3277,7 @@
 - **MicroStrategy**: Engineer I Pune, India AI Engineer I Application submitted! Your application for AI Engineer I at MicroStrategy India has been submitted successfully. You’ll receive a confirmation email shortly.
 - **Hitachi Solutions**: r Chennai, India AI Software Engineer Application submitted! Your application for AI Software Engineer at Hitachi Solutions India has been submitted successfully. You’ll receive a confirmation emai
 
-### Attempts that did not go through (930)
+### Attempts that did not go through (932)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4209,6 +4211,8 @@
 | 2026-12-04 13:36:52 | Coface | Software Engineer | Bengaluru, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 30 | City* (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Coface/744000156467709) | after-Coface-744000156467709.png |
 | 2026-12-04 13:42:05 | Avaloq | Software Engineer-ACP/Avaloq/PLSQL Developer | Pune, Maharashtra, India | [INCOMPLETE] FAILED_VALIDATION | step 3: required questions we have no resume fact or confirmed answer for: In Avaloq we are proud to have colleagues from over 70 different nationalities workin | 26 | Upload profile image (photo/image upload - the resume PDF does not belong here), City* (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Avaloq1/744000160143053) | missing-Avaloq1.png |
 | 2026-12-04 13:42:39 | Coface | Software Engineer | Bengaluru, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 31 | Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Description (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Coface/744000156467709) | after-Coface-744000156467709.png |
+| 2026-12-05 11:18:31 | SAP IT Business Systeme | AI Platform Engineering Expert- 12+ years | Bangalore, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 33 | Upload profile image (photo/image upload - the resume PDF does not belong here), City* (could not set), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Description (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165226128) | after-SAPITBusinessSysteme-744000165226128.png |
+| 2026-12-05 11:23:46 | SAP IT Business Systeme | Platform Engineer | Bengaluru, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 33 | Upload profile image (photo/image upload - the resume PDF does not belong here), City* (could not set), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Description (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000164486034) | after-SAPITBusinessSysteme-744000164486034.png |
 
 ### Companies touched for this candidate
 
@@ -4257,6 +4261,7 @@
 | Payabli | ashby | no | 6 | 1 | DONE |
 | Array Behavioral Care | ashby | no | 6 | 0 | not yet |
 | HackerRank | smartrecruiters | no | 6 | 0 | not yet |
+| SAP IT Business Systeme | smartrecruiters | no | 6 | 0 | not yet |
 | Turing | greenhouse | no | 5 | 1 | DONE |
 | OpenAI | ashby | yes | 5 | 2 | DONE |
 | Rubrik | greenhouse | no | 5 | 0 | not yet |
@@ -4297,7 +4302,6 @@
 | Snowflake | ashby | no | 4 | 0 | not yet |
 | Fastjobs.io | smartrecruiters | no | 4 | 1 | DONE |
 | NECSWS | smartrecruiters | no | 4 | 0 | not yet |
-| SAP IT Business Systeme | smartrecruiters | no | 4 | 0 | not yet |
 | LinkedIn | smartrecruiters | no | 4 | 0 | not yet |
 | HAMMOQ | smartrecruiters | no | 4 | 1 | DONE |
 | Starburst | greenhouse | no | 3 | 0 | not yet |

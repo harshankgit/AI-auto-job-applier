@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-05 11:15:30",
+ "generated_at": "2026-12-05 11:45:39",
  "candidates": {
   "harshank": {
    "submitted": 213,
    "submitted_companies": 194,
-   "failed": 1096,
+   "failed": 1098,
    "reasons": {
     "needs_answer": 580,
     "captcha": 184,
-    "form_rejected": 169,
+    "form_rejected": 171,
     "error": 89,
     "unconfirmed": 49,
     "closed": 24,
@@ -2207,6 +2207,34 @@
     }
    ],
    "failures": [
+    {
+     "company": "SAP IT Business Systeme",
+     "title": "AI Platform Engineering Specialist- 3- 6 yrs.",
+     "location": "Bangalore, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-05 11:22:22",
+     "url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165223584",
+     "source": "smartrecruiters",
+     "score": 63.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "SAP IT Business Systeme",
+     "title": "AI Platform Engineering Expert- 12+ years",
+     "location": "Bangalore, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-05 11:17:02",
+     "url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165226128",
+     "source": "smartrecruiters",
+     "score": 63.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Secfix",
      "title": "Backend Engineer – GTM Engineering (Fresh grad, India)",
@@ -8157,34 +8185,6 @@
      "why": "The site showed a captcha (robot check) that only a human can solve.",
      "blocking": [],
      "company_later_succeeded": false
-    },
-    {
-     "company": "Warner Music Group",
-     "title": "Software Engineer - Data Platform",
-     "location": "Bangalore",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-26 09:50:23",
-     "url": "https://jobs.lever.co/wmg/742bb482-120a-40bb-bec2-65f44e179dd0",
-     "source": "lever",
-     "score": 64.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "NETGEAR",
-     "title": "  SASE Firewall QA Automation Engineer",
-     "location": "Bengaluru, India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 09:49:35",
-     "url": "https://jobs.ashbyhq.com/netgear/b272ca70-fb78-4db1-87d7-ef5852394544",
-     "source": "ashby",
-     "score": 50.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": true
     }
    ],
    "questions": [
@@ -9724,11 +9724,11 @@
   "divya": {
    "submitted": 200,
    "submitted_companies": 187,
-   "failed": 920,
+   "failed": 922,
    "reasons": {
     "needs_answer": 471,
     "captcha": 201,
-    "form_rejected": 120,
+    "form_rejected": 122,
     "error": 62,
     "unconfirmed": 44,
     "closed": 21,
@@ -11787,6 +11787,34 @@
     }
    ],
    "failures": [
+    {
+     "company": "SAP IT Business Systeme",
+     "title": "Platform Engineer",
+     "location": "Bengaluru, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-05 11:23:46",
+     "url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000164486034",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "SAP IT Business Systeme",
+     "title": "AI Platform Engineering Expert- 12+ years",
+     "location": "Bangalore, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-05 11:18:31",
+     "url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165226128",
+     "source": "smartrecruiters",
+     "score": 63.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Coface",
      "title": "Software Engineer",
@@ -17633,36 +17661,6 @@
       "Does the listed salary meet your compensation requirements? (bot could not click/type it)"
      ],
      "company_later_succeeded": false
-    },
-    {
-     "company": "Riveron",
-     "title": "Associate - Financial Due Diligence",
-     "location": "India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-20 12:52:24",
-     "url": "https://jobs.ashbyhq.com/riveron/c66d6b26-450c-4cb4-9229-d60eca042bd5",
-     "source": "ashby",
-     "score": 40.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Neural Concept",
-     "title": "Solutions Engineer - India",
-     "location": "Bangalore",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-20 12:51:49",
-     "url": "https://jobs.ashbyhq.com/neuralconcept/fee6925c-964f-45b9-92ce-5295415af216",
-     "source": "ashby",
-     "score": 40.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Social Network and Web Links"
-     ],
-     "company_later_succeeded": true
     }
    ],
    "questions": [

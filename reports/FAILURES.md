@@ -1,16 +1,16 @@
 # Why applications failed
 
-_Generated 2026-12-05 11:15:30_
+_Generated 2026-12-05 11:45:39_
 
 ## Harshank
 
-Submitted: **213** (194 companies) | Failed: **1096**
+Submitted: **213** (194 companies) | Failed: **1098**
 
 | Reason | Count |
 |---|---|
 | Needs an answer from you | 580 |
 | Captcha | 184 |
-| Form rejected | 169 |
+| Form rejected | 171 |
 | Page error | 89 |
 | No confirmation / OTP | 49 |
 | Job closed | 24 |
@@ -61,13 +61,13 @@ Submitted: **213** (194 companies) | Failed: **1096**
 
 ## Divya
 
-Submitted: **200** (187 companies) | Failed: **920**
+Submitted: **200** (187 companies) | Failed: **922**
 
 | Reason | Count |
 |---|---|
 | Needs an answer from you | 471 |
 | Captcha | 201 |
-| Form rejected | 120 |
+| Form rejected | 122 |
 | Page error | 62 |
 | No confirmation / OTP | 44 |
 | Job closed | 21 |
