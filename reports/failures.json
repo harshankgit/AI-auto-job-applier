@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-05 10:15:11",
+ "generated_at": "2026-12-05 10:45:20",
  "candidates": {
   "harshank": {
    "submitted": 213,
    "submitted_companies": 194,
-   "failed": 1095,
+   "failed": 1096,
    "reasons": {
-    "needs_answer": 579,
+    "needs_answer": 580,
     "captcha": 184,
     "form_rejected": 169,
     "error": 89,
@@ -2207,6 +2207,22 @@
     }
    ],
    "failures": [
+    {
+     "company": "Secfix",
+     "title": "Backend Engineer – GTM Engineering (Fresh grad, India)",
+     "location": "Remote - India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-05 10:30:42",
+     "url": "https://jobs.ashbyhq.com/secfix/583140f4-b26c-47b4-a9be-c7a88dc3c0f5",
+     "source": "ashby",
+     "score": 69.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "What is your final bachelor CGPA? Please convert it to the 10-point scale (e.g. 9.2 / 10). If you haven't graduated yet, state your current CGPA. (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
     {
      "company": "Avaloq",
      "title": "Software Engineer-ACP/Avaloq/PLSQL Developer",
@@ -8169,22 +8185,6 @@
      "why": "The form refused the submission because a required field was still empty.",
      "blocking": [],
      "company_later_succeeded": true
-    },
-    {
-     "company": "Rox Data Corp",
-     "title": "Backend Platform Engineer (BLR)",
-     "location": "Bengaluru",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 09:49:32",
-     "url": "https://jobs.ashbyhq.com/Rox-Data-Corp/6e6b44f9-8bc2-4dfa-9432-5a0d2931a113",
-     "source": "ashby",
-     "score": 69.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Are you on location (BLR) or willing to move?"
-     ],
-     "company_later_succeeded": true
     }
    ],
    "questions": [
@@ -9600,12 +9600,12 @@
      "count": 8
     },
     {
-     "question": "What is your desired compensation?",
+     "question": "What is your final bachelor CGPA? Please convert it to the 10-point scale (e.g. 9.2 / 10). If you haven't graduated yet, state your current CGPA.",
      "count": 6
     },
     {
-     "question": "What is your final bachelor CGPA? Please convert it to the 10-point scale (e.g. 9.2 / 10). If you haven't graduated yet, state your current CGPA.",
-     "count": 5
+     "question": "What is your desired compensation?",
+     "count": 6
     },
     {
      "question": "Які маєш фінансові очікування, на яку суму орієнтуєшся? ($ в gross, тобто до сплати податків)",
