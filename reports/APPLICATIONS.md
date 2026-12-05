@@ -1,10 +1,10 @@
 # AI Job Application Report
 
-**Report updated (UTC):** 2026-12-05 11:45:39
-**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-05 11:23:46
+**Report updated (UTC):** 2026-12-05 12:15:47
+**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-05 12:08:09
 **Companies applied to (all candidates):** 392
 **Applications submitted (page-confirmed):** 413
-**Total attempts logged:** 2464
+**Total attempts logged:** 2466
 
 > Only applications the job site itself confirmed are counted as done.
 > Every form value came from the candidate's own resume or their
@@ -14,7 +14,7 @@
 
 | Candidate | Companies done | Applications submitted | Total attempts | Not gone through | Dry runs |
 | --- | --- | --- | --- | --- | --- |
-| **Harshank Kanungo** | **200** | 213 | 1327 | 1098 | 10 |
+| **Harshank Kanungo** | **200** | 213 | 1329 | 1100 | 10 |
 | **Divya Kanungo** | **192** | 200 | 1137 | 922 | 10 |
 
 ## Every company applied to - full details
@@ -418,7 +418,7 @@
 
 | Outcome | Count | Meaning |
 | --- | --- | --- |
-| [INCOMPLETE] FAILED_VALIDATION | 1344 | Form asked something we had no resume fact for - not submitted |
+| [INCOMPLETE] FAILED_VALIDATION | 1346 | Form asked something we had no resume fact for - not submitted |
 | [APPLIED] SUBMITTED | 413 | Application sent and confirmed by the company's site |
 | [CAPTCHA] CAPTCHA_BLOCKED | 385 | Form was filled but a captcha needs a human to clear it |
 | [ERROR] ERROR | 244 | Technical failure - not submitted |
@@ -447,7 +447,7 @@
 | Experience | 3 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2024) |
 
-### Companies done: 200 (219 applications out of 1327 attempts)
+### Companies done: 200 (219 applications out of 1329 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1107,7 +1107,7 @@
 - **MicroStrategy**: Engineer I Pune, India AI Engineer I Application submitted! Your application for AI Engineer I at MicroStrategy India has been submitted successfully. You’ll receive a confirmation email shortly.
 - **Hitachi Solutions**: r Chennai, India AI Software Engineer Application submitted! Your application for AI Software Engineer at Hitachi Solutions India has been submitted successfully. You’ll receive a confirmation emai
 
-### Attempts that did not go through (1108)
+### Attempts that did not go through (1110)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2219,6 +2219,8 @@
 | 2026-12-05 10:30:42 | Secfix | Backend Engineer – GTM Engineering (Fresh grad, India) | Remote - India | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: What is your final bachelor CGPA? Please convert it to the 10-point scale (e.g. 9.2 / 10). If | 8 | What is your final bachelor CGPA? Please convert it to the 10-point scale (e.g. 9.2 / 10). If you haven't graduated yet, state your current CGPA. (could not set) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/secfix/583140f4-b26c-47b4-a9be-c7a88dc3c0f5/application) | missing-secfix.png |
 | 2026-12-05 11:17:02 | SAP IT Business Systeme | AI Platform Engineering Expert- 12+ years | Bangalore, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 34 | Upload profile image (photo/image upload - the resume PDF does not belong here), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Description (optional free-text question with no grounded answer - left blank), question (brain: no question text to reason about) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165226128) | after-SAPITBusinessSysteme-744000165226128.png |
 | 2026-12-05 11:22:22 | SAP IT Business Systeme | AI Platform Engineering Specialist- 3- 6 yrs. | Bangalore, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 34 | Upload profile image (photo/image upload - the resume PDF does not belong here), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Description (optional free-text question with no grounded answer - left blank), question (brain: no question text to reason about) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165223584) | after-SAPITBusinessSysteme-744000165223584.png |
+| 2026-12-05 12:05:53 | CRUX | Full Stack Developer | Chennai, Tamil Nadu, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (Fields marked with * are required. I currently attend Cancel Save; Institution*) | 10 | Upload profile image (photo/image upload - the resume PDF does not belong here), City (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/CRUX1/744000163388419) | after-CRUX1-744000163388419.png |
+| 2026-12-05 12:08:09 | CRUX | Full Stack Developer | Chennai, Tamil Nadu, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (Fields marked with * are required. I currently attend Cancel Save; Institution*) | 11 | Upload profile image (photo/image upload - the resume PDF does not belong here), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/CRUX1/744000163388419) | after-CRUX1-744000163388419.png |
 
 ### Companies touched for this candidate
 
@@ -2359,6 +2361,7 @@
 | QAD, Inc. | smartrecruiters | no | 3 | 1 | DONE |
 | MicroStrategy | smartrecruiters | no | 3 | 1 | DONE |
 | Sia | smartrecruiters | no | 3 | 1 | DONE |
+| CRUX | smartrecruiters | no | 3 | 0 | not yet |
 | Starburst | greenhouse | no | 2 | 0 | not yet |
 | Coinbase | greenhouse | no | 2 | 0 | not yet |
 | Databricks | greenhouse | no | 2 | 0 | not yet |
@@ -2615,7 +2618,6 @@
 | Telliant Systems India Private Limited | smartrecruiters | no | 1 | 1 | DONE |
 | Vyapar.in | smartrecruiters | no | 1 | 1 | DONE |
 | H&M Group | smartrecruiters | no | 1 | 0 | not yet |
-| CRUX | smartrecruiters | no | 1 | 0 | not yet |
 | BlueOptima | smartrecruiters | no | 1 | 0 | not yet |
 | Increasingly | smartrecruiters | no | 1 | 1 | DONE |
 | METRO/MAKRO | smartrecruiters | no | 1 | 1 | DONE |
