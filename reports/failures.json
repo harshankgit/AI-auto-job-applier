@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-05 13:16:08",
+ "generated_at": "2026-12-05 14:16:26",
  "candidates": {
   "harshank": {
    "submitted": 213,
    "submitted_companies": 194,
-   "failed": 1100,
+   "failed": 1102,
    "reasons": {
     "needs_answer": 580,
     "captcha": 184,
-    "form_rejected": 173,
+    "form_rejected": 175,
     "error": 89,
     "unconfirmed": 49,
     "closed": 24,
@@ -2207,6 +2207,34 @@
     }
    ],
    "failures": [
+    {
+     "company": "Chabez Tech",
+     "title": "Claude Automation AI Engineer",
+     "location": "Navi Mumbai, MH, India (Remote)",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-05 13:54:21",
+     "url": "https://jobs.smartrecruiters.com/ChabezTech/744000165334899",
+     "source": "smartrecruiters",
+     "score": 44.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Chabez Tech",
+     "title": "Claude Automation AI Engineer",
+     "location": "Navi Mumbai, MH, India (Remote)",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-05 13:51:25",
+     "url": "https://jobs.smartrecruiters.com/ChabezTech/744000165334899",
+     "source": "smartrecruiters",
+     "score": 44.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "CRUX",
      "title": "Full Stack Developer",
@@ -8157,34 +8185,6 @@
      "why": "The job was already closed when the bot opened it.",
      "blocking": [],
      "company_later_succeeded": false
-    },
-    {
-     "company": "Cursor (Anysphere)",
-     "title": "Forward Deployed Engineer - India",
-     "location": "Bengaluru",
-     "status": "CLOSED",
-     "applied_at": "2026-11-26 09:51:22",
-     "url": "https://jobs.ashbyhq.com/cursor/5f17ee48-29e8-4f48-bbc4-dc250731250b",
-     "source": "ashby",
-     "score": 62.0,
-     "category": "closed",
-     "why": "The job was already closed when the bot opened it.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Mactores",
-     "title": "Full Stack Product Engineer, Agent Native",
-     "location": "Mumbai, MH",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-26 09:51:20",
-     "url": "https://jobs.lever.co/mactores/d928d43f-80ac-42f2-bb85-c717cefc83cb",
-     "source": "lever",
-     "score": 63.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
@@ -9724,11 +9724,11 @@
   "divya": {
    "submitted": 200,
    "submitted_companies": 187,
-   "failed": 922,
+   "failed": 924,
    "reasons": {
     "needs_answer": 471,
     "captcha": 201,
-    "form_rejected": 122,
+    "form_rejected": 124,
     "error": 62,
     "unconfirmed": 44,
     "closed": 21,
@@ -11787,6 +11787,34 @@
     }
    ],
    "failures": [
+    {
+     "company": "Chabez Tech",
+     "title": "Claude Automation AI Engineer",
+     "location": "Navi Mumbai, MH, India (Remote)",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-05 13:54:30",
+     "url": "https://jobs.smartrecruiters.com/ChabezTech/744000165334899",
+     "source": "smartrecruiters",
+     "score": 44.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Chabez Tech",
+     "title": "Claude Automation AI Engineer",
+     "location": "Navi Mumbai, MH, India (Remote)",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-05 13:51:26",
+     "url": "https://jobs.smartrecruiters.com/ChabezTech/744000165334899",
+     "source": "smartrecruiters",
+     "score": 44.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "SAP IT Business Systeme",
      "title": "Platform Engineer",
@@ -17627,40 +17655,6 @@
      "why": "The form refused the submission because a required field was still empty.",
      "blocking": [],
      "company_later_succeeded": true
-    },
-    {
-     "company": "pod network",
-     "title": "QA Engineer",
-     "location": "UK & Europe,Turkey & Eastern Europe,South Africa,UAE / Gulf region,India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-20 12:54:16",
-     "url": "https://jobs.ashbyhq.com/pod-network/60fffc28-e1ed-45f9-aca0-b38f6535df5b",
-     "source": "ashby",
-     "score": 46.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "Alt Platform Inc",
-     "title": "Trading Card Pricing Associate (Weekend Coverage)",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-20 12:52:33",
-     "url": "https://jobs.ashbyhq.com/alt/3e32b1c6-3b4e-4375-8cfd-bf4ee565c56c",
-     "source": "ashby",
-     "score": 41.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Instagram or TikTok handels",
-      "Are you reasonably able to work a minimum of one weekend a month?",
-      "Describe your interest in the card market.",
-      "What price point of cards do you usually conduct transactions with and what is your largest deal value?",
-      "Does the listed salary meet your compensation requirements? (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
