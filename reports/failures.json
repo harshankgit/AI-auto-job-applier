@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-06 14:25:29",
+ "generated_at": "2026-12-06 15:29:40",
  "candidates": {
   "harshank": {
    "submitted": 213,
    "submitted_companies": 194,
-   "failed": 1109,
+   "failed": 1110,
    "reasons": {
-    "needs_answer": 584,
+    "needs_answer": 585,
     "captcha": 185,
     "form_rejected": 177,
     "error": 89,
@@ -2207,6 +2207,26 @@
     }
    ],
    "failures": [
+    {
+     "company": "SignalFire",
+     "title": "Forward Deployed Engineer (FDE) - VC Backed Startups",
+     "location": "Remote - No Preference",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-06 14:39:24",
+     "url": "https://jobs.ashbyhq.com/SignalFire/ecfd70ab-44a8-4e78-a7ae-5a4efe187e4d",
+     "source": "ashby",
+     "score": 62.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "Which industries are you interested in? - Consumer",
+      "Which industries are you interested in? - Cyber",
+      "Which industries are you interested in? - Enterprise SaaS",
+      "Which industries are you interested in? - FinTech",
+      "Which industries are you interested in? - Health and PharmaTech"
+     ],
+     "company_later_succeeded": false
+    },
     {
      "company": "Secfix",
      "title": "Backend Engineer – GTM Engineering (Fresh grad, India)",
@@ -8184,22 +8204,6 @@
      "why": "The form refused the submission because a required field was still empty.",
      "blocking": [],
      "company_later_succeeded": false
-    },
-    {
-     "company": "ElevenLabs",
-     "title": "Full-Stack Engineer - Creative Agents ",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 09:56:07",
-     "url": "https://jobs.ashbyhq.com/ElevenLabs/35813150-a851-4821-b732-a037b4e6c4fe",
-     "source": "ashby",
-     "score": 72.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "What is your current notice period?"
-     ],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
@@ -8292,6 +8296,33 @@
      "maybe_not_eligible": false
     },
     {
+     "question": "Which industries are you interested in? - Consumer",
+     "count": 10,
+     "companies": [
+      "SignalFire"
+     ],
+     "learned": false,
+     "maybe_not_eligible": false
+    },
+    {
+     "question": "Which industries are you interested in? - Cyber",
+     "count": 10,
+     "companies": [
+      "SignalFire"
+     ],
+     "learned": false,
+     "maybe_not_eligible": false
+    },
+    {
+     "question": "Which industries are you interested in? - Enterprise SaaS",
+     "count": 10,
+     "companies": [
+      "SignalFire"
+     ],
+     "learned": false,
+     "maybe_not_eligible": false
+    },
+    {
      "question": "Title*",
      "count": 9,
      "companies": [
@@ -8313,33 +8344,6 @@
      "maybe_not_eligible": false
     },
     {
-     "question": "Which industries are you interested in? - Consumer",
-     "count": 9,
-     "companies": [
-      "SignalFire"
-     ],
-     "learned": false,
-     "maybe_not_eligible": false
-    },
-    {
-     "question": "Which industries are you interested in? - Cyber",
-     "count": 9,
-     "companies": [
-      "SignalFire"
-     ],
-     "learned": false,
-     "maybe_not_eligible": false
-    },
-    {
-     "question": "Which industries are you interested in? - Enterprise SaaS",
-     "count": 9,
-     "companies": [
-      "SignalFire"
-     ],
-     "learned": false,
-     "maybe_not_eligible": false
-    },
-    {
      "question": "Cover Letter",
      "count": 8,
      "companies": [
@@ -8350,7 +8354,7 @@
     },
     {
      "question": "Which industries are you interested in? - FinTech",
-     "count": 7,
+     "count": 8,
      "companies": [
       "SignalFire"
      ],
@@ -8359,7 +8363,7 @@
     },
     {
      "question": "Which industries are you interested in? - Health and PharmaTech",
-     "count": 7,
+     "count": 8,
      "companies": [
       "SignalFire"
      ],
@@ -9739,11 +9743,11 @@
   "divya": {
    "submitted": 200,
    "submitted_companies": 187,
-   "failed": 928,
+   "failed": 930,
    "reasons": {
-    "needs_answer": 472,
+    "needs_answer": 473,
     "captcha": 202,
-    "form_rejected": 126,
+    "form_rejected": 127,
     "error": 62,
     "unconfirmed": 44,
     "closed": 21,
@@ -11802,6 +11806,36 @@
     }
    ],
    "failures": [
+    {
+     "company": "Sutherland",
+     "title": "Software Engineer Development",
+     "location": "Bengaluru, KA, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-06 14:58:15",
+     "url": "https://jobs.smartrecruiters.com/Sutherland/744000165209855",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Medfar",
+     "title": "Software Engineer",
+     "location": "Visakhapatnam, Andhra Pradesh, India (Remote)",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-06 14:54:15",
+     "url": "https://jobs.smartrecruiters.com/MEDFAR/744000157988585",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "Postal code / zip code* (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
     {
      "company": "Medfar",
      "title": "Software Engineer",
@@ -17634,39 +17668,6 @@
       "Phone"
      ],
      "company_later_succeeded": true
-    },
-    {
-     "company": "Hopper",
-     "title": "L'ingénieur(e) en déploiement avancé// Forward Deployed Enginee Applied ML and Data",
-     "location": "Montréal - Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-20 12:56:39",
-     "url": "https://jobs.ashbyhq.com/hopper/01f96f61-a4c5-49e4-afcc-cbe39a098969",
-     "source": "ashby",
-     "score": 46.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Have you worked embedded with an enterprise customer or partner, inside their systems, data controls and security or IT reviews?",
-      "Which best describes your experience building or running services that serve models or data at high volume?"
-     ],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "Allium",
-     "title": "Solutions Associate",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-20 12:56:20",
-     "url": "https://jobs.ashbyhq.com/allium/4f05bef8-d46c-4d93-8d8d-f03030bc9065",
-     "source": "ashby",
-     "score": 47.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "U.S. Work Eligibility"
-     ],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
@@ -19085,6 +19086,10 @@
      "count": 5
     },
     {
+     "question": "Postal code / zip code*",
+     "count": 4
+    },
+    {
      "question": "City*",
      "count": 4
     },
@@ -19127,10 +19132,6 @@
     {
      "question": "Privacy Statement*",
      "count": 4
-    },
-    {
-     "question": "Postal code / zip code*",
-     "count": 3
     },
     {
      "question": "Are you subject to any employment agreements and/or post-employment restrictions with your current employer or a past employer?*",

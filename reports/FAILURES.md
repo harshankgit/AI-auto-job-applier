@@ -1,14 +1,14 @@
 # Why applications failed
 
-_Generated 2026-12-06 14:25:29_
+_Generated 2026-12-06 15:29:40_
 
 ## Harshank
 
-Submitted: **213** (194 companies) | Failed: **1109**
+Submitted: **213** (194 companies) | Failed: **1110**
 
 | Reason | Count |
 |---|---|
-| Needs an answer from you | 584 |
+| Needs an answer from you | 585 |
 | Captcha | 185 |
 | Form rejected | 177 |
 | Page error | 89 |
@@ -26,14 +26,14 @@ Submitted: **213** (194 companies) | Failed: **1109**
 - (12x) Contact Phone Number - NETGEAR -> answered (saved privately)
 - (11x) Current Location: - OpenGov -> answered (saved privately)
 - (10x) Education History - Applied
+- (10x) Which industries are you interested in? - Consumer - SignalFire
+- (10x) Which industries are you interested in? - Cyber - SignalFire
+- (10x) Which industries are you interested in? - Enterprise SaaS - SignalFire
 - (9x) Title* - Razorpay Software Private Limited, AiDASH, Inc., IMC Trading, Coinbase -> answered (saved privately)
 - (9x) University Name ✱ - ION Group -> answered (saved privately)
-- (9x) Which industries are you interested in? - Consumer - SignalFire
-- (9x) Which industries are you interested in? - Cyber - SignalFire
-- (9x) Which industries are you interested in? - Enterprise SaaS - SignalFire
 - (8x) Cover Letter - Reteam
-- (7x) Which industries are you interested in? - FinTech - SignalFire
-- (7x) Which industries are you interested in? - Health and PharmaTech - SignalFire
+- (8x) Which industries are you interested in? - FinTech - SignalFire
+- (8x) Which industries are you interested in? - Health and PharmaTech - SignalFire
 - (6x) Are you on location (BLR) or willing to move? - Rox Data Corp -> answered (saved privately)
 - (6x) Please check any of the boxes that describe your skill set: - Experience building AI agents - Crux
 - (6x) Please check any of the boxes that describe your skill set: - Experience building engineering teams from 0 to 1 - Crux
@@ -61,13 +61,13 @@ Submitted: **213** (194 companies) | Failed: **1109**
 
 ## Divya
 
-Submitted: **200** (187 companies) | Failed: **928**
+Submitted: **200** (187 companies) | Failed: **930**
 
 | Reason | Count |
 |---|---|
-| Needs an answer from you | 472 |
+| Needs an answer from you | 473 |
 | Captcha | 202 |
-| Form rejected | 126 |
+| Form rejected | 127 |
 | Page error | 62 |
 | No confirmation / OTP | 44 |
 | Job closed | 21 |
