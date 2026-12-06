@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-06 10:23:44",
+ "generated_at": "2026-12-06 10:53:57",
  "candidates": {
   "harshank": {
    "submitted": 213,
    "submitted_companies": 194,
-   "failed": 1103,
+   "failed": 1104,
    "reasons": {
     "needs_answer": 580,
     "captcha": 184,
-    "form_rejected": 176,
+    "form_rejected": 177,
     "error": 89,
     "unconfirmed": 49,
     "closed": 24,
@@ -2207,6 +2207,20 @@
     }
    ],
    "failures": [
+    {
+     "company": "Informa Group Plc.",
+     "title": "Full Stack Engineer",
+     "location": "Bengaluru, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-06 10:29:04",
+     "url": "https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Informa Group Plc.",
      "title": "Full Stack Engineer",
@@ -8169,22 +8183,6 @@
      "why": "The site showed a captcha (robot check) that only a human can solve.",
      "blocking": [],
      "company_later_succeeded": false
-    },
-    {
-     "company": "Smart Working Solutions",
-     "title": "AI Trainer - Software Engineering (Remote, Full-Time) [MV001]",
-     "location": "India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 09:51:33",
-     "url": "https://jobs.lever.co/smart-working-solutions/b54f0d60-9226-4292-b0a3-9caec516a2fd",
-     "source": "lever",
-     "score": 63.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Please respond truthfully. How much hands-on experience do you have with MCP servers (such as GitHub MCP Server) and agent-based workflow automation? ✱ (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
@@ -9724,11 +9722,11 @@
   "divya": {
    "submitted": 200,
    "submitted_companies": 187,
-   "failed": 925,
+   "failed": 926,
    "reasons": {
     "needs_answer": 471,
     "captcha": 201,
-    "form_rejected": 125,
+    "form_rejected": 126,
     "error": 62,
     "unconfirmed": 44,
     "closed": 21,
@@ -11787,6 +11785,20 @@
     }
    ],
    "failures": [
+    {
+     "company": "Informa Group Plc.",
+     "title": "Full Stack Engineer",
+     "location": "Bengaluru, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-06 10:28:55",
+     "url": "https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Informa Group Plc.",
      "title": "Full Stack Engineer",
@@ -17636,23 +17648,6 @@
      "why": "Required questions that are not in the resume - answer them below once.",
      "blocking": [
       "Have you worked embedded with an enterprise customer or partner, inside their systems, data controls and security reviews?"
-     ],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "Diagrid",
-     "title": "Developer Advocate",
-     "location": "Remote India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-20 12:55:43",
-     "url": "https://jobs.ashbyhq.com/Diagrid/4b1828b2-2265-4610-8f3c-5c4fcaed0b2c",
-     "source": "ashby",
-     "score": 45.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "GitHub",
-      "Link your GitHub profile and point us to one repo or contribution you’re proud of."
      ],
      "company_later_succeeded": true
     }
