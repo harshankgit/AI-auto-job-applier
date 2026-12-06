@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-06 13:25:03",
+ "generated_at": "2026-12-06 13:55:16",
  "candidates": {
   "harshank": {
    "submitted": 213,
    "submitted_companies": 194,
-   "failed": 1106,
+   "failed": 1108,
    "reasons": {
-    "needs_answer": 582,
-    "captcha": 184,
+    "needs_answer": 583,
+    "captcha": 185,
     "form_rejected": 177,
     "error": 89,
     "unconfirmed": 49,
@@ -2207,6 +2207,40 @@
     }
    ],
    "failures": [
+    {
+     "company": "SignalFire",
+     "title": "Forward Deployed Engineer (FDE) - VC Backed Startups",
+     "location": "Remote - No Preference",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-06 13:35:19",
+     "url": "https://jobs.ashbyhq.com/SignalFire/ecfd70ab-44a8-4e78-a7ae-5a4efe187e4d",
+     "source": "ashby",
+     "score": 62.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "Which industries are you interested in? - Consumer",
+      "Which industries are you interested in? - Cyber",
+      "Which industries are you interested in? - Enterprise SaaS",
+      "Which industries are you interested in? - FinTech",
+      "Which industries are you interested in? - Health and PharmaTech"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Talkiatry",
+     "title": "Software Engineer DOLCE",
+     "location": "Remote",
+     "status": "CAPTCHA_BLOCKED",
+     "applied_at": "2026-12-06 13:34:39",
+     "url": "https://jobs.ashbyhq.com/talkiatry/4343b2d6-b89f-4534-b208-515963523015",
+     "source": "ashby",
+     "score": 72.0,
+     "category": "captcha",
+     "why": "The site showed a captcha (robot check) that only a human can solve.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "CLANX",
      "title": "Conversational AI Engineer - Mumbai",
@@ -8164,36 +8198,6 @@
      "why": "The site showed a captcha (robot check) that only a human can solve.",
      "blocking": [],
      "company_later_succeeded": false
-    },
-    {
-     "company": "NETGEAR",
-     "title": "  SASE Firewall QA Automation Engineer",
-     "location": "Bengaluru, India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 09:53:57",
-     "url": "https://jobs.ashbyhq.com/netgear/b272ca70-fb78-4db1-87d7-ef5852394544",
-     "source": "ashby",
-     "score": 50.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "SurveyMonkey",
-     "title": "Software Engineer II - Mobile Engineering - Android",
-     "location": "Bengaluru",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 09:53:36",
-     "url": "https://jobs.ashbyhq.com/surveymonkey/f6222e24-96f9-4515-b519-2ab2cd38449d",
-     "source": "ashby",
-     "score": 84.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "What is your notice period?"
-     ],
-     "company_later_succeeded": true
     }
    ],
    "questions": [
@@ -8307,6 +8311,33 @@
      "maybe_not_eligible": false
     },
     {
+     "question": "Which industries are you interested in? - Consumer",
+     "count": 9,
+     "companies": [
+      "SignalFire"
+     ],
+     "learned": false,
+     "maybe_not_eligible": false
+    },
+    {
+     "question": "Which industries are you interested in? - Cyber",
+     "count": 9,
+     "companies": [
+      "SignalFire"
+     ],
+     "learned": false,
+     "maybe_not_eligible": false
+    },
+    {
+     "question": "Which industries are you interested in? - Enterprise SaaS",
+     "count": 9,
+     "companies": [
+      "SignalFire"
+     ],
+     "learned": false,
+     "maybe_not_eligible": false
+    },
+    {
      "question": "Cover Letter",
      "count": 8,
      "companies": [
@@ -8316,8 +8347,8 @@
      "maybe_not_eligible": false
     },
     {
-     "question": "Which industries are you interested in? - Consumer",
-     "count": 8,
+     "question": "Which industries are you interested in? - FinTech",
+     "count": 7,
      "companies": [
       "SignalFire"
      ],
@@ -8325,17 +8356,8 @@
      "maybe_not_eligible": false
     },
     {
-     "question": "Which industries are you interested in? - Cyber",
-     "count": 8,
-     "companies": [
-      "SignalFire"
-     ],
-     "learned": false,
-     "maybe_not_eligible": false
-    },
-    {
-     "question": "Which industries are you interested in? - Enterprise SaaS",
-     "count": 8,
+     "question": "Which industries are you interested in? - Health and PharmaTech",
+     "count": 7,
      "companies": [
       "SignalFire"
      ],
@@ -8374,24 +8396,6 @@
      "count": 6,
      "companies": [
       "Crux"
-     ],
-     "learned": false,
-     "maybe_not_eligible": false
-    },
-    {
-     "question": "Which industries are you interested in? - FinTech",
-     "count": 6,
-     "companies": [
-      "SignalFire"
-     ],
-     "learned": false,
-     "maybe_not_eligible": false
-    },
-    {
-     "question": "Which industries are you interested in? - Health and PharmaTech",
-     "count": 6,
-     "companies": [
-      "SignalFire"
      ],
      "learned": false,
      "maybe_not_eligible": false
@@ -9733,10 +9737,10 @@
   "divya": {
    "submitted": 200,
    "submitted_companies": 187,
-   "failed": 926,
+   "failed": 927,
    "reasons": {
     "needs_answer": 471,
-    "captcha": 201,
+    "captcha": 202,
     "form_rejected": 126,
     "error": 62,
     "unconfirmed": 44,
@@ -11796,6 +11800,20 @@
     }
    ],
    "failures": [
+    {
+     "company": "Talkiatry",
+     "title": "Software Engineer DOLCE",
+     "location": "Remote",
+     "status": "CAPTCHA_BLOCKED",
+     "applied_at": "2026-12-06 13:43:28",
+     "url": "https://jobs.ashbyhq.com/talkiatry/4343b2d6-b89f-4534-b208-515963523015",
+     "source": "ashby",
+     "score": 72.0,
+     "category": "captcha",
+     "why": "The site showed a captcha (robot check) that only a human can solve.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Informa Group Plc.",
      "title": "Full Stack Engineer",
@@ -17645,22 +17663,6 @@
      "why": "The job was already closed when the bot opened it.",
      "blocking": [],
      "company_later_succeeded": false
-    },
-    {
-     "company": "Hopper",
-     "title": "Ingénieur(e) IA en déploiement avancé, Travel Intelligence// Forward Deployed AI Engineer, Travel Intelligence",
-     "location": "Montréal - Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-20 12:56:07",
-     "url": "https://jobs.ashbyhq.com/hopper/2dfa4941-c72f-4154-83f4-2fd4354e7259",
-     "source": "ashby",
-     "score": 46.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Have you worked embedded with an enterprise customer or partner, inside their systems, data controls and security reviews?"
-     ],
-     "company_later_succeeded": true
     }
    ],
    "questions": [
