@@ -1,10 +1,10 @@
 # AI Job Application Report
 
-**Report updated (UTC):** 2026-12-06 15:29:39
-**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-06 14:58:15
+**Report updated (UTC):** 2026-12-06 15:59:52
+**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-06 15:56:52
 **Companies applied to (all candidates):** 392
 **Applications submitted (page-confirmed):** 413
-**Total attempts logged:** 2484
+**Total attempts logged:** 2485
 
 > Only applications the job site itself confirmed are counted as done.
 > Every form value came from the candidate's own resume or their
@@ -14,7 +14,7 @@
 
 | Candidate | Companies done | Applications submitted | Total attempts | Not gone through | Dry runs |
 | --- | --- | --- | --- | --- | --- |
-| **Harshank Kanungo** | **200** | 213 | 1339 | 1110 | 10 |
+| **Harshank Kanungo** | **200** | 213 | 1340 | 1111 | 10 |
 | **Divya Kanungo** | **192** | 200 | 1145 | 930 | 10 |
 
 ## Every company applied to - full details
@@ -418,7 +418,7 @@
 
 | Outcome | Count | Meaning |
 | --- | --- | --- |
-| [INCOMPLETE] FAILED_VALIDATION | 1362 | Form asked something we had no resume fact for - not submitted |
+| [INCOMPLETE] FAILED_VALIDATION | 1363 | Form asked something we had no resume fact for - not submitted |
 | [APPLIED] SUBMITTED | 413 | Application sent and confirmed by the company's site |
 | [CAPTCHA] CAPTCHA_BLOCKED | 387 | Form was filled but a captcha needs a human to clear it |
 | [ERROR] ERROR | 244 | Technical failure - not submitted |
@@ -447,7 +447,7 @@
 | Experience | 3 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2024) |
 
-### Companies done: 200 (219 applications out of 1339 attempts)
+### Companies done: 200 (219 applications out of 1340 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1107,7 +1107,7 @@
 - **MicroStrategy**: Engineer I Pune, India AI Engineer I Application submitted! Your application for AI Engineer I at MicroStrategy India has been submitted successfully. You’ll receive a confirmation email shortly.
 - **Hitachi Solutions**: r Chennai, India AI Software Engineer Application submitted! Your application for AI Software Engineer at Hitachi Solutions India has been submitted successfully. You’ll receive a confirmation emai
 
-### Attempts that did not go through (1120)
+### Attempts that did not go through (1121)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2231,6 +2231,7 @@
 | 2026-12-06 13:35:19 | SignalFire | Forward Deployed Engineer (FDE) - VC Backed Startups | Remote - No Preference | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: Which industries are you interested in? - Consumer, Which industries are you interested in? - | 14 | Which industries are you interested in? - Consumer (brain: no resume fact or job fact grounds this question), Which industries are you interested in? - Cyber (brain: no resume fact or job fact grounds this question), Which industries are you interested in? - Enterprise SaaS (brain: no resume fact or job fact grounds this question), Which industries are you interested in? - FinTech (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/SignalFire/ecfd70ab-44a8-4e78-a7ae-5a4efe187e4d/application) | missing-signalfire.png |
 | 2026-12-06 14:07:51 | Secfix | Backend Engineer – GTM Engineering (Fresh grad, India) | Remote - India | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: What is your final bachelor CGPA? Please convert it to the 10-point scale (e.g. 9.2 / 10). If | 8 | What is your final bachelor CGPA? Please convert it to the 10-point scale (e.g. 9.2 / 10). If you haven't graduated yet, state your current CGPA. (could not set) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/secfix/583140f4-b26c-47b4-a9be-c7a88dc3c0f5/application) | missing-secfix.png |
 | 2026-12-06 14:39:24 | SignalFire | Forward Deployed Engineer (FDE) - VC Backed Startups | Remote - No Preference | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: Which industries are you interested in? - Consumer, Which industries are you interested in? - | 14 | Which industries are you interested in? - Consumer (brain: no resume fact or job fact grounds this question), Which industries are you interested in? - Cyber (brain: no resume fact or job fact grounds this question), Which industries are you interested in? - Enterprise SaaS (brain: no resume fact or job fact grounds this question), Which industries are you interested in? - FinTech (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/SignalFire/ecfd70ab-44a8-4e78-a7ae-5a4efe187e4d/application) | missing-signalfire.png |
+| 2026-12-06 15:56:52 | Medfar | Software Engineer | Visakhapatnam, Andhra Pradesh, India (Remote) | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: Postal code / zip code* | 7 | Upload profile image (photo/image upload - the resume PDF does not belong here), Postal code / zip code* (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/MEDFAR/744000157988585) | missing-MEDFAR.png |
 
 ### Companies touched for this candidate
 
@@ -2374,6 +2375,7 @@
 | MicroStrategy | smartrecruiters | no | 3 | 1 | DONE |
 | Sia | smartrecruiters | no | 3 | 1 | DONE |
 | CRUX | smartrecruiters | no | 3 | 0 | not yet |
+| Medfar | smartrecruiters | no | 3 | 0 | not yet |
 | Starburst | greenhouse | no | 2 | 0 | not yet |
 | Coinbase | greenhouse | no | 2 | 0 | not yet |
 | Databricks | greenhouse | no | 2 | 0 | not yet |
@@ -2507,7 +2509,6 @@
 | OakNorth | ashby | no | 2 | 1 | DONE |
 | Cyberhaven | ashby | no | 2 | 2 | DONE |
 | WCube | smartrecruiters | no | 2 | 1 | DONE |
-| Medfar | smartrecruiters | no | 2 | 0 | not yet |
 | Coface | smartrecruiters | no | 2 | 0 | not yet |
 | Avaloq | smartrecruiters | no | 2 | 0 | not yet |
 | Chabez Tech | smartrecruiters | no | 2 | 0 | not yet |

@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-06 15:29:40",
+ "generated_at": "2026-12-06 15:59:52",
  "candidates": {
   "harshank": {
    "submitted": 213,
    "submitted_companies": 194,
-   "failed": 1110,
+   "failed": 1111,
    "reasons": {
-    "needs_answer": 585,
+    "needs_answer": 586,
     "captcha": 185,
     "form_rejected": 177,
     "error": 89,
@@ -2207,6 +2207,22 @@
     }
    ],
    "failures": [
+    {
+     "company": "Medfar",
+     "title": "Software Engineer",
+     "location": "Visakhapatnam, Andhra Pradesh, India (Remote)",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-06 15:56:52",
+     "url": "https://jobs.smartrecruiters.com/MEDFAR/744000157988585",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "Postal code / zip code* (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
     {
      "company": "SignalFire",
      "title": "Forward Deployed Engineer (FDE) - VC Backed Startups",
@@ -8190,20 +8206,6 @@
      "why": "The form refused the submission because a required field was still empty.",
      "blocking": [],
      "company_later_succeeded": true
-    },
-    {
-     "company": "ElevenLabs",
-     "title": "Full-Stack Engineer (Backend Leaning) - Payments Engineering",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 10:02:17",
-     "url": "https://jobs.ashbyhq.com/ElevenLabs/e4e0450f-d139-4f8e-b210-2f326a680d90",
-     "source": "ashby",
-     "score": 69.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
@@ -9675,6 +9677,10 @@
      "count": 4
     },
     {
+     "question": "Postal code / zip code*",
+     "count": 3
+    },
+    {
      "question": "Are you a citizen of India and currently based in India? *",
      "count": 3
     },
@@ -9712,10 +9718,6 @@
     },
     {
      "question": "In Avaloq we are proud to have colleagues from over 70 different nationalities working with us as Avaloqers. We would love if you would let us know what nationality/nationalities you are by selecting from the list below:",
-     "count": 2
-    },
-    {
-     "question": "Postal code / zip code*",
      "count": 2
     },
     {
