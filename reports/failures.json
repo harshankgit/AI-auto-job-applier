@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-06 12:54:50",
+ "generated_at": "2026-12-06 13:25:03",
  "candidates": {
   "harshank": {
    "submitted": 213,
    "submitted_companies": 194,
-   "failed": 1104,
+   "failed": 1106,
    "reasons": {
-    "needs_answer": 580,
+    "needs_answer": 582,
     "captcha": 184,
     "form_rejected": 177,
     "error": 89,
@@ -2207,6 +2207,45 @@
     }
    ],
    "failures": [
+    {
+     "company": "CLANX",
+     "title": "Conversational AI Engineer - Mumbai",
+     "location": "Mumbai, Mahārāshtra, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-06 13:23:12",
+     "url": "https://jobs.clanx.ai/o/conversational-ai-engineer-mumbai",
+     "source": "recruitee",
+     "score": 54.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "Are you willing to relocate to Mumbai and work from office? * (bot could not click/type it)",
+      "What is your notice period? (We are looking for candidates who can join within 30 days) * (bot could not click/type it)",
+      "Are you a citizen of India and currently based in India? * (bot could not click/type it)",
+      "What is your current annual CTC range? (INR) * (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "CLANX",
+     "title": "Backend Engineer (NodeJS/TypeScript/Python) - Bengaluru",
+     "location": "Bengaluru, Karnātaka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-06 13:21:45",
+     "url": "https://jobs.clanx.ai/o/backend-engineer-nodejstypescriptpython-bengaluru",
+     "source": "recruitee",
+     "score": 75.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "What is your notice period? (We are looking for candidates who can join within 30 days) * (bot could not click/type it)",
+      "Is your notice period negotiable? * (bot could not click/type it)",
+      "Are you a citizen of India and currently based in India? * (bot could not click/type it)",
+      "What is your current annual CTC range? (INR) * (bot could not click/type it)",
+      "Do you have experience architecting a backend system end to end? * (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
     {
      "company": "Informa Group Plc.",
      "title": "Full Stack Engineer",
@@ -8155,34 +8194,6 @@
       "What is your notice period?"
      ],
      "company_later_succeeded": true
-    },
-    {
-     "company": "PAR Technology",
-     "title": "Software Engineer II",
-     "location": "Gurugram",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 09:53:03",
-     "url": "https://jobs.ashbyhq.com/PAR%20Technology/1ca0ca4f-94c0-42c4-96be-21a13b621426",
-     "source": "ashby",
-     "score": 60.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "ShyftLabs",
-     "title": "Software Developer",
-     "location": "Noida, Uttar Pradesh",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-26 09:52:27",
-     "url": "https://jobs.lever.co/shyftlabs/4547a228-9cd7-4af6-9588-5cd4c8ae1612",
-     "source": "lever",
-     "score": 55.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
@@ -9606,6 +9617,14 @@
      "count": 6
     },
     {
+     "question": "What is your notice period? (We are looking for candidates who can join within 30 days) *",
+     "count": 4
+    },
+    {
+     "question": "What is your current annual CTC range? (INR) *",
+     "count": 4
+    },
+    {
      "question": "Які маєш фінансові очікування, на яку суму орієнтуєшся? ($ в gross, тобто до сплати податків)",
      "count": 4
     },
@@ -9646,6 +9665,10 @@
      "count": 4
     },
     {
+     "question": "Are you a citizen of India and currently based in India? *",
+     "count": 3
+    },
+    {
      "question": "I acknowledge that I have read Rubrik’s Candidate Privacy Notice and understand that the information I submit as part of this application will be used in accordance with this policy.*",
      "count": 3
     },
@@ -9670,19 +9693,19 @@
      "count": 3
     },
     {
+     "question": "Are you willing to relocate to Mumbai and work from office? *",
+     "count": 2
+    },
+    {
+     "question": "Is your notice period negotiable? *",
+     "count": 2
+    },
+    {
      "question": "In Avaloq we are proud to have colleagues from over 70 different nationalities working with us as Avaloqers. We would love if you would let us know what nationality/nationalities you are by selecting from the list below:",
      "count": 2
     },
     {
      "question": "Postal code / zip code*",
-     "count": 2
-    },
-    {
-     "question": "What is your notice period? (We are looking for candidates who can join within 30 days) *",
-     "count": 2
-    },
-    {
-     "question": "What is your current annual CTC range? (INR) *",
      "count": 2
     },
     {
@@ -9703,18 +9726,6 @@
     },
     {
      "question": "How many days is your notice period?",
-     "count": 2
-    },
-    {
-     "question": "Are you comfortable participating in an out-of-hours program? *",
-     "count": 2
-    },
-    {
-     "question": "Are you able to work on a B2B contract? *",
-     "count": 2
-    },
-    {
-     "question": "Are you able to work in the European timezone? *",
      "count": 2
     }
    ]

@@ -1,14 +1,14 @@
 # Why applications failed
 
-_Generated 2026-12-06 12:54:50_
+_Generated 2026-12-06 13:25:03_
 
 ## Harshank
 
-Submitted: **213** (194 companies) | Failed: **1104**
+Submitted: **213** (194 companies) | Failed: **1106**
 
 | Reason | Count |
 |---|---|
-| Needs an answer from you | 580 |
+| Needs an answer from you | 582 |
 | Captcha | 184 |
 | Form rejected | 177 |
 | Page error | 89 |

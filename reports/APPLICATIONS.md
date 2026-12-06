@@ -1,10 +1,10 @@
 # AI Job Application Report
 
-**Report updated (UTC):** 2026-12-06 12:54:50
-**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-06 10:29:04
+**Report updated (UTC):** 2026-12-06 13:25:02
+**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-06 13:23:12
 **Companies applied to (all candidates):** 392
 **Applications submitted (page-confirmed):** 413
-**Total attempts logged:** 2474
+**Total attempts logged:** 2476
 
 > Only applications the job site itself confirmed are counted as done.
 > Every form value came from the candidate's own resume or their
@@ -14,7 +14,7 @@
 
 | Candidate | Companies done | Applications submitted | Total attempts | Not gone through | Dry runs |
 | --- | --- | --- | --- | --- | --- |
-| **Harshank Kanungo** | **200** | 213 | 1333 | 1104 | 10 |
+| **Harshank Kanungo** | **200** | 213 | 1335 | 1106 | 10 |
 | **Divya Kanungo** | **192** | 200 | 1141 | 926 | 10 |
 
 ## Every company applied to - full details
@@ -418,7 +418,7 @@
 
 | Outcome | Count | Meaning |
 | --- | --- | --- |
-| [INCOMPLETE] FAILED_VALIDATION | 1354 | Form asked something we had no resume fact for - not submitted |
+| [INCOMPLETE] FAILED_VALIDATION | 1356 | Form asked something we had no resume fact for - not submitted |
 | [APPLIED] SUBMITTED | 413 | Application sent and confirmed by the company's site |
 | [CAPTCHA] CAPTCHA_BLOCKED | 385 | Form was filled but a captcha needs a human to clear it |
 | [ERROR] ERROR | 244 | Technical failure - not submitted |
@@ -447,7 +447,7 @@
 | Experience | 3 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2024) |
 
-### Companies done: 200 (219 applications out of 1333 attempts)
+### Companies done: 200 (219 applications out of 1335 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1107,7 +1107,7 @@
 - **MicroStrategy**: Engineer I Pune, India AI Engineer I Application submitted! Your application for AI Engineer I at MicroStrategy India has been submitted successfully. You’ll receive a confirmation email shortly.
 - **Hitachi Solutions**: r Chennai, India AI Software Engineer Application submitted! Your application for AI Software Engineer at Hitachi Solutions India has been submitted successfully. You’ll receive a confirmation emai
 
-### Attempts that did not go through (1114)
+### Attempts that did not go through (1116)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2225,6 +2225,8 @@
 | 2026-12-05 13:54:21 | Chabez Tech | Claude Automation AI Engineer | Navi Mumbai, MH, India (Remote) | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (Fields marked with * are required. I currently attend Cancel Save; Institution*) | 10 | Upload profile image (photo/image upload - the resume PDF does not belong here), City (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/ChabezTech/744000165334899) | after-ChabezTech-744000165334899.png |
 | 2026-12-06 10:23:06 | Informa Group Plc. | Full Stack Engineer | Bengaluru, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 31 | Upload profile image (photo/image upload - the resume PDF does not belong here), City* (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259) | after-InformaGroupPlc-744000163624259.png |
 | 2026-12-06 10:29:04 | Informa Group Plc. | Full Stack Engineer | Bengaluru, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 31 | Upload profile image (photo/image upload - the resume PDF does not belong here), City* (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259) | after-InformaGroupPlc-744000163624259.png |
+| 2026-12-06 13:21:45 | CLANX | Backend Engineer (NodeJS/TypeScript/Python) - Bengaluru | Bengaluru, Karnātaka, India | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: What is your notice period? (We are looking for candidates who can join within 30 days) *, Is | 14 | Select country calling code: India (could not set), What is your notice period? (We are looking for candidates who can join within 30 days) * (could not set), Is your notice period negotiable? * (could not set), Are you a citizen of India and currently based in India? * (could not set) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.clanx.ai/o/backend-engineer-nodejstypescriptpython-bengaluru/c/new) | missing-clanx.png |
+| 2026-12-06 13:23:12 | CLANX | Conversational AI Engineer - Mumbai | Mumbai, Mahārāshtra, India | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: Are you willing to relocate to Mumbai and work from office? *, What is your notice period? (W | 18 | Select country calling code: India (could not set), Are you willing to relocate to Mumbai and work from office? * (could not set), What is your notice period? (We are looking for candidates who can join within 30 days) * (could not set), Are you a citizen of India and currently based in India? * (could not set) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.clanx.ai/o/conversational-ai-engineer-mumbai/c/new) | missing-clanx.png |
 
 ### Companies touched for this candidate
 
@@ -2323,6 +2325,7 @@
 | NECSWS | smartrecruiters | no | 4 | 0 | not yet |
 | LinkedIn | smartrecruiters | no | 4 | 0 | not yet |
 | Informa Group Plc. | smartrecruiters | no | 4 | 0 | not yet |
+| CLANX | recruitee | no | 4 | 0 | not yet |
 | Dust | ashby | no | 3 | 0 | not yet |
 | Scale AI | greenhouse | no | 3 | 0 | not yet |
 | Unstructured | ashby | no | 3 | 1 | DONE |
@@ -2500,7 +2503,6 @@
 | OakNorth | ashby | no | 2 | 1 | DONE |
 | Cyberhaven | ashby | no | 2 | 2 | DONE |
 | WCube | smartrecruiters | no | 2 | 1 | DONE |
-| CLANX | recruitee | no | 2 | 0 | not yet |
 | Medfar | smartrecruiters | no | 2 | 0 | not yet |
 | Coface | smartrecruiters | no | 2 | 0 | not yet |
 | Avaloq | smartrecruiters | no | 2 | 0 | not yet |
