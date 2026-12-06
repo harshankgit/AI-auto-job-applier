@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-06 15:59:52",
+ "generated_at": "2026-12-06 16:30:06",
  "candidates": {
   "harshank": {
    "submitted": 213,
    "submitted_companies": 194,
-   "failed": 1111,
+   "failed": 1112,
    "reasons": {
-    "needs_answer": 586,
+    "needs_answer": 587,
     "captcha": 185,
     "form_rejected": 177,
     "error": 89,
@@ -2207,6 +2207,22 @@
     }
    ],
    "failures": [
+    {
+     "company": "Medfar",
+     "title": "Software Engineer",
+     "location": "Visakhapatnam, Andhra Pradesh, India (Remote)",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-06 16:00:54",
+     "url": "https://jobs.smartrecruiters.com/MEDFAR/744000157988585",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "Postal code / zip code* (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
     {
      "company": "Medfar",
      "title": "Software Engineer",
@@ -8192,20 +8208,6 @@
       "University Name ✱"
      ],
      "company_later_succeeded": false
-    },
-    {
-     "company": "PAR Technology",
-     "title": "Software Engineer II-Golang",
-     "location": "Gurugram",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 10:03:18",
-     "url": "https://jobs.ashbyhq.com/PAR%20Technology/0cc4109c-dfe0-44f9-9191-d2ed723a409c",
-     "source": "ashby",
-     "score": 70.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": true
     }
    ],
    "questions": [
@@ -9629,6 +9631,10 @@
      "count": 6
     },
     {
+     "question": "Postal code / zip code*",
+     "count": 4
+    },
+    {
      "question": "What is your notice period? (We are looking for candidates who can join within 30 days) *",
      "count": 4
     },
@@ -9675,10 +9681,6 @@
     {
      "question": "Start date year*",
      "count": 4
-    },
-    {
-     "question": "Postal code / zip code*",
-     "count": 3
     },
     {
      "question": "Are you a citizen of India and currently based in India? *",
