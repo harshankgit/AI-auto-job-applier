@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-06 09:23:09",
+ "generated_at": "2026-12-06 10:23:44",
  "candidates": {
   "harshank": {
    "submitted": 213,
    "submitted_companies": 194,
-   "failed": 1102,
+   "failed": 1103,
    "reasons": {
     "needs_answer": 580,
     "captcha": 184,
-    "form_rejected": 175,
+    "form_rejected": 176,
     "error": 89,
     "unconfirmed": 49,
     "closed": 24,
@@ -2207,6 +2207,20 @@
     }
    ],
    "failures": [
+    {
+     "company": "Informa Group Plc.",
+     "title": "Full Stack Engineer",
+     "location": "Bengaluru, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-06 10:23:06",
+     "url": "https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Chabez Tech",
      "title": "Claude Automation AI Engineer",
@@ -8171,20 +8185,6 @@
       "Please respond truthfully. How much hands-on experience do you have with MCP servers (such as GitHub MCP Server) and agent-based workflow automation? ✱ (bot could not click/type it)"
      ],
      "company_later_succeeded": false
-    },
-    {
-     "company": "Turnkey",
-     "title": "Engineering - Backend",
-     "location": "Remote",
-     "status": "CLOSED",
-     "applied_at": "2026-11-26 09:51:25",
-     "url": "https://jobs.ashbyhq.com/turnkey/346afd67-a6b9-4fb4-b3fb-19e54baf71e0",
-     "source": "ashby",
-     "score": 57.0,
-     "category": "closed",
-     "why": "The job was already closed when the bot opened it.",
-     "blocking": [],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
@@ -9724,11 +9724,11 @@
   "divya": {
    "submitted": 200,
    "submitted_companies": 187,
-   "failed": 924,
+   "failed": 925,
    "reasons": {
     "needs_answer": 471,
     "captcha": 201,
-    "form_rejected": 124,
+    "form_rejected": 125,
     "error": 62,
     "unconfirmed": 44,
     "closed": 21,
@@ -11787,6 +11787,20 @@
     }
    ],
    "failures": [
+    {
+     "company": "Informa Group Plc.",
+     "title": "Full Stack Engineer",
+     "location": "Bengaluru, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-06 10:23:01",
+     "url": "https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Chabez Tech",
      "title": "Claude Automation AI Engineer",
@@ -17640,20 +17654,6 @@
       "GitHub",
       "Link your GitHub profile and point us to one repo or contribution you’re proud of."
      ],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "Cognition",
-     "title": "QA Engineer - APAC",
-     "location": "India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-20 12:54:50",
-     "url": "https://jobs.ashbyhq.com/cognition/e6f55fdf-151d-4282-a600-b92e4124732f",
-     "source": "ashby",
-     "score": 45.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
      "company_later_succeeded": true
     }
    ],
