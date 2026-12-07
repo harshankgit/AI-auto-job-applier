@@ -1,16 +1,16 @@
 # Why applications failed
 
-_Generated 2026-12-07 13:37:29_
+_Generated 2026-12-07 14:07:43_
 
 ## Harshank
 
-Submitted: **213** (194 companies) | Failed: **1130**
+Submitted: **213** (194 companies) | Failed: **1134**
 
 | Reason | Count |
 |---|---|
-| Needs an answer from you | 589 |
+| Needs an answer from you | 591 |
+| Form rejected | 186 |
 | Captcha | 185 |
-| Form rejected | 184 |
 | Page error | 98 |
 | No confirmation / OTP | 49 |
 | Job closed | 24 |
@@ -38,6 +38,7 @@ Submitted: **213** (194 companies) | Failed: **1130**
 - (6x) Please check any of the boxes that describe your skill set: - Experience building AI agents - Crux
 - (6x) Please check any of the boxes that describe your skill set: - Experience building engineering teams from 0 to 1 - Crux
 - (6x) Please check any of the boxes that describe your skill set: - Familiarity with modern AI tooling & frameworks (LangChain, LlamaIndex, etc.) - Crux
+- (6x) question - Avaloq, Endava
 - (5x) Are you currently able to legally work for any employer in either France, Belgium or Spain? - Alan -> answered (saved privately)
 - (5x) What color is the sky - Blue - Protegrity
 - (5x) What color is the sky - Orange - Protegrity
@@ -45,7 +46,6 @@ Submitted: **213** (194 companies) | Failed: **1130**
 - (4x) Do you opt-in to receive WhatsApp messages from Stripe Recruiting?* - Stripe -> answered (saved privately)
 - (4x) What is your most recent bonus pay/unvested stock option? (in INR)* - IMC Trading
 - (4x) What is your non - compete period? (in months)* - IMC Trading -> answered (saved privately)
-- (4x) question - Endava, Avaloq
 - (4x) Чи знав/-ла про Universe до подачі на цю роль? - Universe
 - (3x) If so, what type of visa are you currently on and when does it expire? - Kong
 - (3x) Total & Relevant Experience in Software Engineering? ✱ - Allata -> answered (saved privately)
@@ -61,13 +61,13 @@ Submitted: **213** (194 companies) | Failed: **1130**
 
 ## Divya
 
-Submitted: **200** (187 companies) | Failed: **942**
+Submitted: **200** (187 companies) | Failed: **946**
 
 | Reason | Count |
 |---|---|
-| Needs an answer from you | 475 |
+| Needs an answer from you | 477 |
 | Captcha | 202 |
-| Form rejected | 132 |
+| Form rejected | 134 |
 | Page error | 66 |
 | No confirmation / OTP | 44 |
 | Job closed | 21 |
@@ -89,6 +89,7 @@ Submitted: **200** (187 companies) | Failed: **942**
 - (6x) Are you currently able to legally work for any employer in either France, Belgium or Spain? - Alan -> answered (saved privately)
 - (6x) Cover Letter - Reteam
 - (6x) GitHub - Diagrid, TensorWave, Cardboard
+- (6x) question - Avaloq, Endava
 - (5x) Do you opt-in to receive WhatsApp messages from Stripe Recruiting?* - Stripe -> answered (saved privately)
 - (4x) Are you currently living in Bengaluru? If not, are you planning on moving to Bengaluru? - SPAN -> answered (saved privately)
 - (4x) Do you have a minimum of 3 years of experience as a Software Engineer? - Alan -> answered (saved privately)
@@ -99,7 +100,6 @@ Submitted: **200** (187 companies) | Failed: **942**
 - (4x) Which industries are you interested in? - Consumer - SignalFire
 - (4x) Which industries are you interested in? - Cyber - SignalFire
 - (4x) Which industries are you interested in? - Enterprise SaaS - SignalFire
-- (4x) question - Endava, Avaloq
 - (4x) Чи знав/-ла про Universe до подачі на цю роль? - Universe
 - (3x) Are you able to do a full-time internship for 6 months (24 weeks)?* - Agoda -> answered (saved privately)
 - (3x) Do you allow us to provide you TEXT/SMS updates of your interview process? We may engage with a service provider to do so.* - Agoda -> answered (saved privately)

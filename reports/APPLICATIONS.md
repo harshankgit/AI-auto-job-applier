@@ -1,10 +1,10 @@
 # AI Job Application Report
 
-**Report updated (UTC):** 2026-12-07 13:37:29
-**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-07 05:11:26
+**Report updated (UTC):** 2026-12-07 14:07:43
+**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-07 14:02:22
 **Companies applied to (all candidates):** 392
 **Applications submitted (page-confirmed):** 413
-**Total attempts logged:** 2516
+**Total attempts logged:** 2524
 
 > Only applications the job site itself confirmed are counted as done.
 > Every form value came from the candidate's own resume or their
@@ -14,8 +14,8 @@
 
 | Candidate | Companies done | Applications submitted | Total attempts | Not gone through | Dry runs |
 | --- | --- | --- | --- | --- | --- |
-| **Harshank Kanungo** | **200** | 213 | 1359 | 1130 | 10 |
-| **Divya Kanungo** | **192** | 200 | 1157 | 942 | 10 |
+| **Harshank Kanungo** | **200** | 213 | 1363 | 1134 | 10 |
+| **Divya Kanungo** | **192** | 200 | 1161 | 946 | 10 |
 
 ## Every company applied to - full details
 
@@ -418,7 +418,7 @@
 
 | Outcome | Count | Meaning |
 | --- | --- | --- |
-| [INCOMPLETE] FAILED_VALIDATION | 1381 | Form asked something we had no resume fact for - not submitted |
+| [INCOMPLETE] FAILED_VALIDATION | 1389 | Form asked something we had no resume fact for - not submitted |
 | [APPLIED] SUBMITTED | 413 | Application sent and confirmed by the company's site |
 | [CAPTCHA] CAPTCHA_BLOCKED | 387 | Form was filled but a captcha needs a human to clear it |
 | [ERROR] ERROR | 257 | Technical failure - not submitted |
@@ -447,7 +447,7 @@
 | Experience | 3 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2024) |
 
-### Companies done: 200 (219 applications out of 1359 attempts)
+### Companies done: 200 (219 applications out of 1363 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1107,7 +1107,7 @@
 - **MicroStrategy**: Engineer I Pune, India AI Engineer I Application submitted! Your application for AI Engineer I at MicroStrategy India has been submitted successfully. You’ll receive a confirmation email shortly.
 - **Hitachi Solutions**: r Chennai, India AI Software Engineer Application submitted! Your application for AI Software Engineer at Hitachi Solutions India has been submitted successfully. You’ll receive a confirmation emai
 
-### Attempts that did not go through (1140)
+### Attempts that did not go through (1144)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2251,6 +2251,10 @@
 | 2026-12-06 20:01:19 | Informa Group Plc. | Full Stack Engineer | Bengaluru, Karnataka, India | [ERROR] ERROR | could not load https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259 | 0 | - | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259) | loadfail-InformaGroupPlc.png |
 | 2026-12-06 20:34:43 | Informa Group Plc. | Full Stack Engineer | Bengaluru, Karnataka, India | [ERROR] ERROR | could not load https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259 | 0 | - | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259) | loadfail-InformaGroupPlc.png |
 | 2026-12-07 05:11:20 | NielsenIQ | Software Engineer (Python AND AI) | Chennai, TN, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 33 | Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Description (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/NielsenIQ/744000165050019) | after-NielsenIQ-744000165050019.png |
+| 2026-12-07 13:45:58 | Coface | Software Engineer | Bengaluru, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 31 | Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Description (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/Coface/744000156467709) | after-Coface-744000156467709.png |
+| 2026-12-07 13:50:54 | Coface | Software Engineer | Bengaluru, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 31 | Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Description (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/Coface/744000156467709) | after-Coface-744000156467709.png |
+| 2026-12-07 13:56:32 | Avaloq | Software Developer ( Legal Reporting ) | Pune, Maharashtra, India | [INCOMPLETE] FAILED_VALIDATION | step 3: required questions we have no resume fact or confirmed answer for: In Avaloq we are proud to have colleagues from over 70 different nationalities workin | 33 | Upload profile image (photo/image upload - the resume PDF does not belong here), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/Avaloq1/744000165717419) | missing-Avaloq1.png |
+| 2026-12-07 14:02:22 | Avaloq | Software Engineer (AMS) | Pune, Maharashtra, India | [INCOMPLETE] FAILED_VALIDATION | step 3: required questions we have no resume fact or confirmed answer for: In Avaloq we are proud to have colleagues from over 70 different nationalities workin | 31 | Upload profile image (photo/image upload - the resume PDF does not belong here), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/Avaloq1/744000164018794) | missing-Avaloq1.png |
 
 ### Companies touched for this candidate
 
@@ -2352,6 +2356,8 @@
 | NECSWS | smartrecruiters | no | 4 | 0 | not yet |
 | LinkedIn | smartrecruiters | no | 4 | 0 | not yet |
 | Medfar | smartrecruiters | no | 4 | 0 | not yet |
+| Coface | smartrecruiters | no | 4 | 0 | not yet |
+| Avaloq | smartrecruiters | no | 4 | 0 | not yet |
 | Dust | ashby | no | 3 | 0 | not yet |
 | Scale AI | greenhouse | no | 3 | 0 | not yet |
 | Unstructured | ashby | no | 3 | 1 | DONE |
@@ -2528,8 +2534,6 @@
 | OakNorth | ashby | no | 2 | 1 | DONE |
 | Cyberhaven | ashby | no | 2 | 2 | DONE |
 | WCube | smartrecruiters | no | 2 | 1 | DONE |
-| Coface | smartrecruiters | no | 2 | 0 | not yet |
-| Avaloq | smartrecruiters | no | 2 | 0 | not yet |
 | Chabez Tech | smartrecruiters | no | 2 | 0 | not yet |
 | LangChain | ashby | no | 1 | 1 | DONE |
 | Baseten | ashby | no | 1 | 0 | not yet |
@@ -2689,7 +2693,7 @@
 | Experience | 1 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2026) |
 
-### Companies done: 192 (205 applications out of 1157 attempts)
+### Companies done: 192 (205 applications out of 1161 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3310,7 +3314,7 @@
 - **MicroStrategy**: Engineer I Pune, India AI Engineer I Application submitted! Your application for AI Engineer I at MicroStrategy India has been submitted successfully. You’ll receive a confirmation email shortly.
 - **Hitachi Solutions**: r Chennai, India AI Software Engineer Application submitted! Your application for AI Software Engineer at Hitachi Solutions India has been submitted successfully. You’ll receive a confirmation emai
 
-### Attempts that did not go through (952)
+### Attempts that did not go through (956)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4266,6 +4270,10 @@
 | 2026-12-06 16:35:47 | Informa Group Plc. | Full Stack Engineer | Bengaluru, Karnataka, India | [ERROR] ERROR | could not load https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259 | 0 | - | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259) | loadfail-InformaGroupPlc.png |
 | 2026-12-06 16:52:50 | Informa Group Plc. | Full Stack Engineer | Bengaluru, Karnataka, India | [ERROR] ERROR | could not load https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259 | 0 | - | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259) | loadfail-InformaGroupPlc.png |
 | 2026-12-07 05:11:26 | NielsenIQ | Software Engineer (Python AND AI) | Chennai, TN, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 33 | Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Description (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/NielsenIQ/744000165050019) | after-NielsenIQ-744000165050019.png |
+| 2026-12-07 13:44:33 | Avaloq | Software Developer ( Legal Reporting ) | Pune, Maharashtra, India | [INCOMPLETE] FAILED_VALIDATION | step 3: required questions we have no resume fact or confirmed answer for: In Avaloq we are proud to have colleagues from over 70 different nationalities workin | 31 | Upload profile image (photo/image upload - the resume PDF does not belong here), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Avaloq1/744000165717419) | missing-Avaloq1.png |
+| 2026-12-07 13:46:09 | Coface | Software Engineer | Bengaluru, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 31 | Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Description (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Coface/744000156467709) | after-Coface-744000156467709.png |
+| 2026-12-07 13:50:31 | Avaloq | Software Engineer (AMS) | Pune, Maharashtra, India | [INCOMPLETE] FAILED_VALIDATION | step 3: required questions we have no resume fact or confirmed answer for: In Avaloq we are proud to have colleagues from over 70 different nationalities workin | 31 | Upload profile image (photo/image upload - the resume PDF does not belong here), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Avaloq1/744000164018794) | missing-Avaloq1.png |
+| 2026-12-07 13:51:18 | Coface | Software Engineer | Bengaluru, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 31 | Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Description (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Coface/744000156467709) | after-Coface-744000156467709.png |
 
 ### Companies touched for this candidate
 
@@ -4359,6 +4367,8 @@
 | LinkedIn | smartrecruiters | no | 4 | 0 | not yet |
 | HAMMOQ | smartrecruiters | no | 4 | 1 | DONE |
 | Medfar | smartrecruiters | no | 4 | 0 | not yet |
+| Avaloq | smartrecruiters | no | 4 | 0 | not yet |
+| Coface | smartrecruiters | no | 4 | 0 | not yet |
 | Starburst | greenhouse | no | 3 | 0 | not yet |
 | Smallest AI | ashby | yes | 3 | 0 | not yet |
 | Agoda | greenhouse | no | 3 | 0 | not yet |
@@ -4519,8 +4529,6 @@
 | Eurofins | smartrecruiters | no | 2 | 1 | DONE |
 | Shipsy | smartrecruiters | no | 2 | 1 | DONE |
 | Cyberhaven | ashby | no | 2 | 1 | DONE |
-| Avaloq | smartrecruiters | no | 2 | 0 | not yet |
-| Coface | smartrecruiters | no | 2 | 0 | not yet |
 | Chabez Tech | smartrecruiters | no | 2 | 0 | not yet |
 | Baseten | ashby | yes | 1 | 1 | DONE |
 | Planetscale | greenhouse | no | 1 | 0 | not yet |

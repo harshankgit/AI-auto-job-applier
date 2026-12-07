@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-07 13:37:29",
+ "generated_at": "2026-12-07 14:07:43",
  "candidates": {
   "harshank": {
    "submitted": 213,
    "submitted_companies": 194,
-   "failed": 1130,
+   "failed": 1134,
    "reasons": {
-    "needs_answer": 589,
+    "needs_answer": 591,
+    "form_rejected": 186,
     "captcha": 185,
-    "form_rejected": 184,
     "error": 98,
     "unconfirmed": 49,
     "closed": 24,
@@ -2207,6 +2207,69 @@
     }
    ],
    "failures": [
+    {
+     "company": "Avaloq",
+     "title": "Software Engineer (AMS)",
+     "location": "Pune, Maharashtra, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-07 14:02:22",
+     "url": "https://jobs.smartrecruiters.com/Avaloq1/744000164018794",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "question",
+      "In Avaloq we are proud to have colleagues from over 70 different nationalities working with us as Avaloqers. We would love if you would let us know what nationality/nationalities you are by selecting from the list below: (bot could not click/type it)",
+      "Is your current Employer a Partner of Avaloq? Here is the list of our partners: https://www.avaloq.com/en/implementation#implementation-partners (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Avaloq",
+     "title": "Software Developer ( Legal Reporting )",
+     "location": "Pune, Maharashtra, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-07 13:56:32",
+     "url": "https://jobs.smartrecruiters.com/Avaloq1/744000165717419",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "question",
+      "In Avaloq we are proud to have colleagues from over 70 different nationalities working with us as Avaloqers. We would love if you would let us know what nationality/nationalities you are by selecting from the list below: (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Coface",
+     "title": "Software Engineer",
+     "location": "Bengaluru, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-07 13:50:54",
+     "url": "https://jobs.smartrecruiters.com/Coface/744000156467709",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Coface",
+     "title": "Software Engineer",
+     "location": "Bengaluru, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-07 13:45:58",
+     "url": "https://jobs.smartrecruiters.com/Coface/744000156467709",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "NielsenIQ",
      "title": "Software Engineer (Python AND AI)",
@@ -8146,64 +8209,6 @@
      "why": "The site showed a captcha (robot check) that only a human can solve.",
      "blocking": [],
      "company_later_succeeded": false
-    },
-    {
-     "company": "Smart Working Solutions",
-     "title": "AI Trainer - Software Engineering (Remote, Full-Time) [MV001]",
-     "location": "India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 10:21:56",
-     "url": "https://jobs.lever.co/smart-working-solutions/b54f0d60-9226-4292-b0a3-9caec516a2fd",
-     "source": "lever",
-     "score": 63.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Please respond truthfully. How much hands-on experience do you have with MCP servers (such as GitHub MCP Server) and agent-based workflow automation? ✱ (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Warner Music Group",
-     "title": "Software Engineer - Data Platform",
-     "location": "Bangalore",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-26 10:21:42",
-     "url": "https://jobs.lever.co/wmg/742bb482-120a-40bb-bec2-65f44e179dd0",
-     "source": "lever",
-     "score": 64.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "NETGEAR",
-     "title": "SASE Desktop Client Software Developer",
-     "location": "Bengaluru, India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 10:21:36",
-     "url": "https://jobs.ashbyhq.com/netgear/42ed1416-702a-455e-a5ad-9e39cf489fc3",
-     "source": "ashby",
-     "score": 65.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "ShyftLabs",
-     "title": "Amazon Connect Fullstack Developer",
-     "location": "Noida, Uttar Pradesh",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-26 10:20:55",
-     "url": "https://jobs.lever.co/shyftlabs/f036b8ee-8e4b-4e3a-90d5-7d71683acd04",
-     "source": "lever",
-     "score": 65.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
@@ -8407,6 +8412,16 @@
      "maybe_not_eligible": false
     },
     {
+     "question": "question",
+     "count": 6,
+     "companies": [
+      "Avaloq",
+      "Endava"
+     ],
+     "learned": false,
+     "maybe_not_eligible": false
+    },
+    {
      "question": "Are you currently able to legally work for any employer in either France, Belgium or Spain?",
      "count": 5,
      "companies": [
@@ -8467,16 +8482,6 @@
       "IMC Trading"
      ],
      "learned": true,
-     "maybe_not_eligible": false
-    },
-    {
-     "question": "question",
-     "count": 4,
-     "companies": [
-      "Endava",
-      "Avaloq"
-     ],
-     "learned": false,
      "maybe_not_eligible": false
     },
     {
@@ -9628,6 +9633,10 @@
      "count": 6
     },
     {
+     "question": "In Avaloq we are proud to have colleagues from over 70 different nationalities working with us as Avaloqers. We would love if you would let us know what nationality/nationalities you are by selecting from the list below:",
+     "count": 4
+    },
+    {
      "question": "Postal code / zip code*",
      "count": 4
     },
@@ -9708,15 +9717,15 @@
      "count": 3
     },
     {
+     "question": "Is your current Employer a Partner of Avaloq? Here is the list of our partners: https://www.avaloq.com/en/implementation#implementation-partners",
+     "count": 2
+    },
+    {
      "question": "Are you willing to relocate to Mumbai and work from office? *",
      "count": 2
     },
     {
      "question": "Is your notice period negotiable? *",
-     "count": 2
-    },
-    {
-     "question": "In Avaloq we are proud to have colleagues from over 70 different nationalities working with us as Avaloqers. We would love if you would let us know what nationality/nationalities you are by selecting from the list below:",
      "count": 2
     },
     {
@@ -9734,21 +9743,17 @@
     {
      "question": "Are you willing to work from our Bangalore office (at Church Street, near MG Road & St. Marks) five days a week?",
      "count": 2
-    },
-    {
-     "question": "How many days is your notice period?",
-     "count": 2
     }
    ]
   },
   "divya": {
    "submitted": 200,
    "submitted_companies": 187,
-   "failed": 942,
+   "failed": 946,
    "reasons": {
-    "needs_answer": 475,
+    "needs_answer": 477,
     "captcha": 202,
-    "form_rejected": 132,
+    "form_rejected": 134,
     "error": 66,
     "unconfirmed": 44,
     "closed": 21,
@@ -11807,6 +11812,70 @@
     }
    ],
    "failures": [
+    {
+     "company": "Coface",
+     "title": "Software Engineer",
+     "location": "Bengaluru, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-07 13:51:18",
+     "url": "https://jobs.smartrecruiters.com/Coface/744000156467709",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Avaloq",
+     "title": "Software Engineer (AMS)",
+     "location": "Pune, Maharashtra, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-07 13:50:31",
+     "url": "https://jobs.smartrecruiters.com/Avaloq1/744000164018794",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "question",
+      "In Avaloq we are proud to have colleagues from over 70 different nationalities working with us as Avaloqers. We would love if you would let us know what nationality/nationalities you are by selecting from the list below: (bot could not click/type it)",
+      "Is your current Employer a Partner of Avaloq? Here is the list of our partners: https://www.avaloq.com/en/implementation#implementation-partners (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Coface",
+     "title": "Software Engineer",
+     "location": "Bengaluru, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-07 13:46:09",
+     "url": "https://jobs.smartrecruiters.com/Coface/744000156467709",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Avaloq",
+     "title": "Software Developer ( Legal Reporting )",
+     "location": "Pune, Maharashtra, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-07 13:44:33",
+     "url": "https://jobs.smartrecruiters.com/Avaloq1/744000165717419",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "question",
+      "In Avaloq we are proud to have colleagues from over 70 different nationalities working with us as Avaloqers. We would love if you would let us know what nationality/nationalities you are by selecting from the list below: (bot could not click/type it)",
+      "Is your current Employer a Partner of Avaloq? Here is the list of our partners: https://www.avaloq.com/en/implementation#implementation-partners (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
     {
      "company": "NielsenIQ",
      "title": "Software Engineer (Python AND AI)",
@@ -17604,62 +17673,6 @@
      "why": "The page crashed or timed out: could not load https://jobs.ashbyhq.com/turnkey/07bd2bc6-c828-4ce5-9606-13e841898d25/application",
      "blocking": [],
      "company_later_succeeded": false
-    },
-    {
-     "company": "Snowflake",
-     "title": "Forward Deployed Engineer, Frontier Engineering",
-     "location": "IN-Bangalore-MSO",
-     "status": "ERROR",
-     "applied_at": "2026-11-20 14:06:58",
-     "url": "https://jobs.ashbyhq.com/snowflake/a276eb40-644b-4384-9d9a-bae1c263baa6",
-     "source": "ashby",
-     "score": 40.0,
-     "category": "error",
-     "why": "The page crashed or timed out: could not load https://jobs.ashbyhq.com/snowflake/a276eb40-644b-4384-9d9a-bae1c263baa6/application",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Clipboard",
-     "title": "Technical Support Engineer",
-     "location": "Remote (APAC)",
-     "status": "ERROR",
-     "applied_at": "2026-11-20 14:06:56",
-     "url": "https://jobs.ashbyhq.com/clipboard/64936960-e9e5-4294-b09b-194a562d09f0",
-     "source": "ashby",
-     "score": 41.0,
-     "category": "error",
-     "why": "The page crashed or timed out: could not load https://jobs.ashbyhq.com/clipboard/64936960-e9e5-4294-b09b-194a562d09f0/application",
-     "blocking": [],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "Clipbook",
-     "title": "Media Intelligence Associate (Part-Time, Weekend Coverage) - India",
-     "location": "India - Remote",
-     "status": "ERROR",
-     "applied_at": "2026-11-20 14:06:54",
-     "url": "https://jobs.ashbyhq.com/Clipbook/a4f4c97a-6fc4-454f-af4f-04192ea5d0b1",
-     "source": "ashby",
-     "score": 44.0,
-     "category": "error",
-     "why": "The page crashed or timed out: could not load https://jobs.ashbyhq.com/Clipbook/a4f4c97a-6fc4-454f-af4f-04192ea5d0b1/application",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Augrade Inc",
-     "title": "Forward Deployed Engineer (Design + Modeling)",
-     "location": "Bangalore",
-     "status": "ERROR",
-     "applied_at": "2026-11-20 14:06:50",
-     "url": "https://jobs.ashbyhq.com/augrade/a5772a05-3579-4ae7-ae42-7476d64ed0f7",
-     "source": "ashby",
-     "score": 44.0,
-     "category": "error",
-     "why": "The page crashed or timed out: could not load https://jobs.ashbyhq.com/augrade/a5772a05-3579-4ae7-ae42-7476d64ed0f7/application",
-     "blocking": [],
-     "company_later_succeeded": true
     }
    ],
    "questions": [
@@ -17812,6 +17825,16 @@
      "maybe_not_eligible": false
     },
     {
+     "question": "question",
+     "count": 6,
+     "companies": [
+      "Avaloq",
+      "Endava"
+     ],
+     "learned": false,
+     "maybe_not_eligible": false
+    },
+    {
      "question": "Do you opt-in to receive WhatsApp messages from Stripe Recruiting?*",
      "count": 5,
      "companies": [
@@ -17897,16 +17920,6 @@
      "count": 4,
      "companies": [
       "SignalFire"
-     ],
-     "learned": false,
-     "maybe_not_eligible": false
-    },
-    {
-     "question": "question",
-     "count": 4,
-     "companies": [
-      "Endava",
-      "Avaloq"
      ],
      "learned": false,
      "maybe_not_eligible": false
@@ -19079,6 +19092,14 @@
      "count": 5
     },
     {
+     "question": "In Avaloq we are proud to have colleagues from over 70 different nationalities working with us as Avaloqers. We would love if you would let us know what nationality/nationalities you are by selecting from the list below:",
+     "count": 4
+    },
+    {
+     "question": "Is your current Employer a Partner of Avaloq? Here is the list of our partners: https://www.avaloq.com/en/implementation#implementation-partners",
+     "count": 4
+    },
+    {
      "question": "Postal code / zip code*",
      "count": 4
     },
@@ -19143,15 +19164,7 @@
      "count": 3
     },
     {
-     "question": "In Avaloq we are proud to have colleagues from over 70 different nationalities working with us as Avaloqers. We would love if you would let us know what nationality/nationalities you are by selecting from the list below:",
-     "count": 2
-    },
-    {
      "question": "Are you currently serving your notice?",
-     "count": 2
-    },
-    {
-     "question": "Is your current Employer a Partner of Avaloq? Here is the list of our partners: https://www.avaloq.com/en/implementation#implementation-partners",
      "count": 2
     },
     {
