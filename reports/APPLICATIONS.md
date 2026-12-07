@@ -1,10 +1,10 @@
 # AI Job Application Report
 
-**Report updated (UTC):** 2026-12-07 05:04:30
-**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-07 04:59:59
+**Report updated (UTC):** 2026-12-07 05:34:43
+**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-07 05:11:26
 **Companies applied to (all candidates):** 392
 **Applications submitted (page-confirmed):** 413
-**Total attempts logged:** 2500
+**Total attempts logged:** 2516
 
 > Only applications the job site itself confirmed are counted as done.
 > Every form value came from the candidate's own resume or their
@@ -14,8 +14,8 @@
 
 | Candidate | Companies done | Applications submitted | Total attempts | Not gone through | Dry runs |
 | --- | --- | --- | --- | --- | --- |
-| **Harshank Kanungo** | **200** | 213 | 1349 | 1120 | 10 |
-| **Divya Kanungo** | **192** | 200 | 1151 | 936 | 10 |
+| **Harshank Kanungo** | **200** | 213 | 1359 | 1130 | 10 |
+| **Divya Kanungo** | **192** | 200 | 1157 | 942 | 10 |
 
 ## Every company applied to - full details
 
@@ -418,10 +418,10 @@
 
 | Outcome | Count | Meaning |
 | --- | --- | --- |
-| [INCOMPLETE] FAILED_VALIDATION | 1378 | Form asked something we had no resume fact for - not submitted |
+| [INCOMPLETE] FAILED_VALIDATION | 1381 | Form asked something we had no resume fact for - not submitted |
 | [APPLIED] SUBMITTED | 413 | Application sent and confirmed by the company's site |
 | [CAPTCHA] CAPTCHA_BLOCKED | 387 | Form was filled but a captcha needs a human to clear it |
-| [ERROR] ERROR | 244 | Technical failure - not submitted |
+| [ERROR] ERROR | 257 | Technical failure - not submitted |
 | [CLOSED] CLOSED | 45 | Posting was closed by the time we opened it |
 | [DRY RUN] SKIPPED | 20 | Dry run - filled but deliberately not submitted |
 | [DUPLICATE] ALREADY_APPLIED | 11 | Company site says this candidate already applied |
@@ -447,7 +447,7 @@
 | Experience | 3 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2024) |
 
-### Companies done: 200 (219 applications out of 1349 attempts)
+### Companies done: 200 (219 applications out of 1359 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1107,7 +1107,7 @@
 - **MicroStrategy**: Engineer I Pune, India AI Engineer I Application submitted! Your application for AI Engineer I at MicroStrategy India has been submitted successfully. You’ll receive a confirmation email shortly.
 - **Hitachi Solutions**: r Chennai, India AI Software Engineer Application submitted! Your application for AI Software Engineer at Hitachi Solutions India has been submitted successfully. You’ll receive a confirmation emai
 
-### Attempts that did not go through (1130)
+### Attempts that did not go through (1140)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2241,6 +2241,16 @@
 | 2026-12-07 04:51:00 | Array Behavioral Care | Automation Software Engineer | Nationwide Remote | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission ('required field') | 10 | What is your current age? (brain: no resume fact or job fact grounds this question), What is your gender identity? (EEO/demographic field - intentionally not answered), Do you identify as transgender? (EEO/demographic field - intentionally not answered), How do you identify your sexual orientation? Please select all that apply. - Bisexual (EEO/demographic field - intentionally not answered) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/array-behavioral-care/25961085-3e73-4dad-87b8-18bde439eb6a/application) | after-array-behavioral-care-25961085-3e73-4dad-87b8-18bde439eb6a.png |
 | 2026-12-07 04:51:35 | Endava | Full Stack Developer | Bengaluru, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | step 3: required questions we have no resume fact or confirmed answer for: Do you currently have the legal right to work in the country where the job is based? | 34 | Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Description (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/Endava/744000163812389) | missing-Endava.png |
 | 2026-12-07 04:57:25 | NielsenIQ | Software Engineer (Core Python, PLSQL) | Chennai, TN, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 33 | Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Description (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/NielsenIQ/744000164863204) | after-NielsenIQ-744000164863204.png |
+| 2026-12-05 16:08:08 | Secfix | Backend Engineer – GTM Engineering (Fresh grad, India) | Remote - India | [ERROR] ERROR | no form fields found on the apply page (form on main page) | 0 | - | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/secfix/583140f4-b26c-47b4-a9be-c7a88dc3c0f5/application) | noform-secfix.png |
+| 2026-12-05 16:08:41 | CRUX | Full Stack Developer | Chennai, Tamil Nadu, India | [ERROR] ERROR | no form fields found on the apply page (form on main page) | 0 | - | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/CRUX1/744000163388419) | noform-CRUX1.png |
+| 2026-12-05 16:30:20 | CRUX | Full Stack Developer | Chennai, Tamil Nadu, India | [ERROR] ERROR | could not load https://jobs.smartrecruiters.com/oneclick-ui/company/CRUX1/publication/d72e6c43-56a6-48a5-8461-07ce202a7fdb?dcr_ci=CRUX1 | 0 | - | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/CRUX1/744000163388419) | loadfail-CRUX1.png |
+| 2026-12-05 17:07:28 | SAP IT Business Systeme | AI Platform Engineering Expert- 12+ years | Bangalore, Karnataka, India | [ERROR] ERROR | could not load https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165226128 | 0 | - | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165226128) | loadfail-SAPITBusinessSysteme.png |
+| 2026-12-05 17:07:29 | SAP IT Business Systeme | AI Platform Engineering Specialist- 3- 6 yrs. | Bangalore, Karnataka, India | [ERROR] ERROR | could not load https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165223584 | 0 | - | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165223584) | loadfail-SAPITBusinessSysteme.png |
+| 2026-12-06 16:35:44 | CLANX | Backend Engineer (NodeJS/TypeScript/Python) - Bengaluru | Bengaluru, Karnātaka, India | [ERROR] ERROR | could not load https://jobs.clanx.ai/o/backend-engineer-nodejstypescriptpython-bengaluru/c/new | 0 | - | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.clanx.ai/o/backend-engineer-nodejstypescriptpython-bengaluru/c/new) | loadfail-clanx.png |
+| 2026-12-06 16:36:15 | CLANX | Conversational AI Engineer - Mumbai | Mumbai, Mahārāshtra, India | [ERROR] ERROR | could not load https://jobs.clanx.ai/o/conversational-ai-engineer-mumbai/c/new | 0 | - | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.clanx.ai/o/conversational-ai-engineer-mumbai/c/new) | loadfail-clanx.png |
+| 2026-12-06 20:01:19 | Informa Group Plc. | Full Stack Engineer | Bengaluru, Karnataka, India | [ERROR] ERROR | could not load https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259 | 0 | - | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259) | loadfail-InformaGroupPlc.png |
+| 2026-12-06 20:34:43 | Informa Group Plc. | Full Stack Engineer | Bengaluru, Karnataka, India | [ERROR] ERROR | could not load https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259 | 0 | - | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259) | loadfail-InformaGroupPlc.png |
+| 2026-12-07 05:11:20 | NielsenIQ | Software Engineer (Python AND AI) | Chennai, TN, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 33 | Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Description (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/NielsenIQ/744000165050019) | after-NielsenIQ-744000165050019.png |
 
 ### Companies touched for this candidate
 
@@ -2260,12 +2270,12 @@
 | Mactores | lever | no | 12 | 0 | not yet |
 | Mercor | ashby | no | 11 | 1 | DONE |
 | ION Group | lever | no | 11 | 0 | not yet |
+| Secfix | ashby | no | 11 | 0 | not yet |
+| NielsenIQ | smartrecruiters | no | 11 | 0 | not yet |
 | Alan | ashby | no | 10 | 1 | DONE |
-| Secfix | ashby | no | 10 | 0 | not yet |
 | SignalFire | ashby | no | 10 | 0 | not yet |
 | Turnkey | ashby | no | 10 | 0 | not yet |
 | Array Behavioral Care | ashby | no | 10 | 0 | not yet |
-| NielsenIQ | smartrecruiters | no | 10 | 0 | not yet |
 | Endava | smartrecruiters | no | 10 | 0 | not yet |
 | Sutherland | smartrecruiters | no | 10 | 0 | not yet |
 | Bitgo | greenhouse | no | 9 | 0 | not yet |
@@ -2274,6 +2284,7 @@
 | Writer | ashby | no | 8 | 0 | not yet |
 | Supabase | ashby | no | 8 | 4 | DONE |
 | Reteam | ashby | no | 8 | 0 | not yet |
+| SAP IT Business Systeme | smartrecruiters | no | 8 | 0 | not yet |
 | Phantom | ashby | no | 7 | 1 | DONE |
 | Ncontracts | ashby | no | 7 | 2 | DONE |
 | Crux | ashby | no | 7 | 0 | not yet |
@@ -2291,7 +2302,8 @@
 | webAI | ashby | no | 6 | 2 | DONE |
 | Universe | ashby | no | 6 | 0 | not yet |
 | Applied | ashby | no | 6 | 0 | not yet |
-| SAP IT Business Systeme | smartrecruiters | no | 6 | 0 | not yet |
+| Informa Group Plc. | smartrecruiters | no | 6 | 0 | not yet |
+| CLANX | recruitee | no | 6 | 0 | not yet |
 | Stripe | greenhouse | no | 5 | 0 | not yet |
 | Sophos | ashby | no | 5 | 1 | DONE |
 | Ramp | ashby | no | 5 | 1 | DONE |
@@ -2307,6 +2319,7 @@
 | Quest Global Technologies | smartrecruiters | no | 5 | 1 | DONE |
 | InterviewBit | smartrecruiters | no | 5 | 1 | DONE |
 | HackerRank | smartrecruiters | no | 5 | 0 | not yet |
+| CRUX | smartrecruiters | no | 5 | 0 | not yet |
 | Turing | greenhouse | no | 4 | 1 | DONE |
 | GitLab | greenhouse | no | 4 | 0 | not yet |
 | Sarvam AI | ashby | yes | 4 | 2 | DONE |
@@ -2338,8 +2351,6 @@
 | Fastjobs.io | smartrecruiters | no | 4 | 1 | DONE |
 | NECSWS | smartrecruiters | no | 4 | 0 | not yet |
 | LinkedIn | smartrecruiters | no | 4 | 0 | not yet |
-| Informa Group Plc. | smartrecruiters | no | 4 | 0 | not yet |
-| CLANX | recruitee | no | 4 | 0 | not yet |
 | Medfar | smartrecruiters | no | 4 | 0 | not yet |
 | Dust | ashby | no | 3 | 0 | not yet |
 | Scale AI | greenhouse | no | 3 | 0 | not yet |
@@ -2384,7 +2395,6 @@
 | QAD, Inc. | smartrecruiters | no | 3 | 1 | DONE |
 | MicroStrategy | smartrecruiters | no | 3 | 1 | DONE |
 | Sia | smartrecruiters | no | 3 | 1 | DONE |
-| CRUX | smartrecruiters | no | 3 | 0 | not yet |
 | Starburst | greenhouse | no | 2 | 0 | not yet |
 | Coinbase | greenhouse | no | 2 | 0 | not yet |
 | Databricks | greenhouse | no | 2 | 0 | not yet |
@@ -2679,7 +2689,7 @@
 | Experience | 1 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2026) |
 
-### Companies done: 192 (205 applications out of 1151 attempts)
+### Companies done: 192 (205 applications out of 1157 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3300,7 +3310,7 @@
 - **MicroStrategy**: Engineer I Pune, India AI Engineer I Application submitted! Your application for AI Engineer I at MicroStrategy India has been submitted successfully. You’ll receive a confirmation email shortly.
 - **Hitachi Solutions**: r Chennai, India AI Software Engineer Application submitted! Your application for AI Software Engineer at Hitachi Solutions India has been submitted successfully. You’ll receive a confirmation emai
 
-### Attempts that did not go through (946)
+### Attempts that did not go through (952)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4250,6 +4260,12 @@
 | 2026-12-07 04:51:04 | NielsenIQ | Software Engineer (Core Python, PLSQL) | Chennai, TN, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 33 | Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Description (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/NielsenIQ/744000164863204) | after-NielsenIQ-744000164863204.png |
 | 2026-12-07 04:55:59 | Sutherland | Platform Engineer & Cloud Ops Engineer | Hyderabad, //TS, India (Remote) | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 24 | Upload profile image (photo/image upload - the resume PDF does not belong here), Description (optional free-text question with no grounded answer - left blank), From (brain: no resume fact or job fact grounds this question), To (brain: no resume fact or job fact grounds this question) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Sutherland/744000152885943) | after-Sutherland-744000152885943.png |
 | 2026-12-07 04:59:59 | Endava | Full Stack Developer | Bengaluru, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | step 3: required questions we have no resume fact or confirmed answer for: Do you currently have the legal right to work in the country where the job is based? | 34 | Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Description (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Endava/744000163812389) | missing-Endava.png |
+| 2026-12-05 16:08:10 | SAP IT Business Systeme | AI Platform Engineering Expert- 12+ years | Bangalore, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | could not attach the resume file - refusing to submit without it | 0 | Copy the link and open WeChat to share. (brain: no resume fact or job fact grounds this question) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165226128) | noresume-SAPITBusinessSysteme.png |
+| 2026-12-05 16:09:16 | SAP IT Business Systeme | Platform Engineer | Bengaluru, Karnataka, India | [ERROR] ERROR | could not load https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000164486034 | 0 | - | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000164486034) | loadfail-SAPITBusinessSysteme.png |
+| 2026-12-06 16:35:44 | Sutherland | Software Engineer Development | Bengaluru, KA, India | [ERROR] ERROR | could not load https://jobs.smartrecruiters.com/Sutherland/744000165209855 | 0 | - | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Sutherland/744000165209855) | loadfail-Sutherland.png |
+| 2026-12-06 16:35:47 | Informa Group Plc. | Full Stack Engineer | Bengaluru, Karnataka, India | [ERROR] ERROR | could not load https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259 | 0 | - | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259) | loadfail-InformaGroupPlc.png |
+| 2026-12-06 16:52:50 | Informa Group Plc. | Full Stack Engineer | Bengaluru, Karnataka, India | [ERROR] ERROR | could not load https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259 | 0 | - | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259) | loadfail-InformaGroupPlc.png |
+| 2026-12-07 05:11:26 | NielsenIQ | Software Engineer (Python AND AI) | Chennai, TN, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 33 | Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Description (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/NielsenIQ/744000165050019) | after-NielsenIQ-744000165050019.png |
 
 ### Companies touched for this candidate
 
@@ -4266,14 +4282,15 @@
 | ION Group | lever | no | 14 | 0 | not yet |
 | Perforce | lever | no | 13 | 0 | not yet |
 | Rox Data Corp | ashby | no | 12 | 1 | DONE |
+| Sutherland | smartrecruiters | no | 12 | 0 | not yet |
+| NielsenIQ | smartrecruiters | no | 11 | 0 | not yet |
 | Endava | smartrecruiters | no | 11 | 0 | not yet |
-| Sutherland | smartrecruiters | no | 11 | 0 | not yet |
 | Mercor | ashby | yes | 10 | 2 | DONE |
-| NielsenIQ | smartrecruiters | no | 10 | 0 | not yet |
 | Alan | ashby | no | 9 | 1 | DONE |
 | Talkiatry | ashby | no | 9 | 0 | not yet |
 | Bitgo | greenhouse | no | 8 | 0 | not yet |
 | Cardboard | ashby | no | 8 | 0 | not yet |
+| SAP IT Business Systeme | smartrecruiters | no | 8 | 0 | not yet |
 | Secfix | ashby | no | 7 | 0 | not yet |
 | SPAN | ashby | no | 7 | 1 | DONE |
 | Handshake | ashby | no | 7 | 1 | DONE |
@@ -4298,7 +4315,7 @@
 | Payabli | ashby | no | 6 | 1 | DONE |
 | Array Behavioral Care | ashby | no | 6 | 0 | not yet |
 | HackerRank | smartrecruiters | no | 6 | 0 | not yet |
-| SAP IT Business Systeme | smartrecruiters | no | 6 | 0 | not yet |
+| Informa Group Plc. | smartrecruiters | no | 6 | 0 | not yet |
 | Turing | greenhouse | no | 5 | 1 | DONE |
 | OpenAI | ashby | yes | 5 | 2 | DONE |
 | Rubrik | greenhouse | no | 5 | 0 | not yet |
@@ -4341,7 +4358,6 @@
 | NECSWS | smartrecruiters | no | 4 | 0 | not yet |
 | LinkedIn | smartrecruiters | no | 4 | 0 | not yet |
 | HAMMOQ | smartrecruiters | no | 4 | 1 | DONE |
-| Informa Group Plc. | smartrecruiters | no | 4 | 0 | not yet |
 | Medfar | smartrecruiters | no | 4 | 0 | not yet |
 | Starburst | greenhouse | no | 3 | 0 | not yet |
 | Smallest AI | ashby | yes | 3 | 0 | not yet |
