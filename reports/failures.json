@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-07 04:34:15",
+ "generated_at": "2026-12-07 05:04:30",
  "candidates": {
   "harshank": {
    "submitted": 213,
    "submitted_companies": 194,
-   "failed": 1113,
+   "failed": 1120,
    "reasons": {
-    "needs_answer": 588,
+    "needs_answer": 589,
     "captcha": 185,
-    "form_rejected": 177,
+    "form_rejected": 183,
     "error": 89,
     "unconfirmed": 49,
     "closed": 24,
@@ -2207,6 +2207,107 @@
     }
    ],
    "failures": [
+    {
+     "company": "NielsenIQ",
+     "title": "Software Engineer (Core Python, PLSQL)",
+     "location": "Chennai, TN, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-07 04:57:25",
+     "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000164863204",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Endava",
+     "title": "Full Stack Developer",
+     "location": "Bengaluru, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-07 04:51:35",
+     "url": "https://jobs.smartrecruiters.com/Endava/744000163812389",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "question",
+      "Do you currently have the legal right to work in the country where the job is based? (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Array Behavioral Care",
+     "title": "Automation Software Engineer",
+     "location": "Nationwide Remote",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-07 04:51:00",
+     "url": "https://jobs.ashbyhq.com/array-behavioral-care/25961085-3e73-4dad-87b8-18bde439eb6a",
+     "source": "ashby",
+     "score": 67.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Array Behavioral Care",
+     "title": "Automation Software Engineer",
+     "location": "Nationwide Remote",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-07 04:49:57",
+     "url": "https://jobs.ashbyhq.com/array-behavioral-care/25961085-3e73-4dad-87b8-18bde439eb6a",
+     "source": "ashby",
+     "score": 67.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "NielsenIQ",
+     "title": "Software Engineer (Python AND AI)",
+     "location": "Chennai, TN, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-07 04:47:38",
+     "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000165050019",
+     "source": "smartrecruiters",
+     "score": 63.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Sutherland",
+     "title": "Platform Engineer & Cloud Ops Engineer",
+     "location": "Hyderabad, //TS, India (Remote)",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-07 04:41:46",
+     "url": "https://jobs.smartrecruiters.com/Sutherland/744000152885943",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Sutherland",
+     "title": "Software Engineer Development",
+     "location": "Bengaluru, KA, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-07 04:37:00",
+     "url": "https://jobs.smartrecruiters.com/Sutherland/744000165209855",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Endava",
      "title": "Full Stack Developer",
@@ -8107,108 +8208,6 @@
       "What is your notice period?"
      ],
      "company_later_succeeded": true
-    },
-    {
-     "company": "PAR Technology",
-     "title": "Software Engineer II",
-     "location": "Gurugram",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 10:08:40",
-     "url": "https://jobs.ashbyhq.com/PAR%20Technology/1ca0ca4f-94c0-42c4-96be-21a13b621426",
-     "source": "ashby",
-     "score": 60.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "Turnkey",
-     "title": "Engineering - Backend",
-     "location": "Remote",
-     "status": "CLOSED",
-     "applied_at": "2026-11-26 10:07:40",
-     "url": "https://jobs.ashbyhq.com/turnkey/346afd67-a6b9-4fb4-b3fb-19e54baf71e0",
-     "source": "ashby",
-     "score": 57.0,
-     "category": "closed",
-     "why": "The job was already closed when the bot opened it.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Cursor (Anysphere)",
-     "title": "Forward Deployed Engineer - India",
-     "location": "Bengaluru",
-     "status": "CLOSED",
-     "applied_at": "2026-11-26 10:07:38",
-     "url": "https://jobs.ashbyhq.com/cursor/5f17ee48-29e8-4f48-bbc4-dc250731250b",
-     "source": "ashby",
-     "score": 62.0,
-     "category": "closed",
-     "why": "The job was already closed when the bot opened it.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Mactores",
-     "title": "Full Stack Product Engineer, Agent Native",
-     "location": "Mumbai, MH",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-26 10:07:34",
-     "url": "https://jobs.lever.co/mactores/d928d43f-80ac-42f2-bb85-c717cefc83cb",
-     "source": "lever",
-     "score": 63.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Warner Music Group",
-     "title": "Software Engineer - Data Platform",
-     "location": "Bangalore",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-26 10:06:38",
-     "url": "https://jobs.lever.co/wmg/742bb482-120a-40bb-bec2-65f44e179dd0",
-     "source": "lever",
-     "score": 64.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Rox Data Corp",
-     "title": "Backend Platform Engineer (BLR)",
-     "location": "Bengaluru",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 10:05:39",
-     "url": "https://jobs.ashbyhq.com/Rox-Data-Corp/6e6b44f9-8bc2-4dfa-9432-5a0d2931a113",
-     "source": "ashby",
-     "score": 69.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Are you on location (BLR) or willing to move?"
-     ],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "SurveyMonkey",
-     "title": "Software Engineer II - Full Stack",
-     "location": "Bengaluru",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 10:05:33",
-     "url": "https://jobs.ashbyhq.com/surveymonkey/ef79b729-ceb3-4725-ab3c-1314c55c1cb2",
-     "source": "ashby",
-     "score": 84.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "What is your notice period?"
-     ],
-     "company_later_succeeded": true
     }
    ],
    "questions": [
@@ -8475,6 +8474,16 @@
      "maybe_not_eligible": false
     },
     {
+     "question": "question",
+     "count": 4,
+     "companies": [
+      "Endava",
+      "Avaloq"
+     ],
+     "learned": false,
+     "maybe_not_eligible": false
+    },
+    {
      "question": "Чи знав/-ла про Universe до подачі на цю роль?",
      "count": 4,
      "companies": [
@@ -8524,16 +8533,6 @@
      "count": 3,
      "companies": [
       "Protegrity"
-     ],
-     "learned": false,
-     "maybe_not_eligible": false
-    },
-    {
-     "question": "question",
-     "count": 3,
-     "companies": [
-      "Endava",
-      "Avaloq"
      ],
      "learned": false,
      "maybe_not_eligible": false
@@ -9605,6 +9604,10 @@
      "count": 12
     },
     {
+     "question": "Do you currently have the legal right to work in the country where the job is based?",
+     "count": 10
+    },
+    {
      "question": "For iOS: Swift / iOS",
      "count": 10
     },
@@ -9615,10 +9618,6 @@
     {
      "question": "Have you worked on improving mobile UX, app speed, crash rate, loading states, reliability or user journey after launch?",
      "count": 10
-    },
-    {
-     "question": "Do you currently have the legal right to work in the country where the job is based?",
-     "count": 9
     },
     {
      "question": "Location (City)*",
@@ -9749,11 +9748,11 @@
   "divya": {
    "submitted": 200,
    "submitted_companies": 187,
-   "failed": 930,
+   "failed": 936,
    "reasons": {
-    "needs_answer": 473,
+    "needs_answer": 475,
     "captcha": 202,
-    "form_rejected": 127,
+    "form_rejected": 131,
     "error": 62,
     "unconfirmed": 44,
     "closed": 21,
@@ -11812,6 +11811,96 @@
     }
    ],
    "failures": [
+    {
+     "company": "Endava",
+     "title": "Full Stack Developer",
+     "location": "Bengaluru, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-07 04:59:59",
+     "url": "https://jobs.smartrecruiters.com/Endava/744000163812389",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "question",
+      "Do you currently have the legal right to work in the country where the job is based? (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Sutherland",
+     "title": "Platform Engineer & Cloud Ops Engineer",
+     "location": "Hyderabad, //TS, India (Remote)",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-07 04:55:59",
+     "url": "https://jobs.smartrecruiters.com/Sutherland/744000152885943",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "NielsenIQ",
+     "title": "Software Engineer (Core Python, PLSQL)",
+     "location": "Chennai, TN, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-07 04:51:04",
+     "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000164863204",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Sutherland",
+     "title": "Software Engineer Development",
+     "location": "Bengaluru, KA, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-07 04:44:47",
+     "url": "https://jobs.smartrecruiters.com/Sutherland/744000165209855",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Endava",
+     "title": "Full Stack Developer",
+     "location": "Bengaluru, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-07 04:40:00",
+     "url": "https://jobs.smartrecruiters.com/Endava/744000163812389",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "question",
+      "Do you currently have the legal right to work in the country where the job is based? (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "NielsenIQ",
+     "title": "Software Engineer (Python AND AI)",
+     "location": "Chennai, TN, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-07 04:36:17",
+     "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000165050019",
+     "source": "smartrecruiters",
+     "score": 63.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Sutherland",
      "title": "Software Engineer Development",
@@ -17581,99 +17670,6 @@
      "why": "The page crashed or timed out: no form fields found on the apply page (form on main page)",
      "blocking": [],
      "company_later_succeeded": true
-    },
-    {
-     "company": "100ms",
-     "title": "AI Engineer – AI Agents (Healthcare)",
-     "location": "Bengaluru",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-20 14:02:22",
-     "url": "https://jobs.lever.co/100ms/4c9f19c7-4432-4394-ba93-167319c68adc",
-     "source": "lever",
-     "score": 44.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Horizon3 AI",
-     "title": "Applied AI Engineer, Autonomous Defense",
-     "location": "US, Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-20 13:08:39",
-     "url": "https://jobs.ashbyhq.com/horizon3ai/c87e8623-770a-489f-9ab1-1be4a37a3263",
-     "source": "ashby",
-     "score": 46.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Phone",
-      "Phone"
-     ],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "Cursor (Anysphere)",
-     "title": "Forward Deployed Strategist",
-     "location": "Remote",
-     "status": "CLOSED",
-     "applied_at": "2026-11-20 13:08:21",
-     "url": "https://jobs.ashbyhq.com/cursor/6960dfef-6dc1-4dbb-887b-0fc9e6e4292e",
-     "source": "ashby",
-     "score": 49.0,
-     "category": "closed",
-     "why": "The job was already closed when the bot opened it.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Diagrid",
-     "title": "Developer Advocate",
-     "location": "Remote India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-20 13:08:16",
-     "url": "https://jobs.ashbyhq.com/Diagrid/4b1828b2-2265-4610-8f3c-5c4fcaed0b2c",
-     "source": "ashby",
-     "score": 45.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "GitHub",
-      "Link your GitHub profile and point us to one repo or contribution you’re proud of."
-     ],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "pod network",
-     "title": "QA Engineer",
-     "location": "UK & Europe,Turkey & Eastern Europe,South Africa,UAE / Gulf region,India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-20 12:57:34",
-     "url": "https://jobs.ashbyhq.com/pod-network/60fffc28-e1ed-45f9-aca0-b38f6535df5b",
-     "source": "ashby",
-     "score": 46.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "Horizon3 AI",
-     "title": "Applied AI Engineer, Autonomous Defense",
-     "location": "US, Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-20 12:56:54",
-     "url": "https://jobs.ashbyhq.com/horizon3ai/c87e8623-770a-489f-9ab1-1be4a37a3263",
-     "source": "ashby",
-     "score": 46.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Phone",
-      "Phone"
-     ],
-     "company_later_succeeded": true
     }
    ],
    "questions": [
@@ -17911,6 +17907,16 @@
      "count": 4,
      "companies": [
       "SignalFire"
+     ],
+     "learned": false,
+     "maybe_not_eligible": false
+    },
+    {
+     "question": "question",
+     "count": 4,
+     "companies": [
+      "Endava",
+      "Avaloq"
      ],
      "learned": false,
      "maybe_not_eligible": false
@@ -19039,15 +19045,6 @@
      ],
      "learned": false,
      "maybe_not_eligible": false
-    },
-    {
-     "question": "Immediate/less than 15 Days",
-     "count": 2,
-     "companies": [
-      "Brevo"
-     ],
-     "learned": false,
-     "maybe_not_eligible": false
     }
    ],
    "form_control_issues": [
@@ -19060,6 +19057,10 @@
      "count": 12
     },
     {
+     "question": "Do you currently have the legal right to work in the country where the job is based?",
+     "count": 11
+    },
+    {
      "question": "For iOS: Swift / iOS",
      "count": 11
     },
@@ -19070,10 +19071,6 @@
     {
      "question": "Have you worked on improving mobile UX, app speed, crash rate, loading states, reliability or user journey after launch?",
      "count": 11
-    },
-    {
-     "question": "Do you currently have the legal right to work in the country where the job is based?",
-     "count": 9
     },
     {
      "question": "Location (City)*",

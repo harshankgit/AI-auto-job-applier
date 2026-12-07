@@ -1,16 +1,16 @@
 # Why applications failed
 
-_Generated 2026-12-07 04:34:15_
+_Generated 2026-12-07 05:04:30_
 
 ## Harshank
 
-Submitted: **213** (194 companies) | Failed: **1113**
+Submitted: **213** (194 companies) | Failed: **1120**
 
 | Reason | Count |
 |---|---|
-| Needs an answer from you | 588 |
+| Needs an answer from you | 589 |
 | Captcha | 185 |
-| Form rejected | 177 |
+| Form rejected | 183 |
 | Page error | 89 |
 | No confirmation / OTP | 49 |
 | Job closed | 24 |
@@ -45,13 +45,13 @@ Submitted: **213** (194 companies) | Failed: **1113**
 - (4x) Do you opt-in to receive WhatsApp messages from Stripe Recruiting?* - Stripe -> answered (saved privately)
 - (4x) What is your most recent bonus pay/unvested stock option? (in INR)* - IMC Trading
 - (4x) What is your non - compete period? (in months)* - IMC Trading -> answered (saved privately)
+- (4x) question - Endava, Avaloq
 - (4x) Чи знав/-ла про Universe до подачі на цю роль? - Universe
 - (3x) If so, what type of visa are you currently on and when does it expire? - Kong
 - (3x) Total & Relevant Experience in Software Engineering? ✱ - Allata -> answered (saved privately)
 - (3x) What color is the sky - Green - Protegrity
 - (3x) What color is the sky - Other - Protegrity
 - (3x) What color is the sky - White - Protegrity
-- (3x) question - Endava, Avaloq
 - (2x) A “U.S. person” is a citizen, legal permanent resident, or legal temporary resident (i.e., a refugee or asylee) of the United States. Which of the following best describes your “U.S. person” status? - Snowflake
 - (2x) AI/ML - ValGenesis
 - (2x) Address - Ncontracts
@@ -61,13 +61,13 @@ Submitted: **213** (194 companies) | Failed: **1113**
 
 ## Divya
 
-Submitted: **200** (187 companies) | Failed: **930**
+Submitted: **200** (187 companies) | Failed: **936**
 
 | Reason | Count |
 |---|---|
-| Needs an answer from you | 473 |
+| Needs an answer from you | 475 |
 | Captcha | 202 |
-| Form rejected | 127 |
+| Form rejected | 131 |
 | Page error | 62 |
 | No confirmation / OTP | 44 |
 | Job closed | 21 |
@@ -99,6 +99,7 @@ Submitted: **200** (187 companies) | Failed: **930**
 - (4x) Which industries are you interested in? - Consumer - SignalFire
 - (4x) Which industries are you interested in? - Cyber - SignalFire
 - (4x) Which industries are you interested in? - Enterprise SaaS - SignalFire
+- (4x) question - Endava, Avaloq
 - (4x) Чи знав/-ла про Universe до подачі на цю роль? - Universe
 - (3x) Are you able to do a full-time internship for 6 months (24 weeks)?* - Agoda -> answered (saved privately)
 - (3x) Do you allow us to provide you TEXT/SMS updates of your interview process? We may engage with a service provider to do so.* - Agoda -> answered (saved privately)
@@ -114,4 +115,3 @@ Submitted: **200** (187 companies) | Failed: **930**
 - (2x) Are you a close relative of a government official (i.e., child/step-child, spouse/partner, parent/guardian, aunt/uncle, first cousin, in-law)?* - Coinbase -> answered (saved privately)
 - (2x) Are you a current employee of Perforce? ✱ - Perforce -> answered (saved privately)
 - (2x) Are you a prior employee or contractor of Perforce? ✱ - Perforce -> answered (saved privately)
-- (2x) Are you comfortable participating in interviews and conducting business entirely in English? - SimSpace Corporation
