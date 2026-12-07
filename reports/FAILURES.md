@@ -1,14 +1,14 @@
 # Why applications failed
 
-_Generated 2026-12-07 04:04:02_
+_Generated 2026-12-07 04:34:15_
 
 ## Harshank
 
-Submitted: **213** (194 companies) | Failed: **1112**
+Submitted: **213** (194 companies) | Failed: **1113**
 
 | Reason | Count |
 |---|---|
-| Needs an answer from you | 587 |
+| Needs an answer from you | 588 |
 | Captcha | 185 |
 | Form rejected | 177 |
 | Page error | 89 |
@@ -51,13 +51,13 @@ Submitted: **213** (194 companies) | Failed: **1112**
 - (3x) What color is the sky - Green - Protegrity
 - (3x) What color is the sky - Other - Protegrity
 - (3x) What color is the sky - White - Protegrity
+- (3x) question - Endava, Avaloq
 - (2x) A “U.S. person” is a citizen, legal permanent resident, or legal temporary resident (i.e., a refugee or asylee) of the United States. Which of the following best describes your “U.S. person” status? - Snowflake
 - (2x) AI/ML - ValGenesis
 - (2x) Address - Ncontracts
 - (2x) Address Line 1* - Anaplan -> answered (saved privately)
 - (2x) Are you Physically located in Argentina? - Silver.dev
 - (2x) Are you a U.S. Citizen? - Second Front Systems
-- (2x) Are you a current employee of Perforce? ✱ - Perforce
 
 ## Divya
 

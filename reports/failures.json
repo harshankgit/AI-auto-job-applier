@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-07 04:04:02",
+ "generated_at": "2026-12-07 04:34:15",
  "candidates": {
   "harshank": {
    "submitted": 213,
    "submitted_companies": 194,
-   "failed": 1112,
+   "failed": 1113,
    "reasons": {
-    "needs_answer": 587,
+    "needs_answer": 588,
     "captcha": 185,
     "form_rejected": 177,
     "error": 89,
@@ -2207,6 +2207,23 @@
     }
    ],
    "failures": [
+    {
+     "company": "Endava",
+     "title": "Full Stack Developer",
+     "location": "Bengaluru, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-07 04:32:07",
+     "url": "https://jobs.smartrecruiters.com/Endava/744000163812389",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "question",
+      "Do you currently have the legal right to work in the country where the job is based? (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
     {
      "company": "Medfar",
      "title": "Software Engineer",
@@ -8192,22 +8209,6 @@
       "What is your notice period?"
      ],
      "company_later_succeeded": true
-    },
-    {
-     "company": "ION Group",
-     "title": "Software Developer, 2027 Leadership Development Program, ION Group, India",
-     "location": "Noida",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 10:05:13",
-     "url": "https://jobs.lever.co/ion/6f66cbb4-c882-4234-b84e-68baea56e1ea",
-     "source": "lever",
-     "score": 55.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "University Name ✱"
-     ],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
@@ -8523,6 +8524,16 @@
      "count": 3,
      "companies": [
       "Protegrity"
+     ],
+     "learned": false,
+     "maybe_not_eligible": false
+    },
+    {
+     "question": "question",
+     "count": 3,
+     "companies": [
+      "Endava",
+      "Avaloq"
      ],
      "learned": false,
      "maybe_not_eligible": false
@@ -9570,15 +9581,6 @@
      ],
      "learned": false,
      "maybe_not_eligible": false
-    },
-    {
-     "question": "How would you rate your hands-on experience with REST APIs, JSON, webhooks, and data mapping?",
-     "count": 2,
-     "companies": [
-      "Certa"
-     ],
-     "learned": false,
-     "maybe_not_eligible": false
     }
    ],
    "form_control_issues": [
@@ -9616,7 +9618,7 @@
     },
     {
      "question": "Do you currently have the legal right to work in the country where the job is based?",
-     "count": 8
+     "count": 9
     },
     {
      "question": "Location (City)*",
