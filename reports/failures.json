@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-08 11:16:19",
+ "generated_at": "2026-12-08 11:46:22",
  "candidates": {
   "harshank": {
    "submitted": 213,
    "submitted_companies": 194,
-   "failed": 1138,
+   "failed": 1139,
    "reasons": {
-    "needs_answer": 593,
+    "needs_answer": 594,
     "form_rejected": 188,
     "captcha": 185,
     "error": 98,
@@ -2207,6 +2207,24 @@
     }
    ],
    "failures": [
+    {
+     "company": "Dr Reddy's Laboratories Limited",
+     "title": "AI Engineer",
+     "location": "Hyderabad, , India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-08 11:41:50",
+     "url": "https://jobs.smartrecruiters.com/DrReddysLaboratoriesLimited/744000165957949",
+     "source": "smartrecruiters",
+     "score": 44.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "question",
+      "What is your current CTC? (bot could not click/type it)",
+      "What is your notice period? (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
     {
      "company": "Avaloq",
      "title": "Software Engineer (AMS)",
@@ -8202,20 +8220,6 @@
      "why": "The form refused the submission because a required field was still empty.",
      "blocking": [],
      "company_later_succeeded": true
-    },
-    {
-     "company": "NETGEAR",
-     "title": "  SASE Firewall QA Automation Engineer",
-     "location": "Bengaluru, India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 10:23:25",
-     "url": "https://jobs.ashbyhq.com/netgear/b272ca70-fb78-4db1-87d7-ef5852394544",
-     "source": "ashby",
-     "score": 50.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": true
     }
    ],
    "questions": [
@@ -8356,6 +8360,17 @@
      "maybe_not_eligible": false
     },
     {
+     "question": "question",
+     "count": 9,
+     "companies": [
+      "Dr Reddy's Laboratories Limited",
+      "Avaloq",
+      "Endava"
+     ],
+     "learned": false,
+     "maybe_not_eligible": false
+    },
+    {
      "question": "Cover Letter",
      "count": 8,
      "companies": [
@@ -8378,16 +8393,6 @@
      "count": 8,
      "companies": [
       "SignalFire"
-     ],
-     "learned": false,
-     "maybe_not_eligible": false
-    },
-    {
-     "question": "question",
-     "count": 8,
-     "companies": [
-      "Avaloq",
-      "Endava"
      ],
      "learned": false,
      "maybe_not_eligible": false
@@ -9756,9 +9761,9 @@
   "divya": {
    "submitted": 200,
    "submitted_companies": 187,
-   "failed": 950,
+   "failed": 952,
    "reasons": {
-    "needs_answer": 479,
+    "needs_answer": 481,
     "captcha": 202,
     "form_rejected": 136,
     "error": 66,
@@ -11819,6 +11824,42 @@
     }
    ],
    "failures": [
+    {
+     "company": "Dr Reddy's Laboratories Limited",
+     "title": "AI Engineer",
+     "location": "Hyderabad, , India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-08 11:39:15",
+     "url": "https://jobs.smartrecruiters.com/DrReddysLaboratoriesLimited/744000165957949",
+     "source": "smartrecruiters",
+     "score": 44.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "question",
+      "What is your current CTC? (bot could not click/type it)",
+      "What is your notice period? (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Dr Reddy's Laboratories Limited",
+     "title": "AI Engineer",
+     "location": "Hyderabad, , India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-08 11:32:07",
+     "url": "https://jobs.smartrecruiters.com/DrReddysLaboratoriesLimited/744000165957949",
+     "source": "smartrecruiters",
+     "score": 44.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "question",
+      "What is your current CTC? (bot could not click/type it)",
+      "What is your notice period? (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
     {
      "company": "Avaloq",
      "title": "Software Engineer (AMS)",
@@ -17657,36 +17698,6 @@
      "why": "The site showed a captcha (robot check) that only a human can solve.",
      "blocking": [],
      "company_later_succeeded": false
-    },
-    {
-     "company": "Payabli",
-     "title": "Integration Engineer",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-23 05:06:15",
-     "url": "https://jobs.ashbyhq.com/payabli/6d4498a8-51bb-45c3-be57-528006b34591",
-     "source": "ashby",
-     "score": 53.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Linked In"
-     ],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "Warner Music Group",
-     "title": "Forward Deployed Engineer, Data & AI",
-     "location": "Bangalore",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-23 05:04:19",
-     "url": "https://jobs.lever.co/wmg/8df40da7-d7fc-4eb0-9896-87a6511c1c41",
-     "source": "lever",
-     "score": 44.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
@@ -17792,20 +17803,21 @@
      "maybe_not_eligible": false
     },
     {
-     "question": "Leetcode/Github Link*",
-     "count": 8,
+     "question": "question",
+     "count": 10,
      "companies": [
-      "Bitgo"
+      "Dr Reddy's Laboratories Limited",
+      "Avaloq",
+      "Endava"
      ],
      "learned": false,
      "maybe_not_eligible": false
     },
     {
-     "question": "question",
+     "question": "Leetcode/Github Link*",
      "count": 8,
      "companies": [
-      "Avaloq",
-      "Endava"
+      "Bitgo"
      ],
      "learned": false,
      "maybe_not_eligible": false
@@ -19182,6 +19194,14 @@
      "count": 3
     },
     {
+     "question": "What is your current CTC?",
+     "count": 2
+    },
+    {
+     "question": "What is your notice period?",
+     "count": 2
+    },
+    {
      "question": "Notice period",
      "count": 2
     },
@@ -19215,14 +19235,6 @@
     },
     {
      "question": "How many years of professional experience do you have in DevOps, Cloud Engineering, or Infrastructure Engineering?*",
-     "count": 2
-    },
-    {
-     "question": "Do you currently, or will you in the future, require visa sponsorship to work in the country where this position is based?*",
-     "count": 2
-    },
-    {
-     "question": "Will you require relocation support?*",
      "count": 2
     }
    ]

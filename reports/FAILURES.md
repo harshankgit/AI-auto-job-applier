@@ -1,14 +1,14 @@
 # Why applications failed
 
-_Generated 2026-12-08 11:16:19_
+_Generated 2026-12-08 11:46:22_
 
 ## Harshank
 
-Submitted: **213** (194 companies) | Failed: **1138**
+Submitted: **213** (194 companies) | Failed: **1139**
 
 | Reason | Count |
 |---|---|
-| Needs an answer from you | 593 |
+| Needs an answer from you | 594 |
 | Form rejected | 188 |
 | Captcha | 185 |
 | Page error | 98 |
@@ -31,10 +31,10 @@ Submitted: **213** (194 companies) | Failed: **1138**
 - (10x) Which industries are you interested in? - Enterprise SaaS - SignalFire
 - (9x) Title* - Razorpay Software Private Limited, AiDASH, Inc., IMC Trading, Coinbase -> answered (saved privately)
 - (9x) University Name ✱ - ION Group -> answered (saved privately)
+- (9x) question - Dr Reddy's Laboratories Limited, Avaloq, Endava
 - (8x) Cover Letter - Reteam
 - (8x) Which industries are you interested in? - FinTech - SignalFire
 - (8x) Which industries are you interested in? - Health and PharmaTech - SignalFire
-- (8x) question - Avaloq, Endava
 - (6x) Are you on location (BLR) or willing to move? - Rox Data Corp -> answered (saved privately)
 - (6x) Please check any of the boxes that describe your skill set: - Experience building AI agents - Crux
 - (6x) Please check any of the boxes that describe your skill set: - Experience building engineering teams from 0 to 1 - Crux
@@ -61,11 +61,11 @@ Submitted: **213** (194 companies) | Failed: **1138**
 
 ## Divya
 
-Submitted: **200** (187 companies) | Failed: **950**
+Submitted: **200** (187 companies) | Failed: **952**
 
 | Reason | Count |
 |---|---|
-| Needs an answer from you | 479 |
+| Needs an answer from you | 481 |
 | Captcha | 202 |
 | Form rejected | 136 |
 | Page error | 66 |
@@ -84,8 +84,8 @@ Submitted: **200** (187 companies) | Failed: **950**
 - (11x) University Name ✱ - ION Group -> answered (saved privately)
 - (10x) Title* - AiDASH, Inc., Razorpay Software Private Limited, Coinbase, IMC Trading -> answered (saved privately)
 - (10x) What is your current notice period? - ElevenLabs -> answered (saved privately)
+- (10x) question - Dr Reddy's Laboratories Limited, Avaloq, Endava
 - (8x) Leetcode/Github Link* - Bitgo
-- (8x) question - Avaloq, Endava
 - (7x) Link to your Github profile - ElevenLabs
 - (6x) Are you currently able to legally work for any employer in either France, Belgium or Spain? - Alan -> answered (saved privately)
 - (6x) Cover Letter - Reteam
