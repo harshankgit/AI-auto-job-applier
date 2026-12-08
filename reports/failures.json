@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-08 16:19:27",
+ "generated_at": "2026-12-08 16:49:41",
  "candidates": {
   "harshank": {
    "submitted": 214,
    "submitted_companies": 195,
-   "failed": 1142,
+   "failed": 1143,
    "reasons": {
     "needs_answer": 596,
-    "form_rejected": 189,
+    "form_rejected": 190,
     "captcha": 185,
     "error": 98,
     "unconfirmed": 49,
@@ -2217,6 +2217,20 @@
     }
    ],
    "failures": [
+    {
+     "company": "CRUX",
+     "title": "Full Stack Developer",
+     "location": "Chennai, Tamil Nadu, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-08 16:38:08",
+     "url": "https://jobs.smartrecruiters.com/CRUX1/744000163388419",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "CRUX",
      "title": "Full Stack Developer",
@@ -8222,20 +8236,6 @@
      "why": "The form refused the submission because a required field was still empty.",
      "blocking": [],
      "company_later_succeeded": false
-    },
-    {
-     "company": "ElevenLabs",
-     "title": "Full-Stack Engineer - Creative Agents ",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 10:26:34",
-     "url": "https://jobs.ashbyhq.com/ElevenLabs/35813150-a851-4821-b732-a037b4e6c4fe",
-     "source": "ashby",
-     "score": 72.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
@@ -9777,11 +9777,11 @@
   "divya": {
    "submitted": 200,
    "submitted_companies": 187,
-   "failed": 952,
+   "failed": 954,
    "reasons": {
     "needs_answer": 481,
     "captcha": 202,
-    "form_rejected": 136,
+    "form_rejected": 138,
     "error": 66,
     "unconfirmed": 44,
     "closed": 21,
@@ -11840,6 +11840,34 @@
     }
    ],
    "failures": [
+    {
+     "company": "SAP IT Business Systeme",
+     "title": "AI Platform Engineering Expert- 12+ years",
+     "location": "Bangalore, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-08 16:27:07",
+     "url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165226128",
+     "source": "smartrecruiters",
+     "score": 63.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "SAP IT Business Systeme",
+     "title": "AI Backend Engineer",
+     "location": "Bangalore, , India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-08 16:22:23",
+     "url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165676359",
+     "source": "smartrecruiters",
+     "score": 63.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Dr Reddy's Laboratories Limited",
      "title": "AI Engineer",
@@ -17683,36 +17711,6 @@
       "Do you have prior experience medical devices? ✱",
       "Are you willing to travel frequently to the assigned regions? ✱"
      ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Dozee",
-     "title": "Associate- Customer Success",
-     "location": "Gurgaon",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-23 06:59:50",
-     "url": "https://jobs.lever.co/dozee/22e85900-b594-4969-accb-9df346b40b71",
-     "source": "lever",
-     "score": 40.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Where did you hear about us? ✱"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Warner Music Group",
-     "title": "Forward Deployed Engineer, Data & AI",
-     "location": "Bangalore",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-23 05:06:48",
-     "url": "https://jobs.lever.co/wmg/8df40da7-d7fc-4eb0-9896-87a6511c1c41",
-     "source": "lever",
-     "score": 44.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
      "company_later_succeeded": false
     }
    ],
