@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-08 11:46:22",
+ "generated_at": "2026-12-08 12:47:55",
  "candidates": {
   "harshank": {
    "submitted": 213,
    "submitted_companies": 194,
-   "failed": 1139,
+   "failed": 1140,
    "reasons": {
-    "needs_answer": 594,
+    "needs_answer": 595,
     "form_rejected": 188,
     "captcha": 185,
     "error": 98,
@@ -2207,6 +2207,24 @@
     }
    ],
    "failures": [
+    {
+     "company": "Dr Reddy's Laboratories Limited",
+     "title": "AI Engineer",
+     "location": "Hyderabad, , India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-08 11:49:15",
+     "url": "https://jobs.smartrecruiters.com/DrReddysLaboratoriesLimited/744000165957949",
+     "source": "smartrecruiters",
+     "score": 44.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "question",
+      "What is your current CTC? (bot could not click/type it)",
+      "What is your notice period? (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
     {
      "company": "Dr Reddy's Laboratories Limited",
      "title": "AI Engineer",
@@ -8206,20 +8224,6 @@
      "why": "The form refused the submission because a required field was still empty.",
      "blocking": [],
      "company_later_succeeded": true
-    },
-    {
-     "company": "PAR Technology",
-     "title": "Software Engineer II",
-     "location": "Gurugram",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 10:23:47",
-     "url": "https://jobs.ashbyhq.com/PAR%20Technology/1ca0ca4f-94c0-42c4-96be-21a13b621426",
-     "source": "ashby",
-     "score": 60.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": true
     }
    ],
    "questions": [
@@ -8339,6 +8343,17 @@
      "maybe_not_eligible": false
     },
     {
+     "question": "question",
+     "count": 10,
+     "companies": [
+      "Dr Reddy's Laboratories Limited",
+      "Avaloq",
+      "Endava"
+     ],
+     "learned": false,
+     "maybe_not_eligible": false
+    },
+    {
      "question": "Title*",
      "count": 9,
      "companies": [
@@ -8357,17 +8372,6 @@
       "ION Group"
      ],
      "learned": true,
-     "maybe_not_eligible": false
-    },
-    {
-     "question": "question",
-     "count": 9,
-     "companies": [
-      "Dr Reddy's Laboratories Limited",
-      "Avaloq",
-      "Endava"
-     ],
-     "learned": false,
      "maybe_not_eligible": false
     },
     {
@@ -9733,6 +9737,14 @@
      "count": 3
     },
     {
+     "question": "What is your current CTC?",
+     "count": 2
+    },
+    {
+     "question": "What is your notice period?",
+     "count": 2
+    },
+    {
      "question": "Are you willing to relocate to Mumbai and work from office? *",
      "count": 2
     },
@@ -9746,14 +9758,6 @@
     },
     {
      "question": "If you currently or previously worked at LinkedIn or Microsoft, please select the company and employment type. (Select all that apply)",
-     "count": 2
-    },
-    {
-     "question": "Notice period",
-     "count": 2
-    },
-    {
-     "question": "Are you willing to work from our Bangalore office (at Church Street, near MG Road & St. Marks) five days a week?",
      "count": 2
     }
    ]

@@ -1,14 +1,14 @@
 # Why applications failed
 
-_Generated 2026-12-08 11:46:22_
+_Generated 2026-12-08 12:47:55_
 
 ## Harshank
 
-Submitted: **213** (194 companies) | Failed: **1139**
+Submitted: **213** (194 companies) | Failed: **1140**
 
 | Reason | Count |
 |---|---|
-| Needs an answer from you | 594 |
+| Needs an answer from you | 595 |
 | Form rejected | 188 |
 | Captcha | 185 |
 | Page error | 98 |
@@ -29,9 +29,9 @@ Submitted: **213** (194 companies) | Failed: **1139**
 - (10x) Which industries are you interested in? - Consumer - SignalFire
 - (10x) Which industries are you interested in? - Cyber - SignalFire
 - (10x) Which industries are you interested in? - Enterprise SaaS - SignalFire
+- (10x) question - Dr Reddy's Laboratories Limited, Avaloq, Endava
 - (9x) Title* - Razorpay Software Private Limited, AiDASH, Inc., IMC Trading, Coinbase -> answered (saved privately)
 - (9x) University Name ✱ - ION Group -> answered (saved privately)
-- (9x) question - Dr Reddy's Laboratories Limited, Avaloq, Endava
 - (8x) Cover Letter - Reteam
 - (8x) Which industries are you interested in? - FinTech - SignalFire
 - (8x) Which industries are you interested in? - Health and PharmaTech - SignalFire
