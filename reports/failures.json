@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-08 04:14:31",
+ "generated_at": "2026-12-08 04:44:36",
  "candidates": {
   "harshank": {
    "submitted": 213,
    "submitted_companies": 194,
-   "failed": 1136,
+   "failed": 1138,
    "reasons": {
-    "needs_answer": 591,
+    "needs_answer": 593,
     "form_rejected": 188,
     "captcha": 185,
     "error": 98,
@@ -2207,6 +2207,41 @@
     }
    ],
    "failures": [
+    {
+     "company": "Avaloq",
+     "title": "Software Engineer (AMS)",
+     "location": "Pune, Maharashtra, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-08 04:27:37",
+     "url": "https://jobs.smartrecruiters.com/Avaloq1/744000164018794",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "question",
+      "In Avaloq we are proud to have colleagues from over 70 different nationalities working with us as Avaloqers. We would love if you would let us know what nationality/nationalities you are by selecting from the list below: (bot could not click/type it)",
+      "Is your current Employer a Partner of Avaloq? Here is the list of our partners: https://www.avaloq.com/en/implementation#implementation-partners (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Avaloq",
+     "title": "Software Developer ( Legal Reporting )",
+     "location": "Pune, Maharashtra, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-08 04:21:38",
+     "url": "https://jobs.smartrecruiters.com/Avaloq1/744000165717419",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "question",
+      "In Avaloq we are proud to have colleagues from over 70 different nationalities working with us as Avaloqers. We would love if you would let us know what nationality/nationalities you are by selecting from the list below: (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
     {
      "company": "Aumovio",
      "title": "R&D 1979: Vehicle Application Engineer",
@@ -8181,34 +8216,6 @@
      "why": "The form refused the submission because a required field was still empty.",
      "blocking": [],
      "company_later_succeeded": true
-    },
-    {
-     "company": "Turnkey",
-     "title": "Engineering - Backend",
-     "location": "Remote",
-     "status": "CLOSED",
-     "applied_at": "2026-11-26 10:22:48",
-     "url": "https://jobs.ashbyhq.com/turnkey/346afd67-a6b9-4fb4-b3fb-19e54baf71e0",
-     "source": "ashby",
-     "score": 57.0,
-     "category": "closed",
-     "why": "The job was already closed when the bot opened it.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Cursor (Anysphere)",
-     "title": "Forward Deployed Engineer - India",
-     "location": "Bengaluru",
-     "status": "CLOSED",
-     "applied_at": "2026-11-26 10:22:45",
-     "url": "https://jobs.ashbyhq.com/cursor/5f17ee48-29e8-4f48-bbc4-dc250731250b",
-     "source": "ashby",
-     "score": 62.0,
-     "category": "closed",
-     "why": "The job was already closed when the bot opened it.",
-     "blocking": [],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
@@ -8376,6 +8383,16 @@
      "maybe_not_eligible": false
     },
     {
+     "question": "question",
+     "count": 8,
+     "companies": [
+      "Avaloq",
+      "Endava"
+     ],
+     "learned": false,
+     "maybe_not_eligible": false
+    },
+    {
      "question": "Are you on location (BLR) or willing to move?",
      "count": 6,
      "companies": [
@@ -8407,16 +8424,6 @@
      "count": 6,
      "companies": [
       "Crux"
-     ],
-     "learned": false,
-     "maybe_not_eligible": false
-    },
-    {
-     "question": "question",
-     "count": 6,
-     "companies": [
-      "Avaloq",
-      "Endava"
      ],
      "learned": false,
      "maybe_not_eligible": false
@@ -9629,12 +9636,12 @@
      "count": 7
     },
     {
-     "question": "What is your desired compensation?",
+     "question": "In Avaloq we are proud to have colleagues from over 70 different nationalities working with us as Avaloqers. We would love if you would let us know what nationality/nationalities you are by selecting from the list below:",
      "count": 6
     },
     {
-     "question": "In Avaloq we are proud to have colleagues from over 70 different nationalities working with us as Avaloqers. We would love if you would let us know what nationality/nationalities you are by selecting from the list below:",
-     "count": 4
+     "question": "What is your desired compensation?",
+     "count": 6
     },
     {
      "question": "Postal code / zip code*",
@@ -9689,6 +9696,10 @@
      "count": 4
     },
     {
+     "question": "Is your current Employer a Partner of Avaloq? Here is the list of our partners: https://www.avaloq.com/en/implementation#implementation-partners",
+     "count": 3
+    },
+    {
      "question": "Are you a citizen of India and currently based in India? *",
      "count": 3
     },
@@ -9715,10 +9726,6 @@
     {
      "question": "Phone*",
      "count": 3
-    },
-    {
-     "question": "Is your current Employer a Partner of Avaloq? Here is the list of our partners: https://www.avaloq.com/en/implementation#implementation-partners",
-     "count": 2
     },
     {
      "question": "Are you willing to relocate to Mumbai and work from office? *",
@@ -9749,9 +9756,9 @@
   "divya": {
    "submitted": 200,
    "submitted_companies": 187,
-   "failed": 948,
+   "failed": 950,
    "reasons": {
-    "needs_answer": 477,
+    "needs_answer": 479,
     "captcha": 202,
     "form_rejected": 136,
     "error": 66,
@@ -11812,6 +11819,43 @@
     }
    ],
    "failures": [
+    {
+     "company": "Avaloq",
+     "title": "Software Engineer (AMS)",
+     "location": "Pune, Maharashtra, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-08 04:28:03",
+     "url": "https://jobs.smartrecruiters.com/Avaloq1/744000164018794",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "question",
+      "In Avaloq we are proud to have colleagues from over 70 different nationalities working with us as Avaloqers. We would love if you would let us know what nationality/nationalities you are by selecting from the list below: (bot could not click/type it)",
+      "Are you currently serving your notice? (bot could not click/type it)",
+      "Is your current Employer a Partner of Avaloq? Here is the list of our partners: https://www.avaloq.com/en/implementation#implementation-partners (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Avaloq",
+     "title": "Software Developer ( Legal Reporting )",
+     "location": "Pune, Maharashtra, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-08 04:21:54",
+     "url": "https://jobs.smartrecruiters.com/Avaloq1/744000165717419",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "question",
+      "In Avaloq we are proud to have colleagues from over 70 different nationalities working with us as Avaloqers. We would love if you would let us know what nationality/nationalities you are by selecting from the list below: (bot could not click/type it)",
+      "Is your current Employer a Partner of Avaloq? Here is the list of our partners: https://www.avaloq.com/en/implementation#implementation-partners (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
     {
      "company": "Aumovio",
      "title": "R&D 1979: Vehicle Application Engineer",
@@ -17643,34 +17687,6 @@
      "why": "The site showed a captcha (robot check) that only a human can solve.",
      "blocking": [],
      "company_later_succeeded": false
-    },
-    {
-     "company": "100ms",
-     "title": "AI Engineer – AI Agents (Healthcare)",
-     "location": "Bengaluru",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-23 05:03:22",
-     "url": "https://jobs.lever.co/100ms/4c9f19c7-4432-4394-ba93-167319c68adc",
-     "source": "lever",
-     "score": 44.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Paytm",
-     "title": "CST - Associate - Email CST",
-     "location": "Noida, Uttar Pradesh",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-23 05:02:34",
-     "url": "https://jobs.lever.co/paytm/715e52dd-0a51-4ff7-be68-855112e56b99",
-     "source": "lever",
-     "score": 44.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
@@ -17785,6 +17801,16 @@
      "maybe_not_eligible": false
     },
     {
+     "question": "question",
+     "count": 8,
+     "companies": [
+      "Avaloq",
+      "Endava"
+     ],
+     "learned": false,
+     "maybe_not_eligible": false
+    },
+    {
      "question": "Link to your Github profile",
      "count": 7,
      "companies": [
@@ -17818,16 +17844,6 @@
       "Diagrid",
       "TensorWave",
       "Cardboard"
-     ],
-     "learned": false,
-     "maybe_not_eligible": false
-    },
-    {
-     "question": "question",
-     "count": 6,
-     "companies": [
-      "Avaloq",
-      "Endava"
      ],
      "learned": false,
      "maybe_not_eligible": false
@@ -19078,6 +19094,14 @@
      "count": 9
     },
     {
+     "question": "In Avaloq we are proud to have colleagues from over 70 different nationalities working with us as Avaloqers. We would love if you would let us know what nationality/nationalities you are by selecting from the list below:",
+     "count": 6
+    },
+    {
+     "question": "Is your current Employer a Partner of Avaloq? Here is the list of our partners: https://www.avaloq.com/en/implementation#implementation-partners",
+     "count": 6
+    },
+    {
      "question": "Location",
      "count": 6
     },
@@ -19088,14 +19112,6 @@
     {
      "question": "I acknowledge that I have read Rubrik’s Candidate Privacy Notice and understand that the information I submit as part of this application will be used in accordance with this policy.*",
      "count": 5
-    },
-    {
-     "question": "In Avaloq we are proud to have colleagues from over 70 different nationalities working with us as Avaloqers. We would love if you would let us know what nationality/nationalities you are by selecting from the list below:",
-     "count": 4
-    },
-    {
-     "question": "Is your current Employer a Partner of Avaloq? Here is the list of our partners: https://www.avaloq.com/en/implementation#implementation-partners",
-     "count": 4
     },
     {
      "question": "Postal code / zip code*",
@@ -19146,6 +19162,10 @@
      "count": 4
     },
     {
+     "question": "Are you currently serving your notice?",
+     "count": 3
+    },
+    {
      "question": "Are you subject to any employment agreements and/or post-employment restrictions with your current employer or a past employer?*",
      "count": 3
     },
@@ -19160,10 +19180,6 @@
     {
      "question": "Phone*",
      "count": 3
-    },
-    {
-     "question": "Are you currently serving your notice?",
-     "count": 2
     },
     {
      "question": "Notice period",

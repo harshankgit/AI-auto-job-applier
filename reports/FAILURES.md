@@ -1,14 +1,14 @@
 # Why applications failed
 
-_Generated 2026-12-08 04:14:31_
+_Generated 2026-12-08 04:44:36_
 
 ## Harshank
 
-Submitted: **213** (194 companies) | Failed: **1136**
+Submitted: **213** (194 companies) | Failed: **1138**
 
 | Reason | Count |
 |---|---|
-| Needs an answer from you | 591 |
+| Needs an answer from you | 593 |
 | Form rejected | 188 |
 | Captcha | 185 |
 | Page error | 98 |
@@ -34,11 +34,11 @@ Submitted: **213** (194 companies) | Failed: **1136**
 - (8x) Cover Letter - Reteam
 - (8x) Which industries are you interested in? - FinTech - SignalFire
 - (8x) Which industries are you interested in? - Health and PharmaTech - SignalFire
+- (8x) question - Avaloq, Endava
 - (6x) Are you on location (BLR) or willing to move? - Rox Data Corp -> answered (saved privately)
 - (6x) Please check any of the boxes that describe your skill set: - Experience building AI agents - Crux
 - (6x) Please check any of the boxes that describe your skill set: - Experience building engineering teams from 0 to 1 - Crux
 - (6x) Please check any of the boxes that describe your skill set: - Familiarity with modern AI tooling & frameworks (LangChain, LlamaIndex, etc.) - Crux
-- (6x) question - Avaloq, Endava
 - (5x) Are you currently able to legally work for any employer in either France, Belgium or Spain? - Alan -> answered (saved privately)
 - (5x) What color is the sky - Blue - Protegrity
 - (5x) What color is the sky - Orange - Protegrity
@@ -61,11 +61,11 @@ Submitted: **213** (194 companies) | Failed: **1136**
 
 ## Divya
 
-Submitted: **200** (187 companies) | Failed: **948**
+Submitted: **200** (187 companies) | Failed: **950**
 
 | Reason | Count |
 |---|---|
-| Needs an answer from you | 477 |
+| Needs an answer from you | 479 |
 | Captcha | 202 |
 | Form rejected | 136 |
 | Page error | 66 |
@@ -85,11 +85,11 @@ Submitted: **200** (187 companies) | Failed: **948**
 - (10x) Title* - AiDASH, Inc., Razorpay Software Private Limited, Coinbase, IMC Trading -> answered (saved privately)
 - (10x) What is your current notice period? - ElevenLabs -> answered (saved privately)
 - (8x) Leetcode/Github Link* - Bitgo
+- (8x) question - Avaloq, Endava
 - (7x) Link to your Github profile - ElevenLabs
 - (6x) Are you currently able to legally work for any employer in either France, Belgium or Spain? - Alan -> answered (saved privately)
 - (6x) Cover Letter - Reteam
 - (6x) GitHub - Diagrid, TensorWave, Cardboard
-- (6x) question - Avaloq, Endava
 - (5x) Do you opt-in to receive WhatsApp messages from Stripe Recruiting?* - Stripe -> answered (saved privately)
 - (4x) Are you currently living in Bengaluru? If not, are you planning on moving to Bengaluru? - SPAN -> answered (saved privately)
 - (4x) Do you have a minimum of 3 years of experience as a Software Engineer? - Alan -> answered (saved privately)
