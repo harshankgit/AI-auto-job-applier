@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-08 15:49:13",
+ "generated_at": "2026-12-08 16:19:27",
  "candidates": {
   "harshank": {
    "submitted": 214,
    "submitted_companies": 195,
-   "failed": 1140,
+   "failed": 1142,
    "reasons": {
-    "needs_answer": 595,
-    "form_rejected": 188,
+    "needs_answer": 596,
+    "form_rejected": 189,
     "captcha": 185,
     "error": 98,
     "unconfirmed": 49,
@@ -2217,6 +2217,36 @@
     }
    ],
    "failures": [
+    {
+     "company": "CRUX",
+     "title": "Full Stack Developer",
+     "location": "Chennai, Tamil Nadu, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-08 16:15:17",
+     "url": "https://jobs.smartrecruiters.com/CRUX1/744000163388419",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Secfix",
+     "title": "Backend Engineer – GTM Engineering (Fresh grad, India)",
+     "location": "Remote - India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-08 16:12:30",
+     "url": "https://jobs.ashbyhq.com/secfix/583140f4-b26c-47b4-a9be-c7a88dc3c0f5",
+     "source": "ashby",
+     "score": 69.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "What is your final bachelor CGPA? Please convert it to the 10-point scale (e.g. 9.2 / 10). If you haven't graduated yet, state your current CGPA. (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
     {
      "company": "Dr Reddy's Laboratories Limited",
      "title": "AI Engineer",
@@ -8206,34 +8236,6 @@
      "why": "The form refused the submission because a required field was still empty.",
      "blocking": [],
      "company_later_succeeded": false
-    },
-    {
-     "company": "Warner Music Group",
-     "title": "Backend Engineer",
-     "location": "Bangalore",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-26 10:25:54",
-     "url": "https://jobs.lever.co/wmg/bd93e552-e497-44a2-bbae-4f2dc318b2f4",
-     "source": "lever",
-     "score": 60.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "SurveyMonkey",
-     "title": "Software Engineer II - Mobile Engineering - Android",
-     "location": "Bengaluru",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 10:24:51",
-     "url": "https://jobs.ashbyhq.com/surveymonkey/f6222e24-96f9-4515-b519-2ab2cd38449d",
-     "source": "ashby",
-     "score": 84.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": true
     }
    ],
    "questions": [
@@ -9647,12 +9649,12 @@
      "count": 10
     },
     {
-     "question": "Location (City)*",
+     "question": "What is your final bachelor CGPA? Please convert it to the 10-point scale (e.g. 9.2 / 10). If you haven't graduated yet, state your current CGPA.",
      "count": 8
     },
     {
-     "question": "What is your final bachelor CGPA? Please convert it to the 10-point scale (e.g. 9.2 / 10). If you haven't graduated yet, state your current CGPA.",
-     "count": 7
+     "question": "Location (City)*",
+     "count": 8
     },
     {
      "question": "In Avaloq we are proud to have colleagues from over 70 different nationalities working with us as Avaloqers. We would love if you would let us know what nationality/nationalities you are by selecting from the list below:",
