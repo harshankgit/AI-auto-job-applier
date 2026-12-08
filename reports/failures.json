@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-08 15:18:59",
+ "generated_at": "2026-12-08 15:49:13",
  "candidates": {
   "harshank": {
-   "submitted": 213,
-   "submitted_companies": 194,
+   "submitted": 214,
+   "submitted_companies": 195,
    "failed": 1140,
    "reasons": {
     "needs_answer": 595,
@@ -15,6 +15,16 @@
     "other": 1
    },
    "successes": [
+    {
+     "company": "Sectigo",
+     "title": "Technical Support Engineer II",
+     "location": "Chennai, TN, India",
+     "status": "SUBMITTED",
+     "applied_at": "2026-12-08 15:45:40",
+     "url": "https://jobs.smartrecruiters.com/Sectigo/3743990017307546",
+     "source": "smartrecruiters",
+     "score": 42.0
+    },
     {
      "company": "Hitachi Solutions",
      "title": "AI Software Engineer",

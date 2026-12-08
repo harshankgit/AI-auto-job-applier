@@ -1,10 +1,10 @@
 # AI Job Application Report
 
-**Report updated (UTC):** 2026-12-08 15:18:59
-**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-08 11:49:15
-**Companies applied to (all candidates):** 392
-**Applications submitted (page-confirmed):** 413
-**Total attempts logged:** 2536
+**Report updated (UTC):** 2026-12-08 15:49:12
+**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-08 15:45:40
+**Companies applied to (all candidates):** 393
+**Applications submitted (page-confirmed):** 414
+**Total attempts logged:** 2537
 
 > Only applications the job site itself confirmed are counted as done.
 > Every form value came from the candidate's own resume or their
@@ -14,7 +14,7 @@
 
 | Candidate | Companies done | Applications submitted | Total attempts | Not gone through | Dry runs |
 | --- | --- | --- | --- | --- | --- |
-| **Harshank Kanungo** | **200** | 213 | 1369 | 1140 | 10 |
+| **Harshank Kanungo** | **201** | 214 | 1370 | 1140 | 10 |
 | **Divya Kanungo** | **192** | 200 | 1167 | 952 | 10 |
 
 ## Every company applied to - full details
@@ -413,13 +413,14 @@
 | 390 | Harshank Kanungo | **MicroStrategy** | AI Engineer I | Pune, MAHĀRĀSHTRA, India | Tech | 2026-12-04 08:33:55 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `harshank-microstrategy-744000165181489.pdf` (attached) | 27 | [APPLIED] SUBMITTED | [open](https://jobs.smartrecruiters.com/MicroStrategy1/744000165181489) |
 | 391 | Divya Kanungo | **Hitachi Solutions** | AI Software Engineer | Chennai, CHENNAI, India | Tech | 2026-12-04 13:27:51 | divyakanungo008@gmail.com | +91 9109625701 | Gurugram, Haryana, India | https://linkedin.com/in/divya-kanungo-29b407339 | - | `divya-hitachi-solutions-744000152074039.pdf` (attached) | 27 | [APPLIED] SUBMITTED | [open](https://jobs.smartrecruiters.com/HitachiSolutions/744000152074039) |
 | 392 | Harshank Kanungo | **Hitachi Solutions** | AI Software Engineer | Chennai, CHENNAI, India | Tech | 2026-12-04 13:35:03 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `harshank-hitachi-solutions-744000152074039.pdf` (attached) | 27 | [APPLIED] SUBMITTED | [open](https://jobs.smartrecruiters.com/HitachiSolutions/744000152074039) |
+| 393 | Harshank Kanungo | **Sectigo** | Technical Support Engineer II | Chennai, TN, India | Tech | 2026-12-08 15:45:40 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `harshank-sectigo-3743990017307546.pdf` (attached) | 30 | [APPLIED] SUBMITTED | [open](https://jobs.smartrecruiters.com/Sectigo/3743990017307546) |
 
 ## Outcome summary (all runs)
 
 | Outcome | Count | Meaning |
 | --- | --- | --- |
 | [INCOMPLETE] FAILED_VALIDATION | 1401 | Form asked something we had no resume fact for - not submitted |
-| [APPLIED] SUBMITTED | 413 | Application sent and confirmed by the company's site |
+| [APPLIED] SUBMITTED | 414 | Application sent and confirmed by the company's site |
 | [CAPTCHA] CAPTCHA_BLOCKED | 387 | Form was filled but a captcha needs a human to clear it |
 | [ERROR] ERROR | 257 | Technical failure - not submitted |
 | [CLOSED] CLOSED | 45 | Posting was closed by the time we opened it |
@@ -429,7 +430,7 @@
 
 ---
 
-## Harshank Kanungo - 200 companies done
+## Harshank Kanungo - 201 companies done
 
 ### Contact details used on every form
 
@@ -447,7 +448,7 @@
 | Experience | 3 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2024) |
 
-### Companies done: 200 (219 applications out of 1369 attempts)
+### Companies done: 201 (220 applications out of 1370 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -670,6 +671,7 @@
 | 217 | 2026-12-03 16:52:37 | **Vultr** | Software Engineer, Developer Relations | Remote - India | ashby | Tech | 70 | attached | 9 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.ashbyhq.com/Vultr/2a5aad17-aad6-40e2-8708-c791fd833a78/application) |
 | 218 | 2026-12-04 08:33:55 | **MicroStrategy** | AI Engineer I | Pune, MAHĀRĀSHTRA, India | smartrecruiters | Tech | 50 | attached | 27 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.smartrecruiters.com/MicroStrategy1/744000165181489) |
 | 219 | 2026-12-04 13:35:03 | **Hitachi Solutions** | AI Software Engineer | Chennai, CHENNAI, India | smartrecruiters | Tech | 63 | attached | 27 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.smartrecruiters.com/HitachiSolutions/744000152074039) |
+| 220 | 2026-12-08 15:45:40 | **Sectigo** | Technical Support Engineer II | Chennai, TN, India | smartrecruiters | Tech | 42 | attached | 30 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.smartrecruiters.com/Sectigo/3743990017307546) |
 
 #### Why each of those jobs was chosen
 
@@ -892,6 +894,7 @@
 217. **Vultr - Software Engineer, Developer Relations** (score 70): core role match 'software engineer'; 3 resume skills in posting (git, javascript, next.js); remote within India (Remote - India)
 218. **MicroStrategy - AI Engineer I** (score 50): adjacent role 'ai engineer'; seniority suits candidate ('i'); AI role keyword 'ai'; India location (Pune, MAHĀRĀSHTRA, India)
 219. **Hitachi Solutions - AI Software Engineer** (score 63): core role match 'software engineer'; AI role keyword 'ai'; India location (Chennai, CHENNAI, India)
+220. **Sectigo - Technical Support Engineer II** (score 42): adjacent role 'technical support engineer'; seniority suits candidate ('ii'); India location (Chennai, TN, India)
 
 #### Confirmation text shown by the company site
 
@@ -1106,6 +1109,7 @@
 - **Vultr**: plication Success Your application was successfully submitted. Powered by Privacy PolicySecurityVulnerability Disclosure
 - **MicroStrategy**: Engineer I Pune, India AI Engineer I Application submitted! Your application for AI Engineer I at MicroStrategy India has been submitted successfully. You’ll receive a confirmation email shortly.
 - **Hitachi Solutions**: r Chennai, India AI Software Engineer Application submitted! Your application for AI Software Engineer at Hitachi Solutions India has been submitted successfully. You’ll receive a confirmation emai
+- **Sectigo**: u, India Technical Support Engineer II Application submitted! Your application for Technical Support Engineer II at Sectigo has been submitted successfully. You’ll receive a confirmation email short
 
 ### Attempts that did not go through (1150)
 
@@ -2680,6 +2684,7 @@
 | TexAu | smartrecruiters | no | 1 | 1 | DONE |
 | Vultr | ashby | no | 1 | 1 | DONE |
 | Hitachi Solutions | smartrecruiters | no | 1 | 1 | DONE |
+| Sectigo | smartrecruiters | no | 1 | 1 | DONE |
 
 ---
 
