@@ -1,10 +1,10 @@
 # AI Job Application Report
 
-**Report updated (UTC):** 2026-12-08 21:54:39
-**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-08 17:34:50
+**Report updated (UTC):** 2026-12-08 23:04:55
+**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-08 23:01:15
 **Companies applied to (all candidates):** 393
 **Applications submitted (page-confirmed):** 414
-**Total attempts logged:** 2545
+**Total attempts logged:** 2551
 
 > Only applications the job site itself confirmed are counted as done.
 > Every form value came from the candidate's own resume or their
@@ -14,8 +14,8 @@
 
 | Candidate | Companies done | Applications submitted | Total attempts | Not gone through | Dry runs |
 | --- | --- | --- | --- | --- | --- |
-| **Harshank Kanungo** | **201** | 214 | 1376 | 1146 | 10 |
-| **Divya Kanungo** | **192** | 200 | 1169 | 954 | 10 |
+| **Harshank Kanungo** | **201** | 214 | 1378 | 1148 | 10 |
+| **Divya Kanungo** | **192** | 200 | 1173 | 958 | 10 |
 
 ## Every company applied to - full details
 
@@ -419,7 +419,7 @@
 
 | Outcome | Count | Meaning |
 | --- | --- | --- |
-| [INCOMPLETE] FAILED_VALIDATION | 1409 | Form asked something we had no resume fact for - not submitted |
+| [INCOMPLETE] FAILED_VALIDATION | 1415 | Form asked something we had no resume fact for - not submitted |
 | [APPLIED] SUBMITTED | 414 | Application sent and confirmed by the company's site |
 | [CAPTCHA] CAPTCHA_BLOCKED | 387 | Form was filled but a captcha needs a human to clear it |
 | [ERROR] ERROR | 257 | Technical failure - not submitted |
@@ -448,7 +448,7 @@
 | Experience | 3 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2024) |
 
-### Companies done: 201 (220 applications out of 1376 attempts)
+### Companies done: 201 (220 applications out of 1378 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1111,7 +1111,7 @@
 - **Hitachi Solutions**: r Chennai, India AI Software Engineer Application submitted! Your application for AI Software Engineer at Hitachi Solutions India has been submitted successfully. You’ll receive a confirmation emai
 - **Sectigo**: u, India Technical Support Engineer II Application submitted! Your application for Technical Support Engineer II at Sectigo has been submitted successfully. You’ll receive a confirmation email short
 
-### Attempts that did not go through (1156)
+### Attempts that did not go through (1158)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2271,6 +2271,8 @@
 | 2026-12-08 17:21:23 | SAP IT Business Systeme | AI Backend Engineer | Bangalore, , India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 34 | Upload profile image (photo/image upload - the resume PDF does not belong here), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Description (optional free-text question with no grounded answer - left blank), question (brain: no question text to reason about) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165676359) | after-SAPITBusinessSysteme-744000165676359.png |
 | 2026-12-08 17:29:47 | SAP IT Business Systeme | AI Backend Engineer | Bangalore, , India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 34 | Upload profile image (photo/image upload - the resume PDF does not belong here), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Description (optional free-text question with no grounded answer - left blank), question (brain: no question text to reason about) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165676359) | after-SAPITBusinessSysteme-744000165676359.png |
 | 2026-12-08 17:34:50 | SAP IT Business Systeme | AI Platform Engineering Expert- 12+ years | Bangalore, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 34 | Upload profile image (photo/image upload - the resume PDF does not belong here), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Description (optional free-text question with no grounded answer - left blank), question (brain: no question text to reason about) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165226128) | after-SAPITBusinessSysteme-744000165226128.png |
+| 2026-12-08 22:51:25 | Rodeo FX | Python Software Developer | Bengaluru, KA, India | [INCOMPLETE] FAILED_VALIDATION | step 3: required questions we have no resume fact or confirmed answer for: What type of contract or work arrangement are you looking for? Select all that apply. | 29 | Upload profile image (photo/image upload - the resume PDF does not belong here), City* (could not set), Description (optional free-text question with no grounded answer - left blank), question (brain: no question text to reason about) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/RodeoFX/744000159238029) | missing-RodeoFX.png |
+| 2026-12-08 22:55:47 | Tieto | Software Developer- 5G RAN L2- Tieto Tech Consulting ( m/f/d) | Bangalore, , India | [INCOMPLETE] FAILED_VALIDATION | step 2: required questions we have no resume fact or confirmed answer for: What specific technologies or tools are you proficient in?, Years of experience?, The | 11 | Upload profile image (photo/image upload - the resume PDF does not belong here), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), What specific technologies or tools are you proficient in? (could not set), Years of experience? (could not set) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/Tieto2/744000164547744) | missing-Tieto2.png |
 
 ### Companies touched for this candidate
 
@@ -2691,6 +2693,8 @@
 | Vultr | ashby | no | 1 | 1 | DONE |
 | Hitachi Solutions | smartrecruiters | no | 1 | 1 | DONE |
 | Sectigo | smartrecruiters | no | 1 | 1 | DONE |
+| Rodeo FX | smartrecruiters | no | 1 | 0 | not yet |
+| Tieto | smartrecruiters | no | 1 | 0 | not yet |
 
 ---
 
@@ -2712,7 +2716,7 @@
 | Experience | 1 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2026) |
 
-### Companies done: 192 (205 applications out of 1169 attempts)
+### Companies done: 192 (205 applications out of 1173 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3333,7 +3337,7 @@
 - **MicroStrategy**: Engineer I Pune, India AI Engineer I Application submitted! Your application for AI Engineer I at MicroStrategy India has been submitted successfully. You’ll receive a confirmation email shortly.
 - **Hitachi Solutions**: r Chennai, India AI Software Engineer Application submitted! Your application for AI Software Engineer at Hitachi Solutions India has been submitted successfully. You’ll receive a confirmation emai
 
-### Attempts that did not go through (964)
+### Attempts that did not go through (968)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4301,6 +4305,10 @@
 | 2026-12-08 11:39:15 | Dr Reddy's Laboratories Limited | AI Engineer | Hyderabad, , India | [INCOMPLETE] FAILED_VALIDATION | step 3: required questions we have no resume fact or confirmed answer for: What is your current CTC?, What is your notice period? | 29 | Upload profile image (photo/image upload - the resume PDF does not belong here), City* (could not set), Description (optional free-text question with no grounded answer - left blank), From (brain: no resume fact or job fact grounds this question) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/DrReddysLaboratoriesLimited/744000165957949) | missing-DrReddysLaboratoriesLimited.png |
 | 2026-12-08 16:22:23 | SAP IT Business Systeme | AI Backend Engineer | Bangalore, , India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 34 | Upload profile image (photo/image upload - the resume PDF does not belong here), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Description (optional free-text question with no grounded answer - left blank), question (brain: no question text to reason about) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165676359) | after-SAPITBusinessSysteme-744000165676359.png |
 | 2026-12-08 16:27:07 | SAP IT Business Systeme | AI Platform Engineering Expert- 12+ years | Bangalore, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 34 | Upload profile image (photo/image upload - the resume PDF does not belong here), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Description (optional free-text question with no grounded answer - left blank), question (brain: no question text to reason about) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165226128) | after-SAPITBusinessSysteme-744000165226128.png |
+| 2026-12-08 22:31:47 | Rodeo FX | Python Software Developer | Bengaluru, KA, India | [INCOMPLETE] FAILED_VALIDATION | step 3: required questions we have no resume fact or confirmed answer for: What type of contract or work arrangement are you looking for? Select all that apply. | 28 | Upload profile image (photo/image upload - the resume PDF does not belong here), Description (optional free-text question with no grounded answer - left blank), question (brain: no question text to reason about), How did you hear about this opportunity ? (could not set) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/RodeoFX/744000159238029) | missing-RodeoFX.png |
+| 2026-12-08 22:51:33 | Rodeo FX | Python Software Developer | Bengaluru, KA, India | [INCOMPLETE] FAILED_VALIDATION | step 3: required questions we have no resume fact or confirmed answer for: What type of contract or work arrangement are you looking for? Select all that apply. | 27 | Upload profile image (photo/image upload - the resume PDF does not belong here), City* (could not set), Description (optional free-text question with no grounded answer - left blank), question (brain: no question text to reason about) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/RodeoFX/744000159238029) | missing-RodeoFX.png |
+| 2026-12-08 22:56:03 | Tieto | Software Developer- 5G RAN L2- Tieto Tech Consulting ( m/f/d) | Bangalore, , India | [INCOMPLETE] FAILED_VALIDATION | step 2: required questions we have no resume fact or confirmed answer for: What specific technologies or tools are you proficient in?, Years of experience?, The | 11 | Upload profile image (photo/image upload - the resume PDF does not belong here), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), What specific technologies or tools are you proficient in? (could not set), Years of experience? (could not set) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Tieto2/744000164547744) | missing-Tieto2.png |
+| 2026-12-08 23:01:15 | Tieto | Software Developer- 5G RAN L2- Tieto Tech Consulting ( m/f/d) | Bangalore, , India | [INCOMPLETE] FAILED_VALIDATION | step 2: required questions we have no resume fact or confirmed answer for: What specific technologies or tools are you proficient in?, Years of experience?, The | 11 | Upload profile image (photo/image upload - the resume PDF does not belong here), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), What specific technologies or tools are you proficient in? (could not set), Years of experience? (could not set) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Tieto2/744000164547744) | missing-Tieto2.png |
 
 ### Companies touched for this candidate
 
@@ -4559,6 +4567,8 @@
 | Chabez Tech | smartrecruiters | no | 2 | 0 | not yet |
 | Aumovio | smartrecruiters | no | 2 | 0 | not yet |
 | Dr Reddy's Laboratories Limited | smartrecruiters | no | 2 | 0 | not yet |
+| Rodeo FX | smartrecruiters | no | 2 | 0 | not yet |
+| Tieto | smartrecruiters | no | 2 | 0 | not yet |
 | Baseten | ashby | yes | 1 | 1 | DONE |
 | Planetscale | greenhouse | no | 1 | 0 | not yet |
 | Adyen | greenhouse | no | 1 | 1 | DONE |

@@ -1,14 +1,14 @@
 # Why applications failed
 
-_Generated 2026-12-08 21:54:40_
+_Generated 2026-12-08 23:04:56_
 
 ## Harshank
 
-Submitted: **214** (195 companies) | Failed: **1146**
+Submitted: **214** (195 companies) | Failed: **1148**
 
 | Reason | Count |
 |---|---|
-| Needs an answer from you | 596 |
+| Needs an answer from you | 598 |
 | Form rejected | 193 |
 | Captcha | 185 |
 | Page error | 98 |
@@ -25,11 +25,11 @@ Submitted: **214** (195 companies) | Failed: **1146**
 - (14x) What is your notice period? - SurveyMonkey -> answered (saved privately)
 - (12x) Contact Phone Number - NETGEAR -> answered (saved privately)
 - (11x) Current Location: - OpenGov -> answered (saved privately)
+- (11x) question - Rodeo FX, Dr Reddy's Laboratories Limited, Avaloq, Endava
 - (10x) Education History - Applied
 - (10x) Which industries are you interested in? - Consumer - SignalFire
 - (10x) Which industries are you interested in? - Cyber - SignalFire
 - (10x) Which industries are you interested in? - Enterprise SaaS - SignalFire
-- (10x) question - Dr Reddy's Laboratories Limited, Avaloq, Endava
 - (9x) Title* - Razorpay Software Private Limited, AiDASH, Inc., IMC Trading, Coinbase -> answered (saved privately)
 - (9x) University Name ✱ - ION Group -> answered (saved privately)
 - (8x) Cover Letter - Reteam
@@ -61,11 +61,11 @@ Submitted: **214** (195 companies) | Failed: **1146**
 
 ## Divya
 
-Submitted: **200** (187 companies) | Failed: **954**
+Submitted: **200** (187 companies) | Failed: **958**
 
 | Reason | Count |
 |---|---|
-| Needs an answer from you | 481 |
+| Needs an answer from you | 485 |
 | Captcha | 202 |
 | Form rejected | 138 |
 | Page error | 66 |
@@ -80,11 +80,11 @@ Submitted: **200** (187 companies) | Failed: **954**
 - (20x) Phone - Horizon3 AI, Talkiatry, Ramp, Quora -> answered (saved privately)
 - (15x) Phone number - Handshake, PAR Technology, Virta Health, The Job Sauce -> answered (saved privately)
 - (12x) Contact Phone Number - NETGEAR -> answered (saved privately)
+- (12x) question - Rodeo FX, Dr Reddy's Laboratories Limited, Avaloq, Endava
 - (11x) Are you on location (BLR) or willing to move? - Rox Data Corp -> answered (saved privately)
 - (11x) University Name ✱ - ION Group -> answered (saved privately)
 - (10x) Title* - AiDASH, Inc., Razorpay Software Private Limited, Coinbase, IMC Trading -> answered (saved privately)
 - (10x) What is your current notice period? - ElevenLabs -> answered (saved privately)
-- (10x) question - Dr Reddy's Laboratories Limited, Avaloq, Endava
 - (8x) Leetcode/Github Link* - Bitgo
 - (7x) Link to your Github profile - ElevenLabs
 - (6x) Are you currently able to legally work for any employer in either France, Belgium or Spain? - Alan -> answered (saved privately)
