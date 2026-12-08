@@ -1,14 +1,14 @@
 # Why applications failed
 
-_Generated 2026-12-08 23:04:56_
+_Generated 2026-12-08 23:34:53_
 
 ## Harshank
 
-Submitted: **214** (195 companies) | Failed: **1148**
+Submitted: **214** (195 companies) | Failed: **1150**
 
 | Reason | Count |
 |---|---|
-| Needs an answer from you | 598 |
+| Needs an answer from you | 600 |
 | Form rejected | 193 |
 | Captcha | 185 |
 | Page error | 98 |
@@ -24,8 +24,8 @@ Submitted: **214** (195 companies) | Failed: **1148**
 - (15x) Phone - Horizon3 AI, Talkiatry, Ramp, Quora -> answered (saved privately)
 - (14x) What is your notice period? - SurveyMonkey -> answered (saved privately)
 - (12x) Contact Phone Number - NETGEAR -> answered (saved privately)
+- (12x) question - Rodeo FX, Dr Reddy's Laboratories Limited, Avaloq, Endava
 - (11x) Current Location: - OpenGov -> answered (saved privately)
-- (11x) question - Rodeo FX, Dr Reddy's Laboratories Limited, Avaloq, Endava
 - (10x) Education History - Applied
 - (10x) Which industries are you interested in? - Consumer - SignalFire
 - (10x) Which industries are you interested in? - Cyber - SignalFire

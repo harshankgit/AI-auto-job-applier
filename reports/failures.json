@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-08 23:04:56",
+ "generated_at": "2026-12-08 23:34:53",
  "candidates": {
   "harshank": {
    "submitted": 214,
    "submitted_companies": 195,
-   "failed": 1148,
+   "failed": 1150,
    "reasons": {
-    "needs_answer": 598,
+    "needs_answer": 600,
     "form_rejected": 193,
     "captcha": 185,
     "error": 98,
@@ -2217,6 +2217,45 @@
     }
    ],
    "failures": [
+    {
+     "company": "Tieto",
+     "title": "Software Developer- 5G RAN L2- Tieto Tech Consulting ( m/f/d)",
+     "location": "Bangalore, , India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-08 23:15:33",
+     "url": "https://jobs.smartrecruiters.com/Tieto2/744000164547744",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "What specific technologies or tools are you proficient in? (bot could not click/type it)",
+      "Years of experience? (bot could not click/type it)",
+      "The following question helps us gain statistical insight of the diversity of our applicants. Your answer is fully anonymous and not visible to the hiring team. (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Rodeo FX",
+     "title": "Python Software Developer",
+     "location": "Bengaluru, KA, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-08 23:11:13",
+     "url": "https://jobs.smartrecruiters.com/RodeoFX/744000159238029",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "question",
+      "What type of contract or work arrangement are you looking for? Select all that apply. (bot could not click/type it)",
+      "What is your current work authorization status for the country or region of this opportunity? (bot could not click/type it)",
+      "This position is based in our Bengaluru studio and requires on-site presence five days per week to support close collaboration, knowledge sharing, and the creative energy of our teams. Are you able and willing to work from our Bengaluru studio five days per week, including relocating to Bengaluru if (bot could not click/type it)",
+      "What are your expected annual CTC (Cost to Company) in INR? (bot could not click/type it)",
+      "What is your primary artistic specialty? (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
     {
      "company": "Tieto",
      "title": "Software Developer- 5G RAN L2- Tieto Tech Consulting ( m/f/d)",
@@ -8219,34 +8258,6 @@
      "why": "The job was already closed when the bot opened it.",
      "blocking": [],
      "company_later_succeeded": false
-    },
-    {
-     "company": "Cursor (Anysphere)",
-     "title": "Forward Deployed Engineer - India",
-     "location": "Bengaluru",
-     "status": "CLOSED",
-     "applied_at": "2026-11-26 10:35:05",
-     "url": "https://jobs.ashbyhq.com/cursor/5f17ee48-29e8-4f48-bbc4-dc250731250b",
-     "source": "ashby",
-     "score": 62.0,
-     "category": "closed",
-     "why": "The job was already closed when the bot opened it.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Mactores",
-     "title": "Full Stack Product Engineer, Agent Native",
-     "location": "Mumbai, MH",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-26 10:35:02",
-     "url": "https://jobs.lever.co/mactores/d928d43f-80ac-42f2-bb85-c717cefc83cb",
-     "source": "lever",
-     "score": 63.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
@@ -8321,17 +8332,8 @@
      "maybe_not_eligible": false
     },
     {
-     "question": "Current Location:",
-     "count": 11,
-     "companies": [
-      "OpenGov"
-     ],
-     "learned": true,
-     "maybe_not_eligible": false
-    },
-    {
      "question": "question",
-     "count": 11,
+     "count": 12,
      "companies": [
       "Rodeo FX",
       "Dr Reddy's Laboratories Limited",
@@ -8339,6 +8341,15 @@
       "Endava"
      ],
      "learned": false,
+     "maybe_not_eligible": false
+    },
+    {
+     "question": "Current Location:",
+     "count": 11,
+     "companies": [
+      "OpenGov"
+     ],
+     "learned": true,
      "maybe_not_eligible": false
     },
     {
@@ -9761,27 +9772,27 @@
      "count": 3
     },
     {
-     "question": "What is your current CTC?",
+     "question": "What specific technologies or tools are you proficient in?",
      "count": 2
     },
     {
-     "question": "What is your notice period?",
+     "question": "Years of experience?",
      "count": 2
     },
     {
-     "question": "Are you willing to relocate to Mumbai and work from office? *",
+     "question": "The following question helps us gain statistical insight of the diversity of our applicants. Your answer is fully anonymous and not visible to the hiring team.",
      "count": 2
     },
     {
-     "question": "Is your notice period negotiable? *",
+     "question": "What type of contract or work arrangement are you looking for? Select all that apply.",
      "count": 2
     },
     {
-     "question": "Do you currently or have you previously worked at LinkedIn or Microsoft in any capacity? (Select all that apply)",
+     "question": "What is your current work authorization status for the country or region of this opportunity?",
      "count": 2
     },
     {
-     "question": "If you currently or previously worked at LinkedIn or Microsoft, please select the company and employment type. (Select all that apply)",
+     "question": "This position is based in our Bengaluru studio and requires on-site presence five days per week to support close collaboration, knowledge sharing, and the creative energy of our teams. Are you able and willing to work from our Bengaluru studio five days per week, including relocating to Bengaluru if",
      "count": 2
     }
    ]
