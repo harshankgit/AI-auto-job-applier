@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-09 16:39:56",
+ "generated_at": "2026-12-09 17:10:03",
  "candidates": {
   "harshank": {
    "submitted": 214,
    "submitted_companies": 195,
-   "failed": 1160,
+   "failed": 1162,
    "reasons": {
-    "needs_answer": 605,
+    "needs_answer": 607,
     "form_rejected": 196,
     "captcha": 185,
     "error": 100,
@@ -2217,6 +2217,44 @@
     }
    ],
    "failures": [
+    {
+     "company": "CLANX",
+     "title": "Conversational AI Engineer - Mumbai",
+     "location": "Mumbai, Mahārāshtra, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-09 16:44:30",
+     "url": "https://jobs.clanx.ai/o/conversational-ai-engineer-mumbai",
+     "source": "recruitee",
+     "score": 54.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "How many years of experience do you have as an AI Engineer? * (bot could not click/type it)",
+      "Are you willing to relocate to Mumbai and work from office? * (bot could not click/type it)",
+      "What is your notice period? (We are looking for candidates who can join within 30 days) * (bot could not click/type it)",
+      "What is your current annual CTC range? (INR) * (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "CLANX",
+     "title": "Backend Engineer (NodeJS/TypeScript/Python) - Bengaluru",
+     "location": "Bengaluru, Karnātaka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-09 16:43:07",
+     "url": "https://jobs.clanx.ai/o/backend-engineer-nodejstypescriptpython-bengaluru",
+     "source": "recruitee",
+     "score": 75.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "What is your notice period? (We are looking for candidates who can join within 30 days) * (bot could not click/type it)",
+      "Is your notice period negotiable? * (bot could not click/type it)",
+      "Do you have experience working at a product-based company? * (bot could not click/type it)",
+      "What is your current annual CTC range? (INR) * (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
     {
      "company": "Medfar",
      "title": "Software Engineer",
@@ -8242,36 +8280,6 @@
       "Location (bot could not click/type it)"
      ],
      "company_later_succeeded": false
-    },
-    {
-     "company": "SurveyMonkey",
-     "title": "Software Engineer II - Mobile Engineering - Android",
-     "location": "Bengaluru",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 10:53:08",
-     "url": "https://jobs.ashbyhq.com/surveymonkey/f6222e24-96f9-4515-b519-2ab2cd38449d",
-     "source": "ashby",
-     "score": 84.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "What are your fixed salary expectations? (bot could not click/type it)"
-     ],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "PAR Technology",
-     "title": "Software Engineer II",
-     "location": "Gurugram",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 10:52:43",
-     "url": "https://jobs.ashbyhq.com/PAR%20Technology/1ca0ca4f-94c0-42c4-96be-21a13b621426",
-     "source": "ashby",
-     "score": 60.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": true
     }
    ],
    "questions": [
@@ -9694,6 +9702,14 @@
      "count": 8
     },
     {
+     "question": "What is your notice period? (We are looking for candidates who can join within 30 days) *",
+     "count": 6
+    },
+    {
+     "question": "What is your current annual CTC range? (INR) *",
+     "count": 6
+    },
+    {
      "question": "Postal code / zip code*",
      "count": 6
     },
@@ -9704,14 +9720,6 @@
     {
      "question": "What is your desired compensation?",
      "count": 6
-    },
-    {
-     "question": "What is your notice period? (We are looking for candidates who can join within 30 days) *",
-     "count": 4
-    },
-    {
-     "question": "What is your current annual CTC range? (INR) *",
-     "count": 4
     },
     {
      "question": "Які маєш фінансові очікування, на яку суму орієнтуєшся? ($ в gross, тобто до сплати податків)",
@@ -9752,6 +9760,14 @@
     {
      "question": "Start date year*",
      "count": 4
+    },
+    {
+     "question": "Are you willing to relocate to Mumbai and work from office? *",
+     "count": 3
+    },
+    {
+     "question": "Is your notice period negotiable? *",
+     "count": 3
     },
     {
      "question": "Is your current Employer a Partner of Avaloq? Here is the list of our partners: https://www.avaloq.com/en/implementation#implementation-partners",
@@ -9800,25 +9816,17 @@
     {
      "question": "What type of contract or work arrangement are you looking for? Select all that apply.",
      "count": 2
-    },
-    {
-     "question": "What is your current work authorization status for the country or region of this opportunity?",
-     "count": 2
-    },
-    {
-     "question": "This position is based in our Bengaluru studio and requires on-site presence five days per week to support close collaboration, knowledge sharing, and the creative energy of our teams. Are you able and willing to work from our Bengaluru studio five days per week, including relocating to Bengaluru if",
-     "count": 2
     }
    ]
   },
   "divya": {
    "submitted": 200,
    "submitted_companies": 187,
-   "failed": 963,
+   "failed": 965,
    "reasons": {
-    "needs_answer": 487,
+    "needs_answer": 488,
     "captcha": 202,
-    "form_rejected": 141,
+    "form_rejected": 142,
     "error": 66,
     "unconfirmed": 44,
     "closed": 21,
@@ -11877,6 +11885,36 @@
     }
    ],
    "failures": [
+    {
+     "company": "Informa Group Plc.",
+     "title": "Full Stack Engineer",
+     "location": "Bengaluru, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-09 17:00:50",
+     "url": "https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "City* (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Informa Group Plc.",
+     "title": "Full Stack Engineer",
+     "location": "Bengaluru, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-09 16:45:37",
+     "url": "https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Medfar",
      "title": "Software Engineer",
@@ -17720,38 +17758,6 @@
       "Location (bot could not click/type it)"
      ],
      "company_later_succeeded": false
-    },
-    {
-     "company": "Atlan",
-     "title": "AI Native Builder - Frontend",
-     "location": "India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 08:11:50",
-     "url": "https://jobs.ashbyhq.com/atlan/dbb8cec5-f9b8-46af-bbbe-9638c5646638",
-     "source": "ashby",
-     "score": 78.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Location (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Vendavo",
-     "title": "Software Engineer",
-     "location": "Bengaluru, IN",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-25 14:38:14",
-     "url": "https://jobs.lever.co/vendavo/9c3db0bf-e8ab-4a33-9d2b-9a1539e01773",
-     "source": "lever",
-     "score": 55.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Do you have experience in the SaaS industry?* ✱"
-     ],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
@@ -19177,16 +19183,16 @@
      "count": 6
     },
     {
+     "question": "City*",
+     "count": 5
+    },
+    {
      "question": "What is your final bachelor CGPA? Please convert it to the 10-point scale (e.g. 9.2 / 10). If you haven't graduated yet, state your current CGPA.",
      "count": 5
     },
     {
      "question": "I acknowledge that I have read Rubrik’s Candidate Privacy Notice and understand that the information I submit as part of this application will be used in accordance with this policy.*",
      "count": 5
-    },
-    {
-     "question": "City*",
-     "count": 4
     },
     {
      "question": "Які маєш фінансові очікування, на яку суму орієнтуєшся? ($ в gross, тобто до сплати податків)",
