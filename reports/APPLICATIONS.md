@@ -1,10 +1,10 @@
 # AI Job Application Report
 
-**Report updated (UTC):** 2026-12-09 05:06:57
-**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-09 04:20:28
+**Report updated (UTC):** 2026-12-09 05:37:12
+**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-09 05:07:45
 **Companies applied to (all candidates):** 393
 **Applications submitted (page-confirmed):** 414
-**Total attempts logged:** 2557
+**Total attempts logged:** 2561
 
 > Only applications the job site itself confirmed are counted as done.
 > Every form value came from the candidate's own resume or their
@@ -14,8 +14,8 @@
 
 | Candidate | Companies done | Applications submitted | Total attempts | Not gone through | Dry runs |
 | --- | --- | --- | --- | --- | --- |
-| **Harshank Kanungo** | **201** | 214 | 1382 | 1152 | 10 |
-| **Divya Kanungo** | **192** | 200 | 1175 | 960 | 10 |
+| **Harshank Kanungo** | **201** | 214 | 1385 | 1155 | 10 |
+| **Divya Kanungo** | **192** | 200 | 1176 | 961 | 10 |
 
 ## Every company applied to - full details
 
@@ -419,10 +419,10 @@
 
 | Outcome | Count | Meaning |
 | --- | --- | --- |
-| [INCOMPLETE] FAILED_VALIDATION | 1421 | Form asked something we had no resume fact for - not submitted |
+| [INCOMPLETE] FAILED_VALIDATION | 1423 | Form asked something we had no resume fact for - not submitted |
 | [APPLIED] SUBMITTED | 414 | Application sent and confirmed by the company's site |
 | [CAPTCHA] CAPTCHA_BLOCKED | 387 | Form was filled but a captcha needs a human to clear it |
-| [ERROR] ERROR | 257 | Technical failure - not submitted |
+| [ERROR] ERROR | 259 | Technical failure - not submitted |
 | [CLOSED] CLOSED | 45 | Posting was closed by the time we opened it |
 | [DRY RUN] SKIPPED | 20 | Dry run - filled but deliberately not submitted |
 | [DUPLICATE] ALREADY_APPLIED | 11 | Company site says this candidate already applied |
@@ -448,7 +448,7 @@
 | Experience | 3 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2024) |
 
-### Companies done: 201 (220 applications out of 1382 attempts)
+### Companies done: 201 (220 applications out of 1385 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1111,7 +1111,7 @@
 - **Hitachi Solutions**: r Chennai, India AI Software Engineer Application submitted! Your application for AI Software Engineer at Hitachi Solutions India has been submitted successfully. You’ll receive a confirmation emai
 - **Sectigo**: u, India Technical Support Engineer II Application submitted! Your application for Technical Support Engineer II at Sectigo has been submitted successfully. You’ll receive a confirmation email short
 
-### Attempts that did not go through (1162)
+### Attempts that did not go through (1165)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2277,6 +2277,9 @@
 | 2026-12-08 23:15:33 | Tieto | Software Developer- 5G RAN L2- Tieto Tech Consulting ( m/f/d) | Bangalore, , India | [INCOMPLETE] FAILED_VALIDATION | step 2: required questions we have no resume fact or confirmed answer for: What specific technologies or tools are you proficient in?, Years of experience?, The | 11 | Upload profile image (photo/image upload - the resume PDF does not belong here), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), What specific technologies or tools are you proficient in? (could not set), Years of experience? (could not set) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/Tieto2/744000164547744) | missing-Tieto2.png |
 | 2026-12-09 04:14:43 | H&M Group | Software Engineer - Full Stack | Bangalore, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 30 | City* (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/HMGroup/744000166121559) | after-HMGroup-744000166121559.png |
 | 2026-12-09 04:20:12 | H&M Group | Software Engineer - Full Stack | Bangalore, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 30 | City* (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/HMGroup/744000166121559) | after-HMGroup-744000166121559.png |
+| 2026-12-08 19:16:57 | SAP IT Business Systeme | AI Backend Engineer | Bangalore, , India | [ERROR] ERROR | no form fields found on the apply page (form on main page) | 0 | - | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165676359) | noform-SAPITBusinessSysteme.png |
+| 2026-12-08 19:32:09 | SAP IT Business Systeme | Platform Engineering Expert | Bangalore, , India | [ERROR] ERROR | could not load https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165619900 | 0 | - | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165619900) | loadfail-SAPITBusinessSysteme.png |
+| 2026-12-09 05:07:40 | H&M Group | Software Engineer - Full Stack | Bangalore, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 31 | Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Description (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/HMGroup/744000166121559) | after-HMGroup-744000166121559.png |
 
 ### Companies touched for this candidate
 
@@ -2293,12 +2296,12 @@
 | Cursor (Anysphere) | ashby | no | 14 | 0 | not yet |
 | Smart Working Solutions | lever | no | 14 | 0 | not yet |
 | OpenGov | ashby | no | 13 | 1 | DONE |
+| SAP IT Business Systeme | smartrecruiters | no | 13 | 0 | not yet |
 | Secfix | ashby | no | 12 | 0 | not yet |
 | Mactores | lever | no | 12 | 0 | not yet |
 | Mercor | ashby | no | 11 | 1 | DONE |
 | ION Group | lever | no | 11 | 0 | not yet |
 | NielsenIQ | smartrecruiters | no | 11 | 0 | not yet |
-| SAP IT Business Systeme | smartrecruiters | no | 11 | 0 | not yet |
 | Alan | ashby | no | 10 | 1 | DONE |
 | SignalFire | ashby | no | 10 | 0 | not yet |
 | Turnkey | ashby | no | 10 | 0 | not yet |
@@ -2378,6 +2381,7 @@
 | Fastjobs.io | smartrecruiters | no | 4 | 1 | DONE |
 | NECSWS | smartrecruiters | no | 4 | 0 | not yet |
 | LinkedIn | smartrecruiters | no | 4 | 0 | not yet |
+| H&M Group | smartrecruiters | no | 4 | 0 | not yet |
 | Medfar | smartrecruiters | no | 4 | 0 | not yet |
 | Coface | smartrecruiters | no | 4 | 0 | not yet |
 | Dust | ashby | no | 3 | 0 | not yet |
@@ -2419,7 +2423,6 @@
 | KITS Pvt Ltd | smartrecruiters | no | 3 | 0 | not yet |
 | R.S.Consultants | smartrecruiters | no | 3 | 1 | DONE |
 | Smiths Group | smartrecruiters | no | 3 | 1 | DONE |
-| H&M Group | smartrecruiters | no | 3 | 0 | not yet |
 | HAMMOQ | smartrecruiters | no | 3 | 0 | not yet |
 | QAD, Inc. | smartrecruiters | no | 3 | 1 | DONE |
 | MicroStrategy | smartrecruiters | no | 3 | 1 | DONE |
@@ -2720,7 +2723,7 @@
 | Experience | 1 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2026) |
 
-### Companies done: 192 (205 applications out of 1175 attempts)
+### Companies done: 192 (205 applications out of 1176 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3341,7 +3344,7 @@
 - **MicroStrategy**: Engineer I Pune, India AI Engineer I Application submitted! Your application for AI Engineer I at MicroStrategy India has been submitted successfully. You’ll receive a confirmation email shortly.
 - **Hitachi Solutions**: r Chennai, India AI Software Engineer Application submitted! Your application for AI Software Engineer at Hitachi Solutions India has been submitted successfully. You’ll receive a confirmation emai
 
-### Attempts that did not go through (970)
+### Attempts that did not go through (971)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4315,6 +4318,7 @@
 | 2026-12-08 23:01:15 | Tieto | Software Developer- 5G RAN L2- Tieto Tech Consulting ( m/f/d) | Bangalore, , India | [INCOMPLETE] FAILED_VALIDATION | step 2: required questions we have no resume fact or confirmed answer for: What specific technologies or tools are you proficient in?, Years of experience?, The | 11 | Upload profile image (photo/image upload - the resume PDF does not belong here), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), What specific technologies or tools are you proficient in? (could not set), Years of experience? (could not set) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Tieto2/744000164547744) | missing-Tieto2.png |
 | 2026-12-09 04:14:53 | H&M Group | Software Engineer - Full Stack | Bangalore, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 30 | City* (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/HMGroup/744000166121559) | after-HMGroup-744000166121559.png |
 | 2026-12-09 04:20:28 | H&M Group | Software Engineer - Full Stack | Bangalore, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 30 | City* (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/HMGroup/744000166121559) | after-HMGroup-744000166121559.png |
+| 2026-12-09 05:07:45 | H&M Group | Software Engineer - Full Stack | Bangalore, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 31 | Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Description (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/HMGroup/744000166121559) | after-HMGroup-744000166121559.png |
 
 ### Companies touched for this candidate
 
@@ -4407,6 +4411,7 @@
 | Fastjobs.io | smartrecruiters | no | 4 | 1 | DONE |
 | NECSWS | smartrecruiters | no | 4 | 0 | not yet |
 | LinkedIn | smartrecruiters | no | 4 | 0 | not yet |
+| H&M Group | smartrecruiters | no | 4 | 0 | not yet |
 | HAMMOQ | smartrecruiters | no | 4 | 1 | DONE |
 | Medfar | smartrecruiters | no | 4 | 0 | not yet |
 | Coface | smartrecruiters | no | 4 | 0 | not yet |
@@ -4451,7 +4456,6 @@
 | Poncho Hospitality Pvt. Ltd. | recruitee | no | 3 | 0 | not yet |
 | R.S.Consultants | smartrecruiters | no | 3 | 1 | DONE |
 | Smiths Group | smartrecruiters | no | 3 | 1 | DONE |
-| H&M Group | smartrecruiters | no | 3 | 0 | not yet |
 | QAD, Inc. | smartrecruiters | no | 3 | 1 | DONE |
 | MicroStrategy | smartrecruiters | no | 3 | 1 | DONE |
 | Sia | smartrecruiters | no | 3 | 1 | DONE |
