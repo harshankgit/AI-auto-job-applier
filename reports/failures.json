@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-09 13:08:26",
+ "generated_at": "2026-12-09 14:09:24",
  "candidates": {
   "harshank": {
    "submitted": 214,
    "submitted_companies": 195,
-   "failed": 1155,
+   "failed": 1156,
    "reasons": {
-    "needs_answer": 600,
+    "needs_answer": 601,
     "form_rejected": 196,
     "captcha": 185,
     "error": 100,
@@ -2217,6 +2217,26 @@
     }
    ],
    "failures": [
+    {
+     "company": "SignalFire",
+     "title": "Forward Deployed Engineer (FDE) - VC Backed Startups",
+     "location": "Remote - No Preference",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-09 13:36:36",
+     "url": "https://jobs.ashbyhq.com/SignalFire/ecfd70ab-44a8-4e78-a7ae-5a4efe187e4d",
+     "source": "ashby",
+     "score": 62.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "Which industries are you interested in? - Consumer",
+      "Which industries are you interested in? - Cyber",
+      "Which industries are you interested in? - Enterprise SaaS",
+      "Which industries are you interested in? - FinTech",
+      "Which industries are you interested in? - Health and PharmaTech"
+     ],
+     "company_later_succeeded": false
+    },
     {
      "company": "H&M Group",
      "title": "Software Engineer - Full Stack",
@@ -8244,20 +8264,6 @@
      "why": "The form refused the submission because a required field was still empty.",
      "blocking": [],
      "company_later_succeeded": true
-    },
-    {
-     "company": "ElevenLabs",
-     "title": "Full-Stack Engineer (Backend Leaning) - Payments Engineering",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 10:41:32",
-     "url": "https://jobs.ashbyhq.com/ElevenLabs/e4e0450f-d139-4f8e-b210-2f326a680d90",
-     "source": "ashby",
-     "score": 69.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
@@ -8353,17 +8359,8 @@
      "maybe_not_eligible": false
     },
     {
-     "question": "Education History",
-     "count": 10,
-     "companies": [
-      "Applied"
-     ],
-     "learned": false,
-     "maybe_not_eligible": false
-    },
-    {
      "question": "Which industries are you interested in? - Consumer",
-     "count": 10,
+     "count": 11,
      "companies": [
       "SignalFire"
      ],
@@ -8372,7 +8369,7 @@
     },
     {
      "question": "Which industries are you interested in? - Cyber",
-     "count": 10,
+     "count": 11,
      "companies": [
       "SignalFire"
      ],
@@ -8381,9 +8378,18 @@
     },
     {
      "question": "Which industries are you interested in? - Enterprise SaaS",
-     "count": 10,
+     "count": 11,
      "companies": [
       "SignalFire"
+     ],
+     "learned": false,
+     "maybe_not_eligible": false
+    },
+    {
+     "question": "Education History",
+     "count": 10,
+     "companies": [
+      "Applied"
      ],
      "learned": false,
      "maybe_not_eligible": false
@@ -8410,17 +8416,8 @@
      "maybe_not_eligible": false
     },
     {
-     "question": "Cover Letter",
-     "count": 8,
-     "companies": [
-      "Reteam"
-     ],
-     "learned": false,
-     "maybe_not_eligible": false
-    },
-    {
      "question": "Which industries are you interested in? - FinTech",
-     "count": 8,
+     "count": 9,
      "companies": [
       "SignalFire"
      ],
@@ -8429,9 +8426,18 @@
     },
     {
      "question": "Which industries are you interested in? - Health and PharmaTech",
-     "count": 8,
+     "count": 9,
      "companies": [
       "SignalFire"
+     ],
+     "learned": false,
+     "maybe_not_eligible": false
+    },
+    {
+     "question": "Cover Letter",
+     "count": 8,
+     "companies": [
+      "Reteam"
      ],
      "learned": false,
      "maybe_not_eligible": false

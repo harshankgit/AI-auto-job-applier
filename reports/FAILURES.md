@@ -1,14 +1,14 @@
 # Why applications failed
 
-_Generated 2026-12-09 13:08:26_
+_Generated 2026-12-09 14:09:24_
 
 ## Harshank
 
-Submitted: **214** (195 companies) | Failed: **1155**
+Submitted: **214** (195 companies) | Failed: **1156**
 
 | Reason | Count |
 |---|---|
-| Needs an answer from you | 600 |
+| Needs an answer from you | 601 |
 | Form rejected | 196 |
 | Captcha | 185 |
 | Page error | 100 |
@@ -26,15 +26,15 @@ Submitted: **214** (195 companies) | Failed: **1155**
 - (12x) Contact Phone Number - NETGEAR -> answered (saved privately)
 - (12x) question - Rodeo FX, Dr Reddy's Laboratories Limited, Avaloq, Endava
 - (11x) Current Location: - OpenGov -> answered (saved privately)
+- (11x) Which industries are you interested in? - Consumer - SignalFire
+- (11x) Which industries are you interested in? - Cyber - SignalFire
+- (11x) Which industries are you interested in? - Enterprise SaaS - SignalFire
 - (10x) Education History - Applied
-- (10x) Which industries are you interested in? - Consumer - SignalFire
-- (10x) Which industries are you interested in? - Cyber - SignalFire
-- (10x) Which industries are you interested in? - Enterprise SaaS - SignalFire
 - (9x) Title* - Razorpay Software Private Limited, AiDASH, Inc., IMC Trading, Coinbase -> answered (saved privately)
 - (9x) University Name ✱ - ION Group -> answered (saved privately)
+- (9x) Which industries are you interested in? - FinTech - SignalFire
+- (9x) Which industries are you interested in? - Health and PharmaTech - SignalFire
 - (8x) Cover Letter - Reteam
-- (8x) Which industries are you interested in? - FinTech - SignalFire
-- (8x) Which industries are you interested in? - Health and PharmaTech - SignalFire
 - (6x) Are you on location (BLR) or willing to move? - Rox Data Corp -> answered (saved privately)
 - (6x) Please check any of the boxes that describe your skill set: - Experience building AI agents - Crux
 - (6x) Please check any of the boxes that describe your skill set: - Experience building engineering teams from 0 to 1 - Crux
