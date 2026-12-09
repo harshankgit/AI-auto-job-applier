@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-09 14:09:24",
+ "generated_at": "2026-12-09 14:39:27",
  "candidates": {
   "harshank": {
    "submitted": 214,
    "submitted_companies": 195,
-   "failed": 1156,
+   "failed": 1157,
    "reasons": {
-    "needs_answer": 601,
+    "needs_answer": 602,
     "form_rejected": 196,
     "captcha": 185,
     "error": 100,
@@ -2217,6 +2217,22 @@
     }
    ],
    "failures": [
+    {
+     "company": "Secfix",
+     "title": "Backend Engineer – GTM Engineering (Fresh grad, India)",
+     "location": "Remote - India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-09 14:11:38",
+     "url": "https://jobs.ashbyhq.com/secfix/583140f4-b26c-47b4-a9be-c7a88dc3c0f5",
+     "source": "ashby",
+     "score": 69.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "What is your final bachelor CGPA? Please convert it to the 10-point scale (e.g. 9.2 / 10). If you haven't graduated yet, state your current CGPA. (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
     {
      "company": "SignalFire",
      "title": "Forward Deployed Engineer (FDE) - VC Backed Startups",
@@ -8250,20 +8266,6 @@
       "Please respond truthfully. How much hands-on experience do you have with MCP servers (such as GitHub MCP Server) and agent-based workflow automation? ✱ (bot could not click/type it)"
      ],
      "company_later_succeeded": false
-    },
-    {
-     "company": "PAR Technology",
-     "title": "Software Engineer II-Golang",
-     "location": "Gurugram",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 10:42:35",
-     "url": "https://jobs.ashbyhq.com/PAR%20Technology/0cc4109c-dfe0-44f9-9191-d2ed723a409c",
-     "source": "ashby",
-     "score": 70.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": true
     }
    ],
    "questions": [
@@ -9679,7 +9681,7 @@
     },
     {
      "question": "What is your final bachelor CGPA? Please convert it to the 10-point scale (e.g. 9.2 / 10). If you haven't graduated yet, state your current CGPA.",
-     "count": 8
+     "count": 9
     },
     {
      "question": "Location (City)*",
@@ -9806,9 +9808,9 @@
   "divya": {
    "submitted": 200,
    "submitted_companies": 187,
-   "failed": 961,
+   "failed": 962,
    "reasons": {
-    "needs_answer": 485,
+    "needs_answer": 486,
     "captcha": 202,
     "form_rejected": 141,
     "error": 66,
@@ -11869,6 +11871,22 @@
     }
    ],
    "failures": [
+    {
+     "company": "Medfar",
+     "title": "Software Engineer",
+     "location": "Visakhapatnam, Andhra Pradesh, India (Remote)",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-09 14:15:21",
+     "url": "https://jobs.smartrecruiters.com/MEDFAR/744000157988585",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "Postal code / zip code* (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
     {
      "company": "H&M Group",
      "title": "Software Engineer - Full Stack",
@@ -17728,22 +17746,6 @@
       "Do you have experience in the SaaS industry?* ✱"
      ],
      "company_later_succeeded": false
-    },
-    {
-     "company": "SPAN",
-     "title": "Backend Engineer",
-     "location": "Bengaluru",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-25 11:52:07",
-     "url": "https://jobs.ashbyhq.com/span/67453505-6717-4eb4-aad7-791470a01198",
-     "source": "ashby",
-     "score": 65.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Are you currently living in Bengaluru?"
-     ],
-     "company_later_succeeded": true
     }
    ],
    "questions": [
@@ -19165,16 +19167,16 @@
      "count": 6
     },
     {
+     "question": "Postal code / zip code*",
+     "count": 5
+    },
+    {
      "question": "What is your final bachelor CGPA? Please convert it to the 10-point scale (e.g. 9.2 / 10). If you haven't graduated yet, state your current CGPA.",
      "count": 5
     },
     {
      "question": "I acknowledge that I have read Rubrik’s Candidate Privacy Notice and understand that the information I submit as part of this application will be used in accordance with this policy.*",
      "count": 5
-    },
-    {
-     "question": "Postal code / zip code*",
-     "count": 4
     },
     {
      "question": "City*",
