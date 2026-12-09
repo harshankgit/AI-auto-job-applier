@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-09 15:39:41",
+ "generated_at": "2026-12-09 16:09:49",
  "candidates": {
   "harshank": {
    "submitted": 214,
    "submitted_companies": 195,
-   "failed": 1158,
+   "failed": 1159,
    "reasons": {
-    "needs_answer": 603,
+    "needs_answer": 604,
     "form_rejected": 196,
     "captcha": 185,
     "error": 100,
@@ -2217,6 +2217,22 @@
     }
    ],
    "failures": [
+    {
+     "company": "Medfar",
+     "title": "Software Engineer",
+     "location": "Visakhapatnam, Andhra Pradesh, India (Remote)",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-09 16:07:01",
+     "url": "https://jobs.smartrecruiters.com/MEDFAR/744000157988585",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "Postal code / zip code* (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
     {
      "company": "SignalFire",
      "title": "Forward Deployed Engineer (FDE) - VC Backed Startups",
@@ -8256,20 +8272,6 @@
       "What are your fixed salary expectations? (bot could not click/type it)"
      ],
      "company_later_succeeded": true
-    },
-    {
-     "company": "PAR Technology",
-     "title": "Software Engineer II-Golang",
-     "location": "Gurugram",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 10:50:47",
-     "url": "https://jobs.ashbyhq.com/PAR%20Technology/0cc4109c-dfe0-44f9-9191-d2ed723a409c",
-     "source": "ashby",
-     "score": 70.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": true
     }
    ],
    "questions": [
@@ -9701,7 +9703,7 @@
     },
     {
      "question": "Postal code / zip code*",
-     "count": 4
+     "count": 5
     },
     {
      "question": "What is your notice period? (We are looking for candidates who can join within 30 days) *",
