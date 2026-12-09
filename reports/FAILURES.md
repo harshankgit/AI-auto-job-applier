@@ -1,14 +1,14 @@
 # Why applications failed
 
-_Generated 2026-12-09 14:39:27_
+_Generated 2026-12-09 15:09:34_
 
 ## Harshank
 
-Submitted: **214** (195 companies) | Failed: **1157**
+Submitted: **214** (195 companies) | Failed: **1158**
 
 | Reason | Count |
 |---|---|
-| Needs an answer from you | 602 |
+| Needs an answer from you | 603 |
 | Form rejected | 196 |
 | Captcha | 185 |
 | Page error | 100 |
@@ -24,16 +24,16 @@ Submitted: **214** (195 companies) | Failed: **1157**
 - (15x) Phone - Horizon3 AI, Talkiatry, Ramp, Quora -> answered (saved privately)
 - (14x) What is your notice period? - SurveyMonkey -> answered (saved privately)
 - (12x) Contact Phone Number - NETGEAR -> answered (saved privately)
+- (12x) Which industries are you interested in? - Consumer - SignalFire
+- (12x) Which industries are you interested in? - Cyber - SignalFire
+- (12x) Which industries are you interested in? - Enterprise SaaS - SignalFire
 - (12x) question - Rodeo FX, Dr Reddy's Laboratories Limited, Avaloq, Endava
 - (11x) Current Location: - OpenGov -> answered (saved privately)
-- (11x) Which industries are you interested in? - Consumer - SignalFire
-- (11x) Which industries are you interested in? - Cyber - SignalFire
-- (11x) Which industries are you interested in? - Enterprise SaaS - SignalFire
 - (10x) Education History - Applied
+- (10x) Which industries are you interested in? - FinTech - SignalFire
+- (10x) Which industries are you interested in? - Health and PharmaTech - SignalFire
 - (9x) Title* - Razorpay Software Private Limited, AiDASH, Inc., IMC Trading, Coinbase -> answered (saved privately)
 - (9x) University Name ✱ - ION Group -> answered (saved privately)
-- (9x) Which industries are you interested in? - FinTech - SignalFire
-- (9x) Which industries are you interested in? - Health and PharmaTech - SignalFire
 - (8x) Cover Letter - Reteam
 - (6x) Are you on location (BLR) or willing to move? - Rox Data Corp -> answered (saved privately)
 - (6x) Please check any of the boxes that describe your skill set: - Experience building AI agents - Crux
@@ -61,11 +61,11 @@ Submitted: **214** (195 companies) | Failed: **1157**
 
 ## Divya
 
-Submitted: **200** (187 companies) | Failed: **962**
+Submitted: **200** (187 companies) | Failed: **963**
 
 | Reason | Count |
 |---|---|
-| Needs an answer from you | 486 |
+| Needs an answer from you | 487 |
 | Captcha | 202 |
 | Form rejected | 141 |
 | Page error | 66 |
