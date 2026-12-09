@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-09 19:41:13",
+ "generated_at": "2026-12-09 20:11:17",
  "candidates": {
   "harshank": {
    "submitted": 214,
    "submitted_companies": 195,
-   "failed": 1162,
+   "failed": 1163,
    "reasons": {
     "needs_answer": 607,
-    "form_rejected": 196,
+    "form_rejected": 197,
     "captcha": 185,
     "error": 100,
     "unconfirmed": 49,
@@ -2217,6 +2217,20 @@
     }
    ],
    "failures": [
+    {
+     "company": "Informa Group Plc.",
+     "title": "Full Stack Engineer",
+     "location": "Bengaluru, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-09 20:10:36",
+     "url": "https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "CLANX",
      "title": "Conversational AI Engineer - Mumbai",
@@ -8262,22 +8276,6 @@
      "why": "Required questions that are not in the resume - answer them below once.",
      "blocking": [
       "Please respond truthfully. How much hands-on experience do you have with MCP servers (such as GitHub MCP Server) and agent-based workflow automation? ✱ (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "ElevenLabs",
-     "title": "Full-Stack Engineer - Creative Agents ",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 10:53:29",
-     "url": "https://jobs.ashbyhq.com/ElevenLabs/35813150-a851-4821-b732-a037b4e6c4fe",
-     "source": "ashby",
-     "score": 72.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Location (bot could not click/type it)"
      ],
      "company_later_succeeded": false
     }
