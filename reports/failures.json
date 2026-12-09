@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-09 16:09:49",
+ "generated_at": "2026-12-09 16:39:56",
  "candidates": {
   "harshank": {
    "submitted": 214,
    "submitted_companies": 195,
-   "failed": 1159,
+   "failed": 1160,
    "reasons": {
-    "needs_answer": 604,
+    "needs_answer": 605,
     "form_rejected": 196,
     "captcha": 185,
     "error": 100,
@@ -2217,6 +2217,22 @@
     }
    ],
    "failures": [
+    {
+     "company": "Medfar",
+     "title": "Software Engineer",
+     "location": "Visakhapatnam, Andhra Pradesh, India (Remote)",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-09 16:11:21",
+     "url": "https://jobs.smartrecruiters.com/MEDFAR/744000157988585",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "Postal code / zip code* (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
     {
      "company": "Medfar",
      "title": "Software Engineer",
@@ -8256,22 +8272,6 @@
      "why": "The form refused the submission because a required field was still empty.",
      "blocking": [],
      "company_later_succeeded": true
-    },
-    {
-     "company": "SurveyMonkey",
-     "title": "Software Engineer II - Full Stack",
-     "location": "Bengaluru",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 10:51:29",
-     "url": "https://jobs.ashbyhq.com/surveymonkey/ef79b729-ceb3-4725-ab3c-1314c55c1cb2",
-     "source": "ashby",
-     "score": 84.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "What are your fixed salary expectations? (bot could not click/type it)"
-     ],
-     "company_later_succeeded": true
     }
    ],
    "questions": [
@@ -9694,16 +9694,16 @@
      "count": 8
     },
     {
+     "question": "Postal code / zip code*",
+     "count": 6
+    },
+    {
      "question": "In Avaloq we are proud to have colleagues from over 70 different nationalities working with us as Avaloqers. We would love if you would let us know what nationality/nationalities you are by selecting from the list below:",
      "count": 6
     },
     {
      "question": "What is your desired compensation?",
      "count": 6
-    },
-    {
-     "question": "Postal code / zip code*",
-     "count": 5
     },
     {
      "question": "What is your notice period? (We are looking for candidates who can join within 30 days) *",
