@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-09 20:41:19",
+ "generated_at": "2026-12-09 21:11:22",
  "candidates": {
   "harshank": {
    "submitted": 214,
    "submitted_companies": 195,
-   "failed": 1163,
+   "failed": 1164,
    "reasons": {
     "needs_answer": 607,
-    "form_rejected": 197,
+    "form_rejected": 198,
     "captcha": 185,
     "error": 100,
     "unconfirmed": 49,
@@ -2217,6 +2217,20 @@
     }
    ],
    "failures": [
+    {
+     "company": "Informa Group Plc.",
+     "title": "Full Stack Engineer",
+     "location": "Bengaluru, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-09 20:46:07",
+     "url": "https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Informa Group Plc.",
      "title": "Full Stack Engineer",
@@ -8260,22 +8274,6 @@
      "why": "Required questions that are not in the resume - answer them below once.",
      "blocking": [
       "Location (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Smart Working Solutions",
-     "title": "AI Trainer - Software Engineering (Remote, Full-Time) [MV001]",
-     "location": "India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 10:56:18",
-     "url": "https://jobs.lever.co/smart-working-solutions/b54f0d60-9226-4292-b0a3-9caec516a2fd",
-     "source": "lever",
-     "score": 63.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Please respond truthfully. How much hands-on experience do you have with MCP servers (such as GitHub MCP Server) and agent-based workflow automation? ✱ (bot could not click/type it)"
      ],
      "company_later_succeeded": false
     }
