@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-10 13:20:53",
+ "generated_at": "2026-12-10 13:51:08",
  "candidates": {
   "harshank": {
    "submitted": 215,
    "submitted_companies": 196,
-   "failed": 1170,
+   "failed": 1172,
    "reasons": {
-    "needs_answer": 607,
+    "needs_answer": 609,
     "form_rejected": 204,
     "captcha": 185,
     "error": 100,
@@ -2227,6 +2227,42 @@
     }
    ],
    "failures": [
+    {
+     "company": "LinkedIn",
+     "title": "Software Engineer- Integration Engineer",
+     "location": "Bengaluru, KA, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-10 13:32:19",
+     "url": "https://jobs.smartrecruiters.com/LinkedIn3/744000166442369",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "question",
+      "Do you currently or have you previously worked at LinkedIn or Microsoft in any capacity? (Select all that apply) (bot could not click/type it)",
+      "If you currently or previously worked at LinkedIn or Microsoft, please select the company and employment type. (Select all that apply) (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "LinkedIn",
+     "title": "Software Engineer- Integration Engineer",
+     "location": "Bengaluru, KA, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-10 13:23:51",
+     "url": "https://jobs.smartrecruiters.com/LinkedIn3/744000166442369",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "question",
+      "Do you currently or have you previously worked at LinkedIn or Microsoft in any capacity? (Select all that apply) (bot could not click/type it)",
+      "If you currently or previously worked at LinkedIn or Microsoft, please select the company and employment type. (Select all that apply) (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
     {
      "company": "NielsenIQ",
      "title": "Software Engineer (Core Python, PLSQL)",
@@ -8248,38 +8284,6 @@
      "why": "The form refused the submission because a required field was still empty.",
      "blocking": [],
      "company_later_succeeded": true
-    },
-    {
-     "company": "ElevenLabs",
-     "title": "Full-Stack Engineer - Ads Engine",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 11:13:24",
-     "url": "https://jobs.ashbyhq.com/ElevenLabs/3abf96ca-2937-4290-9d23-5208aece08b2",
-     "source": "ashby",
-     "score": 68.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Location (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "ElevenLabs",
-     "title": "Full-Stack Engineer - ElevenMusic",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 11:13:04",
-     "url": "https://jobs.ashbyhq.com/ElevenLabs/0547cf3a-856f-4db2-8307-73db634c4096",
-     "source": "ashby",
-     "score": 69.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Location (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
@@ -8345,6 +8349,19 @@
      "maybe_not_eligible": false
     },
     {
+     "question": "question",
+     "count": 14,
+     "companies": [
+      "LinkedIn",
+      "Rodeo FX",
+      "Dr Reddy's Laboratories Limited",
+      "Avaloq",
+      "Endava"
+     ],
+     "learned": false,
+     "maybe_not_eligible": false
+    },
+    {
      "question": "Contact Phone Number",
      "count": 12,
      "companies": [
@@ -8376,18 +8393,6 @@
      "count": 12,
      "companies": [
       "SignalFire"
-     ],
-     "learned": false,
-     "maybe_not_eligible": false
-    },
-    {
-     "question": "question",
-     "count": 12,
-     "companies": [
-      "Rodeo FX",
-      "Dr Reddy's Laboratories Limited",
-      "Avaloq",
-      "Endava"
      ],
      "learned": false,
      "maybe_not_eligible": false
@@ -9722,6 +9727,14 @@
      "count": 6
     },
     {
+     "question": "Do you currently or have you previously worked at LinkedIn or Microsoft in any capacity? (Select all that apply)",
+     "count": 4
+    },
+    {
+     "question": "If you currently or previously worked at LinkedIn or Microsoft, please select the company and employment type. (Select all that apply)",
+     "count": 4
+    },
+    {
      "question": "Які маєш фінансові очікування, на яку суму орієнтуєшся? ($ в gross, тобто до сплати податків)",
      "count": 4
     },
@@ -9808,23 +9821,15 @@
     {
      "question": "Years of experience?",
      "count": 2
-    },
-    {
-     "question": "The following question helps us gain statistical insight of the diversity of our applicants. Your answer is fully anonymous and not visible to the hiring team.",
-     "count": 2
-    },
-    {
-     "question": "What type of contract or work arrangement are you looking for? Select all that apply.",
-     "count": 2
     }
    ]
   },
   "divya": {
    "submitted": 201,
    "submitted_companies": 188,
-   "failed": 972,
+   "failed": 973,
    "reasons": {
-    "needs_answer": 489,
+    "needs_answer": 490,
     "captcha": 202,
     "form_rejected": 148,
     "error": 66,
@@ -11895,6 +11900,24 @@
     }
    ],
    "failures": [
+    {
+     "company": "LinkedIn",
+     "title": "Software Engineer- Integration Engineer",
+     "location": "Bengaluru, KA, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-10 13:27:49",
+     "url": "https://jobs.smartrecruiters.com/LinkedIn3/744000166442369",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "question",
+      "Do you currently or have you previously worked at LinkedIn or Microsoft in any capacity? (Select all that apply) (bot could not click/type it)",
+      "If you currently or previously worked at LinkedIn or Microsoft, please select the company and employment type. (Select all that apply) (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
     {
      "company": "LinkedIn",
      "title": "Software Engineer- Integration Engineer",
@@ -17742,22 +17765,6 @@
      "why": "The job was already closed when the bot opened it.",
      "blocking": [],
      "company_later_succeeded": false
-    },
-    {
-     "company": "Rox Data Corp",
-     "title": "Backend Platform Engineer (BLR)",
-     "location": "Bengaluru",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 09:07:15",
-     "url": "https://jobs.ashbyhq.com/Rox-Data-Corp/6e6b44f9-8bc2-4dfa-9432-5a0d2931a113",
-     "source": "ashby",
-     "score": 69.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Are you on location (BLR) or willing to move?"
-     ],
-     "company_later_succeeded": true
     }
    ],
    "questions": [
@@ -17816,7 +17823,7 @@
     },
     {
      "question": "question",
-     "count": 13,
+     "count": 14,
      "companies": [
       "LinkedIn",
       "Rodeo FX",
@@ -19236,6 +19243,14 @@
      "count": 4
     },
     {
+     "question": "Do you currently or have you previously worked at LinkedIn or Microsoft in any capacity? (Select all that apply)",
+     "count": 3
+    },
+    {
+     "question": "If you currently or previously worked at LinkedIn or Microsoft, please select the company and employment type. (Select all that apply)",
+     "count": 3
+    },
+    {
      "question": "Are you currently serving your notice?",
      "count": 3
     },
@@ -19254,14 +19269,6 @@
     {
      "question": "Phone*",
      "count": 3
-    },
-    {
-     "question": "Do you currently or have you previously worked at LinkedIn or Microsoft in any capacity? (Select all that apply)",
-     "count": 2
-    },
-    {
-     "question": "If you currently or previously worked at LinkedIn or Microsoft, please select the company and employment type. (Select all that apply)",
-     "count": 2
     },
     {
      "question": "What specific technologies or tools are you proficient in?",

@@ -1,14 +1,14 @@
 # Why applications failed
 
-_Generated 2026-12-10 13:20:53_
+_Generated 2026-12-10 13:51:08_
 
 ## Harshank
 
-Submitted: **215** (196 companies) | Failed: **1170**
+Submitted: **215** (196 companies) | Failed: **1172**
 
 | Reason | Count |
 |---|---|
-| Needs an answer from you | 607 |
+| Needs an answer from you | 609 |
 | Form rejected | 204 |
 | Captcha | 185 |
 | Page error | 100 |
@@ -23,11 +23,11 @@ Submitted: **215** (196 companies) | Failed: **1170**
 - (20x) What is your current notice period? - ElevenLabs -> answered (saved privately)
 - (15x) Phone - Horizon3 AI, Talkiatry, Ramp, Quora -> answered (saved privately)
 - (14x) What is your notice period? - SurveyMonkey -> answered (saved privately)
+- (14x) question - LinkedIn, Rodeo FX, Dr Reddy's Laboratories Limited, Avaloq
 - (12x) Contact Phone Number - NETGEAR -> answered (saved privately)
 - (12x) Which industries are you interested in? - Consumer - SignalFire
 - (12x) Which industries are you interested in? - Cyber - SignalFire
 - (12x) Which industries are you interested in? - Enterprise SaaS - SignalFire
-- (12x) question - Rodeo FX, Dr Reddy's Laboratories Limited, Avaloq, Endava
 - (11x) Current Location: - OpenGov -> answered (saved privately)
 - (10x) Education History - Applied
 - (10x) Which industries are you interested in? - FinTech - SignalFire
@@ -61,11 +61,11 @@ Submitted: **215** (196 companies) | Failed: **1170**
 
 ## Divya
 
-Submitted: **201** (188 companies) | Failed: **972**
+Submitted: **201** (188 companies) | Failed: **973**
 
 | Reason | Count |
 |---|---|
-| Needs an answer from you | 489 |
+| Needs an answer from you | 490 |
 | Captcha | 202 |
 | Form rejected | 148 |
 | Page error | 66 |
@@ -79,7 +79,7 @@ Submitted: **201** (188 companies) | Failed: **972**
 - (21x) Yes - Onit, Inc., Cin7, Entrata, Portcast
 - (20x) Phone - Horizon3 AI, Talkiatry, Ramp, Quora -> answered (saved privately)
 - (15x) Phone number - Handshake, PAR Technology, Virta Health, The Job Sauce -> answered (saved privately)
-- (13x) question - LinkedIn, Rodeo FX, Dr Reddy's Laboratories Limited, Avaloq
+- (14x) question - LinkedIn, Rodeo FX, Dr Reddy's Laboratories Limited, Avaloq
 - (12x) Contact Phone Number - NETGEAR -> answered (saved privately)
 - (11x) Are you on location (BLR) or willing to move? - Rox Data Corp -> answered (saved privately)
 - (11x) University Name ✱ - ION Group -> answered (saved privately)
