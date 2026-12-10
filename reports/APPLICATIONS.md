@@ -1,10 +1,10 @@
 # AI Job Application Report
 
-**Report updated (UTC):** 2026-12-10 13:51:08
-**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-10 13:32:19
+**Report updated (UTC):** 2026-12-10 14:21:07
+**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-10 14:00:50
 **Companies applied to (all candidates):** 395
 **Applications submitted (page-confirmed):** 416
-**Total attempts logged:** 2592
+**Total attempts logged:** 2596
 
 > Only applications the job site itself confirmed are counted as done.
 > Every form value came from the candidate's own resume or their
@@ -14,8 +14,8 @@
 
 | Candidate | Companies done | Applications submitted | Total attempts | Not gone through | Dry runs |
 | --- | --- | --- | --- | --- | --- |
-| **Harshank Kanungo** | **202** | 215 | 1403 | 1172 | 10 |
-| **Divya Kanungo** | **193** | 201 | 1189 | 973 | 10 |
+| **Harshank Kanungo** | **202** | 215 | 1405 | 1174 | 10 |
+| **Divya Kanungo** | **193** | 201 | 1191 | 975 | 10 |
 
 ## Every company applied to - full details
 
@@ -421,7 +421,7 @@
 
 | Outcome | Count | Meaning |
 | --- | --- | --- |
-| [INCOMPLETE] FAILED_VALIDATION | 1452 | Form asked something we had no resume fact for - not submitted |
+| [INCOMPLETE] FAILED_VALIDATION | 1456 | Form asked something we had no resume fact for - not submitted |
 | [APPLIED] SUBMITTED | 416 | Application sent and confirmed by the company's site |
 | [CAPTCHA] CAPTCHA_BLOCKED | 387 | Form was filled but a captcha needs a human to clear it |
 | [ERROR] ERROR | 259 | Technical failure - not submitted |
@@ -450,7 +450,7 @@
 | Experience | 3 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2024) |
 
-### Companies done: 202 (221 applications out of 1403 attempts)
+### Companies done: 202 (221 applications out of 1405 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1116,7 +1116,7 @@
 - **Sectigo**: u, India Technical Support Engineer II Application submitted! Your application for Technical Support Engineer II at Sectigo has been submitted successfully. You’ll receive a confirmation email short
 - **IFS**: orward Deployed AI Engineer - IFS Loops Application submitted! Your application for Forward Deployed AI Engineer - IFS Loops at IFS has been submitted successfully. You’ll receive a confirmation emai
 
-### Attempts that did not go through (1182)
+### Attempts that did not go through (1184)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2302,6 +2302,8 @@
 | 2026-12-10 05:25:14 | NielsenIQ | Software Engineer (Core Python, PLSQL) | Chennai, TN, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 33 | Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Description (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/NielsenIQ/744000164863204) | after-NielsenIQ-744000164863204.png |
 | 2026-12-10 13:23:51 | LinkedIn | Software Engineer- Integration Engineer | Bengaluru, KA, India | [INCOMPLETE] FAILED_VALIDATION | step 3: required questions we have no resume fact or confirmed answer for: Do you currently or have you previously worked at LinkedIn or Microsoft in any capaci | 29 | Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Description (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/LinkedIn3/744000166442369) | missing-LinkedIn3.png |
 | 2026-12-10 13:32:19 | LinkedIn | Software Engineer- Integration Engineer | Bengaluru, KA, India | [INCOMPLETE] FAILED_VALIDATION | step 3: required questions we have no resume fact or confirmed answer for: Do you currently or have you previously worked at LinkedIn or Microsoft in any capaci | 29 | Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Description (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/LinkedIn3/744000166442369) | missing-LinkedIn3.png |
+| 2026-12-10 13:52:45 | Coface | Software Engineer | Bengaluru, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 30 | City* (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/Coface/744000156467709) | after-Coface-744000156467709.png |
+| 2026-12-10 13:58:06 | Coface | Software Engineer | Bengaluru, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 31 | Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Description (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/Coface/744000156467709) | after-Coface-744000156467709.png |
 
 ### Companies touched for this candidate
 
@@ -2358,6 +2360,7 @@
 | Applied | ashby | no | 6 | 0 | not yet |
 | LinkedIn | smartrecruiters | no | 6 | 0 | not yet |
 | Medfar | smartrecruiters | no | 6 | 0 | not yet |
+| Coface | smartrecruiters | no | 6 | 0 | not yet |
 | Avaloq | smartrecruiters | no | 6 | 0 | not yet |
 | Stripe | greenhouse | no | 5 | 0 | not yet |
 | Sophos | ashby | no | 5 | 1 | DONE |
@@ -2405,7 +2408,6 @@
 | Fastjobs.io | smartrecruiters | no | 4 | 1 | DONE |
 | NECSWS | smartrecruiters | no | 4 | 0 | not yet |
 | H&M Group | smartrecruiters | no | 4 | 0 | not yet |
-| Coface | smartrecruiters | no | 4 | 0 | not yet |
 | Dust | ashby | no | 3 | 0 | not yet |
 | Scale AI | greenhouse | no | 3 | 0 | not yet |
 | Unstructured | ashby | no | 3 | 1 | DONE |
@@ -2746,7 +2748,7 @@
 | Experience | 1 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2026) |
 
-### Companies done: 193 (206 applications out of 1189 attempts)
+### Companies done: 193 (206 applications out of 1191 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3370,7 +3372,7 @@
 - **Hitachi Solutions**: r Chennai, India AI Software Engineer Application submitted! Your application for AI Software Engineer at Hitachi Solutions India has been submitted successfully. You’ll receive a confirmation emai
 - **IFS**: orward Deployed AI Engineer - IFS Loops Application submitted! Your application for Forward Deployed AI Engineer - IFS Loops at IFS has been submitted successfully. You’ll receive a confirmation emai
 
-### Attempts that did not go through (983)
+### Attempts that did not go through (985)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4357,6 +4359,8 @@
 | 2026-12-10 05:21:53 | NielsenIQ | Software Engineer (Core Python, PLSQL) | Chennai, TN, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 32 | City* (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/NielsenIQ/744000164863204) | after-NielsenIQ-744000164863204.png |
 | 2026-12-10 13:19:15 | LinkedIn | Software Engineer- Integration Engineer | Bengaluru, KA, India | [INCOMPLETE] FAILED_VALIDATION | step 3: required questions we have no resume fact or confirmed answer for: Do you currently or have you previously worked at LinkedIn or Microsoft in any capaci | 29 | Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Description (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/LinkedIn3/744000166442369) | missing-LinkedIn3.png |
 | 2026-12-10 13:27:49 | LinkedIn | Software Engineer- Integration Engineer | Bengaluru, KA, India | [INCOMPLETE] FAILED_VALIDATION | step 3: required questions we have no resume fact or confirmed answer for: Do you currently or have you previously worked at LinkedIn or Microsoft in any capaci | 29 | Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Description (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/LinkedIn3/744000166442369) | missing-LinkedIn3.png |
+| 2026-12-10 13:55:17 | Coface | Software Engineer | Bengaluru, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 30 | City* (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Coface/744000156467709) | after-Coface-744000156467709.png |
+| 2026-12-10 14:00:50 | Coface | Software Engineer | Bengaluru, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 31 | Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Description (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Coface/744000156467709) | after-Coface-744000156467709.png |
 
 ### Companies touched for this candidate
 
@@ -4410,6 +4414,7 @@
 | LinkedIn | smartrecruiters | no | 6 | 0 | not yet |
 | Medfar | smartrecruiters | no | 6 | 0 | not yet |
 | Avaloq | smartrecruiters | no | 6 | 0 | not yet |
+| Coface | smartrecruiters | no | 6 | 0 | not yet |
 | Turing | greenhouse | no | 5 | 1 | DONE |
 | OpenAI | ashby | yes | 5 | 2 | DONE |
 | Rubrik | greenhouse | no | 5 | 0 | not yet |
@@ -4452,7 +4457,6 @@
 | NECSWS | smartrecruiters | no | 4 | 0 | not yet |
 | H&M Group | smartrecruiters | no | 4 | 0 | not yet |
 | HAMMOQ | smartrecruiters | no | 4 | 1 | DONE |
-| Coface | smartrecruiters | no | 4 | 0 | not yet |
 | Starburst | greenhouse | no | 3 | 0 | not yet |
 | Smallest AI | ashby | yes | 3 | 0 | not yet |
 | Agoda | greenhouse | no | 3 | 0 | not yet |
