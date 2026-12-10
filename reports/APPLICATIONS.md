@@ -1,6 +1,6 @@
 # AI Job Application Report
 
-**Report updated (UTC):** 2026-12-10 21:22:53
+**Report updated (UTC):** 2026-12-10 21:52:59
 **History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-10 14:00:50
 **Companies applied to (all candidates):** 395
 **Applications submitted (page-confirmed):** 416
