@@ -1,10 +1,10 @@
 # AI Job Application Report
 
-**Report updated (UTC):** 2026-12-10 05:17:37
-**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-10 05:10:40
-**Companies applied to (all candidates):** 393
-**Applications submitted (page-confirmed):** 414
-**Total attempts logged:** 2584
+**Report updated (UTC):** 2026-12-10 05:47:42
+**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-10 05:46:50
+**Companies applied to (all candidates):** 395
+**Applications submitted (page-confirmed):** 416
+**Total attempts logged:** 2588
 
 > Only applications the job site itself confirmed are counted as done.
 > Every form value came from the candidate's own resume or their
@@ -14,8 +14,8 @@
 
 | Candidate | Companies done | Applications submitted | Total attempts | Not gone through | Dry runs |
 | --- | --- | --- | --- | --- | --- |
-| **Harshank Kanungo** | **201** | 214 | 1399 | 1169 | 10 |
-| **Divya Kanungo** | **192** | 200 | 1185 | 970 | 10 |
+| **Harshank Kanungo** | **202** | 215 | 1401 | 1170 | 10 |
+| **Divya Kanungo** | **193** | 201 | 1187 | 971 | 10 |
 
 ## Every company applied to - full details
 
@@ -414,13 +414,15 @@
 | 391 | Divya Kanungo | **Hitachi Solutions** | AI Software Engineer | Chennai, CHENNAI, India | Tech | 2026-12-04 13:27:51 | divyakanungo008@gmail.com | +91 9109625701 | Gurugram, Haryana, India | https://linkedin.com/in/divya-kanungo-29b407339 | - | `divya-hitachi-solutions-744000152074039.pdf` (attached) | 27 | [APPLIED] SUBMITTED | [open](https://jobs.smartrecruiters.com/HitachiSolutions/744000152074039) |
 | 392 | Harshank Kanungo | **Hitachi Solutions** | AI Software Engineer | Chennai, CHENNAI, India | Tech | 2026-12-04 13:35:03 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `harshank-hitachi-solutions-744000152074039.pdf` (attached) | 27 | [APPLIED] SUBMITTED | [open](https://jobs.smartrecruiters.com/HitachiSolutions/744000152074039) |
 | 393 | Harshank Kanungo | **Sectigo** | Technical Support Engineer II | Chennai, TN, India | Tech | 2026-12-08 15:45:40 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `harshank-sectigo-3743990017307546.pdf` (attached) | 30 | [APPLIED] SUBMITTED | [open](https://jobs.smartrecruiters.com/Sectigo/3743990017307546) |
+| 394 | Harshank Kanungo | **IFS** | Forward Deployed AI Engineer - IFS Loops | Pune, Maharashtra, India | Tech | 2026-12-10 05:44:37 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `harshank-ifs-744000149824979.pdf` (attached) | 31 | [APPLIED] SUBMITTED | [open](https://jobs.smartrecruiters.com/IFS1/744000149824979) |
+| 395 | Divya Kanungo | **IFS** | Forward Deployed AI Engineer - IFS Loops | Pune, Maharashtra, India | Tech | 2026-12-10 05:46:50 | divyakanungo008@gmail.com | +91 9109625701 | Gurugram, Haryana, India | https://linkedin.com/in/divya-kanungo-29b407339 | - | `divya-ifs-744000149824979.pdf` (attached) | 31 | [APPLIED] SUBMITTED | [open](https://jobs.smartrecruiters.com/IFS1/744000149824979) |
 
 ## Outcome summary (all runs)
 
 | Outcome | Count | Meaning |
 | --- | --- | --- |
-| [INCOMPLETE] FAILED_VALIDATION | 1446 | Form asked something we had no resume fact for - not submitted |
-| [APPLIED] SUBMITTED | 414 | Application sent and confirmed by the company's site |
+| [INCOMPLETE] FAILED_VALIDATION | 1448 | Form asked something we had no resume fact for - not submitted |
+| [APPLIED] SUBMITTED | 416 | Application sent and confirmed by the company's site |
 | [CAPTCHA] CAPTCHA_BLOCKED | 387 | Form was filled but a captcha needs a human to clear it |
 | [ERROR] ERROR | 259 | Technical failure - not submitted |
 | [CLOSED] CLOSED | 45 | Posting was closed by the time we opened it |
@@ -430,7 +432,7 @@
 
 ---
 
-## Harshank Kanungo - 201 companies done
+## Harshank Kanungo - 202 companies done
 
 ### Contact details used on every form
 
@@ -448,7 +450,7 @@
 | Experience | 3 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2024) |
 
-### Companies done: 201 (220 applications out of 1399 attempts)
+### Companies done: 202 (221 applications out of 1401 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -672,6 +674,7 @@
 | 218 | 2026-12-04 08:33:55 | **MicroStrategy** | AI Engineer I | Pune, MAHĀRĀSHTRA, India | smartrecruiters | Tech | 50 | attached | 27 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.smartrecruiters.com/MicroStrategy1/744000165181489) |
 | 219 | 2026-12-04 13:35:03 | **Hitachi Solutions** | AI Software Engineer | Chennai, CHENNAI, India | smartrecruiters | Tech | 63 | attached | 27 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.smartrecruiters.com/HitachiSolutions/744000152074039) |
 | 220 | 2026-12-08 15:45:40 | **Sectigo** | Technical Support Engineer II | Chennai, TN, India | smartrecruiters | Tech | 42 | attached | 30 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.smartrecruiters.com/Sectigo/3743990017307546) |
+| 221 | 2026-12-10 05:44:37 | **IFS** | Forward Deployed AI Engineer - IFS Loops | Pune, Maharashtra, India | smartrecruiters | Tech | 44 | attached | 31 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.smartrecruiters.com/IFS1/744000149824979) |
 
 #### Why each of those jobs was chosen
 
@@ -895,6 +898,7 @@
 218. **MicroStrategy - AI Engineer I** (score 50): adjacent role 'ai engineer'; seniority suits candidate ('i'); AI role keyword 'ai'; India location (Pune, MAHĀRĀSHTRA, India)
 219. **Hitachi Solutions - AI Software Engineer** (score 63): core role match 'software engineer'; AI role keyword 'ai'; India location (Chennai, CHENNAI, India)
 220. **Sectigo - Technical Support Engineer II** (score 42): adjacent role 'technical support engineer'; seniority suits candidate ('ii'); India location (Chennai, TN, India)
+221. **IFS - Forward Deployed AI Engineer - IFS Loops** (score 44): adjacent role 'forward deployed'; AI role keyword 'ai'; India location (Pune, Maharashtra, India)
 
 #### Confirmation text shown by the company site
 
@@ -1110,8 +1114,9 @@
 - **MicroStrategy**: Engineer I Pune, India AI Engineer I Application submitted! Your application for AI Engineer I at MicroStrategy India has been submitted successfully. You’ll receive a confirmation email shortly.
 - **Hitachi Solutions**: r Chennai, India AI Software Engineer Application submitted! Your application for AI Software Engineer at Hitachi Solutions India has been submitted successfully. You’ll receive a confirmation emai
 - **Sectigo**: u, India Technical Support Engineer II Application submitted! Your application for Technical Support Engineer II at Sectigo has been submitted successfully. You’ll receive a confirmation email short
+- **IFS**: orward Deployed AI Engineer - IFS Loops Application submitted! Your application for Forward Deployed AI Engineer - IFS Loops at IFS has been submitted successfully. You’ll receive a confirmation emai
 
-### Attempts that did not go through (1179)
+### Attempts that did not go through (1180)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2294,6 +2299,7 @@
 | 2026-12-10 04:37:08 | Informa Group Plc. | Full Stack Engineer | Bengaluru, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 32 | Upload profile image (photo/image upload - the resume PDF does not belong here), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/InformaGroupPlc/744000140869077) | after-InformaGroupPlc-744000140869077.png |
 | 2026-12-10 04:54:13 | Sutherland | Platform Engineer & Cloud Ops Engineer | Hyderabad, //TS, India (Remote) | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 23 | Upload profile image (photo/image upload - the resume PDF does not belong here), City* (could not set), Description (optional free-text question with no grounded answer - left blank), From (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/Sutherland/744000152885943) | after-Sutherland-744000152885943.png |
 | 2026-12-10 05:10:40 | NielsenIQ | Software Engineer (Core Python, PLSQL) | Chennai, TN, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 32 | City* (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/NielsenIQ/744000164863204) | after-NielsenIQ-744000164863204.png |
+| 2026-12-10 05:25:14 | NielsenIQ | Software Engineer (Core Python, PLSQL) | Chennai, TN, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 33 | Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Description (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/NielsenIQ/744000164863204) | after-NielsenIQ-744000164863204.png |
 
 ### Companies touched for this candidate
 
@@ -2311,10 +2317,10 @@
 | Smart Working Solutions | lever | no | 14 | 0 | not yet |
 | OpenGov | ashby | no | 13 | 1 | DONE |
 | Secfix | ashby | no | 13 | 0 | not yet |
+| NielsenIQ | smartrecruiters | no | 13 | 0 | not yet |
 | SAP IT Business Systeme | smartrecruiters | no | 13 | 0 | not yet |
 | Mactores | lever | no | 12 | 0 | not yet |
 | SignalFire | ashby | no | 12 | 0 | not yet |
-| NielsenIQ | smartrecruiters | no | 12 | 0 | not yet |
 | Sutherland | smartrecruiters | no | 12 | 0 | not yet |
 | Mercor | ashby | no | 11 | 1 | DONE |
 | ION Group | lever | no | 11 | 0 | not yet |
@@ -2716,10 +2722,11 @@
 | Vultr | ashby | no | 1 | 1 | DONE |
 | Hitachi Solutions | smartrecruiters | no | 1 | 1 | DONE |
 | Sectigo | smartrecruiters | no | 1 | 1 | DONE |
+| IFS | smartrecruiters | no | 1 | 1 | DONE |
 
 ---
 
-## Divya Kanungo - 192 companies done
+## Divya Kanungo - 193 companies done
 
 ### Contact details used on every form
 
@@ -2737,7 +2744,7 @@
 | Experience | 1 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2026) |
 
-### Companies done: 192 (205 applications out of 1185 attempts)
+### Companies done: 193 (206 applications out of 1187 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2946,6 +2953,7 @@
 | 203 | 2026-12-03 14:48:07 | **TexAu** | Frontend Developer | Mira Bhayandar, MH, India (Remote) | smartrecruiters | Tech | 55 | attached | 12 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.smartrecruiters.com/TexAu/743999745077971) |
 | 204 | 2026-12-04 08:33:43 | **MicroStrategy** | AI Engineer I | Pune, MAHĀRĀSHTRA, India | smartrecruiters | Tech | 50 | attached | 28 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.smartrecruiters.com/MicroStrategy1/744000165181489) |
 | 205 | 2026-12-04 13:27:51 | **Hitachi Solutions** | AI Software Engineer | Chennai, CHENNAI, India | smartrecruiters | Tech | 63 | attached | 27 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.smartrecruiters.com/HitachiSolutions/744000152074039) |
+| 206 | 2026-12-10 05:46:50 | **IFS** | Forward Deployed AI Engineer - IFS Loops | Pune, Maharashtra, India | smartrecruiters | Tech | 44 | attached | 31 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.smartrecruiters.com/IFS1/744000149824979) |
 
 #### Why each of those jobs was chosen
 
@@ -3154,6 +3162,7 @@
 203. **TexAu - Frontend Developer** (score 55): core role match 'frontend'; remote within India (Mira Bhayandar, MH, India (Remote))
 204. **MicroStrategy - AI Engineer I** (score 50): adjacent role 'ai engineer'; seniority suits candidate ('i'); AI role keyword 'ai'; India location (Pune, MAHĀRĀSHTRA, India)
 205. **Hitachi Solutions - AI Software Engineer** (score 63): core role match 'software engineer'; AI role keyword 'ai'; India location (Chennai, CHENNAI, India)
+206. **IFS - Forward Deployed AI Engineer - IFS Loops** (score 44): adjacent role 'forward deployed'; AI role keyword 'ai'; India location (Pune, Maharashtra, India)
 
 #### Confirmation text shown by the company site
 
@@ -3357,8 +3366,9 @@
 - **TexAu**: shtra 401107, India Frontend Developer Application submitted! Your application for Frontend Developer at TexAu has been submitted successfully. You’ll receive a confirmation email shortly. powered
 - **MicroStrategy**: Engineer I Pune, India AI Engineer I Application submitted! Your application for AI Engineer I at MicroStrategy India has been submitted successfully. You’ll receive a confirmation email shortly.
 - **Hitachi Solutions**: r Chennai, India AI Software Engineer Application submitted! Your application for AI Software Engineer at Hitachi Solutions India has been submitted successfully. You’ll receive a confirmation emai
+- **IFS**: orward Deployed AI Engineer - IFS Loops Application submitted! Your application for Forward Deployed AI Engineer - IFS Loops at IFS has been submitted successfully. You’ll receive a confirmation emai
 
-### Attempts that did not go through (980)
+### Attempts that did not go through (981)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4342,6 +4352,7 @@
 | 2026-12-10 04:54:13 | Sutherland | Platform Engineer & Cloud Ops Engineer | Hyderabad, //TS, India (Remote) | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 23 | Upload profile image (photo/image upload - the resume PDF does not belong here), City* (could not set), Description (optional free-text question with no grounded answer - left blank), From (brain: no resume fact or job fact grounds this question) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Sutherland/744000152885943) | after-Sutherland-744000152885943.png |
 | 2026-12-10 05:00:29 | NielsenIQ | Software Engineer (Core Python, PLSQL) | Chennai, TN, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 32 | City* (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/NielsenIQ/744000164863204) | after-NielsenIQ-744000164863204.png |
 | 2026-12-10 05:05:34 | Sutherland | Platform Engineer & Cloud Ops Engineer | Hyderabad, //TS, India (Remote) | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 23 | Upload profile image (photo/image upload - the resume PDF does not belong here), City* (could not set), Description (optional free-text question with no grounded answer - left blank), From (brain: no resume fact or job fact grounds this question) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Sutherland/744000152885943) | after-Sutherland-744000152885943.png |
+| 2026-12-10 05:21:53 | NielsenIQ | Software Engineer (Core Python, PLSQL) | Chennai, TN, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 32 | City* (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/NielsenIQ/744000164863204) | after-NielsenIQ-744000164863204.png |
 
 ### Companies touched for this candidate
 
@@ -4358,8 +4369,8 @@
 | ION Group | lever | no | 14 | 0 | not yet |
 | Sutherland | smartrecruiters | no | 14 | 0 | not yet |
 | Perforce | lever | no | 13 | 0 | not yet |
+| NielsenIQ | smartrecruiters | no | 13 | 0 | not yet |
 | Rox Data Corp | ashby | no | 12 | 1 | DONE |
-| NielsenIQ | smartrecruiters | no | 12 | 0 | not yet |
 | Endava | smartrecruiters | no | 11 | 0 | not yet |
 | Mercor | ashby | yes | 10 | 2 | DONE |
 | SAP IT Business Systeme | smartrecruiters | no | 10 | 0 | not yet |
@@ -4739,6 +4750,7 @@
 | Team Pumpkin | smartrecruiters | no | 1 | 1 | DONE |
 | TexAu | smartrecruiters | no | 1 | 1 | DONE |
 | Hitachi Solutions | smartrecruiters | no | 1 | 1 | DONE |
+| IFS | smartrecruiters | no | 1 | 1 | DONE |
 
 ---
 

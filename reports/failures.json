@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-10 05:17:37",
+ "generated_at": "2026-12-10 05:47:42",
  "candidates": {
   "harshank": {
-   "submitted": 214,
-   "submitted_companies": 195,
-   "failed": 1169,
+   "submitted": 215,
+   "submitted_companies": 196,
+   "failed": 1170,
    "reasons": {
     "needs_answer": 607,
-    "form_rejected": 203,
+    "form_rejected": 204,
     "captcha": 185,
     "error": 100,
     "unconfirmed": 49,
@@ -15,6 +15,16 @@
     "other": 1
    },
    "successes": [
+    {
+     "company": "IFS",
+     "title": "Forward Deployed AI Engineer - IFS Loops",
+     "location": "Pune, Maharashtra, India",
+     "status": "SUBMITTED",
+     "applied_at": "2026-12-10 05:44:37",
+     "url": "https://jobs.smartrecruiters.com/IFS1/744000149824979",
+     "source": "smartrecruiters",
+     "score": 44.0
+    },
     {
      "company": "Sectigo",
      "title": "Technical Support Engineer II",
@@ -2217,6 +2227,20 @@
     }
    ],
    "failures": [
+    {
+     "company": "NielsenIQ",
+     "title": "Software Engineer (Core Python, PLSQL)",
+     "location": "Chennai, TN, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-10 05:25:14",
+     "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000164863204",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "NielsenIQ",
      "title": "Software Engineer (Core Python, PLSQL)",
@@ -8256,20 +8280,6 @@
       "Location (bot could not click/type it)"
      ],
      "company_later_succeeded": false
-    },
-    {
-     "company": "PAR Technology",
-     "title": "Software Engineer II- ROR",
-     "location": "Jaipur",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 11:12:38",
-     "url": "https://jobs.ashbyhq.com/PAR%20Technology/7b4a7246-d679-4c1c-81da-0ac4d75fec39",
-     "source": "ashby",
-     "score": 70.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": true
     }
    ],
    "questions": [
@@ -9810,19 +9820,29 @@
    ]
   },
   "divya": {
-   "submitted": 200,
-   "submitted_companies": 187,
-   "failed": 970,
+   "submitted": 201,
+   "submitted_companies": 188,
+   "failed": 971,
    "reasons": {
     "needs_answer": 488,
     "captcha": 202,
-    "form_rejected": 147,
+    "form_rejected": 148,
     "error": 66,
     "unconfirmed": 44,
     "closed": 21,
     "other": 2
    },
    "successes": [
+    {
+     "company": "IFS",
+     "title": "Forward Deployed AI Engineer - IFS Loops",
+     "location": "Pune, Maharashtra, India",
+     "status": "SUBMITTED",
+     "applied_at": "2026-12-10 05:46:50",
+     "url": "https://jobs.smartrecruiters.com/IFS1/744000149824979",
+     "source": "smartrecruiters",
+     "score": 44.0
+    },
     {
      "company": "Hitachi Solutions",
      "title": "AI Software Engineer",
@@ -11875,6 +11895,20 @@
     }
    ],
    "failures": [
+    {
+     "company": "NielsenIQ",
+     "title": "Software Engineer (Core Python, PLSQL)",
+     "location": "Chennai, TN, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-10 05:21:53",
+     "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000164863204",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Sutherland",
      "title": "Platform Engineer & Cloud Ops Engineer",
@@ -17722,20 +17756,6 @@
       "University Name ✱"
      ],
      "company_later_succeeded": false
-    },
-    {
-     "company": "NETGEAR",
-     "title": "SASE Desktop Client Software Developer",
-     "location": "Bengaluru, India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 09:07:04",
-     "url": "https://jobs.ashbyhq.com/netgear/42ed1416-702a-455e-a5ad-9e39cf489fc3",
-     "source": "ashby",
-     "score": 55.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": true
     }
    ],
    "questions": [
