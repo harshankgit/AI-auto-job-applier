@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-10 21:52:59",
+ "generated_at": "2026-12-10 22:23:04",
  "candidates": {
   "harshank": {
    "submitted": 215,
    "submitted_companies": 196,
-   "failed": 1174,
+   "failed": 1176,
    "reasons": {
     "needs_answer": 609,
-    "form_rejected": 206,
+    "form_rejected": 208,
     "captcha": 185,
     "error": 100,
     "unconfirmed": 49,
@@ -2227,6 +2227,34 @@
     }
    ],
    "failures": [
+    {
+     "company": "Aumovio",
+     "title": "R&D 1979: Vehicle Application Engineer",
+     "location": "Bengaluru Urban, KA, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-10 22:14:57",
+     "url": "https://jobs.smartrecruiters.com/Aumovio/744000165684399",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Aumovio",
+     "title": "R&D 1979: Vehicle Application Engineer",
+     "location": "Bengaluru Urban, KA, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-10 22:12:01",
+     "url": "https://jobs.smartrecruiters.com/Aumovio/744000165684399",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Coface",
      "title": "Software Engineer",
@@ -8252,36 +8280,6 @@
       "Location (bot could not click/type it)"
      ],
      "company_later_succeeded": false
-    },
-    {
-     "company": "SurveyMonkey",
-     "title": "Software Engineer II - Mobile Engineering - Android",
-     "location": "Bengaluru",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 12:01:13",
-     "url": "https://jobs.ashbyhq.com/surveymonkey/f6222e24-96f9-4515-b519-2ab2cd38449d",
-     "source": "ashby",
-     "score": 84.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "What are your fixed salary expectations? (bot could not click/type it)"
-     ],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "PAR Technology",
-     "title": "Software Engineer II",
-     "location": "Gurugram",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 11:59:39",
-     "url": "https://jobs.ashbyhq.com/PAR%20Technology/1ca0ca4f-94c0-42c4-96be-21a13b621426",
-     "source": "ashby",
-     "score": 60.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": true
     }
    ],
    "questions": [
@@ -9825,11 +9823,11 @@
   "divya": {
    "submitted": 201,
    "submitted_companies": 188,
-   "failed": 975,
+   "failed": 977,
    "reasons": {
     "needs_answer": 490,
     "captcha": 202,
-    "form_rejected": 150,
+    "form_rejected": 152,
     "error": 66,
     "unconfirmed": 44,
     "closed": 21,
@@ -11898,6 +11896,34 @@
     }
    ],
    "failures": [
+    {
+     "company": "Aumovio",
+     "title": "R&D 1979: Vehicle Application Engineer",
+     "location": "Bengaluru Urban, KA, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-10 22:15:03",
+     "url": "https://jobs.smartrecruiters.com/Aumovio/744000165684399",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Aumovio",
+     "title": "R&D 1979: Vehicle Application Engineer",
+     "location": "Bengaluru Urban, KA, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-10 22:12:08",
+     "url": "https://jobs.smartrecruiters.com/Aumovio/744000165684399",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Coface",
      "title": "Software Engineer",
@@ -17734,34 +17760,6 @@
      "blocking": [
       "What is your annual salary expectation for a new opportunity? ✱ (bot could not click/type it)"
      ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "ShyftLabs",
-     "title": "Amazon Connect Fullstack Developer",
-     "location": "Noida, Uttar Pradesh",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-26 09:08:52",
-     "url": "https://jobs.lever.co/shyftlabs/f036b8ee-8e4b-4e3a-90d5-7d71683acd04",
-     "source": "lever",
-     "score": 60.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Warner Music Group",
-     "title": "Software Engineer - Data Platform",
-     "location": "Bangalore",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-26 09:08:07",
-     "url": "https://jobs.lever.co/wmg/742bb482-120a-40bb-bec2-65f44e179dd0",
-     "source": "lever",
-     "score": 59.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
      "company_later_succeeded": false
     }
    ],
