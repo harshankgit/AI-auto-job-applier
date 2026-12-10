@@ -1,6 +1,6 @@
 # Why applications failed
 
-_Generated 2026-12-10 12:50:40_
+_Generated 2026-12-10 13:20:53_
 
 ## Harshank
 
@@ -61,11 +61,11 @@ Submitted: **215** (196 companies) | Failed: **1170**
 
 ## Divya
 
-Submitted: **201** (188 companies) | Failed: **971**
+Submitted: **201** (188 companies) | Failed: **972**
 
 | Reason | Count |
 |---|---|
-| Needs an answer from you | 488 |
+| Needs an answer from you | 489 |
 | Captcha | 202 |
 | Form rejected | 148 |
 | Page error | 66 |
@@ -79,8 +79,8 @@ Submitted: **201** (188 companies) | Failed: **971**
 - (21x) Yes - Onit, Inc., Cin7, Entrata, Portcast
 - (20x) Phone - Horizon3 AI, Talkiatry, Ramp, Quora -> answered (saved privately)
 - (15x) Phone number - Handshake, PAR Technology, Virta Health, The Job Sauce -> answered (saved privately)
+- (13x) question - LinkedIn, Rodeo FX, Dr Reddy's Laboratories Limited, Avaloq
 - (12x) Contact Phone Number - NETGEAR -> answered (saved privately)
-- (12x) question - Rodeo FX, Dr Reddy's Laboratories Limited, Avaloq, Endava
 - (11x) Are you on location (BLR) or willing to move? - Rox Data Corp -> answered (saved privately)
 - (11x) University Name ✱ - ION Group -> answered (saved privately)
 - (10x) Title* - AiDASH, Inc., Razorpay Software Private Limited, Coinbase, IMC Trading -> answered (saved privately)

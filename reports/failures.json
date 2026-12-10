@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10 12:50:40",
+ "generated_at": "2026-12-10 13:20:53",
  "candidates": {
   "harshank": {
    "submitted": 215,
@@ -9822,9 +9822,9 @@
   "divya": {
    "submitted": 201,
    "submitted_companies": 188,
-   "failed": 971,
+   "failed": 972,
    "reasons": {
-    "needs_answer": 488,
+    "needs_answer": 489,
     "captcha": 202,
     "form_rejected": 148,
     "error": 66,
@@ -11895,6 +11895,24 @@
     }
    ],
    "failures": [
+    {
+     "company": "LinkedIn",
+     "title": "Software Engineer- Integration Engineer",
+     "location": "Bengaluru, KA, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-10 13:19:15",
+     "url": "https://jobs.smartrecruiters.com/LinkedIn3/744000166442369",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "question",
+      "Do you currently or have you previously worked at LinkedIn or Microsoft in any capacity? (Select all that apply) (bot could not click/type it)",
+      "If you currently or previously worked at LinkedIn or Microsoft, please select the company and employment type. (Select all that apply) (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
     {
      "company": "NielsenIQ",
      "title": "Software Engineer (Core Python, PLSQL)",
@@ -17740,22 +17758,6 @@
       "Are you on location (BLR) or willing to move?"
      ],
      "company_later_succeeded": true
-    },
-    {
-     "company": "ION Group",
-     "title": "Software Developer, 2027 Leadership Development Program, ION Group, India",
-     "location": "Noida",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 09:07:07",
-     "url": "https://jobs.lever.co/ion/6f66cbb4-c882-4234-b84e-68baea56e1ea",
-     "source": "lever",
-     "score": 55.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "University Name ✱"
-     ],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
@@ -17813,24 +17815,25 @@
      "maybe_not_eligible": false
     },
     {
-     "question": "Contact Phone Number",
-     "count": 12,
-     "companies": [
-      "NETGEAR"
-     ],
-     "learned": true,
-     "maybe_not_eligible": false
-    },
-    {
      "question": "question",
-     "count": 12,
+     "count": 13,
      "companies": [
+      "LinkedIn",
       "Rodeo FX",
       "Dr Reddy's Laboratories Limited",
       "Avaloq",
       "Endava"
      ],
      "learned": false,
+     "maybe_not_eligible": false
+    },
+    {
+     "question": "Contact Phone Number",
+     "count": 12,
+     "companies": [
+      "NETGEAR"
+     ],
+     "learned": true,
      "maybe_not_eligible": false
     },
     {
@@ -19253,6 +19256,14 @@
      "count": 3
     },
     {
+     "question": "Do you currently or have you previously worked at LinkedIn or Microsoft in any capacity? (Select all that apply)",
+     "count": 2
+    },
+    {
+     "question": "If you currently or previously worked at LinkedIn or Microsoft, please select the company and employment type. (Select all that apply)",
+     "count": 2
+    },
+    {
      "question": "What specific technologies or tools are you proficient in?",
      "count": 2
     },
@@ -19286,14 +19297,6 @@
     },
     {
      "question": "What is your current CTC?",
-     "count": 2
-    },
-    {
-     "question": "What is your notice period?",
-     "count": 2
-    },
-    {
-     "question": "Notice period",
      "count": 2
     }
    ]
