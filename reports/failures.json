@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-11 04:54:44",
+ "generated_at": "2026-12-11 05:24:49",
  "candidates": {
   "harshank": {
    "submitted": 215,
    "submitted_companies": 196,
-   "failed": 1178,
+   "failed": 1180,
    "reasons": {
-    "needs_answer": 611,
+    "needs_answer": 613,
     "form_rejected": 208,
     "captcha": 185,
     "error": 100,
@@ -2227,6 +2227,41 @@
     }
    ],
    "failures": [
+    {
+     "company": "LinkedIn",
+     "title": "Software Engineer - Fullstack (HRIS)",
+     "location": "Bengaluru, KA, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-11 04:48:23",
+     "url": "https://jobs.smartrecruiters.com/LinkedIn3/744000166442664",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "question",
+      "Do you currently or have you previously worked at LinkedIn or Microsoft in any capacity? (Select all that apply) (bot could not click/type it)",
+      "If you currently or previously worked at LinkedIn or Microsoft, please select the company and employment type. (Select all that apply) (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Avaloq",
+     "title": "Software Developer- PLSQL",
+     "location": "Pune, Maharashtra, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-11 04:41:58",
+     "url": "https://jobs.smartrecruiters.com/Avaloq1/744000165910729",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "question",
+      "In Avaloq we are proud to have colleagues from over 70 different nationalities working with us as Avaloqers. We would love if you would let us know what nationality/nationalities you are by selecting from the list below: (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
     {
      "company": "Avaloq",
      "title": "Software Engineer (AMS)",
@@ -8250,36 +8285,6 @@
      "why": "The form refused the submission because a required field was still empty.",
      "blocking": [],
      "company_later_succeeded": true
-    },
-    {
-     "company": "SurveyMonkey",
-     "title": "Software Engineer II - Full Stack",
-     "location": "Bengaluru",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 12:47:02",
-     "url": "https://jobs.ashbyhq.com/surveymonkey/ef79b729-ceb3-4725-ab3c-1314c55c1cb2",
-     "source": "ashby",
-     "score": 84.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "What are your fixed salary expectations? (bot could not click/type it)"
-     ],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "PAR Technology",
-     "title": "Software Engineer II-Golang",
-     "location": "Gurugram",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 12:46:30",
-     "url": "https://jobs.ashbyhq.com/PAR%20Technology/0cc4109c-dfe0-44f9-9191-d2ed723a409c",
-     "source": "ashby",
-     "score": 70.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": true
     }
    ],
    "questions": [
@@ -8324,6 +8329,19 @@
      "maybe_not_eligible": false
     },
     {
+     "question": "question",
+     "count": 16,
+     "companies": [
+      "LinkedIn",
+      "Avaloq",
+      "Rodeo FX",
+      "Dr Reddy's Laboratories Limited",
+      "Endava"
+     ],
+     "learned": false,
+     "maybe_not_eligible": false
+    },
+    {
      "question": "Phone",
      "count": 15,
      "companies": [
@@ -8342,19 +8360,6 @@
       "SurveyMonkey"
      ],
      "learned": true,
-     "maybe_not_eligible": false
-    },
-    {
-     "question": "question",
-     "count": 14,
-     "companies": [
-      "LinkedIn",
-      "Rodeo FX",
-      "Dr Reddy's Laboratories Limited",
-      "Avaloq",
-      "Endava"
-     ],
-     "learned": false,
      "maybe_not_eligible": false
     },
     {
@@ -9703,6 +9708,10 @@
      "count": 8
     },
     {
+     "question": "In Avaloq we are proud to have colleagues from over 70 different nationalities working with us as Avaloqers. We would love if you would let us know what nationality/nationalities you are by selecting from the list below:",
+     "count": 7
+    },
+    {
      "question": "What is your notice period? (We are looking for candidates who can join within 30 days) *",
      "count": 6
     },
@@ -9715,20 +9724,16 @@
      "count": 6
     },
     {
-     "question": "In Avaloq we are proud to have colleagues from over 70 different nationalities working with us as Avaloqers. We would love if you would let us know what nationality/nationalities you are by selecting from the list below:",
-     "count": 6
-    },
-    {
      "question": "What is your desired compensation?",
      "count": 6
     },
     {
      "question": "Do you currently or have you previously worked at LinkedIn or Microsoft in any capacity? (Select all that apply)",
-     "count": 4
+     "count": 5
     },
     {
      "question": "If you currently or previously worked at LinkedIn or Microsoft, please select the company and employment type. (Select all that apply)",
-     "count": 4
+     "count": 5
     },
     {
      "question": "Які маєш фінансові очікування, на яку суму орієнтуєшся? ($ в gross, тобто до сплати податків)",
@@ -9823,9 +9828,9 @@
   "divya": {
    "submitted": 201,
    "submitted_companies": 188,
-   "failed": 979,
+   "failed": 981,
    "reasons": {
-    "needs_answer": 492,
+    "needs_answer": 494,
     "captcha": 202,
     "form_rejected": 152,
     "error": 66,
@@ -11896,6 +11901,42 @@
     }
    ],
    "failures": [
+    {
+     "company": "LinkedIn",
+     "title": "Software Engineer - Fullstack (HRIS)",
+     "location": "Bengaluru, KA, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-11 04:48:40",
+     "url": "https://jobs.smartrecruiters.com/LinkedIn3/744000166442664",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "question",
+      "Do you currently or have you previously worked at LinkedIn or Microsoft in any capacity? (Select all that apply) (bot could not click/type it)",
+      "If you currently or previously worked at LinkedIn or Microsoft, please select the company and employment type. (Select all that apply) (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Avaloq",
+     "title": "Software Developer- PLSQL",
+     "location": "Pune, Maharashtra, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-11 04:42:16",
+     "url": "https://jobs.smartrecruiters.com/Avaloq1/744000165910729",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "question",
+      "In Avaloq we are proud to have colleagues from over 70 different nationalities working with us as Avaloqers. We would love if you would let us know what nationality/nationalities you are by selecting from the list below: (bot could not click/type it)",
+      "Is your current Employer a Partner of Avaloq? Here is the list of our partners: https://www.avaloq.com/en/implementation#implementation-partners (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
     {
      "company": "Avaloq",
      "title": "Software Engineer (AMS)",
@@ -17735,34 +17776,6 @@
      "why": "The site showed a captcha (robot check) that only a human can solve.",
      "blocking": [],
      "company_later_succeeded": false
-    },
-    {
-     "company": "ShyftLabs",
-     "title": "Software Developer",
-     "location": "Noida, Uttar Pradesh",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-26 09:10:33",
-     "url": "https://jobs.lever.co/shyftlabs/4547a228-9cd7-4af6-9588-5cd4c8ae1612",
-     "source": "lever",
-     "score": 55.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "NETGEAR",
-     "title": "SASE Desktop Client Software Developer",
-     "location": "Bengaluru, India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 09:09:47",
-     "url": "https://jobs.ashbyhq.com/netgear/42ed1416-702a-455e-a5ad-9e39cf489fc3",
-     "source": "ashby",
-     "score": 55.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": true
     }
    ],
    "questions": [
@@ -17806,6 +17819,19 @@
      "maybe_not_eligible": false
     },
     {
+     "question": "question",
+     "count": 16,
+     "companies": [
+      "LinkedIn",
+      "Avaloq",
+      "Rodeo FX",
+      "Dr Reddy's Laboratories Limited",
+      "Endava"
+     ],
+     "learned": false,
+     "maybe_not_eligible": false
+    },
+    {
      "question": "Phone number",
      "count": 15,
      "companies": [
@@ -17817,19 +17843,6 @@
       "Second Front Systems"
      ],
      "learned": true,
-     "maybe_not_eligible": false
-    },
-    {
-     "question": "question",
-     "count": 14,
-     "companies": [
-      "LinkedIn",
-      "Rodeo FX",
-      "Dr Reddy's Laboratories Limited",
-      "Avaloq",
-      "Endava"
-     ],
-     "learned": false,
      "maybe_not_eligible": false
     },
     {
@@ -19173,19 +19186,19 @@
      "count": 9
     },
     {
+     "question": "In Avaloq we are proud to have colleagues from over 70 different nationalities working with us as Avaloqers. We would love if you would let us know what nationality/nationalities you are by selecting from the list below:",
+     "count": 7
+    },
+    {
+     "question": "Is your current Employer a Partner of Avaloq? Here is the list of our partners: https://www.avaloq.com/en/implementation#implementation-partners",
+     "count": 7
+    },
+    {
      "question": "City*",
      "count": 7
     },
     {
      "question": "Postal code / zip code*",
-     "count": 6
-    },
-    {
-     "question": "In Avaloq we are proud to have colleagues from over 70 different nationalities working with us as Avaloqers. We would love if you would let us know what nationality/nationalities you are by selecting from the list below:",
-     "count": 6
-    },
-    {
-     "question": "Is your current Employer a Partner of Avaloq? Here is the list of our partners: https://www.avaloq.com/en/implementation#implementation-partners",
      "count": 6
     },
     {
@@ -19199,6 +19212,14 @@
     {
      "question": "I acknowledge that I have read Rubrik’s Candidate Privacy Notice and understand that the information I submit as part of this application will be used in accordance with this policy.*",
      "count": 5
+    },
+    {
+     "question": "Do you currently or have you previously worked at LinkedIn or Microsoft in any capacity? (Select all that apply)",
+     "count": 4
+    },
+    {
+     "question": "If you currently or previously worked at LinkedIn or Microsoft, please select the company and employment type. (Select all that apply)",
+     "count": 4
     },
     {
      "question": "Які маєш фінансові очікування, на яку суму орієнтуєшся? ($ в gross, тобто до сплати податків)",
@@ -19239,14 +19260,6 @@
     {
      "question": "Privacy Statement*",
      "count": 4
-    },
-    {
-     "question": "Do you currently or have you previously worked at LinkedIn or Microsoft in any capacity? (Select all that apply)",
-     "count": 3
-    },
-    {
-     "question": "If you currently or previously worked at LinkedIn or Microsoft, please select the company and employment type. (Select all that apply)",
-     "count": 3
     },
     {
      "question": "Are you currently serving your notice?",
