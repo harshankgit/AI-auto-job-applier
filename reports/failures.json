@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-11 10:26:50",
+ "generated_at": "2026-12-11 17:43:53",
  "candidates": {
   "harshank": {
    "submitted": 215,
    "submitted_companies": 196,
-   "failed": 1180,
+   "failed": 1183,
    "reasons": {
-    "needs_answer": 613,
-    "form_rejected": 208,
+    "needs_answer": 614,
+    "form_rejected": 210,
     "captcha": 185,
     "error": 100,
     "unconfirmed": 49,
@@ -2228,37 +2228,46 @@
    ],
    "failures": [
     {
-     "company": "LinkedIn",
-     "title": "Software Engineer - Fullstack (HRIS)",
-     "location": "Bengaluru, KA, India",
+     "company": "CRUX",
+     "title": "Full Stack Developer",
+     "location": "Chennai, Tamil Nadu, India",
      "status": "FAILED_VALIDATION",
-     "applied_at": "2026-12-11 04:48:23",
-     "url": "https://jobs.smartrecruiters.com/LinkedIn3/744000166442664",
+     "applied_at": "2026-12-11 17:21:24",
+     "url": "https://jobs.smartrecruiters.com/CRUX1/744000163388419",
      "source": "smartrecruiters",
      "score": 55.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "question",
-      "Do you currently or have you previously worked at LinkedIn or Microsoft in any capacity? (Select all that apply) (bot could not click/type it)",
-      "If you currently or previously worked at LinkedIn or Microsoft, please select the company and employment type. (Select all that apply) (bot could not click/type it)"
-     ],
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
      "company_later_succeeded": false
     },
     {
-     "company": "Avaloq",
-     "title": "Software Developer- PLSQL",
-     "location": "Pune, Maharashtra, India",
+     "company": "CRUX",
+     "title": "Full Stack Developer",
+     "location": "Chennai, Tamil Nadu, India",
      "status": "FAILED_VALIDATION",
-     "applied_at": "2026-12-11 04:41:58",
-     "url": "https://jobs.smartrecruiters.com/Avaloq1/744000165910729",
+     "applied_at": "2026-12-11 17:18:32",
+     "url": "https://jobs.smartrecruiters.com/CRUX1/744000163388419",
      "source": "smartrecruiters",
      "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Secfix",
+     "title": "Backend Engineer – GTM Engineering (Fresh grad, India)",
+     "location": "Remote - India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-11 17:15:40",
+     "url": "https://jobs.ashbyhq.com/secfix/583140f4-b26c-47b4-a9be-c7a88dc3c0f5",
+     "source": "ashby",
+     "score": 69.0,
      "category": "needs_answer",
      "why": "Required questions that are not in the resume - answer them below once.",
      "blocking": [
-      "question",
-      "In Avaloq we are proud to have colleagues from over 70 different nationalities working with us as Avaloqers. We would love if you would let us know what nationality/nationalities you are by selecting from the list below: (bot could not click/type it)"
+      "What is your final bachelor CGPA? Please convert it to the 10-point scale (e.g. 9.2 / 10). If you haven't graduated yet, state your current CGPA. (bot could not click/type it)"
      ],
      "company_later_succeeded": false
     },
@@ -2387,6 +2396,41 @@
      "company_later_succeeded": false
     },
     {
+     "company": "LinkedIn",
+     "title": "Software Engineer - Fullstack (HRIS)",
+     "location": "Bengaluru, KA, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-11 04:48:23",
+     "url": "https://jobs.smartrecruiters.com/LinkedIn3/744000166442664",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "question",
+      "Do you currently or have you previously worked at LinkedIn or Microsoft in any capacity? (Select all that apply) (bot could not click/type it)",
+      "If you currently or previously worked at LinkedIn or Microsoft, please select the company and employment type. (Select all that apply) (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Avaloq",
+     "title": "Software Developer- PLSQL",
+     "location": "Pune, Maharashtra, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-11 04:41:58",
+     "url": "https://jobs.smartrecruiters.com/Avaloq1/744000165910729",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "question",
+      "In Avaloq we are proud to have colleagues from over 70 different nationalities working with us as Avaloqers. We would love if you would let us know what nationality/nationalities you are by selecting from the list below: (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
      "company": "NielsenIQ",
      "title": "Software Engineer (Core Python, PLSQL)",
      "location": "Chennai, TN, India",
@@ -2421,34 +2465,6 @@
      "status": "FAILED_VALIDATION",
      "applied_at": "2026-12-10 04:54:13",
      "url": "https://jobs.smartrecruiters.com/Sutherland/744000152885943",
-     "source": "smartrecruiters",
-     "score": 55.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Informa Group Plc.",
-     "title": "Full Stack Engineer",
-     "location": "Bengaluru, Karnataka, India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-12-10 04:37:08",
-     "url": "https://jobs.smartrecruiters.com/InformaGroupPlc/744000140869077",
-     "source": "smartrecruiters",
-     "score": 55.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Informa Group Plc.",
-     "title": "Full Stack Engineer",
-     "location": "Bengaluru, Karnataka, India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-12-10 04:32:03",
-     "url": "https://jobs.smartrecruiters.com/InformaGroupPlc/744000140869077",
      "source": "smartrecruiters",
      "score": 55.0,
      "category": "form_rejected",
@@ -2625,12 +2641,12 @@
      "company_later_succeeded": false
     },
     {
-     "company": "H&M Group",
-     "title": "Software Engineer - Full Stack",
-     "location": "Bangalore, Karnataka, India",
+     "company": "Informa Group Plc.",
+     "title": "Full Stack Engineer",
+     "location": "Bengaluru, Karnataka, India",
      "status": "FAILED_VALIDATION",
-     "applied_at": "2026-12-09 05:07:40",
-     "url": "https://jobs.smartrecruiters.com/HMGroup/744000166121559",
+     "applied_at": "2026-12-10 04:37:08",
+     "url": "https://jobs.smartrecruiters.com/InformaGroupPlc/744000140869077",
      "source": "smartrecruiters",
      "score": 55.0,
      "category": "form_rejected",
@@ -2639,30 +2655,16 @@
      "company_later_succeeded": false
     },
     {
-     "company": "SAP IT Business Systeme",
-     "title": "Platform Engineering Expert",
-     "location": "Bangalore, , India",
-     "status": "ERROR",
-     "applied_at": "2026-12-08 19:32:09",
-     "url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165619900",
+     "company": "Informa Group Plc.",
+     "title": "Full Stack Engineer",
+     "location": "Bengaluru, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-10 04:32:03",
+     "url": "https://jobs.smartrecruiters.com/InformaGroupPlc/744000140869077",
      "source": "smartrecruiters",
      "score": 55.0,
-     "category": "error",
-     "why": "The page crashed or timed out: could not load https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165619900",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "SAP IT Business Systeme",
-     "title": "AI Backend Engineer",
-     "location": "Bangalore, , India",
-     "status": "ERROR",
-     "applied_at": "2026-12-08 19:16:57",
-     "url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165676359",
-     "source": "smartrecruiters",
-     "score": 63.0,
-     "category": "error",
-     "why": "The page crashed or timed out: no form fields found on the apply page (form on main page)",
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
      "blocking": [],
      "company_later_succeeded": false
     },
@@ -2815,6 +2817,48 @@
      "company_later_succeeded": false
     },
     {
+     "company": "H&M Group",
+     "title": "Software Engineer - Full Stack",
+     "location": "Bangalore, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-09 05:07:40",
+     "url": "https://jobs.smartrecruiters.com/HMGroup/744000166121559",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "SAP IT Business Systeme",
+     "title": "Platform Engineering Expert",
+     "location": "Bangalore, , India",
+     "status": "ERROR",
+     "applied_at": "2026-12-08 19:32:09",
+     "url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165619900",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "error",
+     "why": "The page crashed or timed out: could not load https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165619900",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "SAP IT Business Systeme",
+     "title": "AI Backend Engineer",
+     "location": "Bangalore, , India",
+     "status": "ERROR",
+     "applied_at": "2026-12-08 19:16:57",
+     "url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165676359",
+     "source": "smartrecruiters",
+     "score": 63.0,
+     "category": "error",
+     "why": "The page crashed or timed out: no form fields found on the apply page (form on main page)",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
      "company": "CRUX",
      "title": "Full Stack Developer",
      "location": "Chennai, Tamil Nadu, India",
@@ -2891,41 +2935,6 @@
       "question",
       "What is your current CTC? (bot could not click/type it)",
       "What is your notice period? (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Avaloq",
-     "title": "Software Engineer (AMS)",
-     "location": "Pune, Maharashtra, India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-12-08 04:27:37",
-     "url": "https://jobs.smartrecruiters.com/Avaloq1/744000164018794",
-     "source": "smartrecruiters",
-     "score": 55.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "question",
-      "In Avaloq we are proud to have colleagues from over 70 different nationalities working with us as Avaloqers. We would love if you would let us know what nationality/nationalities you are by selecting from the list below: (bot could not click/type it)",
-      "Is your current Employer a Partner of Avaloq? Here is the list of our partners: https://www.avaloq.com/en/implementation#implementation-partners (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Avaloq",
-     "title": "Software Developer ( Legal Reporting )",
-     "location": "Pune, Maharashtra, India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-12-08 04:21:38",
-     "url": "https://jobs.smartrecruiters.com/Avaloq1/744000165717419",
-     "source": "smartrecruiters",
-     "score": 55.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "question",
-      "In Avaloq we are proud to have colleagues from over 70 different nationalities working with us as Avaloqers. We would love if you would let us know what nationality/nationalities you are by selecting from the list below: (bot could not click/type it)"
      ],
      "company_later_succeeded": false
     },
@@ -3021,143 +3030,38 @@
      "company_later_succeeded": false
     },
     {
-     "company": "NielsenIQ",
-     "title": "Software Engineer (Python AND AI)",
-     "location": "Chennai, TN, India",
+     "company": "Avaloq",
+     "title": "Software Engineer (AMS)",
+     "location": "Pune, Maharashtra, India",
      "status": "FAILED_VALIDATION",
-     "applied_at": "2026-12-07 05:11:20",
-     "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000165050019",
-     "source": "smartrecruiters",
-     "score": 63.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Informa Group Plc.",
-     "title": "Full Stack Engineer",
-     "location": "Bengaluru, Karnataka, India",
-     "status": "ERROR",
-     "applied_at": "2026-12-06 20:34:43",
-     "url": "https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259",
+     "applied_at": "2026-12-08 04:27:37",
+     "url": "https://jobs.smartrecruiters.com/Avaloq1/744000164018794",
      "source": "smartrecruiters",
      "score": 55.0,
-     "category": "error",
-     "why": "The page crashed or timed out: could not load https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259",
-     "blocking": [],
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "question",
+      "In Avaloq we are proud to have colleagues from over 70 different nationalities working with us as Avaloqers. We would love if you would let us know what nationality/nationalities you are by selecting from the list below: (bot could not click/type it)",
+      "Is your current Employer a Partner of Avaloq? Here is the list of our partners: https://www.avaloq.com/en/implementation#implementation-partners (bot could not click/type it)"
+     ],
      "company_later_succeeded": false
     },
     {
-     "company": "Informa Group Plc.",
-     "title": "Full Stack Engineer",
-     "location": "Bengaluru, Karnataka, India",
-     "status": "ERROR",
-     "applied_at": "2026-12-06 20:01:19",
-     "url": "https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259",
+     "company": "Avaloq",
+     "title": "Software Developer ( Legal Reporting )",
+     "location": "Pune, Maharashtra, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-08 04:21:38",
+     "url": "https://jobs.smartrecruiters.com/Avaloq1/744000165717419",
      "source": "smartrecruiters",
      "score": 55.0,
-     "category": "error",
-     "why": "The page crashed or timed out: could not load https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "CLANX",
-     "title": "Conversational AI Engineer - Mumbai",
-     "location": "Mumbai, Mahārāshtra, India",
-     "status": "ERROR",
-     "applied_at": "2026-12-06 16:36:15",
-     "url": "https://jobs.clanx.ai/o/conversational-ai-engineer-mumbai",
-     "source": "recruitee",
-     "score": 54.0,
-     "category": "error",
-     "why": "The page crashed or timed out: could not load https://jobs.clanx.ai/o/conversational-ai-engineer-mumbai/c/new",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "CLANX",
-     "title": "Backend Engineer (NodeJS/TypeScript/Python) - Bengaluru",
-     "location": "Bengaluru, Karnātaka, India",
-     "status": "ERROR",
-     "applied_at": "2026-12-06 16:35:44",
-     "url": "https://jobs.clanx.ai/o/backend-engineer-nodejstypescriptpython-bengaluru",
-     "source": "recruitee",
-     "score": 75.0,
-     "category": "error",
-     "why": "The page crashed or timed out: could not load https://jobs.clanx.ai/o/backend-engineer-nodejstypescriptpython-bengaluru/c/new",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "SAP IT Business Systeme",
-     "title": "AI Platform Engineering Specialist- 3- 6 yrs.",
-     "location": "Bangalore, Karnataka, India",
-     "status": "ERROR",
-     "applied_at": "2026-12-05 17:07:29",
-     "url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165223584",
-     "source": "smartrecruiters",
-     "score": 63.0,
-     "category": "error",
-     "why": "The page crashed or timed out: could not load https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165223584",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "SAP IT Business Systeme",
-     "title": "AI Platform Engineering Expert- 12+ years",
-     "location": "Bangalore, Karnataka, India",
-     "status": "ERROR",
-     "applied_at": "2026-12-05 17:07:28",
-     "url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165226128",
-     "source": "smartrecruiters",
-     "score": 63.0,
-     "category": "error",
-     "why": "The page crashed or timed out: could not load https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165226128",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "CRUX",
-     "title": "Full Stack Developer",
-     "location": "Chennai, Tamil Nadu, India",
-     "status": "ERROR",
-     "applied_at": "2026-12-05 16:30:20",
-     "url": "https://jobs.smartrecruiters.com/CRUX1/744000163388419",
-     "source": "smartrecruiters",
-     "score": 55.0,
-     "category": "error",
-     "why": "The page crashed or timed out: could not load https://jobs.smartrecruiters.com/oneclick-ui/company/CRUX1/publication/d72e6c43-56a6-48a5-8461-07ce202a7fdb?dcr_ci=CRUX1",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "CRUX",
-     "title": "Full Stack Developer",
-     "location": "Chennai, Tamil Nadu, India",
-     "status": "ERROR",
-     "applied_at": "2026-12-05 16:08:41",
-     "url": "https://jobs.smartrecruiters.com/CRUX1/744000163388419",
-     "source": "smartrecruiters",
-     "score": 55.0,
-     "category": "error",
-     "why": "The page crashed or timed out: no form fields found on the apply page (form on main page)",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Secfix",
-     "title": "Backend Engineer – GTM Engineering (Fresh grad, India)",
-     "location": "Remote - India",
-     "status": "ERROR",
-     "applied_at": "2026-12-05 16:08:08",
-     "url": "https://jobs.ashbyhq.com/secfix/583140f4-b26c-47b4-a9be-c7a88dc3c0f5",
-     "source": "ashby",
-     "score": 69.0,
-     "category": "error",
-     "why": "The page crashed or timed out: no form fields found on the apply page (form on main page)",
-     "blocking": [],
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "question",
+      "In Avaloq we are proud to have colleagues from over 70 different nationalities working with us as Avaloqers. We would love if you would let us know what nationality/nationalities you are by selecting from the list below: (bot could not click/type it)"
+     ],
      "company_later_succeeded": false
     },
     {
@@ -3545,6 +3449,146 @@
      "blocking": [
       "What is your final bachelor CGPA? Please convert it to the 10-point scale (e.g. 9.2 / 10). If you haven't graduated yet, state your current CGPA. (bot could not click/type it)"
      ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "NielsenIQ",
+     "title": "Software Engineer (Python AND AI)",
+     "location": "Chennai, TN, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-07 05:11:20",
+     "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000165050019",
+     "source": "smartrecruiters",
+     "score": 63.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Informa Group Plc.",
+     "title": "Full Stack Engineer",
+     "location": "Bengaluru, Karnataka, India",
+     "status": "ERROR",
+     "applied_at": "2026-12-06 20:34:43",
+     "url": "https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "error",
+     "why": "The page crashed or timed out: could not load https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Informa Group Plc.",
+     "title": "Full Stack Engineer",
+     "location": "Bengaluru, Karnataka, India",
+     "status": "ERROR",
+     "applied_at": "2026-12-06 20:01:19",
+     "url": "https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "error",
+     "why": "The page crashed or timed out: could not load https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "CLANX",
+     "title": "Conversational AI Engineer - Mumbai",
+     "location": "Mumbai, Mahārāshtra, India",
+     "status": "ERROR",
+     "applied_at": "2026-12-06 16:36:15",
+     "url": "https://jobs.clanx.ai/o/conversational-ai-engineer-mumbai",
+     "source": "recruitee",
+     "score": 54.0,
+     "category": "error",
+     "why": "The page crashed or timed out: could not load https://jobs.clanx.ai/o/conversational-ai-engineer-mumbai/c/new",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "CLANX",
+     "title": "Backend Engineer (NodeJS/TypeScript/Python) - Bengaluru",
+     "location": "Bengaluru, Karnātaka, India",
+     "status": "ERROR",
+     "applied_at": "2026-12-06 16:35:44",
+     "url": "https://jobs.clanx.ai/o/backend-engineer-nodejstypescriptpython-bengaluru",
+     "source": "recruitee",
+     "score": 75.0,
+     "category": "error",
+     "why": "The page crashed or timed out: could not load https://jobs.clanx.ai/o/backend-engineer-nodejstypescriptpython-bengaluru/c/new",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "SAP IT Business Systeme",
+     "title": "AI Platform Engineering Specialist- 3- 6 yrs.",
+     "location": "Bangalore, Karnataka, India",
+     "status": "ERROR",
+     "applied_at": "2026-12-05 17:07:29",
+     "url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165223584",
+     "source": "smartrecruiters",
+     "score": 63.0,
+     "category": "error",
+     "why": "The page crashed or timed out: could not load https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165223584",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "SAP IT Business Systeme",
+     "title": "AI Platform Engineering Expert- 12+ years",
+     "location": "Bangalore, Karnataka, India",
+     "status": "ERROR",
+     "applied_at": "2026-12-05 17:07:28",
+     "url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165226128",
+     "source": "smartrecruiters",
+     "score": 63.0,
+     "category": "error",
+     "why": "The page crashed or timed out: could not load https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165226128",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "CRUX",
+     "title": "Full Stack Developer",
+     "location": "Chennai, Tamil Nadu, India",
+     "status": "ERROR",
+     "applied_at": "2026-12-05 16:30:20",
+     "url": "https://jobs.smartrecruiters.com/CRUX1/744000163388419",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "error",
+     "why": "The page crashed or timed out: could not load https://jobs.smartrecruiters.com/oneclick-ui/company/CRUX1/publication/d72e6c43-56a6-48a5-8461-07ce202a7fdb?dcr_ci=CRUX1",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "CRUX",
+     "title": "Full Stack Developer",
+     "location": "Chennai, Tamil Nadu, India",
+     "status": "ERROR",
+     "applied_at": "2026-12-05 16:08:41",
+     "url": "https://jobs.smartrecruiters.com/CRUX1/744000163388419",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "error",
+     "why": "The page crashed or timed out: no form fields found on the apply page (form on main page)",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Secfix",
+     "title": "Backend Engineer – GTM Engineering (Fresh grad, India)",
+     "location": "Remote - India",
+     "status": "ERROR",
+     "applied_at": "2026-12-05 16:08:08",
+     "url": "https://jobs.ashbyhq.com/secfix/583140f4-b26c-47b4-a9be-c7a88dc3c0f5",
+     "source": "ashby",
+     "score": 69.0,
+     "category": "error",
+     "why": "The page crashed or timed out: no form fields found on the apply page (form on main page)",
+     "blocking": [],
      "company_later_succeeded": false
     },
     {
@@ -8239,52 +8283,6 @@
       "Location (bot could not click/type it)"
      ],
      "company_later_succeeded": false
-    },
-    {
-     "company": "ElevenLabs",
-     "title": "Full-Stack Engineer - Creative Agents ",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 12:49:25",
-     "url": "https://jobs.ashbyhq.com/ElevenLabs/35813150-a851-4821-b732-a037b4e6c4fe",
-     "source": "ashby",
-     "score": 72.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Location (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "SurveyMonkey",
-     "title": "Software Engineer II - Mobile Engineering - Android",
-     "location": "Bengaluru",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 12:48:47",
-     "url": "https://jobs.ashbyhq.com/surveymonkey/f6222e24-96f9-4515-b519-2ab2cd38449d",
-     "source": "ashby",
-     "score": 84.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "What are your fixed salary expectations? (bot could not click/type it)"
-     ],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "PAR Technology",
-     "title": "Software Engineer II",
-     "location": "Gurugram",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 12:48:12",
-     "url": "https://jobs.ashbyhq.com/PAR%20Technology/1ca0ca4f-94c0-42c4-96be-21a13b621426",
-     "source": "ashby",
-     "score": 60.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": true
     }
    ],
    "questions": [
@@ -9684,6 +9682,10 @@
      "count": 12
     },
     {
+     "question": "What is your final bachelor CGPA? Please convert it to the 10-point scale (e.g. 9.2 / 10). If you haven't graduated yet, state your current CGPA.",
+     "count": 10
+    },
+    {
      "question": "Do you currently have the legal right to work in the country where the job is based?",
      "count": 10
     },
@@ -9698,10 +9700,6 @@
     {
      "question": "Have you worked on improving mobile UX, app speed, crash rate, loading states, reliability or user journey after launch?",
      "count": 10
-    },
-    {
-     "question": "What is your final bachelor CGPA? Please convert it to the 10-point scale (e.g. 9.2 / 10). If you haven't graduated yet, state your current CGPA.",
-     "count": 9
     },
     {
      "question": "Location (City)*",
@@ -9828,11 +9826,11 @@
   "divya": {
    "submitted": 201,
    "submitted_companies": 188,
-   "failed": 981,
+   "failed": 983,
    "reasons": {
     "needs_answer": 494,
     "captcha": 202,
-    "form_rejected": 152,
+    "form_rejected": 154,
     "error": 66,
     "unconfirmed": 44,
     "closed": 21,
@@ -11902,39 +11900,31 @@
    ],
    "failures": [
     {
-     "company": "LinkedIn",
-     "title": "Software Engineer - Fullstack (HRIS)",
-     "location": "Bengaluru, KA, India",
+     "company": "SAP IT Business Systeme",
+     "title": "AI Platform Engineering Expert- 12+ years",
+     "location": "Bangalore, Karnataka, India",
      "status": "FAILED_VALIDATION",
-     "applied_at": "2026-12-11 04:48:40",
-     "url": "https://jobs.smartrecruiters.com/LinkedIn3/744000166442664",
+     "applied_at": "2026-12-11 17:25:15",
+     "url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165226128",
      "source": "smartrecruiters",
-     "score": 55.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "question",
-      "Do you currently or have you previously worked at LinkedIn or Microsoft in any capacity? (Select all that apply) (bot could not click/type it)",
-      "If you currently or previously worked at LinkedIn or Microsoft, please select the company and employment type. (Select all that apply) (bot could not click/type it)"
-     ],
+     "score": 63.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
      "company_later_succeeded": false
     },
     {
-     "company": "Avaloq",
-     "title": "Software Developer- PLSQL",
-     "location": "Pune, Maharashtra, India",
+     "company": "SAP IT Business Systeme",
+     "title": "AI Backend Engineer",
+     "location": "Bangalore, , India",
      "status": "FAILED_VALIDATION",
-     "applied_at": "2026-12-11 04:42:16",
-     "url": "https://jobs.smartrecruiters.com/Avaloq1/744000165910729",
+     "applied_at": "2026-12-11 17:20:18",
+     "url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165676359",
      "source": "smartrecruiters",
-     "score": 55.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "question",
-      "In Avaloq we are proud to have colleagues from over 70 different nationalities working with us as Avaloqers. We would love if you would let us know what nationality/nationalities you are by selecting from the list below: (bot could not click/type it)",
-      "Is your current Employer a Partner of Avaloq? Here is the list of our partners: https://www.avaloq.com/en/implementation#implementation-partners (bot could not click/type it)"
-     ],
+     "score": 63.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
      "company_later_succeeded": false
     },
     {
@@ -12062,6 +12052,42 @@
      "company_later_succeeded": false
     },
     {
+     "company": "LinkedIn",
+     "title": "Software Engineer - Fullstack (HRIS)",
+     "location": "Bengaluru, KA, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-11 04:48:40",
+     "url": "https://jobs.smartrecruiters.com/LinkedIn3/744000166442664",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "question",
+      "Do you currently or have you previously worked at LinkedIn or Microsoft in any capacity? (Select all that apply) (bot could not click/type it)",
+      "If you currently or previously worked at LinkedIn or Microsoft, please select the company and employment type. (Select all that apply) (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Avaloq",
+     "title": "Software Developer- PLSQL",
+     "location": "Pune, Maharashtra, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-11 04:42:16",
+     "url": "https://jobs.smartrecruiters.com/Avaloq1/744000165910729",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "question",
+      "In Avaloq we are proud to have colleagues from over 70 different nationalities working with us as Avaloqers. We would love if you would let us know what nationality/nationalities you are by selecting from the list below: (bot could not click/type it)",
+      "Is your current Employer a Partner of Avaloq? Here is the list of our partners: https://www.avaloq.com/en/implementation#implementation-partners (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
      "company": "NielsenIQ",
      "title": "Software Engineer (Core Python, PLSQL)",
      "location": "Chennai, TN, India",
@@ -12110,34 +12136,6 @@
      "status": "FAILED_VALIDATION",
      "applied_at": "2026-12-10 04:54:13",
      "url": "https://jobs.smartrecruiters.com/Sutherland/744000152885943",
-     "source": "smartrecruiters",
-     "score": 55.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Informa Group Plc.",
-     "title": "Full Stack Engineer",
-     "location": "Bengaluru, Karnataka, India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-12-10 04:37:06",
-     "url": "https://jobs.smartrecruiters.com/InformaGroupPlc/744000140869077",
-     "source": "smartrecruiters",
-     "score": 55.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Informa Group Plc.",
-     "title": "Full Stack Engineer",
-     "location": "Bengaluru, Karnataka, India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-12-10 04:31:59",
-     "url": "https://jobs.smartrecruiters.com/InformaGroupPlc/744000140869077",
      "source": "smartrecruiters",
      "score": 55.0,
      "category": "form_rejected",
@@ -12208,12 +12206,26 @@
      "company_later_succeeded": false
     },
     {
-     "company": "H&M Group",
-     "title": "Software Engineer - Full Stack",
-     "location": "Bangalore, Karnataka, India",
+     "company": "Informa Group Plc.",
+     "title": "Full Stack Engineer",
+     "location": "Bengaluru, Karnataka, India",
      "status": "FAILED_VALIDATION",
-     "applied_at": "2026-12-09 05:07:45",
-     "url": "https://jobs.smartrecruiters.com/HMGroup/744000166121559",
+     "applied_at": "2026-12-10 04:37:06",
+     "url": "https://jobs.smartrecruiters.com/InformaGroupPlc/744000140869077",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Informa Group Plc.",
+     "title": "Full Stack Engineer",
+     "location": "Bengaluru, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-10 04:31:59",
+     "url": "https://jobs.smartrecruiters.com/InformaGroupPlc/744000140869077",
      "source": "smartrecruiters",
      "score": 55.0,
      "category": "form_rejected",
@@ -12328,6 +12340,20 @@
      "company_later_succeeded": false
     },
     {
+     "company": "H&M Group",
+     "title": "Software Engineer - Full Stack",
+     "location": "Bangalore, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-09 05:07:45",
+     "url": "https://jobs.smartrecruiters.com/HMGroup/744000166121559",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
      "company": "SAP IT Business Systeme",
      "title": "AI Platform Engineering Expert- 12+ years",
      "location": "Bangalore, Karnataka, India",
@@ -12388,43 +12414,6 @@
       "question",
       "What is your current CTC? (bot could not click/type it)",
       "What is your notice period? (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Avaloq",
-     "title": "Software Engineer (AMS)",
-     "location": "Pune, Maharashtra, India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-12-08 04:28:03",
-     "url": "https://jobs.smartrecruiters.com/Avaloq1/744000164018794",
-     "source": "smartrecruiters",
-     "score": 55.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "question",
-      "In Avaloq we are proud to have colleagues from over 70 different nationalities working with us as Avaloqers. We would love if you would let us know what nationality/nationalities you are by selecting from the list below: (bot could not click/type it)",
-      "Are you currently serving your notice? (bot could not click/type it)",
-      "Is your current Employer a Partner of Avaloq? Here is the list of our partners: https://www.avaloq.com/en/implementation#implementation-partners (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Avaloq",
-     "title": "Software Developer ( Legal Reporting )",
-     "location": "Pune, Maharashtra, India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-12-08 04:21:54",
-     "url": "https://jobs.smartrecruiters.com/Avaloq1/744000165717419",
-     "source": "smartrecruiters",
-     "score": 55.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "question",
-      "In Avaloq we are proud to have colleagues from over 70 different nationalities working with us as Avaloqers. We would love if you would let us know what nationality/nationalities you are by selecting from the list below: (bot could not click/type it)",
-      "Is your current Employer a Partner of Avaloq? Here is the list of our partners: https://www.avaloq.com/en/implementation#implementation-partners (bot could not click/type it)"
      ],
      "company_later_succeeded": false
     },
@@ -12521,87 +12510,40 @@
      "company_later_succeeded": false
     },
     {
-     "company": "NielsenIQ",
-     "title": "Software Engineer (Python AND AI)",
-     "location": "Chennai, TN, India",
+     "company": "Avaloq",
+     "title": "Software Engineer (AMS)",
+     "location": "Pune, Maharashtra, India",
      "status": "FAILED_VALIDATION",
-     "applied_at": "2026-12-07 05:11:26",
-     "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000165050019",
-     "source": "smartrecruiters",
-     "score": 63.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Informa Group Plc.",
-     "title": "Full Stack Engineer",
-     "location": "Bengaluru, Karnataka, India",
-     "status": "ERROR",
-     "applied_at": "2026-12-06 16:52:50",
-     "url": "https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259",
+     "applied_at": "2026-12-08 04:28:03",
+     "url": "https://jobs.smartrecruiters.com/Avaloq1/744000164018794",
      "source": "smartrecruiters",
      "score": 55.0,
-     "category": "error",
-     "why": "The page crashed or timed out: could not load https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259",
-     "blocking": [],
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "question",
+      "In Avaloq we are proud to have colleagues from over 70 different nationalities working with us as Avaloqers. We would love if you would let us know what nationality/nationalities you are by selecting from the list below: (bot could not click/type it)",
+      "Are you currently serving your notice? (bot could not click/type it)",
+      "Is your current Employer a Partner of Avaloq? Here is the list of our partners: https://www.avaloq.com/en/implementation#implementation-partners (bot could not click/type it)"
+     ],
      "company_later_succeeded": false
     },
     {
-     "company": "Informa Group Plc.",
-     "title": "Full Stack Engineer",
-     "location": "Bengaluru, Karnataka, India",
-     "status": "ERROR",
-     "applied_at": "2026-12-06 16:35:47",
-     "url": "https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259",
-     "source": "smartrecruiters",
-     "score": 55.0,
-     "category": "error",
-     "why": "The page crashed or timed out: could not load https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Sutherland",
-     "title": "Software Engineer Development",
-     "location": "Bengaluru, KA, India",
-     "status": "ERROR",
-     "applied_at": "2026-12-06 16:35:44",
-     "url": "https://jobs.smartrecruiters.com/Sutherland/744000165209855",
-     "source": "smartrecruiters",
-     "score": 55.0,
-     "category": "error",
-     "why": "The page crashed or timed out: could not load https://jobs.smartrecruiters.com/Sutherland/744000165209855",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "SAP IT Business Systeme",
-     "title": "Platform Engineer",
-     "location": "Bengaluru, Karnataka, India",
-     "status": "ERROR",
-     "applied_at": "2026-12-05 16:09:16",
-     "url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000164486034",
-     "source": "smartrecruiters",
-     "score": 55.0,
-     "category": "error",
-     "why": "The page crashed or timed out: could not load https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000164486034",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "SAP IT Business Systeme",
-     "title": "AI Platform Engineering Expert- 12+ years",
-     "location": "Bangalore, Karnataka, India",
+     "company": "Avaloq",
+     "title": "Software Developer ( Legal Reporting )",
+     "location": "Pune, Maharashtra, India",
      "status": "FAILED_VALIDATION",
-     "applied_at": "2026-12-05 16:08:10",
-     "url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165226128",
+     "applied_at": "2026-12-08 04:21:54",
+     "url": "https://jobs.smartrecruiters.com/Avaloq1/744000165717419",
      "source": "smartrecruiters",
-     "score": 63.0,
-     "category": "other",
-     "why": "could not attach the resume file - refusing to submit without it",
-     "blocking": [],
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "question",
+      "In Avaloq we are proud to have colleagues from over 70 different nationalities working with us as Avaloqers. We would love if you would let us know what nationality/nationalities you are by selecting from the list below: (bot could not click/type it)",
+      "Is your current Employer a Partner of Avaloq? Here is the list of our partners: https://www.avaloq.com/en/implementation#implementation-partners (bot could not click/type it)"
+     ],
      "company_later_succeeded": false
     },
     {
@@ -12835,6 +12777,90 @@
      "score": 63.0,
      "category": "form_rejected",
      "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "NielsenIQ",
+     "title": "Software Engineer (Python AND AI)",
+     "location": "Chennai, TN, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-07 05:11:26",
+     "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000165050019",
+     "source": "smartrecruiters",
+     "score": 63.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Informa Group Plc.",
+     "title": "Full Stack Engineer",
+     "location": "Bengaluru, Karnataka, India",
+     "status": "ERROR",
+     "applied_at": "2026-12-06 16:52:50",
+     "url": "https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "error",
+     "why": "The page crashed or timed out: could not load https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Informa Group Plc.",
+     "title": "Full Stack Engineer",
+     "location": "Bengaluru, Karnataka, India",
+     "status": "ERROR",
+     "applied_at": "2026-12-06 16:35:47",
+     "url": "https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "error",
+     "why": "The page crashed or timed out: could not load https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Sutherland",
+     "title": "Software Engineer Development",
+     "location": "Bengaluru, KA, India",
+     "status": "ERROR",
+     "applied_at": "2026-12-06 16:35:44",
+     "url": "https://jobs.smartrecruiters.com/Sutherland/744000165209855",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "error",
+     "why": "The page crashed or timed out: could not load https://jobs.smartrecruiters.com/Sutherland/744000165209855",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "SAP IT Business Systeme",
+     "title": "Platform Engineer",
+     "location": "Bengaluru, Karnataka, India",
+     "status": "ERROR",
+     "applied_at": "2026-12-05 16:09:16",
+     "url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000164486034",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "error",
+     "why": "The page crashed or timed out: could not load https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000164486034",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "SAP IT Business Systeme",
+     "title": "AI Platform Engineering Expert- 12+ years",
+     "location": "Bangalore, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-05 16:08:10",
+     "url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165226128",
+     "source": "smartrecruiters",
+     "score": 63.0,
+     "category": "other",
+     "why": "could not attach the resume file - refusing to submit without it",
      "blocking": [],
      "company_later_succeeded": false
     },
@@ -17745,37 +17771,6 @@
      "why": "The form refused the submission because a required field was still empty.",
      "blocking": [],
      "company_later_succeeded": true
-    },
-    {
-     "company": "FamPay",
-     "title": "Backend Engineering Intern",
-     "location": "Bengaluru",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 09:13:25",
-     "url": "https://jobs.lever.co/fampay/cf014ef0-218a-4041-a238-ff91c7b9a5bc",
-     "source": "lever",
-     "score": 55.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Prior Internship Experience ✱",
-      "What is the duration of internship you are available for? ✱"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Warner Music Group",
-     "title": "Backend Engineer",
-     "location": "Bangalore",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-26 09:10:50",
-     "url": "https://jobs.lever.co/wmg/bd93e552-e497-44a2-bbae-4f2dc318b2f4",
-     "source": "lever",
-     "score": 55.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
@@ -19186,15 +19181,15 @@
      "count": 9
     },
     {
+     "question": "City*",
+     "count": 7
+    },
+    {
      "question": "In Avaloq we are proud to have colleagues from over 70 different nationalities working with us as Avaloqers. We would love if you would let us know what nationality/nationalities you are by selecting from the list below:",
      "count": 7
     },
     {
      "question": "Is your current Employer a Partner of Avaloq? Here is the list of our partners: https://www.avaloq.com/en/implementation#implementation-partners",
-     "count": 7
-    },
-    {
-     "question": "City*",
      "count": 7
     },
     {
