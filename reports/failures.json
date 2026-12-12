@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-12 12:50:44",
+ "generated_at": "2026-12-12 18:53:27",
  "candidates": {
   "harshank": {
    "submitted": 215,
    "submitted_companies": 196,
-   "failed": 1185,
+   "failed": 1192,
    "reasons": {
-    "needs_answer": 614,
+    "needs_answer": 621,
     "form_rejected": 212,
     "captcha": 185,
     "error": 100,
@@ -2227,6 +2227,134 @@
     }
    ],
    "failures": [
+    {
+     "company": "CLANX",
+     "title": "Conversational AI Engineer - Mumbai",
+     "location": "Mumbai, Mahārāshtra, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-12 16:47:39",
+     "url": "https://jobs.clanx.ai/o/conversational-ai-engineer-mumbai",
+     "source": "recruitee",
+     "score": 54.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "How many years of experience do you have as an AI Engineer? * (bot could not click/type it)",
+      "Are you willing to relocate to Mumbai and work from office? * (bot could not click/type it)",
+      "What is your notice period? (We are looking for candidates who can join within 30 days) * (bot could not click/type it)",
+      "Do you have experience working at a product-based company? * (bot could not click/type it)",
+      "What is your current annual CTC range? (INR) * (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "CLANX",
+     "title": "Backend Engineer (NodeJS/TypeScript/Python) - Bengaluru",
+     "location": "Bengaluru, Karnātaka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-12 16:46:12",
+     "url": "https://jobs.clanx.ai/o/backend-engineer-nodejstypescriptpython-bengaluru",
+     "source": "recruitee",
+     "score": 75.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "How many years of experience do you have as a Backend Engineer? * (bot could not click/type it)",
+      "What is your notice period? (We are looking for candidates who can join within 30 days) * (bot could not click/type it)",
+      "Is your notice period negotiable? * (bot could not click/type it)",
+      "Are you a citizen of India and currently based in India? * (bot could not click/type it)",
+      "What is your current annual CTC range? (INR) * (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Medfar",
+     "title": "Software Engineer",
+     "location": "Visakhapatnam, Andhra Pradesh, India (Remote)",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-12 16:25:35",
+     "url": "https://jobs.smartrecruiters.com/MEDFAR/744000157988585",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "Postal code / zip code* (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Medfar",
+     "title": "Software Engineer",
+     "location": "Visakhapatnam, Andhra Pradesh, India (Remote)",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-12 16:21:13",
+     "url": "https://jobs.smartrecruiters.com/MEDFAR/744000157988585",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "Postal code / zip code* (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "SignalFire",
+     "title": "Forward Deployed Engineer (FDE) - VC Backed Startups",
+     "location": "Remote - No Preference",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-12 14:46:24",
+     "url": "https://jobs.ashbyhq.com/SignalFire/ecfd70ab-44a8-4e78-a7ae-5a4efe187e4d",
+     "source": "ashby",
+     "score": 62.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "Which industries are you interested in? - Consumer",
+      "Which industries are you interested in? - Cyber",
+      "Which industries are you interested in? - Enterprise SaaS",
+      "Which industries are you interested in? - FinTech",
+      "Which industries are you interested in? - Health and PharmaTech"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Secfix",
+     "title": "Backend Engineer – GTM Engineering (Fresh grad, India)",
+     "location": "Remote - India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-12 14:15:38",
+     "url": "https://jobs.ashbyhq.com/secfix/583140f4-b26c-47b4-a9be-c7a88dc3c0f5",
+     "source": "ashby",
+     "score": 69.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "What is your final bachelor CGPA? Please convert it to the 10-point scale (e.g. 9.2 / 10). If you haven't graduated yet, state your current CGPA. (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "SignalFire",
+     "title": "Forward Deployed Engineer (FDE) - VC Backed Startups",
+     "location": "Remote - No Preference",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-12 13:44:29",
+     "url": "https://jobs.ashbyhq.com/SignalFire/ecfd70ab-44a8-4e78-a7ae-5a4efe187e4d",
+     "source": "ashby",
+     "score": 62.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "Which industries are you interested in? - Consumer",
+      "Which industries are you interested in? - Cyber",
+      "Which industries are you interested in? - Enterprise SaaS",
+      "Which industries are you interested in? - FinTech",
+      "Which industries are you interested in? - Health and PharmaTech"
+     ],
+     "company_later_succeeded": false
+    },
     {
      "company": "SAP IT Business Systeme",
      "title": "AI Platform Engineering Expert- 12+ years",
@@ -8175,112 +8303,6 @@
       "What is your desired compensation? (bot could not click/type it)"
      ],
      "company_later_succeeded": true
-    },
-    {
-     "company": "ElevenLabs",
-     "title": "Full-Stack Engineer - ElevenMusic",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 14:30:53",
-     "url": "https://jobs.ashbyhq.com/ElevenLabs/0547cf3a-856f-4db2-8307-73db634c4096",
-     "source": "ashby",
-     "score": 69.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Location (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "PAR Technology",
-     "title": "Software Engineer II- ROR",
-     "location": "Jaipur",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 14:19:36",
-     "url": "https://jobs.ashbyhq.com/PAR%20Technology/7b4a7246-d679-4c1c-81da-0ac4d75fec39",
-     "source": "ashby",
-     "score": 70.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "ElevenLabs",
-     "title": "Full-Stack Engineer (Backend Leaning) - Payments Engineering",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 14:01:28",
-     "url": "https://jobs.ashbyhq.com/ElevenLabs/e4e0450f-d139-4f8e-b210-2f326a680d90",
-     "source": "ashby",
-     "score": 69.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Location (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "ElevenLabs",
-     "title": "Full-Stack Engineer - Creative Agents ",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 14:00:33",
-     "url": "https://jobs.ashbyhq.com/ElevenLabs/35813150-a851-4821-b732-a037b4e6c4fe",
-     "source": "ashby",
-     "score": 72.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Location (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "SurveyMonkey",
-     "title": "Software Engineer II - Mobile Engineering - Android",
-     "location": "Bengaluru",
-     "status": "ERROR",
-     "applied_at": "2026-11-26 13:33:32",
-     "url": "https://jobs.ashbyhq.com/surveymonkey/f6222e24-96f9-4515-b519-2ab2cd38449d",
-     "source": "ashby",
-     "score": 84.0,
-     "category": "error",
-     "why": "The page crashed or timed out: could not load https://jobs.ashbyhq.com/surveymonkey/f6222e24-96f9-4515-b519-2ab2cd38449d/application",
-     "blocking": [],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "PAR Technology",
-     "title": "Software Engineer II",
-     "location": "Gurugram",
-     "status": "ERROR",
-     "applied_at": "2026-11-26 13:33:24",
-     "url": "https://jobs.ashbyhq.com/PAR%20Technology/1ca0ca4f-94c0-42c4-96be-21a13b621426",
-     "source": "ashby",
-     "score": 60.0,
-     "category": "error",
-     "why": "The page crashed or timed out: could not load https://jobs.ashbyhq.com/PAR%20Technology/1ca0ca4f-94c0-42c4-96be-21a13b621426/application",
-     "blocking": [],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "SurveyMonkey",
-     "title": "Software Engineer II - Full Stack",
-     "location": "Bengaluru",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 13:27:41",
-     "url": "https://jobs.ashbyhq.com/surveymonkey/ef79b729-ceb3-4725-ab3c-1314c55c1cb2",
-     "source": "ashby",
-     "score": 84.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "What are your fixed salary expectations? (bot could not click/type it)"
-     ],
-     "company_later_succeeded": true
     }
    ],
    "questions": [
@@ -8359,6 +8381,33 @@
      "maybe_not_eligible": false
     },
     {
+     "question": "Which industries are you interested in? - Consumer",
+     "count": 14,
+     "companies": [
+      "SignalFire"
+     ],
+     "learned": false,
+     "maybe_not_eligible": false
+    },
+    {
+     "question": "Which industries are you interested in? - Cyber",
+     "count": 14,
+     "companies": [
+      "SignalFire"
+     ],
+     "learned": false,
+     "maybe_not_eligible": false
+    },
+    {
+     "question": "Which industries are you interested in? - Enterprise SaaS",
+     "count": 14,
+     "companies": [
+      "SignalFire"
+     ],
+     "learned": false,
+     "maybe_not_eligible": false
+    },
+    {
      "question": "Contact Phone Number",
      "count": 12,
      "companies": [
@@ -8368,7 +8417,7 @@
      "maybe_not_eligible": false
     },
     {
-     "question": "Which industries are you interested in? - Consumer",
+     "question": "Which industries are you interested in? - FinTech",
      "count": 12,
      "companies": [
       "SignalFire"
@@ -8377,16 +8426,7 @@
      "maybe_not_eligible": false
     },
     {
-     "question": "Which industries are you interested in? - Cyber",
-     "count": 12,
-     "companies": [
-      "SignalFire"
-     ],
-     "learned": false,
-     "maybe_not_eligible": false
-    },
-    {
-     "question": "Which industries are you interested in? - Enterprise SaaS",
+     "question": "Which industries are you interested in? - Health and PharmaTech",
      "count": 12,
      "companies": [
       "SignalFire"
@@ -8408,24 +8448,6 @@
      "count": 10,
      "companies": [
       "Applied"
-     ],
-     "learned": false,
-     "maybe_not_eligible": false
-    },
-    {
-     "question": "Which industries are you interested in? - FinTech",
-     "count": 10,
-     "companies": [
-      "SignalFire"
-     ],
-     "learned": false,
-     "maybe_not_eligible": false
-    },
-    {
-     "question": "Which industries are you interested in? - Health and PharmaTech",
-     "count": 10,
-     "companies": [
-      "SignalFire"
      ],
      "learned": false,
      "maybe_not_eligible": false
@@ -9681,7 +9703,7 @@
     },
     {
      "question": "What is your final bachelor CGPA? Please convert it to the 10-point scale (e.g. 9.2 / 10). If you haven't graduated yet, state your current CGPA.",
-     "count": 10
+     "count": 11
     },
     {
      "question": "Do you currently have the legal right to work in the country where the job is based?",
@@ -9700,24 +9722,24 @@
      "count": 10
     },
     {
+     "question": "What is your notice period? (We are looking for candidates who can join within 30 days) *",
+     "count": 8
+    },
+    {
+     "question": "What is your current annual CTC range? (INR) *",
+     "count": 8
+    },
+    {
+     "question": "Postal code / zip code*",
+     "count": 8
+    },
+    {
      "question": "Location (City)*",
      "count": 8
     },
     {
      "question": "In Avaloq we are proud to have colleagues from over 70 different nationalities working with us as Avaloqers. We would love if you would let us know what nationality/nationalities you are by selecting from the list below:",
      "count": 7
-    },
-    {
-     "question": "What is your notice period? (We are looking for candidates who can join within 30 days) *",
-     "count": 6
-    },
-    {
-     "question": "What is your current annual CTC range? (INR) *",
-     "count": 6
-    },
-    {
-     "question": "Postal code / zip code*",
-     "count": 6
     },
     {
      "question": "What is your desired compensation?",
@@ -9730,6 +9752,18 @@
     {
      "question": "If you currently or previously worked at LinkedIn or Microsoft, please select the company and employment type. (Select all that apply)",
      "count": 5
+    },
+    {
+     "question": "Are you willing to relocate to Mumbai and work from office? *",
+     "count": 4
+    },
+    {
+     "question": "Is your notice period negotiable? *",
+     "count": 4
+    },
+    {
+     "question": "Are you a citizen of India and currently based in India? *",
+     "count": 4
     },
     {
      "question": "Які маєш фінансові очікування, на яку суму орієнтуєшся? ($ в gross, тобто до сплати податків)",
@@ -9772,19 +9806,7 @@
      "count": 4
     },
     {
-     "question": "Are you willing to relocate to Mumbai and work from office? *",
-     "count": 3
-    },
-    {
-     "question": "Is your notice period negotiable? *",
-     "count": 3
-    },
-    {
      "question": "Is your current Employer a Partner of Avaloq? Here is the list of our partners: https://www.avaloq.com/en/implementation#implementation-partners",
-     "count": 3
-    },
-    {
-     "question": "Are you a citizen of India and currently based in India? *",
      "count": 3
     },
     {
@@ -9812,11 +9834,11 @@
      "count": 3
     },
     {
-     "question": "City*",
+     "question": "How many years of experience do you have as an AI Engineer? *",
      "count": 2
     },
     {
-     "question": "What specific technologies or tools are you proficient in?",
+     "question": "Do you have experience working at a product-based company? *",
      "count": 2
     }
    ]
@@ -9824,9 +9846,9 @@
   "divya": {
    "submitted": 201,
    "submitted_companies": 188,
-   "failed": 983,
+   "failed": 985,
    "reasons": {
-    "needs_answer": 494,
+    "needs_answer": 496,
     "captcha": 202,
     "form_rejected": 154,
     "error": 66,
@@ -11897,6 +11919,38 @@
     }
    ],
    "failures": [
+    {
+     "company": "Medfar",
+     "title": "Software Engineer",
+     "location": "Visakhapatnam, Andhra Pradesh, India (Remote)",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-12 15:12:12",
+     "url": "https://jobs.smartrecruiters.com/MEDFAR/744000157988585",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "Postal code / zip code* (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Medfar",
+     "title": "Software Engineer",
+     "location": "Visakhapatnam, Andhra Pradesh, India (Remote)",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-12 14:27:56",
+     "url": "https://jobs.smartrecruiters.com/MEDFAR/744000157988585",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "Postal code / zip code* (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
     {
      "company": "SAP IT Business Systeme",
      "title": "AI Platform Engineering Expert- 12+ years",
@@ -17739,36 +17793,6 @@
       "Are you on location (BLR) or willing to move?"
      ],
      "company_later_succeeded": true
-    },
-    {
-     "company": "ION Group",
-     "title": "Software Developer, 2027 Leadership Development Program, ION Group, India",
-     "location": "Noida",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 09:15:30",
-     "url": "https://jobs.lever.co/ion/6f66cbb4-c882-4234-b84e-68baea56e1ea",
-     "source": "lever",
-     "score": 55.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "University Name ✱"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "NETGEAR",
-     "title": "  SASE Firewall QA Automation Engineer",
-     "location": "Bengaluru, India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 09:14:15",
-     "url": "https://jobs.ashbyhq.com/netgear/b272ca70-fb78-4db1-87d7-ef5852394544",
-     "source": "ashby",
-     "score": 45.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": true
     }
    ],
    "questions": [
@@ -19179,6 +19203,10 @@
      "count": 9
     },
     {
+     "question": "Postal code / zip code*",
+     "count": 8
+    },
+    {
      "question": "City*",
      "count": 7
     },
@@ -19189,10 +19217,6 @@
     {
      "question": "Is your current Employer a Partner of Avaloq? Here is the list of our partners: https://www.avaloq.com/en/implementation#implementation-partners",
      "count": 7
-    },
-    {
-     "question": "Postal code / zip code*",
-     "count": 6
     },
     {
      "question": "Location",

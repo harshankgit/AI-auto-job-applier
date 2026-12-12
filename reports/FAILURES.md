@@ -1,14 +1,14 @@
 # Why applications failed
 
-_Generated 2026-12-12 12:50:44_
+_Generated 2026-12-12 18:53:27_
 
 ## Harshank
 
-Submitted: **215** (196 companies) | Failed: **1185**
+Submitted: **215** (196 companies) | Failed: **1192**
 
 | Reason | Count |
 |---|---|
-| Needs an answer from you | 614 |
+| Needs an answer from you | 621 |
 | Form rejected | 212 |
 | Captcha | 185 |
 | Page error | 100 |
@@ -24,14 +24,14 @@ Submitted: **215** (196 companies) | Failed: **1185**
 - (16x) question - LinkedIn, Avaloq, Rodeo FX, Dr Reddy's Laboratories Limited
 - (15x) Phone - Horizon3 AI, Talkiatry, Ramp, Quora -> answered (saved privately)
 - (14x) What is your notice period? - SurveyMonkey -> answered (saved privately)
+- (14x) Which industries are you interested in? - Consumer - SignalFire
+- (14x) Which industries are you interested in? - Cyber - SignalFire
+- (14x) Which industries are you interested in? - Enterprise SaaS - SignalFire
 - (12x) Contact Phone Number - NETGEAR -> answered (saved privately)
-- (12x) Which industries are you interested in? - Consumer - SignalFire
-- (12x) Which industries are you interested in? - Cyber - SignalFire
-- (12x) Which industries are you interested in? - Enterprise SaaS - SignalFire
+- (12x) Which industries are you interested in? - FinTech - SignalFire
+- (12x) Which industries are you interested in? - Health and PharmaTech - SignalFire
 - (11x) Current Location: - OpenGov -> answered (saved privately)
 - (10x) Education History - Applied
-- (10x) Which industries are you interested in? - FinTech - SignalFire
-- (10x) Which industries are you interested in? - Health and PharmaTech - SignalFire
 - (9x) Title* - Razorpay Software Private Limited, AiDASH, Inc., IMC Trading, Coinbase -> answered (saved privately)
 - (9x) University Name ✱ - ION Group -> answered (saved privately)
 - (8x) Cover Letter - Reteam
@@ -61,11 +61,11 @@ Submitted: **215** (196 companies) | Failed: **1185**
 
 ## Divya
 
-Submitted: **201** (188 companies) | Failed: **983**
+Submitted: **201** (188 companies) | Failed: **985**
 
 | Reason | Count |
 |---|---|
-| Needs an answer from you | 494 |
+| Needs an answer from you | 496 |
 | Captcha | 202 |
 | Form rejected | 154 |
 | Page error | 66 |
