@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-13 14:00:16",
+ "generated_at": "2026-12-13 15:00:26",
  "candidates": {
   "harshank": {
    "submitted": 215,
    "submitted_companies": 196,
-   "failed": 1201,
+   "failed": 1202,
    "reasons": {
     "needs_answer": 624,
-    "form_rejected": 218,
+    "form_rejected": 219,
     "captcha": 185,
     "error": 100,
     "unconfirmed": 49,
@@ -2227,6 +2227,20 @@
     }
    ],
    "failures": [
+    {
+     "company": "Coface",
+     "title": "Software Engineer",
+     "location": "Bengaluru, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-13 14:04:12",
+     "url": "https://jobs.smartrecruiters.com/Coface/744000156467709",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Coface",
      "title": "Software Engineer",
@@ -8283,22 +8297,6 @@
       "Location (bot could not click/type it)"
      ],
      "company_later_succeeded": false
-    },
-    {
-     "company": "SurveyMonkey",
-     "title": "Software Engineer II - Mobile Engineering - Android",
-     "location": "Bengaluru",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 19:24:25",
-     "url": "https://jobs.ashbyhq.com/surveymonkey/f6222e24-96f9-4515-b519-2ab2cd38449d",
-     "source": "ashby",
-     "score": 84.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "What are your fixed salary expectations? (bot could not click/type it)"
-     ],
-     "company_later_succeeded": true
     }
    ],
    "questions": [
@@ -9842,11 +9840,11 @@
   "divya": {
    "submitted": 201,
    "submitted_companies": 188,
-   "failed": 993,
+   "failed": 995,
    "reasons": {
-    "needs_answer": 498,
+    "needs_answer": 499,
     "captcha": 202,
-    "form_rejected": 160,
+    "form_rejected": 161,
     "error": 66,
     "unconfirmed": 44,
     "closed": 21,
@@ -11915,6 +11913,36 @@
     }
    ],
    "failures": [
+    {
+     "company": "Coface",
+     "title": "Software Engineer",
+     "location": "Bengaluru, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-13 14:11:14",
+     "url": "https://jobs.smartrecruiters.com/Coface/744000156467709",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "City* (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Coface",
+     "title": "Software Engineer",
+     "location": "Bengaluru, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-13 14:06:19",
+     "url": "https://jobs.smartrecruiters.com/Coface/744000156467709",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "LinkedIn",
      "title": "Software Engineer - GTM",
@@ -17756,38 +17784,6 @@
      "why": "The job was already closed when the bot opened it.",
      "blocking": [],
      "company_later_succeeded": false
-    },
-    {
-     "company": "Rox Data Corp",
-     "title": "Backend Platform Engineer (BLR)",
-     "location": "Bengaluru",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 09:30:02",
-     "url": "https://jobs.ashbyhq.com/Rox-Data-Corp/6e6b44f9-8bc2-4dfa-9432-5a0d2931a113",
-     "source": "ashby",
-     "score": 69.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Are you on location (BLR) or willing to move?"
-     ],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "ION Group",
-     "title": "Software Developer, 2027 Leadership Development Program, ION Group, India",
-     "location": "Noida",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 09:29:56",
-     "url": "https://jobs.lever.co/ion/6f66cbb4-c882-4234-b84e-68baea56e1ea",
-     "source": "lever",
-     "score": 55.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "University Name ✱"
-     ],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
@@ -19194,12 +19190,12 @@
      "count": 11
     },
     {
-     "question": "Location (City)*",
+     "question": "City*",
      "count": 9
     },
     {
-     "question": "City*",
-     "count": 8
+     "question": "Location (City)*",
+     "count": 9
     },
     {
      "question": "Postal code / zip code*",
