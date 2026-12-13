@@ -1,10 +1,10 @@
 # AI Job Application Report
 
-**Report updated (UTC):** 2026-12-13 05:27:21
-**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-13 05:16:54
+**Report updated (UTC):** 2026-12-13 05:57:25
+**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-13 05:33:24
 **Companies applied to (all candidates):** 395
 **Applications submitted (page-confirmed):** 416
-**Total attempts logged:** 2634
+**Total attempts logged:** 2636
 
 > Only applications the job site itself confirmed are counted as done.
 > Every form value came from the candidate's own resume or their
@@ -14,8 +14,8 @@
 
 | Candidate | Companies done | Applications submitted | Total attempts | Not gone through | Dry runs |
 | --- | --- | --- | --- | --- | --- |
-| **Harshank Kanungo** | **202** | 215 | 1428 | 1197 | 10 |
-| **Divya Kanungo** | **193** | 201 | 1206 | 990 | 10 |
+| **Harshank Kanungo** | **202** | 215 | 1429 | 1198 | 10 |
+| **Divya Kanungo** | **193** | 201 | 1207 | 991 | 10 |
 
 ## Every company applied to - full details
 
@@ -421,7 +421,7 @@
 
 | Outcome | Count | Meaning |
 | --- | --- | --- |
-| [INCOMPLETE] FAILED_VALIDATION | 1494 | Form asked something we had no resume fact for - not submitted |
+| [INCOMPLETE] FAILED_VALIDATION | 1496 | Form asked something we had no resume fact for - not submitted |
 | [APPLIED] SUBMITTED | 416 | Application sent and confirmed by the company's site |
 | [CAPTCHA] CAPTCHA_BLOCKED | 387 | Form was filled but a captcha needs a human to clear it |
 | [ERROR] ERROR | 259 | Technical failure - not submitted |
@@ -450,7 +450,7 @@
 | Experience | 3 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2024) |
 
-### Companies done: 202 (221 applications out of 1428 attempts)
+### Companies done: 202 (221 applications out of 1429 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1116,7 +1116,7 @@
 - **Sectigo**: u, India Technical Support Engineer II Application submitted! Your application for Technical Support Engineer II at Sectigo has been submitted successfully. You’ll receive a confirmation email short
 - **IFS**: orward Deployed AI Engineer - IFS Loops Application submitted! Your application for Forward Deployed AI Engineer - IFS Loops at IFS has been submitted successfully. You’ll receive a confirmation emai
 
-### Attempts that did not go through (1207)
+### Attempts that did not go through (1208)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2327,6 +2327,7 @@
 | 2026-12-13 04:56:17 | Sutherland | Platform Engineer & Cloud Ops Engineer | Hyderabad, //TS, India (Remote) | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 23 | Upload profile image (photo/image upload - the resume PDF does not belong here), City* (could not set), Description (optional free-text question with no grounded answer - left blank), From (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/Sutherland/744000152885943) | after-Sutherland-744000152885943.png |
 | 2026-12-13 05:01:27 | Sutherland | Platform Engineer & Cloud Ops Engineer | Hyderabad, //TS, India (Remote) | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 23 | Upload profile image (photo/image upload - the resume PDF does not belong here), City* (could not set), Description (optional free-text question with no grounded answer - left blank), From (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/Sutherland/744000152885943) | after-Sutherland-744000152885943.png |
 | 2026-12-13 05:16:25 | NielsenIQ | Software Engineer (Core Python, PLSQL) | Chennai, TN, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 33 | Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Description (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/NielsenIQ/744000164863204) | after-NielsenIQ-744000164863204.png |
+| 2026-12-13 05:32:52 | NielsenIQ | Software Engineer (Core Python, PLSQL) | Chennai, TN, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 32 | City* (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/NielsenIQ/744000164863204) | after-NielsenIQ-744000164863204.png |
 
 ### Companies touched for this candidate
 
@@ -2341,11 +2342,11 @@
 | Bjak | ashby | no | 21 | 0 | not yet |
 | MongoDB | greenhouse | no | 15 | 0 | not yet |
 | Secfix | ashby | no | 15 | 0 | not yet |
+| NielsenIQ | smartrecruiters | no | 15 | 0 | not yet |
 | SAP IT Business Systeme | smartrecruiters | no | 15 | 0 | not yet |
 | Cursor (Anysphere) | ashby | no | 14 | 0 | not yet |
 | Smart Working Solutions | lever | no | 14 | 0 | not yet |
 | SignalFire | ashby | no | 14 | 0 | not yet |
-| NielsenIQ | smartrecruiters | no | 14 | 0 | not yet |
 | Sutherland | smartrecruiters | no | 14 | 0 | not yet |
 | OpenGov | ashby | no | 13 | 1 | DONE |
 | Mactores | lever | no | 12 | 0 | not yet |
@@ -2771,7 +2772,7 @@
 | Experience | 1 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2026) |
 
-### Companies done: 193 (206 applications out of 1206 attempts)
+### Companies done: 193 (206 applications out of 1207 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3395,7 +3396,7 @@
 - **Hitachi Solutions**: r Chennai, India AI Software Engineer Application submitted! Your application for AI Software Engineer at Hitachi Solutions India has been submitted successfully. You’ll receive a confirmation emai
 - **IFS**: orward Deployed AI Engineer - IFS Loops Application submitted! Your application for Forward Deployed AI Engineer - IFS Loops at IFS has been submitted successfully. You’ll receive a confirmation emai
 
-### Attempts that did not go through (1000)
+### Attempts that did not go through (1001)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4399,6 +4400,7 @@
 | 2026-12-13 05:05:16 | Sutherland | Platform Engineer & Cloud Ops Engineer | Hyderabad, //TS, India (Remote) | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 23 | Upload profile image (photo/image upload - the resume PDF does not belong here), City* (could not set), Description (optional free-text question with no grounded answer - left blank), From (brain: no resume fact or job fact grounds this question) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Sutherland/744000152885943) | after-Sutherland-744000152885943.png |
 | 2026-12-13 05:11:27 | NielsenIQ | Software Engineer (Core Python, PLSQL) | Chennai, TN, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 32 | City* (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/NielsenIQ/744000164863204) | after-NielsenIQ-744000164863204.png |
 | 2026-12-13 05:16:54 | Sutherland | Platform Engineer & Cloud Ops Engineer | Hyderabad, //TS, India (Remote) | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 23 | Upload profile image (photo/image upload - the resume PDF does not belong here), City* (could not set), Description (optional free-text question with no grounded answer - left blank), From (brain: no resume fact or job fact grounds this question) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Sutherland/744000152885943) | after-Sutherland-744000152885943.png |
+| 2026-12-13 05:33:24 | NielsenIQ | Software Engineer (Core Python, PLSQL) | Chennai, TN, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 32 | City* (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/NielsenIQ/744000164863204) | after-NielsenIQ-744000164863204.png |
 
 ### Companies touched for this candidate
 
@@ -4413,8 +4415,8 @@
 | Cursor (Anysphere) | ashby | no | 19 | 0 | not yet |
 | Sutherland | smartrecruiters | no | 16 | 0 | not yet |
 | Kobie | lever | no | 15 | 0 | not yet |
+| NielsenIQ | smartrecruiters | no | 15 | 0 | not yet |
 | ION Group | lever | no | 14 | 0 | not yet |
-| NielsenIQ | smartrecruiters | no | 14 | 0 | not yet |
 | Perforce | lever | no | 13 | 0 | not yet |
 | Rox Data Corp | ashby | no | 12 | 1 | DONE |
 | SAP IT Business Systeme | smartrecruiters | no | 12 | 0 | not yet |
