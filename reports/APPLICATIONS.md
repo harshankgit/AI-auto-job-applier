@@ -1,10 +1,10 @@
 # AI Job Application Report
 
-**Report updated (UTC):** 2026-12-13 03:56:31
-**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-12 16:47:39
+**Report updated (UTC):** 2026-12-13 04:57:19
+**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-13 04:56:17
 **Companies applied to (all candidates):** 395
 **Applications submitted (page-confirmed):** 416
-**Total attempts logged:** 2624
+**Total attempts logged:** 2629
 
 > Only applications the job site itself confirmed are counted as done.
 > Every form value came from the candidate's own resume or their
@@ -14,8 +14,8 @@
 
 | Candidate | Companies done | Applications submitted | Total attempts | Not gone through | Dry runs |
 | --- | --- | --- | --- | --- | --- |
-| **Harshank Kanungo** | **202** | 215 | 1423 | 1192 | 10 |
-| **Divya Kanungo** | **193** | 201 | 1201 | 985 | 10 |
+| **Harshank Kanungo** | **202** | 215 | 1426 | 1195 | 10 |
+| **Divya Kanungo** | **193** | 201 | 1203 | 987 | 10 |
 
 ## Every company applied to - full details
 
@@ -421,7 +421,7 @@
 
 | Outcome | Count | Meaning |
 | --- | --- | --- |
-| [INCOMPLETE] FAILED_VALIDATION | 1484 | Form asked something we had no resume fact for - not submitted |
+| [INCOMPLETE] FAILED_VALIDATION | 1489 | Form asked something we had no resume fact for - not submitted |
 | [APPLIED] SUBMITTED | 416 | Application sent and confirmed by the company's site |
 | [CAPTCHA] CAPTCHA_BLOCKED | 387 | Form was filled but a captcha needs a human to clear it |
 | [ERROR] ERROR | 259 | Technical failure - not submitted |
@@ -450,7 +450,7 @@
 | Experience | 3 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2024) |
 
-### Companies done: 202 (221 applications out of 1423 attempts)
+### Companies done: 202 (221 applications out of 1426 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1116,7 +1116,7 @@
 - **Sectigo**: u, India Technical Support Engineer II Application submitted! Your application for Technical Support Engineer II at Sectigo has been submitted successfully. You’ll receive a confirmation email short
 - **IFS**: orward Deployed AI Engineer - IFS Loops Application submitted! Your application for Forward Deployed AI Engineer - IFS Loops at IFS has been submitted successfully. You’ll receive a confirmation emai
 
-### Attempts that did not go through (1202)
+### Attempts that did not go through (1205)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2322,6 +2322,9 @@
 | 2026-12-12 16:25:35 | Medfar | Software Engineer | Visakhapatnam, Andhra Pradesh, India (Remote) | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: Postal code / zip code* | 7 | Upload profile image (photo/image upload - the resume PDF does not belong here), Postal code / zip code* (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/MEDFAR/744000157988585) | missing-MEDFAR.png |
 | 2026-12-12 16:46:12 | CLANX | Backend Engineer (NodeJS/TypeScript/Python) - Bengaluru | Bengaluru, Karnātaka, India | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: How many years of experience do you have as a Backend Engineer? *, What is your notice period | 13 | Select country calling code: India (could not set), How many years of experience do you have as a Backend Engineer? * (could not set), What is your notice period? (We are looking for candidates who can join within 30 days) * (could not set), Is your notice period negotiable? * (could not set) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.clanx.ai/o/backend-engineer-nodejstypescriptpython-bengaluru/c/new) | missing-clanx.png |
 | 2026-12-12 16:47:39 | CLANX | Conversational AI Engineer - Mumbai | Mumbai, Mahārāshtra, India | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: How many years of experience do you have as an AI Engineer? *, Are you willing to relocate to | 17 | Select country calling code: India (could not set), How many years of experience do you have as an AI Engineer? * (could not set), Are you willing to relocate to Mumbai and work from office? * (could not set), What is your notice period? (We are looking for candidates who can join within 30 days) * (could not set) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.clanx.ai/o/conversational-ai-engineer-mumbai/c/new) | missing-clanx.png |
+| 2026-12-13 04:45:19 | Informa Group Plc. | Full Stack Engineer | Bengaluru, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 31 | Upload profile image (photo/image upload - the resume PDF does not belong here), City* (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259) | after-InformaGroupPlc-744000163624259.png |
+| 2026-12-13 04:50:47 | Informa Group Plc. | Full Stack Engineer | Bengaluru, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 31 | Upload profile image (photo/image upload - the resume PDF does not belong here), City* (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259) | after-InformaGroupPlc-744000163624259.png |
+| 2026-12-13 04:56:17 | Sutherland | Platform Engineer & Cloud Ops Engineer | Hyderabad, //TS, India (Remote) | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 23 | Upload profile image (photo/image upload - the resume PDF does not belong here), City* (could not set), Description (optional free-text question with no grounded answer - left blank), From (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/Sutherland/744000152885943) | after-Sutherland-744000152885943.png |
 
 ### Companies touched for this candidate
 
@@ -2342,15 +2345,15 @@
 | SignalFire | ashby | no | 14 | 0 | not yet |
 | OpenGov | ashby | no | 13 | 1 | DONE |
 | NielsenIQ | smartrecruiters | no | 13 | 0 | not yet |
+| Sutherland | smartrecruiters | no | 13 | 0 | not yet |
 | Mactores | lever | no | 12 | 0 | not yet |
-| Sutherland | smartrecruiters | no | 12 | 0 | not yet |
+| Informa Group Plc. | smartrecruiters | no | 12 | 0 | not yet |
 | Mercor | ashby | no | 11 | 1 | DONE |
 | ION Group | lever | no | 11 | 0 | not yet |
 | Alan | ashby | no | 10 | 1 | DONE |
 | Turnkey | ashby | no | 10 | 0 | not yet |
 | Array Behavioral Care | ashby | no | 10 | 0 | not yet |
 | Endava | smartrecruiters | no | 10 | 0 | not yet |
-| Informa Group Plc. | smartrecruiters | no | 10 | 0 | not yet |
 | CLANX | recruitee | no | 10 | 0 | not yet |
 | Bitgo | greenhouse | no | 9 | 0 | not yet |
 | Rox Data Corp | ashby | no | 9 | 1 | DONE |
@@ -2766,7 +2769,7 @@
 | Experience | 1 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2026) |
 
-### Companies done: 193 (206 applications out of 1201 attempts)
+### Companies done: 193 (206 applications out of 1203 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3390,7 +3393,7 @@
 - **Hitachi Solutions**: r Chennai, India AI Software Engineer Application submitted! Your application for AI Software Engineer at Hitachi Solutions India has been submitted successfully. You’ll receive a confirmation emai
 - **IFS**: orward Deployed AI Engineer - IFS Loops Application submitted! Your application for Forward Deployed AI Engineer - IFS Loops at IFS has been submitted successfully. You’ll receive a confirmation emai
 
-### Attempts that did not go through (995)
+### Attempts that did not go through (997)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4389,6 +4392,8 @@
 | 2026-12-11 17:25:15 | SAP IT Business Systeme | AI Platform Engineering Expert- 12+ years | Bangalore, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 34 | Upload profile image (photo/image upload - the resume PDF does not belong here), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Description (optional free-text question with no grounded answer - left blank), question (brain: no question text to reason about) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165226128) | after-SAPITBusinessSysteme-744000165226128.png |
 | 2026-12-12 14:27:56 | Medfar | Software Engineer | Visakhapatnam, Andhra Pradesh, India (Remote) | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: Postal code / zip code* | 7 | Upload profile image (photo/image upload - the resume PDF does not belong here), Postal code / zip code* (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/MEDFAR/744000157988585) | missing-MEDFAR.png |
 | 2026-12-12 15:12:12 | Medfar | Software Engineer | Visakhapatnam, Andhra Pradesh, India (Remote) | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: Postal code / zip code* | 7 | Upload profile image (photo/image upload - the resume PDF does not belong here), Postal code / zip code* (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/MEDFAR/744000157988585) | missing-MEDFAR.png |
+| 2026-12-13 04:45:14 | Informa Group Plc. | Full Stack Engineer | Bengaluru, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 31 | Upload profile image (photo/image upload - the resume PDF does not belong here), City* (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259) | after-InformaGroupPlc-744000163624259.png |
+| 2026-12-13 04:50:42 | Informa Group Plc. | Full Stack Engineer | Bengaluru, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 31 | Upload profile image (photo/image upload - the resume PDF does not belong here), City* (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259) | after-InformaGroupPlc-744000163624259.png |
 
 ### Companies touched for this candidate
 
@@ -4408,9 +4413,9 @@
 | NielsenIQ | smartrecruiters | no | 13 | 0 | not yet |
 | Rox Data Corp | ashby | no | 12 | 1 | DONE |
 | SAP IT Business Systeme | smartrecruiters | no | 12 | 0 | not yet |
+| Informa Group Plc. | smartrecruiters | no | 12 | 0 | not yet |
 | Endava | smartrecruiters | no | 11 | 0 | not yet |
 | Mercor | ashby | yes | 10 | 2 | DONE |
-| Informa Group Plc. | smartrecruiters | no | 10 | 0 | not yet |
 | Alan | ashby | no | 9 | 1 | DONE |
 | Talkiatry | ashby | no | 9 | 0 | not yet |
 | Avaloq | smartrecruiters | no | 9 | 0 | not yet |
