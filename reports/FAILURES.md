@@ -1,14 +1,14 @@
 # Why applications failed
 
-_Generated 2026-12-13 13:30:03_
+_Generated 2026-12-13 14:00:16_
 
 ## Harshank
 
-Submitted: **215** (196 companies) | Failed: **1198**
+Submitted: **215** (196 companies) | Failed: **1201**
 
 | Reason | Count |
 |---|---|
-| Needs an answer from you | 621 |
+| Needs an answer from you | 624 |
 | Form rejected | 218 |
 | Captcha | 185 |
 | Page error | 100 |
@@ -21,7 +21,7 @@ Submitted: **215** (196 companies) | Failed: **1198**
 - (24x) Phone Number - PAR Technology, Handshake, The Job Sauce, SimSpace Corporation -> answered (saved privately)
 - (22x) Yes - Cin7, Entrata, ValGenesis, Onit, Inc.
 - (20x) What is your current notice period? - ElevenLabs -> answered (saved privately)
-- (16x) question - LinkedIn, Avaloq, Rodeo FX, Dr Reddy's Laboratories Limited
+- (17x) question - LinkedIn, Avaloq, Rodeo FX, Dr Reddy's Laboratories Limited
 - (15x) Phone - Horizon3 AI, Talkiatry, Ramp, Quora -> answered (saved privately)
 - (14x) What is your notice period? - SurveyMonkey -> answered (saved privately)
 - (14x) Which industries are you interested in? - Consumer - SignalFire
@@ -61,11 +61,11 @@ Submitted: **215** (196 companies) | Failed: **1198**
 
 ## Divya
 
-Submitted: **201** (188 companies) | Failed: **991**
+Submitted: **201** (188 companies) | Failed: **993**
 
 | Reason | Count |
 |---|---|
-| Needs an answer from you | 496 |
+| Needs an answer from you | 498 |
 | Captcha | 202 |
 | Form rejected | 160 |
 | Page error | 66 |
@@ -78,7 +78,7 @@ Submitted: **201** (188 companies) | Failed: **991**
 - (22x) GitHub Profile - PAR Technology, Constructor, Supabase
 - (21x) Yes - Onit, Inc., Cin7, Entrata, Portcast
 - (20x) Phone - Horizon3 AI, Talkiatry, Ramp, Quora -> answered (saved privately)
-- (16x) question - LinkedIn, Avaloq, Rodeo FX, Dr Reddy's Laboratories Limited
+- (17x) question - LinkedIn, Avaloq, Rodeo FX, Dr Reddy's Laboratories Limited
 - (15x) Phone number - Handshake, PAR Technology, Virta Health, The Job Sauce -> answered (saved privately)
 - (12x) Contact Phone Number - NETGEAR -> answered (saved privately)
 - (11x) Are you on location (BLR) or willing to move? - Rox Data Corp -> answered (saved privately)
