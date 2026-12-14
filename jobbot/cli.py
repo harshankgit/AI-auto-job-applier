@@ -317,6 +317,19 @@ def cmd_apply(args) -> int:
         finally:
             jobs_lock.release()
 
+    def _recency_key(posted: str) -> float:
+        # newest postings first: return a negative epoch so ascending sort puts the
+        # most-recent posted_at earliest. Missing/unparseable dates sort last.
+        if not posted:
+            return 0.0
+        try:
+            from datetime import datetime
+            s = posted.strip().replace("Z", "+00:00")
+            return -datetime.fromisoformat(s).timestamp()
+        except Exception:
+            return 0.0
+
+
     def _ordered(ranked, skip_companies):
         """One job per company first (best company first, Gurugram/NCR then India
         then remote), then second-best roles, and so on."""
@@ -330,7 +343,9 @@ def cmd_apply(args) -> int:
         def pri(m):
             loc = (m.job.location or "").lower()
             ncr = any(w in loc for w in NCR_WORDS)
-            return (0 if ncr else 1 if m.geo == matcher.GEO_INDIA else 2, -m.score)
+            posted = (getattr(m.job, "posted_at", "") or "")
+            # newest postings first within the same geo/score tier (via _recency_key)
+            return (0 if ncr else 1 if m.geo == matcher.GEO_INDIA else 2, -m.score, _recency_key(posted))
 
         for lst in per.values():
             lst.sort(key=pri)
@@ -683,7 +698,7 @@ def build_parser() -> argparse.ArgumentParser:
                    help="keep finding + applying until N more DISTINCT companies are SUBMITTED")
     a.add_argument("--min-score-floor", type=float, default=40.0)
     a.add_argument("--continuous", action="store_true", help="never stop on target; stop only via data/STOP")
-    a.add_argument("--workers", type=int, default=1, help="parallel Chrome workers per candidate")
+    a.add_argument("--workers", type=int, default=2, help="parallel Chrome workers per candidate")
     a.set_defaults(func=cmd_apply)
 
     r = common(sub.add_parser("run", help="alias for apply"))
@@ -697,7 +712,7 @@ def build_parser() -> argparse.ArgumentParser:
     r.add_argument("--target-submitted", type=int, default=0)
     r.add_argument("--min-score-floor", type=float, default=40.0)
     r.add_argument("--continuous", action="store_true")
-    r.add_argument("--workers", type=int, default=1)
+    r.add_argument("--workers", type=int, default=2)
     r.set_defaults(func=cmd_apply)
 
     rp = sub.add_parser("report", help="rebuild markdown/CSV/sheet from the full audit history")

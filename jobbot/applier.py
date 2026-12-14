@@ -856,6 +856,6 @@ def run_batch(
                 if progress:
                     progress(f"    (report flush failed: {exc})")
 
-        browser.human_pause(0.5, 1.2)
+        browser.human_pause(0.3, 0.7)
 
     return results
