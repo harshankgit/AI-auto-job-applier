@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-14 18:58:43",
+ "generated_at": "2026-12-14 20:04:52",
  "candidates": {
   "harshank": {
    "submitted": 215,
    "submitted_companies": 196,
-   "failed": 1210,
+   "failed": 1212,
    "reasons": {
     "needs_answer": 626,
-    "form_rejected": 223,
+    "form_rejected": 225,
     "captcha": 187,
     "error": 100,
     "unconfirmed": 49,
@@ -2227,6 +2227,34 @@
     }
    ],
    "failures": [
+    {
+     "company": "SAP IT Business Systeme",
+     "title": "AI Platform Engineering Expert- 12+ years",
+     "location": "Bangalore, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-14 19:46:01",
+     "url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165226128",
+     "source": "smartrecruiters",
+     "score": 63.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "SAP IT Business Systeme",
+     "title": "AI Backend Engineer",
+     "location": "Bangalore, , India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-14 19:41:08",
+     "url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165676359",
+     "source": "smartrecruiters",
+     "score": 63.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "CRUX",
      "title": "Full Stack Developer",
@@ -8261,38 +8289,6 @@
       "Location (bot could not click/type it)"
      ],
      "company_later_succeeded": false
-    },
-    {
-     "company": "ElevenLabs",
-     "title": "Full-Stack Engineer - Ads Engine",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 19:29:23",
-     "url": "https://jobs.ashbyhq.com/ElevenLabs/3abf96ca-2937-4290-9d23-5208aece08b2",
-     "source": "ashby",
-     "score": 68.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Location (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "PAR Technology",
-     "title": "Software Developer",
-     "location": "Remote - Illinois",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 19:29:05",
-     "url": "https://jobs.ashbyhq.com/PAR%20Technology/cec2db23-b91d-42a6-9b8f-043c773faf56",
-     "source": "ashby",
-     "score": 57.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "What is your desired compensation? (bot could not click/type it)"
-     ],
-     "company_later_succeeded": true
     }
    ],
    "questions": [
