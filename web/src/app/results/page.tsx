@@ -72,6 +72,7 @@ export default function ResultsPage() {
   const load = useCallback(async () => {
     try {
       const r = await fetch("/api/failures", { cache: "no-store" });
+      if (!r.ok) throw new Error(`results API returned ${r.status}`);
       setData((await r.json()) as Payload);
       setError(null);
     } catch (e) {
@@ -84,6 +85,15 @@ export default function ResultsPage() {
     const t = setInterval(load, 30_000);
     return () => clearInterval(t);
   }, [load]);
+
+  // If the selected candidate has no data but the other one does, fall back so the
+  // page is never blank just because the default candidate's report is missing.
+  useEffect(() => {
+    if (!data) return;
+    if (data.candidates?.[cid]) return;
+    const withData = CANDS.find((c) => data.candidates?.[c.id]);
+    if (withData && withData.id !== cid) setCid(withData.id);
+  }, [data, cid]);
 
   const rep = data?.candidates?.[cid];
 
@@ -110,9 +120,29 @@ export default function ResultsPage() {
         </div>
       </div>
 
-      {error && <ErrorNote title="Something went wrong" body={error} />}
+      {error && (
+        <div className="space-y-2">
+          <ErrorNote title="Could not load results" body={error} />
+          <button
+            onClick={() => void load()}
+            className="rounded-md border border-zinc-700 bg-zinc-900 px-3 py-1.5 text-sm text-zinc-200 hover:bg-zinc-800"
+          >
+            Retry
+          </button>
+        </div>
+      )}
       {!data && !error && <Spinner />}
-      {data && !rep && <p className="text-sm text-zinc-400">{data.error ?? "No data for this candidate yet."}</p>}
+      {data && !rep && (
+        <div className="space-y-2 rounded-xl border border-zinc-800 bg-zinc-900/50 p-4">
+          <p className="text-sm text-zinc-300">{data.error ?? "No data for this candidate yet."}</p>
+          <button
+            onClick={() => void load()}
+            className="rounded-md border border-zinc-700 bg-zinc-900 px-3 py-1.5 text-sm text-zinc-200 hover:bg-zinc-800"
+          >
+            Refresh
+          </button>
+        </div>
+      )}
 
       {rep && (
         <>
@@ -180,7 +210,14 @@ function Questions({ cid, questions, onSaved }: { cid: string; questions: Questi
   const [showAll, setShowAll] = useState(false);
 
   const list = useMemo(() => {
-    const open = questions.filter((q) => !q.learned && q.question.length > 3);
+    const JUNK = new Set(["question", "questions", "field", "input", "text", "n/a", "na", "none"]);
+    const open = questions.filter((q) => {
+      if (q.learned) return false;
+      const t = (q.question ?? "").trim();
+      if (t.length <= 3) return false;
+      if (JUNK.has(t.toLowerCase())) return false;
+      return true;
+    });
     return showAll ? open : open.slice(0, 40);
   }, [questions, showAll]);
 
