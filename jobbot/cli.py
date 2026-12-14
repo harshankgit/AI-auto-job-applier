@@ -95,6 +95,7 @@ def _discover(args) -> tuple[list, dict]:
     try:
         india = remote = 0
         by_source: dict[str, int] = {}
+        feed: list[dict] = []
         for j in jobs:
             by_source[j.source] = by_source.get(j.source, 0) + 1
             geo = matcher.classify_geo(j)[0]
@@ -102,6 +103,17 @@ def _discover(args) -> tuple[list, dict]:
                 india += 1
             elif geo == matcher.GEO_REMOTE_OPEN:
                 remote += 1
+            if geo in (matcher.GEO_INDIA, matcher.GEO_REMOTE_OPEN) and len(feed) < 3000:
+                feed.append({
+                    "company": j.company,
+                    "title": j.title,
+                    "location": j.location,
+                    "applyUrl": j.apply_url or j.url,
+                    "source": j.source,
+                    "postedAt": j.posted_at,
+                    "geo": geo,
+                    "companyIsAi": bool(j.company_is_ai),
+                })
         from datetime import datetime, timezone
 
         _scan_update(
@@ -117,6 +129,20 @@ def _discover(args) -> tuple[list, dict]:
             remoteOpen=remote,
             bySource=by_source,
         )
+        try:
+            import json as _json
+            daily = DATA_DIR / "daily_jobs.json"
+            payload = {
+                "updatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+                "count": len(feed),
+                "jobs": feed,
+            }
+            tmp = daily.with_suffix(".tmp")
+            tmp.write_text(_json.dumps(payload, indent=1))
+            tmp.replace(daily)
+            log(f"  daily jobs feed     : {len(feed)} written to {daily.name}")
+        except Exception as exc:
+            log(f"  (daily jobs not saved: {exc})")
     except Exception as exc:  # never let stats break applying
         log(f"  (scan stats not saved: {exc})")
     log(f"  boards queried      : {stats['boards_queried']}")

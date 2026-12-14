@@ -11,6 +11,7 @@ const LINKS = [
   { href: "/report", label: "Report" },
   { href: "/interview", label: "AI Interview" },
   { href: "/leads", label: "AI BDA" },
+  { href: "/jobs", label: "Daily Jobs" },
 ] as const;
 
 export function Nav() {

@@ -56,6 +56,7 @@ export const PATHS = {
   db: path.join(PROJECT_ROOT, "data", "applications.db"),
   leadsDb: path.join(PROJECT_ROOT, "data", "bda_leads.db"),
   leadsCsv: pick(path.join(PROJECT_ROOT, "data", "bda_leads.csv"), "bda_leads.csv"),
+  dailyJobs: pick(path.join(PROJECT_ROOT, "data", "daily_jobs.json"), "daily_jobs.json"),
   csv: pick(path.join(PROJECT_ROOT, "reports", "applications.csv"), "applications.csv"),
   markdown: pick(path.join(PROJECT_ROOT, "reports", "APPLICATIONS.md"), "APPLICATIONS.md"),
   log: path.join(PROJECT_ROOT, "logs", "realrun.log"),

@@ -1,4 +1,4 @@
-export type DataSource = "sqlite" | "csv" | "none";
+export type DataSource = "sqlite" | "csv" | "file" | "none";
 
 export const STATUS_VALUES = [
   "SUBMITTED",
@@ -178,4 +178,29 @@ export interface LeadsPayload {
   source: DataSource;
   /** Populated when a source was present but unreadable; UI surfaces it. */
   error: string | null;
+}
+
+export interface JobRow {
+  company: string | null;
+  title: string | null;
+  location: string | null;
+  applyUrl: string | null;
+  source: string | null;
+  postedAt: string | null;
+  geo: string | null;
+  companyIsAi: boolean | null;
+}
+
+export interface JobsStats {
+  total: number;
+  bySource: Record<string, number>;
+  byGeo: Record<string, number>;
+}
+
+export interface JobsPayload {
+  rows: JobRow[];
+  stats: JobsStats;
+  source: DataSource;
+  error: string | null;
+  updatedAt: string | null;
 }
