@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-14 20:04:52",
+ "generated_at": "2026-12-14 20:35:05",
  "candidates": {
   "harshank": {
    "submitted": 215,
    "submitted_companies": 196,
-   "failed": 1212,
+   "failed": 1213,
    "reasons": {
     "needs_answer": 626,
     "form_rejected": 225,
-    "captcha": 187,
+    "captcha": 188,
     "error": 100,
     "unconfirmed": 49,
     "closed": 24,
@@ -2227,6 +2227,20 @@
     }
    ],
    "failures": [
+    {
+     "company": "Kafene",
+     "title": "Revenue Operations Automation Engineer",
+     "location": "Remote",
+     "status": "CAPTCHA_BLOCKED",
+     "applied_at": "2026-12-14 20:17:56",
+     "url": "https://jobs.ashbyhq.com/kafene/31972f87-adeb-482f-a44e-1af758ff1d7c",
+     "source": "ashby",
+     "score": 47.0,
+     "category": "captcha",
+     "why": "The site showed a captcha (robot check) that only a human can solve.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "SAP IT Business Systeme",
      "title": "AI Platform Engineering Expert- 12+ years",
@@ -8267,22 +8281,6 @@
      "url": "https://jobs.ashbyhq.com/ElevenLabs/e6924f60-c8cc-42b3-9d05-2442ec30e12d",
      "source": "ashby",
      "score": 64.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Location (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "ElevenLabs",
-     "title": "Full-Stack Engineer - ElevenCreative Enterprise",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 19:29:43",
-     "url": "https://jobs.ashbyhq.com/ElevenLabs/34dbe44c-9815-40b2-81f4-91c607fd84b2",
-     "source": "ashby",
-     "score": 68.0,
      "category": "needs_answer",
      "why": "Required questions that are not in the resume - answer them below once.",
      "blocking": [
