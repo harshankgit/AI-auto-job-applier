@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-14 13:28:12",
+ "generated_at": "2026-12-14 13:58:25",
  "candidates": {
   "harshank": {
    "submitted": 215,
    "submitted_companies": 196,
-   "failed": 1206,
+   "failed": 1207,
    "reasons": {
     "needs_answer": 626,
     "form_rejected": 221,
-    "captcha": 185,
+    "captcha": 186,
     "error": 100,
     "unconfirmed": 49,
     "closed": 24,
@@ -2227,6 +2227,20 @@
     }
    ],
    "failures": [
+    {
+     "company": "Alma",
+     "title": "Software Frontend Engineer - Payment Lifecycle",
+     "location": "Full remote",
+     "status": "CAPTCHA_BLOCKED",
+     "applied_at": "2026-12-14 13:56:03",
+     "url": "https://jobs.ashbyhq.com/alma/48be0d10-f22a-4952-9432-4043a2982405",
+     "source": "ashby",
+     "score": 71.0,
+     "category": "captcha",
+     "why": "The site showed a captcha (robot check) that only a human can solve.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Avaloq",
      "title": "Software Engineer (AMS)",
@@ -8285,22 +8299,6 @@
       "What is your desired compensation? (bot could not click/type it)"
      ],
      "company_later_succeeded": true
-    },
-    {
-     "company": "ElevenLabs",
-     "title": "Full-Stack Engineer - ElevenMusic",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 19:27:25",
-     "url": "https://jobs.ashbyhq.com/ElevenLabs/0547cf3a-856f-4db2-8307-73db634c4096",
-     "source": "ashby",
-     "score": 69.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Location (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
@@ -9844,10 +9842,10 @@
   "divya": {
    "submitted": 201,
    "submitted_companies": 188,
-   "failed": 1001,
+   "failed": 1002,
    "reasons": {
     "needs_answer": 502,
-    "captcha": 202,
+    "captcha": 203,
     "form_rejected": 163,
     "error": 66,
     "unconfirmed": 44,
@@ -11917,6 +11915,20 @@
     }
    ],
    "failures": [
+    {
+     "company": "Alma",
+     "title": "Software Frontend Engineer - Payment Lifecycle",
+     "location": "Full remote",
+     "status": "CAPTCHA_BLOCKED",
+     "applied_at": "2026-12-14 13:49:08",
+     "url": "https://jobs.ashbyhq.com/alma/48be0d10-f22a-4952-9432-4043a2982405",
+     "source": "ashby",
+     "score": 66.0,
+     "category": "captcha",
+     "why": "The site showed a captcha (robot check) that only a human can solve.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Avaloq",
      "title": "Software Engineer (AMS)",
@@ -17785,22 +17797,6 @@
      "category": "captcha",
      "why": "The site showed a captcha (robot check) that only a human can solve.",
      "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Kobie",
-     "title": "Software Engineer",
-     "location": "Bengaluru, Karnataka",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 09:32:07",
-     "url": "https://jobs.lever.co/kobie/c1563397-e50b-4e33-acec-d2f528722ae8",
-     "source": "lever",
-     "score": 55.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "What is your annual salary expectation for a new opportunity? ✱ (bot could not click/type it)"
-     ],
      "company_later_succeeded": false
     }
    ],
