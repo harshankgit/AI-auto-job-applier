@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-14 16:58:27",
+ "generated_at": "2026-12-14 17:28:31",
  "candidates": {
   "harshank": {
    "submitted": 215,
    "submitted_companies": 196,
-   "failed": 1207,
+   "failed": 1208,
    "reasons": {
     "needs_answer": 626,
     "form_rejected": 221,
-    "captcha": 186,
+    "captcha": 187,
     "error": 100,
     "unconfirmed": 49,
     "closed": 24,
@@ -2227,6 +2227,20 @@
     }
    ],
    "failures": [
+    {
+     "company": "Secfix",
+     "title": "Backend Engineer – GTM Engineering (Fresh grad, India)",
+     "location": "Remote - India",
+     "status": "CAPTCHA_BLOCKED",
+     "applied_at": "2026-12-14 17:26:25",
+     "url": "https://jobs.ashbyhq.com/secfix/583140f4-b26c-47b4-a9be-c7a88dc3c0f5",
+     "source": "ashby",
+     "score": 69.0,
+     "category": "captcha",
+     "why": "The site showed a captcha (robot check) that only a human can solve.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Alma",
      "title": "Software Frontend Engineer - Payment Lifecycle",
@@ -8283,22 +8297,6 @@
       "Location (bot could not click/type it)"
      ],
      "company_later_succeeded": false
-    },
-    {
-     "company": "PAR Technology",
-     "title": "Software Developer",
-     "location": "Remote - Illinois",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 19:27:52",
-     "url": "https://jobs.ashbyhq.com/PAR%20Technology/cec2db23-b91d-42a6-9b8f-043c773faf56",
-     "source": "ashby",
-     "score": 57.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "What is your desired compensation? (bot could not click/type it)"
-     ],
-     "company_later_succeeded": true
     }
    ],
    "questions": [
