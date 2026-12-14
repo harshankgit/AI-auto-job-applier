@@ -187,6 +187,7 @@ export function LeadsTable({
             <thead className="border-b border-zinc-800 text-xs text-zinc-500">
               <tr>
                 <th className="px-4 py-2 font-medium">Client</th>
+                <th className="px-4 py-2 font-medium">Send to</th>
                 <th className="px-4 py-2 font-medium">Type</th>
                 <th className="px-4 py-2 font-medium">Location</th>
                 <th className="px-4 py-2 font-medium">Why they need a site</th>
@@ -197,7 +198,7 @@ export function LeadsTable({
             <tbody>
               {filtered.length === 0 ? (
                 <tr>
-                  <td colSpan={6}>
+                  <td colSpan={7}>
                     <EmptyState
                       title="No leads yet"
                       body="Run `python -m jobbot.cli bda` to find real businesses that need a website and draft outreach emails."
@@ -226,11 +227,34 @@ export function LeadsTable({
                             (r.name ?? "—")
                           )}
                         </div>
+                      </td>
+                      <td className="px-4 py-2">
                         {r.email ? (
-                          <div className="text-xs text-zinc-500">{r.email}</div>
+                          <a
+                            href={`mailto:${r.email}?subject=${encodeURIComponent(r.emailSubject ?? "")}&body=${encodeURIComponent(r.emailBody ?? "")}`}
+                            className="text-indigo-300 underline decoration-dotted underline-offset-2 hover:text-indigo-200"
+                            title="Open in your mail app with the draft pre-filled"
+                          >
+                            {r.email}
+                          </a>
                         ) : r.phone ? (
-                          <div className="text-xs text-zinc-500">{r.phone}</div>
-                        ) : null}
+                          <div className="text-zinc-300">
+                            <span className="text-xs text-zinc-500">No public email — call/WhatsApp:</span>
+                            <div>{r.phone}</div>
+                          </div>
+                        ) : r.sourceUrl ? (
+                          <a
+                            href={r.sourceUrl}
+                            target="_blank"
+                            rel="noreferrer"
+                            className="text-xs text-amber-300/90 underline decoration-dotted underline-offset-2 hover:text-amber-200"
+                            title="No public email on record — open the listing to find their contact details"
+                          >
+                            No public email — open listing ↗
+                          </a>
+                        ) : (
+                          <span className="text-xs text-zinc-600">No contact on record</span>
+                        )}
                       </td>
                       <td className="px-4 py-2 text-zinc-400">
                         <span className="pill bg-zinc-800/60 text-zinc-300 ring-zinc-700/60">

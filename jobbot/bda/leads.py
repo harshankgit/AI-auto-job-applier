@@ -189,7 +189,7 @@ def find_businesses_osm(city: str, categories: list[str], radius_m: int,
             continue  # already has a real website -> not an opportunity
         btype = (tags.get("amenity") or tags.get("shop") or tags.get("leisure") or "").strip()
         email = (tags.get("email") or tags.get("contact:email") or "").strip()
-        phone = (tags.get("phone") or tags.get("contact:phone") or "").strip()
+        phone = (tags.get("phone") or tags.get("contact:phone") or tags.get("contact:mobile") or "").strip()
         site = (tags.get("website") or tags.get("contact:website") or tags.get("url") or "").strip()
         addr_bits = [tags.get("addr:housenumber"), tags.get("addr:street"),
                      tags.get("addr:suburb"), tags.get("addr:city")]
