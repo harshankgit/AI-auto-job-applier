@@ -42,12 +42,21 @@ def _scan_update(**fields) -> None:
         except Exception:
             cur = {}
         cands = fields.pop("candidates", None)
+        agents = fields.pop("agents", None)
         cur.update(fields)
         if cands:
             merged = dict(cur.get("candidates") or {})
             for cid, row in cands.items():
                 merged[cid] = {**(merged.get(cid) or {}), **row}
             cur["candidates"] = merged
+        if agents is not None:
+            amerged = dict(cur.get("agents") or {})
+            for akey, arow in agents.items():
+                if arow is None:
+                    amerged.pop(akey, None)
+                else:
+                    amerged[akey] = {**(amerged.get(akey) or {}), **arow}
+            cur["agents"] = amerged
         cur["updatedAt"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
         try:
             SCAN_FILE.parent.mkdir(parents=True, exist_ok=True)
@@ -67,7 +76,12 @@ def _identities(which: str) -> dict:
 
 def _discover(args) -> tuple[list, dict]:
     log("Searching company job boards for real openings...")
-    jobs, stats = sources.discover(include_aggregators=not args.no_aggregators, progress=None)
+    _scanned = [0]
+    def _prog(name, n):
+        _scanned[0] += 1
+        if _scanned[0] % 200 == 0:
+            log(f"  ...scanned {_scanned[0]} boards")
+    jobs, stats = sources.discover(include_aggregators=not args.no_aggregators, progress=_prog)
     skip_ats = {s.strip().lower() for s in (getattr(args, "skip_ats", "") or "").split(",") if s.strip()}
     skipped: dict[str, int] = {}
     if skip_ats:
@@ -379,6 +393,16 @@ def cmd_apply(args) -> int:
 
             def _flush_progress(result, _f=_flush):
                 _f(result)
+                try:
+                    _scan_update(agents={f"{cid}-w{k}": {
+                        "candidate": cid, "worker": k,
+                        "company": result.job.company, "title": result.job.title,
+                        "status": result.status,
+                        "submitted": len(store.submitted_companies(cid)), "goal": goal,
+                        "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+                    }})
+                except Exception:
+                    pass
                 log(f"[{cid}] PROGRESS {len(store.submitted_companies(cid))}/{goal} companies submitted")
 
             out = applier.run_batch(
@@ -395,9 +419,26 @@ def cmd_apply(args) -> int:
             idle_rounds += 1
             if min_score > floor:
                 min_score = max(floor, min_score - 5)
+                try:
+                    _scan_update(agents={f"{cid}-w{k}": {
+                        "candidate": cid, "worker": k, "status": "widening",
+                        "minScore": min_score,
+                        "submitted": len(store.submitted_companies(cid)), "goal": goal,
+                        "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+                    }})
+                except Exception:
+                    pass
                 log(f"[{tag}] pool exhausted - widening match to min score {min_score:g}")
                 continue
             log(f"[{tag}] every matching job tried; waiting 10 min for new postings...")
+            try:
+                _scan_update(agents={f"{cid}-w{k}": {
+                    "candidate": cid, "worker": k, "status": "waiting",
+                    "submitted": len(store.submitted_companies(cid)), "goal": goal,
+                    "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+                }})
+            except Exception:
+                pass
             waited = True
             for _ in range(60):
                 if reached():
