@@ -1,10 +1,10 @@
 # AI Job Application Report
 
-**Report updated (UTC):** 2026-12-14 04:35:08
-**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-13 22:28:25
+**Report updated (UTC):** 2026-12-14 05:05:20
+**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-14 04:56:43
 **Companies applied to (all candidates):** 395
 **Applications submitted (page-confirmed):** 416
-**Total attempts logged:** 2648
+**Total attempts logged:** 2654
 
 > Only applications the job site itself confirmed are counted as done.
 > Every form value came from the candidate's own resume or their
@@ -14,8 +14,8 @@
 
 | Candidate | Companies done | Applications submitted | Total attempts | Not gone through | Dry runs |
 | --- | --- | --- | --- | --- | --- |
-| **Harshank Kanungo** | **202** | 215 | 1435 | 1204 | 10 |
-| **Divya Kanungo** | **193** | 201 | 1213 | 997 | 10 |
+| **Harshank Kanungo** | **202** | 215 | 1437 | 1206 | 10 |
+| **Divya Kanungo** | **193** | 201 | 1217 | 1001 | 10 |
 
 ## Every company applied to - full details
 
@@ -421,11 +421,11 @@
 
 | Outcome | Count | Meaning |
 | --- | --- | --- |
-| [INCOMPLETE] FAILED_VALIDATION | 1508 | Form asked something we had no resume fact for - not submitted |
+| [INCOMPLETE] FAILED_VALIDATION | 1513 | Form asked something we had no resume fact for - not submitted |
 | [APPLIED] SUBMITTED | 416 | Application sent and confirmed by the company's site |
 | [CAPTCHA] CAPTCHA_BLOCKED | 387 | Form was filled but a captcha needs a human to clear it |
 | [ERROR] ERROR | 259 | Technical failure - not submitted |
-| [CLOSED] CLOSED | 45 | Posting was closed by the time we opened it |
+| [CLOSED] CLOSED | 46 | Posting was closed by the time we opened it |
 | [DRY RUN] SKIPPED | 20 | Dry run - filled but deliberately not submitted |
 | [DUPLICATE] ALREADY_APPLIED | 11 | Company site says this candidate already applied |
 | [LOGIN] LOGIN_REQUIRED | 2 | Site demanded an account login |
@@ -450,7 +450,7 @@
 | Experience | 3 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2024) |
 
-### Companies done: 202 (221 applications out of 1435 attempts)
+### Companies done: 202 (221 applications out of 1437 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1116,7 +1116,7 @@
 - **Sectigo**: u, India Technical Support Engineer II Application submitted! Your application for Technical Support Engineer II at Sectigo has been submitted successfully. You’ll receive a confirmation email short
 - **IFS**: orward Deployed AI Engineer - IFS Loops Application submitted! Your application for Forward Deployed AI Engineer - IFS Loops at IFS has been submitted successfully. You’ll receive a confirmation emai
 
-### Attempts that did not go through (1214)
+### Attempts that did not go through (1216)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2334,6 +2334,8 @@
 | 2026-12-13 14:04:12 | Coface | Software Engineer | Bengaluru, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 31 | Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Description (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/Coface/744000156467709) | after-Coface-744000156467709.png |
 | 2026-12-13 22:25:26 | Aumovio | R&D 1979: Vehicle Application Engineer | Bengaluru Urban, KA, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (Fields marked with * are required. I currently attend Cancel Save; Institution*) | 11 | Upload profile image (photo/image upload - the resume PDF does not belong here), City (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/Aumovio/744000165684399) | after-Aumovio-744000165684399.png |
 | 2026-12-13 22:28:25 | Aumovio | R&D 1979: Vehicle Application Engineer | Bengaluru Urban, KA, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (Fields marked with * are required. I currently attend Cancel Save; Institution*) | 11 | Upload profile image (photo/image upload - the resume PDF does not belong here), City (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/Aumovio/744000165684399) | after-Aumovio-744000165684399.png |
+| 2026-12-14 04:49:45 | Avaloq | Software Developer- PLSQL | Pune, Maharashtra, India | [INCOMPLETE] FAILED_VALIDATION | step 3: required questions we have no resume fact or confirmed answer for: In Avaloq we are proud to have colleagues from over 70 different nationalities workin | 31 | Upload profile image (photo/image upload - the resume PDF does not belong here), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/Avaloq1/744000165910729) | missing-Avaloq1.png |
+| 2026-12-14 04:56:17 | Avaloq | Software Engineer (AMS) | Pune, Maharashtra, India | [INCOMPLETE] FAILED_VALIDATION | step 3: required questions we have no resume fact or confirmed answer for: In Avaloq we are proud to have colleagues from over 70 different nationalities workin | 31 | Upload profile image (photo/image upload - the resume PDF does not belong here), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/Avaloq1/744000164018794) | missing-Avaloq1.png |
 
 ### Companies touched for this candidate
 
@@ -2359,6 +2361,7 @@
 | Informa Group Plc. | smartrecruiters | no | 12 | 0 | not yet |
 | Mercor | ashby | no | 11 | 1 | DONE |
 | ION Group | lever | no | 11 | 0 | not yet |
+| Avaloq | smartrecruiters | no | 11 | 0 | not yet |
 | Alan | ashby | no | 10 | 1 | DONE |
 | Turnkey | ashby | no | 10 | 0 | not yet |
 | Array Behavioral Care | ashby | no | 10 | 0 | not yet |
@@ -2369,7 +2372,6 @@
 | Talkiatry | ashby | no | 9 | 0 | not yet |
 | LinkedIn | smartrecruiters | no | 9 | 0 | not yet |
 | CRUX | smartrecruiters | no | 9 | 0 | not yet |
-| Avaloq | smartrecruiters | no | 9 | 0 | not yet |
 | Writer | ashby | no | 8 | 0 | not yet |
 | Supabase | ashby | no | 8 | 4 | DONE |
 | Reteam | ashby | no | 8 | 0 | not yet |
@@ -2778,7 +2780,7 @@
 | Experience | 1 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2026) |
 
-### Companies done: 193 (206 applications out of 1213 attempts)
+### Companies done: 193 (206 applications out of 1217 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3402,7 +3404,7 @@
 - **Hitachi Solutions**: r Chennai, India AI Software Engineer Application submitted! Your application for AI Software Engineer at Hitachi Solutions India has been submitted successfully. You’ll receive a confirmation emai
 - **IFS**: orward Deployed AI Engineer - IFS Loops Application submitted! Your application for Forward Deployed AI Engineer - IFS Loops at IFS has been submitted successfully. You’ll receive a confirmation emai
 
-### Attempts that did not go through (1007)
+### Attempts that did not go through (1011)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4413,6 +4415,10 @@
 | 2026-12-13 14:11:14 | Coface | Software Engineer | Bengaluru, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: City* | 8 | City* (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Coface/744000156467709) | missing-Coface.png |
 | 2026-12-13 22:21:45 | Aumovio | R&D 1979: Vehicle Application Engineer | Bengaluru Urban, KA, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (Fields marked with * are required. I currently attend Cancel Save; Institution*) | 11 | Upload profile image (photo/image upload - the resume PDF does not belong here), City (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Aumovio/744000165684399) | after-Aumovio-744000165684399.png |
 | 2026-12-13 22:25:21 | Aumovio | R&D 1979: Vehicle Application Engineer | Bengaluru Urban, KA, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (Fields marked with * are required. I currently attend Cancel Save; Institution*) | 11 | Upload profile image (photo/image upload - the resume PDF does not belong here), City (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Aumovio/744000165684399) | after-Aumovio-744000165684399.png |
+| 2026-12-14 04:34:07 | LinkedIn | Software Engineer - Fullstack (GTM) | Bengaluru, KA, India | [INCOMPLETE] FAILED_VALIDATION | step 3: required questions we have no resume fact or confirmed answer for: Do you currently or have you previously worked at LinkedIn or Microsoft in any capaci | 29 | Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Description (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/LinkedIn3/744000166598816) | missing-LinkedIn3.png |
+| 2026-12-14 04:34:11 | LinkedIn | Software Engineer - GTM | Bengaluru, KA, India | [CLOSED] CLOSED | posting closed ('this job has expired') | 0 | - | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/LinkedIn3/744000166600409) | closed-LinkedIn3.png |
+| 2026-12-14 04:50:00 | Avaloq | Software Developer- PLSQL | Pune, Maharashtra, India | [INCOMPLETE] FAILED_VALIDATION | step 3: required questions we have no resume fact or confirmed answer for: In Avaloq we are proud to have colleagues from over 70 different nationalities workin | 28 | Upload profile image (photo/image upload - the resume PDF does not belong here), City* (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Avaloq1/744000165910729) | missing-Avaloq1.png |
+| 2026-12-14 04:56:43 | Avaloq | Software Engineer (AMS) | Pune, Maharashtra, India | [INCOMPLETE] FAILED_VALIDATION | step 3: required questions we have no resume fact or confirmed answer for: In Avaloq we are proud to have colleagues from over 70 different nationalities workin | 29 | Upload profile image (photo/image upload - the resume PDF does not belong here), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Avaloq1/744000164018794) | missing-Avaloq1.png |
 
 ### Companies touched for this candidate
 
@@ -4434,11 +4440,11 @@
 | SAP IT Business Systeme | smartrecruiters | no | 12 | 0 | not yet |
 | Informa Group Plc. | smartrecruiters | no | 12 | 0 | not yet |
 | Endava | smartrecruiters | no | 11 | 0 | not yet |
+| LinkedIn | smartrecruiters | no | 11 | 0 | not yet |
+| Avaloq | smartrecruiters | no | 11 | 0 | not yet |
 | Mercor | ashby | yes | 10 | 2 | DONE |
 | Alan | ashby | no | 9 | 1 | DONE |
 | Talkiatry | ashby | no | 9 | 0 | not yet |
-| LinkedIn | smartrecruiters | no | 9 | 0 | not yet |
-| Avaloq | smartrecruiters | no | 9 | 0 | not yet |
 | Bitgo | greenhouse | no | 8 | 0 | not yet |
 | Cardboard | ashby | no | 8 | 0 | not yet |
 | Medfar | smartrecruiters | no | 8 | 0 | not yet |

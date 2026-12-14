@@ -1,14 +1,14 @@
 # Why applications failed
 
-_Generated 2026-12-14 04:35:08_
+_Generated 2026-12-14 05:05:21_
 
 ## Harshank
 
-Submitted: **215** (196 companies) | Failed: **1204**
+Submitted: **215** (196 companies) | Failed: **1206**
 
 | Reason | Count |
 |---|---|
-| Needs an answer from you | 624 |
+| Needs an answer from you | 626 |
 | Form rejected | 221 |
 | Captcha | 185 |
 | Page error | 100 |
@@ -21,7 +21,7 @@ Submitted: **215** (196 companies) | Failed: **1204**
 - (24x) Phone Number - PAR Technology, Handshake, The Job Sauce, SimSpace Corporation -> answered (saved privately)
 - (22x) Yes - Cin7, Entrata, ValGenesis, Onit, Inc.
 - (20x) What is your current notice period? - ElevenLabs -> answered (saved privately)
-- (17x) question - LinkedIn, Avaloq, Rodeo FX, Dr Reddy's Laboratories Limited
+- (19x) question - Avaloq, LinkedIn, Rodeo FX, Dr Reddy's Laboratories Limited
 - (15x) Phone - Horizon3 AI, Talkiatry, Ramp, Quora -> answered (saved privately)
 - (14x) What is your notice period? - SurveyMonkey -> answered (saved privately)
 - (14x) Which industries are you interested in? - Consumer - SignalFire
@@ -61,16 +61,16 @@ Submitted: **215** (196 companies) | Failed: **1204**
 
 ## Divya
 
-Submitted: **201** (188 companies) | Failed: **997**
+Submitted: **201** (188 companies) | Failed: **1001**
 
 | Reason | Count |
 |---|---|
-| Needs an answer from you | 499 |
+| Needs an answer from you | 502 |
 | Captcha | 202 |
 | Form rejected | 163 |
 | Page error | 66 |
 | No confirmation / OTP | 44 |
-| Job closed | 21 |
+| Job closed | 22 |
 | Other | 2 |
 
 ### Questions waiting for your answer
@@ -78,7 +78,7 @@ Submitted: **201** (188 companies) | Failed: **997**
 - (22x) GitHub Profile - PAR Technology, Constructor, Supabase
 - (21x) Yes - Onit, Inc., Cin7, Entrata, Portcast
 - (20x) Phone - Horizon3 AI, Talkiatry, Ramp, Quora -> answered (saved privately)
-- (17x) question - LinkedIn, Avaloq, Rodeo FX, Dr Reddy's Laboratories Limited
+- (20x) question - Avaloq, LinkedIn, Rodeo FX, Dr Reddy's Laboratories Limited
 - (15x) Phone number - Handshake, PAR Technology, Virta Health, The Job Sauce -> answered (saved privately)
 - (12x) Contact Phone Number - NETGEAR -> answered (saved privately)
 - (11x) Are you on location (BLR) or willing to move? - Rox Data Corp -> answered (saved privately)
