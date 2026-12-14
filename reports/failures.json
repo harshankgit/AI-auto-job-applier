@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-14 17:28:31",
+ "generated_at": "2026-12-14 17:58:35",
  "candidates": {
   "harshank": {
    "submitted": 215,
    "submitted_companies": 196,
-   "failed": 1208,
+   "failed": 1210,
    "reasons": {
     "needs_answer": 626,
-    "form_rejected": 221,
+    "form_rejected": 223,
     "captcha": 187,
     "error": 100,
     "unconfirmed": 49,
@@ -2227,6 +2227,34 @@
     }
    ],
    "failures": [
+    {
+     "company": "CRUX",
+     "title": "Full Stack Developer",
+     "location": "Chennai, Tamil Nadu, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-14 17:32:31",
+     "url": "https://jobs.smartrecruiters.com/CRUX1/744000163388419",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "CRUX",
+     "title": "Full Stack Developer",
+     "location": "Chennai, Tamil Nadu, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-14 17:29:24",
+     "url": "https://jobs.smartrecruiters.com/CRUX1/744000163388419",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Secfix",
      "title": "Backend Engineer – GTM Engineering (Fresh grad, India)",
@@ -8265,38 +8293,6 @@
       "What is your desired compensation? (bot could not click/type it)"
      ],
      "company_later_succeeded": true
-    },
-    {
-     "company": "ElevenLabs",
-     "title": "Full-Stack Engineer - ElevenMusic",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 19:28:38",
-     "url": "https://jobs.ashbyhq.com/ElevenLabs/0547cf3a-856f-4db2-8307-73db634c4096",
-     "source": "ashby",
-     "score": 69.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Location (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "ElevenLabs",
-     "title": "Full-Stack Engineer - Ads Engine",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 19:28:10",
-     "url": "https://jobs.ashbyhq.com/ElevenLabs/3abf96ca-2937-4290-9d23-5208aece08b2",
-     "source": "ashby",
-     "score": 68.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Location (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
@@ -9840,11 +9836,11 @@
   "divya": {
    "submitted": 201,
    "submitted_companies": 188,
-   "failed": 1002,
+   "failed": 1004,
    "reasons": {
     "needs_answer": 502,
     "captcha": 203,
-    "form_rejected": 163,
+    "form_rejected": 165,
     "error": 66,
     "unconfirmed": 44,
     "closed": 22,
@@ -11913,6 +11909,34 @@
     }
    ],
    "failures": [
+    {
+     "company": "SAP IT Business Systeme",
+     "title": "AI Platform Engineering Expert- 12+ years",
+     "location": "Bangalore, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-14 17:36:09",
+     "url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165226128",
+     "source": "smartrecruiters",
+     "score": 63.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "SAP IT Business Systeme",
+     "title": "AI Backend Engineer",
+     "location": "Bangalore, , India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-14 17:30:45",
+     "url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165676359",
+     "source": "smartrecruiters",
+     "score": 63.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Alma",
      "title": "Software Frontend Engineer - Payment Lifecycle",
@@ -17762,34 +17786,6 @@
      "status": "CAPTCHA_BLOCKED",
      "applied_at": "2026-11-26 09:33:27",
      "url": "https://jobs.lever.co/shyftlabs/4547a228-9cd7-4af6-9588-5cd4c8ae1612",
-     "source": "lever",
-     "score": 55.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "NETGEAR",
-     "title": "SASE Desktop Client Software Developer",
-     "location": "Bengaluru, India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 09:32:41",
-     "url": "https://jobs.ashbyhq.com/netgear/42ed1416-702a-455e-a5ad-9e39cf489fc3",
-     "source": "ashby",
-     "score": 55.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "Warner Music Group",
-     "title": "Backend Engineer",
-     "location": "Bangalore",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-26 09:32:31",
-     "url": "https://jobs.lever.co/wmg/bd93e552-e497-44a2-bbae-4f2dc318b2f4",
      "source": "lever",
      "score": 55.0,
      "category": "captcha",
