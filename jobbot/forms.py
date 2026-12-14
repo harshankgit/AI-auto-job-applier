@@ -2153,7 +2153,9 @@ def _combobox_fallbacks(plan: FieldPlan) -> list[str]:
         return ["Computer Science and Engineering", "Computer Engineering",
                 "Information Technology", "Engineering", "Other"]
     if plan.semantic in ("school", "location") or "location" in low or "city" in low:
-        return ["Other - Not Listed", "Other"]
+        return ["Gurugram", "Gurgaon", "Delhi", "NCR", "Noida", "Haryana", "Delhi NCR", "Pan India", "India", "Remote", "Other - Not Listed", "Other"]
+    if plan.semantic == "notice" or "notice period" in low or ("notice" in low and "period" in low):
+        return ["Immediate", "Immediately", "0", "Less than 15 days", "Less than 1 month", "15 days", "1 month", "Other"]
     if plan.required:
         return ["Other"]
     return []

@@ -336,6 +336,7 @@ def answer(
         _notice_and_start,
         _relocation_remote,
         _education,
+        _phone,
         _links,
         _hear_about,
         _free_text,
@@ -964,6 +965,14 @@ def _education(low, identity, job, options, target, why):
         if picked:
             return picked, f"brain: resume discipline ({value})"
         return None, "brain: resume discipline is not among the form's options"
+    return None, ""
+
+
+def _phone(low, identity, job, options, target, why):
+    if any(n in low for n in ("phone", "mobile", "contact number", "whatsapp", "cell")):
+        val = identity.phone_display or identity.phone
+        if val and not options:
+            return val, "brain: phone number from the resume"
     return None, ""
 
 

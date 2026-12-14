@@ -51,6 +51,8 @@ rules:
   - {match: ["expected ctc", "expected salary", "expected compensation", "salary expectation", "compensation expectation", "desired salary", "desired compensation", "expected pay", "rate expectation", "salary requirement", "ctc", "salary", "compensation"], answer: "ANSWER_EXPECTED_CTC"}
   # Education / qualification free-text (seen on Turing's Greenhouse form).
   - {match: ["highest qualification", "highest education", "qualification, colle", "degree and college", "education details", "college name", "university name", "graduation year"], answer: "ANSWER_EDUCATION"}
+  - {match: ["cgpa", "gpa", "aggregate percentage", "grade point", "final bachelor", "10-point scale"], answer: "ANSWER_CGPA"}
+  - {match: ["postal", "pin code", "pincode", "zip code", "zip/postal", "post code", "postal code"], answer: "ANSWER_POSTAL"}
   - {match: ["notice", "resign"], answer: "Immediate"}
   - {match: ["before our reach", "did you know about"], answer: "Yes"}
   - {match: ["how did you hear", "how did you find", "how did you learn", "referral source", "where did you hear", "come to know", "get to know about"], answer: "Company careers page"}

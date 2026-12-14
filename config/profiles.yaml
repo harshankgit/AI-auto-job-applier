@@ -21,6 +21,7 @@ candidates:
     degree: "Bachelor's Degree"
     discipline: "Computer Science"
     grad_year: 2024
+    cgpa: "8.76"
     # Salary expectation the user confirmed for Harshank: 13-15 LPA.
     expected_ctc: "14-15 LPA"
     expected_ctc_min_lpa: 14
@@ -60,6 +61,8 @@ candidates:
     degree: "Bachelor's Degree"
     discipline: "Computer Science"
     grad_year: 2026
+    cgpa: "8.76"
+    postal: "122016"
     # Salary expectation the user confirmed for Divya: 4-5 LPA.
     expected_ctc: "4-5 LPA"
     expected_ctc_min_lpa: 4

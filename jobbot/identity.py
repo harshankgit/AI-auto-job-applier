@@ -179,6 +179,14 @@ class Identity:
         return str(self._c.get("current_ctc") or "").strip()
 
     @property
+    def cgpa(self) -> str:
+        return str(self._c.get("cgpa") or "").strip()
+
+    @property
+    def postal(self) -> str:
+        return str(self._c.get("postal") or "").strip()
+
+    @property
     def raw(self) -> dict:
         """Underlying profile dict (for the matcher, which needs keyword lists)."""
         return self._c
@@ -215,6 +223,8 @@ class Identity:
             "ANSWER_EXPECTED_CTC_INR": self.expected_ctc_inr,
             "ANSWER_EXPECTED_CTC_LPA": self.expected_ctc_lpa,
             "ANSWER_CURRENT_CTC": self.current_ctc,
+            "ANSWER_CGPA": self.cgpa,
+            "ANSWER_POSTAL": self.postal,
         }
         if token not in table:
             return None
