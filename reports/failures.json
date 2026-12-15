@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-15 16:46:34",
+ "generated_at": "2026-12-15 17:16:42",
  "candidates": {
   "harshank": {
    "submitted": 216,
    "submitted_companies": 197,
-   "failed": 1224,
+   "failed": 1226,
    "reasons": {
-    "needs_answer": 632,
+    "needs_answer": 634,
     "form_rejected": 228,
     "captcha": 190,
     "error": 100,
@@ -2237,6 +2237,43 @@
     }
    ],
    "failures": [
+    {
+     "company": "CLANX",
+     "title": "Conversational AI Engineer - Mumbai",
+     "location": "Mumbai, Mahārāshtra, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-15 16:52:29",
+     "url": "https://jobs.clanx.ai/o/conversational-ai-engineer-mumbai",
+     "source": "recruitee",
+     "score": 54.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "What is your notice period? (We are looking for candidates who can join within 30 days) * (bot could not click/type it)",
+      "Do you have experience working at a product-based company? * (bot could not click/type it)",
+      "Are you a citizen of India and currently based in India? * (bot could not click/type it)",
+      "What is your current annual CTC range? (INR) * (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "CLANX",
+     "title": "Backend Engineer (NodeJS/TypeScript/Python) - Bengaluru",
+     "location": "Bengaluru, Karnātaka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-15 16:51:05",
+     "url": "https://jobs.clanx.ai/o/backend-engineer-nodejstypescriptpython-bengaluru",
+     "source": "recruitee",
+     "score": 75.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "What is your notice period? (We are looking for candidates who can join within 30 days) * (bot could not click/type it)",
+      "Are you a citizen of India and currently based in India? * (bot could not click/type it)",
+      "What is your current annual CTC range? (INR) * (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
     {
      "company": "Medfar",
      "title": "Software Engineer",
@@ -8273,36 +8310,6 @@
       "Location (bot could not click/type it)"
      ],
      "company_later_succeeded": false
-    },
-    {
-     "company": "PAR Technology",
-     "title": "Software Engineer II- ROR",
-     "location": "Jaipur",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 02:25:49",
-     "url": "https://jobs.ashbyhq.com/PAR%20Technology/7b4a7246-d679-4c1c-81da-0ac4d75fec39",
-     "source": "ashby",
-     "score": 70.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "ElevenLabs",
-     "title": "Full-Stack Engineer - Creative Agents ",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 02:25:00",
-     "url": "https://jobs.ashbyhq.com/ElevenLabs/35813150-a851-4821-b732-a037b4e6c4fe",
-     "source": "ashby",
-     "score": 72.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Location (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
@@ -9706,6 +9713,14 @@
      "count": 11
     },
     {
+     "question": "What is your notice period? (We are looking for candidates who can join within 30 days) *",
+     "count": 10
+    },
+    {
+     "question": "What is your current annual CTC range? (INR) *",
+     "count": 10
+    },
+    {
      "question": "Postal code / zip code*",
      "count": 10
     },
@@ -9730,16 +9745,12 @@
      "count": 9
     },
     {
-     "question": "What is your notice period? (We are looking for candidates who can join within 30 days) *",
-     "count": 8
-    },
-    {
-     "question": "What is your current annual CTC range? (INR) *",
-     "count": 8
-    },
-    {
      "question": "Location (City)*",
      "count": 8
+    },
+    {
+     "question": "Are you a citizen of India and currently based in India? *",
+     "count": 6
     },
     {
      "question": "Do you currently or have you previously worked at LinkedIn or Microsoft in any capacity? (Select all that apply)",
@@ -9779,10 +9790,6 @@
     },
     {
      "question": "Is your notice period negotiable? *",
-     "count": 4
-    },
-    {
-     "question": "Are you a citizen of India and currently based in India? *",
      "count": 4
     },
     {
@@ -9826,6 +9833,10 @@
      "count": 4
     },
     {
+     "question": "Do you have experience working at a product-based company? *",
+     "count": 3
+    },
+    {
      "question": "I acknowledge that I have read Rubrik’s Candidate Privacy Notice and understand that the information I submit as part of this application will be used in accordance with this policy.*",
      "count": 3
     },
@@ -9835,10 +9846,6 @@
     },
     {
      "question": "Do you currently have, and will you continue to have, the legal right to work in the country where this role is based without the need for employer support (such as a visa or work permit)?*",
-     "count": 3
-    },
-    {
-     "question": "Are you subject to any employment agreements and/or post-employment restrictions with your current employer or a past employer?*",
      "count": 3
     }
    ]
