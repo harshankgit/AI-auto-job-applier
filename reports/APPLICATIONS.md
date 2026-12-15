@@ -1,10 +1,10 @@
 # AI Job Application Report
 
-**Report updated (UTC):** 2026-12-15 14:10:39
-**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-15 13:46:05
+**Report updated (UTC):** 2026-12-15 14:40:43
+**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-15 14:38:06
 **Companies applied to (all candidates):** 398
 **Applications submitted (page-confirmed):** 419
-**Total attempts logged:** 2682
+**Total attempts logged:** 2683
 
 > Only applications the job site itself confirmed are counted as done.
 > Every form value came from the candidate's own resume or their
@@ -15,7 +15,7 @@
 | Candidate | Companies done | Applications submitted | Total attempts | Not gone through | Dry runs |
 | --- | --- | --- | --- | --- | --- |
 | **Harshank Kanungo** | **203** | 216 | 1453 | 1221 | 10 |
-| **Divya Kanungo** | **195** | 203 | 1229 | 1011 | 10 |
+| **Divya Kanungo** | **195** | 203 | 1230 | 1012 | 10 |
 
 ## Every company applied to - full details
 
@@ -424,7 +424,7 @@
 
 | Outcome | Count | Meaning |
 | --- | --- | --- |
-| [INCOMPLETE] FAILED_VALIDATION | 1529 | Form asked something we had no resume fact for - not submitted |
+| [INCOMPLETE] FAILED_VALIDATION | 1530 | Form asked something we had no resume fact for - not submitted |
 | [APPLIED] SUBMITTED | 419 | Application sent and confirmed by the company's site |
 | [CAPTCHA] CAPTCHA_BLOCKED | 396 | Form was filled but a captcha needs a human to clear it |
 | [ERROR] ERROR | 259 | Technical failure - not submitted |
@@ -2804,7 +2804,7 @@
 | Experience | 1 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2026) |
 
-### Companies done: 195 (208 applications out of 1229 attempts)
+### Companies done: 195 (208 applications out of 1230 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3434,7 +3434,7 @@
 - **Eneba**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
 - **Speechmatics**: arketing Overview Application Success Thank you for applying. We've received your application and our team will review it carefully. If your experience matches what we're looking for, we'll be in to
 
-### Attempts that did not go through (1021)
+### Attempts that did not go through (1022)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4459,6 +4459,7 @@
 | 2026-12-15 06:10:45 | SAP IT Business Systeme | AI Backend Engineer | Bangalore, , India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 34 | Upload profile image (photo/image upload - the resume PDF does not belong here), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Description (optional free-text question with no grounded answer - left blank), question (brain: no question text to reason about) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165676359) | after-SAPITBusinessSysteme-744000165676359.png |
 | 2026-12-15 06:11:35 | Vendavo | Software Engineer | Bengaluru, IN | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (hcaptcha challenge visible (1440x900)) - a human must clear it | 17 | Pronouns - He/him (EEO/demographic field - intentionally not answered), Pronouns - She/her (EEO/demographic field - intentionally not answered), Pronouns - They/them (EEO/demographic field - intentionally not answered), Pronouns - Xe/xem (EEO/demographic field - intentionally not answered) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.lever.co/vendavo/9c3db0bf-e8ab-4a33-9d2b-9a1539e01773/apply) | after-vendavo-9c3db0bf-e8ab-4a33-9d2b-9a1539e01773.png |
 | 2026-12-15 06:12:33 | Clickhouse | Full Stack Software Engineer, Support Operations | United States | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: List the tools that you have experience utilziing when shipping and owning production systems | 9 | If yes, give a brief explanation of what you built and shipped. What was your role in the technical work, and what was the outcome from the solution? (conditional follow-up field - not applicable to our answers), List the tools that you have experience utilziing when shipping and owning production systems - JavaScript (brain: no resume fact or job fact grounds this question), List the tools that you have experience utilziing when shipping and owning production systems - Node.js (brain: no resume fact or job fact grounds this question), List the tools that you have experience utilziing when shipping and owning production systems - React (brain: no resume fact or job fact grounds this question) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/clickhouse/40a07d4e-3b7e-49c0-afd4-2f4dff005d1a/application) | missing-clickhouse.png |
+| 2026-12-15 14:38:06 | Medfar | Software Engineer | Visakhapatnam, Andhra Pradesh, India (Remote) | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 16 | Upload profile image (photo/image upload - the resume PDF does not belong here), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/MEDFAR/744000157988585) | after-MEDFAR-744000157988585.png |
 
 ### Companies touched for this candidate
 
@@ -4485,9 +4486,9 @@
 | Mercor | ashby | yes | 10 | 2 | DONE |
 | Alan | ashby | no | 9 | 1 | DONE |
 | Talkiatry | ashby | no | 9 | 0 | not yet |
+| Medfar | smartrecruiters | no | 9 | 0 | not yet |
 | Bitgo | greenhouse | no | 8 | 0 | not yet |
 | Cardboard | ashby | no | 8 | 0 | not yet |
-| Medfar | smartrecruiters | no | 8 | 0 | not yet |
 | Coface | smartrecruiters | no | 8 | 0 | not yet |
 | Secfix | ashby | no | 7 | 0 | not yet |
 | SPAN | ashby | no | 7 | 1 | DONE |

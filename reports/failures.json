@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15 14:10:39",
+ "generated_at": "2026-12-15 14:40:43",
  "candidates": {
   "harshank": {
    "submitted": 216,
@@ -9840,11 +9840,11 @@
   "divya": {
    "submitted": 203,
    "submitted_companies": 190,
-   "failed": 1011,
+   "failed": 1012,
    "reasons": {
     "needs_answer": 505,
     "captcha": 206,
-    "form_rejected": 166,
+    "form_rejected": 167,
     "error": 66,
     "unconfirmed": 44,
     "closed": 22,
@@ -11933,6 +11933,20 @@
     }
    ],
    "failures": [
+    {
+     "company": "Medfar",
+     "title": "Software Engineer",
+     "location": "Visakhapatnam, Andhra Pradesh, India (Remote)",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-15 14:38:06",
+     "url": "https://jobs.smartrecruiters.com/MEDFAR/744000157988585",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Clickhouse",
      "title": "Full Stack Software Engineer, Support Operations",
@@ -17811,20 +17825,6 @@
      "why": "The site showed a captcha (robot check) that only a human can solve.",
      "blocking": [],
      "company_later_succeeded": false
-    },
-    {
-     "company": "NETGEAR",
-     "title": "  SASE Firewall QA Automation Engineer",
-     "location": "Bengaluru, India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 09:37:31",
-     "url": "https://jobs.ashbyhq.com/netgear/b272ca70-fb78-4db1-87d7-ef5852394544",
-     "source": "ashby",
-     "score": 45.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": true
     }
    ],
    "questions": [
