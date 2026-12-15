@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-15 14:40:43",
+ "generated_at": "2026-12-15 15:10:47",
  "candidates": {
   "harshank": {
    "submitted": 216,
    "submitted_companies": 197,
-   "failed": 1221,
+   "failed": 1222,
    "reasons": {
-    "needs_answer": 629,
+    "needs_answer": 630,
     "form_rejected": 228,
     "captcha": 190,
     "error": 100,
@@ -2237,6 +2237,26 @@
     }
    ],
    "failures": [
+    {
+     "company": "SignalFire",
+     "title": "Forward Deployed Engineer (FDE) - VC Backed Startups",
+     "location": "Remote - No Preference",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-15 14:47:05",
+     "url": "https://jobs.ashbyhq.com/SignalFire/ecfd70ab-44a8-4e78-a7ae-5a4efe187e4d",
+     "source": "ashby",
+     "score": 62.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "Which industries are you interested in? - Consumer",
+      "Which industries are you interested in? - Cyber",
+      "Which industries are you interested in? - Enterprise SaaS",
+      "Which industries are you interested in? - FinTech",
+      "Which industries are you interested in? - Health and PharmaTech"
+     ],
+     "company_later_succeeded": false
+    },
     {
      "company": "SignalFire",
      "title": "Forward Deployed Engineer (FDE) - VC Backed Startups",
@@ -8281,22 +8301,6 @@
      "why": "The form refused the submission because a required field was still empty.",
      "blocking": [],
      "company_later_succeeded": true
-    },
-    {
-     "company": "SurveyMonkey",
-     "title": "Software Engineer II - Full Stack",
-     "location": "Bengaluru",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 02:23:04",
-     "url": "https://jobs.ashbyhq.com/surveymonkey/ef79b729-ceb3-4725-ab3c-1314c55c1cb2",
-     "source": "ashby",
-     "score": 84.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "What are your fixed salary expectations? (bot could not click/type it)"
-     ],
-     "company_later_succeeded": true
     }
    ],
    "questions": [
@@ -8354,6 +8358,33 @@
      "maybe_not_eligible": false
     },
     {
+     "question": "Which industries are you interested in? - Consumer",
+     "count": 16,
+     "companies": [
+      "SignalFire"
+     ],
+     "learned": false,
+     "maybe_not_eligible": false
+    },
+    {
+     "question": "Which industries are you interested in? - Cyber",
+     "count": 16,
+     "companies": [
+      "SignalFire"
+     ],
+     "learned": false,
+     "maybe_not_eligible": false
+    },
+    {
+     "question": "Which industries are you interested in? - Enterprise SaaS",
+     "count": 16,
+     "companies": [
+      "SignalFire"
+     ],
+     "learned": false,
+     "maybe_not_eligible": false
+    },
+    {
      "question": "Phone",
      "count": 15,
      "companies": [
@@ -8363,33 +8394,6 @@
       "Quora"
      ],
      "learned": true,
-     "maybe_not_eligible": false
-    },
-    {
-     "question": "Which industries are you interested in? - Consumer",
-     "count": 15,
-     "companies": [
-      "SignalFire"
-     ],
-     "learned": false,
-     "maybe_not_eligible": false
-    },
-    {
-     "question": "Which industries are you interested in? - Cyber",
-     "count": 15,
-     "companies": [
-      "SignalFire"
-     ],
-     "learned": false,
-     "maybe_not_eligible": false
-    },
-    {
-     "question": "Which industries are you interested in? - Enterprise SaaS",
-     "count": 15,
-     "companies": [
-      "SignalFire"
-     ],
-     "learned": false,
      "maybe_not_eligible": false
     },
     {
@@ -8403,7 +8407,7 @@
     },
     {
      "question": "Which industries are you interested in? - FinTech",
-     "count": 13,
+     "count": 14,
      "companies": [
       "SignalFire"
      ],
@@ -8412,7 +8416,7 @@
     },
     {
      "question": "Which industries are you interested in? - Health and PharmaTech",
-     "count": 13,
+     "count": 14,
      "companies": [
       "SignalFire"
      ],

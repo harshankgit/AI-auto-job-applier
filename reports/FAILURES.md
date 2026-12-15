@@ -1,14 +1,14 @@
 # Why applications failed
 
-_Generated 2026-12-15 14:40:43_
+_Generated 2026-12-15 15:10:47_
 
 ## Harshank
 
-Submitted: **216** (197 companies) | Failed: **1221**
+Submitted: **216** (197 companies) | Failed: **1222**
 
 | Reason | Count |
 |---|---|
-| Needs an answer from you | 629 |
+| Needs an answer from you | 630 |
 | Form rejected | 228 |
 | Captcha | 190 |
 | Page error | 100 |
@@ -22,13 +22,13 @@ Submitted: **216** (197 companies) | Failed: **1221**
 - (22x) Yes - Cin7, Entrata, ValGenesis, Onit, Inc.
 - (20x) What is your current notice period? - ElevenLabs -> answered (saved privately)
 - (19x) question - Avaloq, LinkedIn, Rodeo FX, Dr Reddy's Laboratories Limited
+- (16x) Which industries are you interested in? - Consumer - SignalFire
+- (16x) Which industries are you interested in? - Cyber - SignalFire
+- (16x) Which industries are you interested in? - Enterprise SaaS - SignalFire
 - (15x) Phone - Horizon3 AI, Talkiatry, Ramp, Quora -> answered (saved privately)
-- (15x) Which industries are you interested in? - Consumer - SignalFire
-- (15x) Which industries are you interested in? - Cyber - SignalFire
-- (15x) Which industries are you interested in? - Enterprise SaaS - SignalFire
 - (14x) What is your notice period? - SurveyMonkey -> answered (saved privately)
-- (13x) Which industries are you interested in? - FinTech - SignalFire
-- (13x) Which industries are you interested in? - Health and PharmaTech - SignalFire
+- (14x) Which industries are you interested in? - FinTech - SignalFire
+- (14x) Which industries are you interested in? - Health and PharmaTech - SignalFire
 - (12x) Contact Phone Number - NETGEAR -> answered (saved privately)
 - (11x) Current Location: - OpenGov -> answered (saved privately)
 - (10x) Education History - Applied
