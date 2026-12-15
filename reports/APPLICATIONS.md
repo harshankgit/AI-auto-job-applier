@@ -1,10 +1,10 @@
 # AI Job Application Report
 
-**Report updated (UTC):** 2026-12-15 06:08:55
-**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-15 05:13:33
-**Companies applied to (all candidates):** 395
-**Applications submitted (page-confirmed):** 416
-**Total attempts logged:** 2668
+**Report updated (UTC):** 2026-12-15 06:39:10
+**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-15 06:13:07
+**Companies applied to (all candidates):** 398
+**Applications submitted (page-confirmed):** 419
+**Total attempts logged:** 2681
 
 > Only applications the job site itself confirmed are counted as done.
 > Every form value came from the candidate's own resume or their
@@ -14,8 +14,8 @@
 
 | Candidate | Companies done | Applications submitted | Total attempts | Not gone through | Dry runs |
 | --- | --- | --- | --- | --- | --- |
-| **Harshank Kanungo** | **202** | 215 | 1446 | 1215 | 10 |
-| **Divya Kanungo** | **193** | 201 | 1222 | 1006 | 10 |
+| **Harshank Kanungo** | **203** | 216 | 1452 | 1220 | 10 |
+| **Divya Kanungo** | **195** | 203 | 1229 | 1011 | 10 |
 
 ## Every company applied to - full details
 
@@ -416,14 +416,17 @@
 | 393 | Harshank Kanungo | **Sectigo** | Technical Support Engineer II | Chennai, TN, India | Tech | 2026-12-08 15:45:40 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `harshank-sectigo-3743990017307546.pdf` (attached) | 30 | [APPLIED] SUBMITTED | [open](https://jobs.smartrecruiters.com/Sectigo/3743990017307546) |
 | 394 | Harshank Kanungo | **IFS** | Forward Deployed AI Engineer - IFS Loops | Pune, Maharashtra, India | Tech | 2026-12-10 05:44:37 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `harshank-ifs-744000149824979.pdf` (attached) | 31 | [APPLIED] SUBMITTED | [open](https://jobs.smartrecruiters.com/IFS1/744000149824979) |
 | 395 | Divya Kanungo | **IFS** | Forward Deployed AI Engineer - IFS Loops | Pune, Maharashtra, India | Tech | 2026-12-10 05:46:50 | divyakanungo008@gmail.com | +91 9109625701 | Gurugram, Haryana, India | https://linkedin.com/in/divya-kanungo-29b407339 | - | `divya-ifs-744000149824979.pdf` (attached) | 31 | [APPLIED] SUBMITTED | [open](https://jobs.smartrecruiters.com/IFS1/744000149824979) |
+| 396 | Divya Kanungo | **Eneba** | Software Engineer (paid internship) | Kaunas | Tech | 2026-12-15 06:11:48 | divyakanungo008@gmail.com | +91 9109625701 | Gurugram, Haryana, India | https://linkedin.com/in/divya-kanungo-29b407339 | - | `divya-eneba-7165fca1-a4a9-4dde-a4fd-2d2e2a7ada60.pdf` (attached) | 8 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/eneba/7165fca1-a4a9-4dde-a4fd-2d2e2a7ada60/application) |
+| 397 | Divya Kanungo | **Speechmatics** | Software Engineer | Belgrade | AI company | 2026-12-15 06:12:01 | divyakanungo008@gmail.com | +91 9109625701 | Gurugram, Haryana, India | https://linkedin.com/in/divya-kanungo-29b407339 | - | `divya-speechmatics-a5051da8-8367-4579-aa3f-4db8ee3dea87.pdf` (attached) | 9 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/speechmatics/a5051da8-8367-4579-aa3f-4db8ee3dea87/application) |
+| 398 | Harshank Kanungo | **Niural** | Software Engineer - Applied AI | Niural Nepal | Tech | 2026-12-15 06:13:07 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `harshank-niural-4ca76614-7865-43b7-a9dc-8f5aa4c63771.pdf` (attached) | 5 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/Niural/4ca76614-7865-43b7-a9dc-8f5aa4c63771/application) |
 
 ## Outcome summary (all runs)
 
 | Outcome | Count | Meaning |
 | --- | --- | --- |
-| [INCOMPLETE] FAILED_VALIDATION | 1523 | Form asked something we had no resume fact for - not submitted |
-| [APPLIED] SUBMITTED | 416 | Application sent and confirmed by the company's site |
-| [CAPTCHA] CAPTCHA_BLOCKED | 391 | Form was filled but a captcha needs a human to clear it |
+| [INCOMPLETE] FAILED_VALIDATION | 1528 | Form asked something we had no resume fact for - not submitted |
+| [APPLIED] SUBMITTED | 419 | Application sent and confirmed by the company's site |
+| [CAPTCHA] CAPTCHA_BLOCKED | 396 | Form was filled but a captcha needs a human to clear it |
 | [ERROR] ERROR | 259 | Technical failure - not submitted |
 | [CLOSED] CLOSED | 46 | Posting was closed by the time we opened it |
 | [DRY RUN] SKIPPED | 20 | Dry run - filled but deliberately not submitted |
@@ -432,7 +435,7 @@
 
 ---
 
-## Harshank Kanungo - 202 companies done
+## Harshank Kanungo - 203 companies done
 
 ### Contact details used on every form
 
@@ -450,7 +453,7 @@
 | Experience | 3 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2024) |
 
-### Companies done: 202 (221 applications out of 1446 attempts)
+### Companies done: 203 (222 applications out of 1452 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -675,6 +678,7 @@
 | 219 | 2026-12-04 13:35:03 | **Hitachi Solutions** | AI Software Engineer | Chennai, CHENNAI, India | smartrecruiters | Tech | 63 | attached | 27 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.smartrecruiters.com/HitachiSolutions/744000152074039) |
 | 220 | 2026-12-08 15:45:40 | **Sectigo** | Technical Support Engineer II | Chennai, TN, India | smartrecruiters | Tech | 42 | attached | 30 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.smartrecruiters.com/Sectigo/3743990017307546) |
 | 221 | 2026-12-10 05:44:37 | **IFS** | Forward Deployed AI Engineer - IFS Loops | Pune, Maharashtra, India | smartrecruiters | Tech | 44 | attached | 31 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.smartrecruiters.com/IFS1/744000149824979) |
+| 222 | 2026-12-15 06:13:07 | **Niural** | Software Engineer - Applied AI | Niural Nepal | ashby | Tech | 79 | attached | 5 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.ashbyhq.com/Niural/4ca76614-7865-43b7-a9dc-8f5aa4c63771/application) |
 
 #### Why each of those jobs was chosen
 
@@ -899,6 +903,7 @@
 219. **Hitachi Solutions - AI Software Engineer** (score 63): core role match 'software engineer'; AI role keyword 'ai'; India location (Chennai, CHENNAI, India)
 220. **Sectigo - Technical Support Engineer II** (score 42): adjacent role 'technical support engineer'; seniority suits candidate ('ii'); India location (Chennai, TN, India)
 221. **IFS - Forward Deployed AI Engineer - IFS Loops** (score 44): adjacent role 'forward deployed'; AI role keyword 'ai'; India location (Pune, Maharashtra, India)
+222. **Niural - Software Engineer - Applied AI** (score 79): core role match 'software engineer'; 5 resume skills in posting (authentication, git, next.js, react, typescript); AI role keyword 'ai'; onsite abroad - would need relocation/visa (Niural Nepal)
 
 #### Confirmation text shown by the company site
 
@@ -1115,8 +1120,9 @@
 - **Hitachi Solutions**: r Chennai, India AI Software Engineer Application submitted! Your application for AI Software Engineer at Hitachi Solutions India has been submitted successfully. You’ll receive a confirmation emai
 - **Sectigo**: u, India Technical Support Engineer II Application submitted! Your application for Technical Support Engineer II at Sectigo has been submitted successfully. You’ll receive a confirmation email short
 - **IFS**: orward Deployed AI Engineer - IFS Loops Application submitted! Your application for Forward Deployed AI Engineer - IFS Loops at IFS has been submitted successfully. You’ll receive a confirmation emai
+- **Niural**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
 
-### Attempts that did not go through (1225)
+### Attempts that did not go through (1230)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2345,6 +2351,11 @@
 | 2026-12-14 20:17:56 | Kafene | Revenue Operations Automation Engineer | Remote | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (recaptcha challenge visible (400x580)) - a human must clear it | 3 | Gender (EEO/demographic field - intentionally not answered), Race (EEO/demographic field - intentionally not answered), Veteran Status (EEO/demographic field - intentionally not answered) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/kafene/31972f87-adeb-482f-a44e-1af758ff1d7c/application) | after-kafene-31972f87-adeb-482f-a44e-1af758ff1d7c.png |
 | 2026-12-15 05:00:08 | Tieto | Junior Software Engineer- 5G RAN- Tieto Tech Consulting ( m/f/d) | Bangalore, , India | [INCOMPLETE] FAILED_VALIDATION | step 2: required questions we have no resume fact or confirmed answer for: What specific technologies or tools are you proficient in?, Years of experience?, The | 11 | Upload profile image (photo/image upload - the resume PDF does not belong here), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), What specific technologies or tools are you proficient in? (could not set), Years of experience? (could not set) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/Tieto2/744000166913671) | missing-Tieto2.png |
 | 2026-12-15 05:13:33 | Tieto | Software Developer- 5G RAN L2- Tieto Tech Consulting ( m/f/d) | Bangalore, , India | [INCOMPLETE] FAILED_VALIDATION | step 2: required questions we have no resume fact or confirmed answer for: What specific technologies or tools are you proficient in?, Years of experience?, The | 10 | Upload profile image (photo/image upload - the resume PDF does not belong here), City* (could not set), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), What specific technologies or tools are you proficient in? (could not set) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/Tieto2/744000164547744) | missing-Tieto2.png |
+| 2026-12-15 06:07:45 | Cin7 | Intermediate Software Engineer | Ahmedabad, IN | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (hcaptcha challenge visible (1440x900)) - a human must clear it | 14 | Twitter URL (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.lever.co/cin7/8425c23b-07db-4e15-a713-4af987f539b7/apply) | after-cin7-8425c23b-07db-4e15-a713-4af987f539b7.png |
+| 2026-12-15 06:08:22 | Secfix | Backend Engineer – GTM Engineering (Fresh grad, India) | Remote - India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission ('required field') | 10 | - | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/secfix/583140f4-b26c-47b4-a9be-c7a88dc3c0f5/application) | after-secfix-583140f4-b26c-47b4-a9be-c7a88dc3c0f5.png |
+| 2026-12-15 06:10:46 | SAP IT Business Systeme | AI Backend Engineer | Bangalore, , India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 34 | Upload profile image (photo/image upload - the resume PDF does not belong here), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Description (optional free-text question with no grounded answer - left blank), question (brain: no question text to reason about) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165676359) | after-SAPITBusinessSysteme-744000165676359.png |
+| 2026-12-15 06:11:07 | CRUX | Full Stack Developer | Chennai, Tamil Nadu, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (Fields marked with * are required. I currently attend Cancel Save; Institution*) | 10 | Upload profile image (photo/image upload - the resume PDF does not belong here), City (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/CRUX1/744000163388419) | after-CRUX1-744000163388419.png |
+| 2026-12-15 06:12:56 | Vendavo | Software Engineer | Bengaluru, IN | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (hcaptcha challenge visible (1440x900)) - a human must clear it | 18 | Pronouns - He/him (EEO/demographic field - intentionally not answered), Pronouns - She/her (EEO/demographic field - intentionally not answered), Pronouns - They/them (EEO/demographic field - intentionally not answered), Pronouns - Xe/xem (EEO/demographic field - intentionally not answered) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.lever.co/vendavo/9c3db0bf-e8ab-4a33-9d2b-9a1539e01773/apply) | after-vendavo-9c3db0bf-e8ab-4a33-9d2b-9a1539e01773.png |
 
 ### Companies touched for this candidate
 
@@ -2357,8 +2368,8 @@
 | NETGEAR | ashby | no | 23 | 1 | DONE |
 | ShyftLabs | lever | no | 22 | 0 | not yet |
 | Bjak | ashby | no | 21 | 0 | not yet |
-| SAP IT Business Systeme | smartrecruiters | no | 17 | 0 | not yet |
-| Secfix | ashby | no | 16 | 0 | not yet |
+| SAP IT Business Systeme | smartrecruiters | no | 18 | 0 | not yet |
+| Secfix | ashby | no | 17 | 0 | not yet |
 | MongoDB | greenhouse | no | 15 | 0 | not yet |
 | NielsenIQ | smartrecruiters | no | 15 | 0 | not yet |
 | Cursor (Anysphere) | ashby | no | 14 | 0 | not yet |
@@ -2367,10 +2378,10 @@
 | Sutherland | smartrecruiters | no | 14 | 0 | not yet |
 | OpenGov | ashby | no | 13 | 1 | DONE |
 | Mactores | lever | no | 12 | 0 | not yet |
+| CRUX | smartrecruiters | no | 12 | 0 | not yet |
 | Informa Group Plc. | smartrecruiters | no | 12 | 0 | not yet |
 | Mercor | ashby | no | 11 | 1 | DONE |
 | ION Group | lever | no | 11 | 0 | not yet |
-| CRUX | smartrecruiters | no | 11 | 0 | not yet |
 | Avaloq | smartrecruiters | no | 11 | 0 | not yet |
 | Alan | ashby | no | 10 | 1 | DONE |
 | Turnkey | ashby | no | 10 | 0 | not yet |
@@ -2465,6 +2476,7 @@
 | Pear VC | ashby | no | 3 | 1 | DONE |
 | 3Y Health | ashby | no | 3 | 1 | DONE |
 | Plane Software, Inc. | ashby | no | 3 | 1 | DONE |
+| Cin7 | lever | no | 3 | 0 | not yet |
 | Litmus | ashby | no | 3 | 1 | DONE |
 | Allata | lever | no | 3 | 0 | not yet |
 | Nightfall AI | ashby | no | 3 | 0 | not yet |
@@ -2484,6 +2496,7 @@
 | Clipboard | ashby | no | 3 | 0 | not yet |
 | Protege | ashby | no | 3 | 1 | DONE |
 | Snowflake | ashby | no | 3 | 0 | not yet |
+| Vendavo | lever | no | 3 | 0 | not yet |
 | Atlan | ashby | no | 3 | 0 | not yet |
 | Wonderful | ashby | no | 3 | 0 | not yet |
 | Poncho Hospitality Pvt. Ltd. | recruitee | no | 3 | 0 | not yet |
@@ -2551,7 +2564,6 @@
 | G-P | greenhouse | no | 2 | 0 | not yet |
 | Skild AI | greenhouse | no | 2 | 0 | not yet |
 | logicmonitor | greenhouse | no | 2 | 0 | not yet |
-| Cin7 | lever | no | 2 | 0 | not yet |
 | Platform Science | greenhouse | no | 2 | 0 | not yet |
 | Syndigo | greenhouse | no | 2 | 0 | not yet |
 | tamara | greenhouse | no | 2 | 0 | not yet |
@@ -2619,7 +2631,6 @@
 | 100ms | lever | no | 2 | 0 | not yet |
 | Gushwork | lever | no | 2 | 0 | not yet |
 | Dozee | lever | no | 2 | 0 | not yet |
-| Vendavo | lever | no | 2 | 0 | not yet |
 | Tether Operations Limited | recruitee | no | 2 | 0 | not yet |
 | GRID eSports GmbH | recruitee | no | 2 | 0 | not yet |
 | Holepunch | recruitee | no | 2 | 0 | not yet |
@@ -2770,10 +2781,11 @@
 | IFS | smartrecruiters | no | 1 | 1 | DONE |
 | Alma | ashby | no | 1 | 0 | not yet |
 | Kafene | ashby | no | 1 | 0 | not yet |
+| Niural | ashby | no | 1 | 1 | DONE |
 
 ---
 
-## Divya Kanungo - 193 companies done
+## Divya Kanungo - 195 companies done
 
 ### Contact details used on every form
 
@@ -2791,7 +2803,7 @@
 | Experience | 1 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2026) |
 
-### Companies done: 193 (206 applications out of 1222 attempts)
+### Companies done: 195 (208 applications out of 1229 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3001,6 +3013,8 @@
 | 204 | 2026-12-04 08:33:43 | **MicroStrategy** | AI Engineer I | Pune, MAHĀRĀSHTRA, India | smartrecruiters | Tech | 50 | attached | 28 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.smartrecruiters.com/MicroStrategy1/744000165181489) |
 | 205 | 2026-12-04 13:27:51 | **Hitachi Solutions** | AI Software Engineer | Chennai, CHENNAI, India | smartrecruiters | Tech | 63 | attached | 27 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.smartrecruiters.com/HitachiSolutions/744000152074039) |
 | 206 | 2026-12-10 05:46:50 | **IFS** | Forward Deployed AI Engineer - IFS Loops | Pune, Maharashtra, India | smartrecruiters | Tech | 44 | attached | 31 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.smartrecruiters.com/IFS1/744000149824979) |
+| 207 | 2026-12-15 06:11:48 | **Eneba** | Software Engineer (paid internship) | Kaunas | ashby | Tech | 79 | attached | 8 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.ashbyhq.com/eneba/7165fca1-a4a9-4dde-a4fd-2d2e2a7ada60/application) |
+| 208 | 2026-12-15 06:12:01 | **Speechmatics** | Software Engineer | Belgrade | ashby | AI company | 77 | attached | 9 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.ashbyhq.com/speechmatics/a5051da8-8367-4579-aa3f-4db8ee3dea87/application) |
 
 #### Why each of those jobs was chosen
 
@@ -3210,6 +3224,8 @@
 204. **MicroStrategy - AI Engineer I** (score 50): adjacent role 'ai engineer'; seniority suits candidate ('i'); AI role keyword 'ai'; India location (Pune, MAHĀRĀSHTRA, India)
 205. **Hitachi Solutions - AI Software Engineer** (score 63): core role match 'software engineer'; AI role keyword 'ai'; India location (Chennai, CHENNAI, India)
 206. **IFS - Forward Deployed AI Engineer - IFS Loops** (score 44): adjacent role 'forward deployed'; AI role keyword 'ai'; India location (Pune, Maharashtra, India)
+207. **Eneba - Software Engineer (paid internship)** (score 79): core role match 'software engineer'; 6 resume skills in posting (css, html, javascript, node, react); AI role keyword 'ai'; onsite abroad - would need relocation/visa (Kaunas)
+208. **Speechmatics - Software Engineer** (score 77): core role match 'software engineer'; 3 resume skills in posting (express, javascript, typescript); AI company; AI mentioned in description; onsite abroad - would need relocation/visa (Belgrade)
 
 #### Confirmation text shown by the company site
 
@@ -3414,8 +3430,10 @@
 - **MicroStrategy**: Engineer I Pune, India AI Engineer I Application submitted! Your application for AI Engineer I at MicroStrategy India has been submitted successfully. You’ll receive a confirmation email shortly.
 - **Hitachi Solutions**: r Chennai, India AI Software Engineer Application submitted! Your application for AI Software Engineer at Hitachi Solutions India has been submitted successfully. You’ll receive a confirmation emai
 - **IFS**: orward Deployed AI Engineer - IFS Loops Application submitted! Your application for Forward Deployed AI Engineer - IFS Loops at IFS has been submitted successfully. You’ll receive a confirmation emai
+- **Eneba**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
+- **Speechmatics**: arketing Overview Application Success Thank you for applying. We've received your application and our team will review it carefully. If your experience matches what we're looking for, we'll be in to
 
-### Attempts that did not go through (1016)
+### Attempts that did not go through (1021)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4435,6 +4453,11 @@
 | 2026-12-14 17:36:09 | SAP IT Business Systeme | AI Platform Engineering Expert- 12+ years | Bangalore, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 33 | Upload profile image (photo/image upload - the resume PDF does not belong here), City* (could not set), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Description (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165226128) | after-SAPITBusinessSysteme-744000165226128.png |
 | 2026-12-15 04:56:45 | Tieto | Junior Software Engineer- 5G RAN- Tieto Tech Consulting ( m/f/d) | Bangalore, , India | [INCOMPLETE] FAILED_VALIDATION | step 2: required questions we have no resume fact or confirmed answer for: What specific technologies or tools are you proficient in?, Years of experience?, The | 11 | Upload profile image (photo/image upload - the resume PDF does not belong here), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), What specific technologies or tools are you proficient in? (could not set), Years of experience? (could not set) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Tieto2/744000166913671) | missing-Tieto2.png |
 | 2026-12-15 05:01:17 | Tieto | Software Developer- 5G RAN L2- Tieto Tech Consulting ( m/f/d) | Bangalore, , India | [INCOMPLETE] FAILED_VALIDATION | step 2: required questions we have no resume fact or confirmed answer for: What specific technologies or tools are you proficient in?, Years of experience?, The | 11 | Upload profile image (photo/image upload - the resume PDF does not belong here), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), What specific technologies or tools are you proficient in? (could not set), Years of experience? (could not set) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Tieto2/744000164547744) | missing-Tieto2.png |
+| 2026-12-15 06:07:46 | Cin7 | Intermediate Software Engineer | Ahmedabad, IN | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (hcaptcha challenge visible (1440x900)) - a human must clear it | 13 | Twitter URL (brain: no resume fact or job fact grounds this question), GitHub URL (not present in resume (github) - skipped, never faked) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.lever.co/cin7/8425c23b-07db-4e15-a713-4af987f539b7/apply) | after-cin7-8425c23b-07db-4e15-a713-4af987f539b7.png |
+| 2026-12-15 06:09:48 | Onit, Inc. | Software Engineer - RoR (Fullstack) | Pune, Maharashtra | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (hcaptcha challenge visible (1440x900)) - a human must clear it | 24 | Twitter URL (brain: no resume fact or job fact grounds this question), GitHub URL (not present in resume (github) - skipped, never faked) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.lever.co/onit/8b0dc399-57b8-448b-b66e-5f3c6496de59/apply) | after-onit-8b0dc399-57b8-448b-b66e-5f3c6496de59.png |
+| 2026-12-15 06:10:45 | SAP IT Business Systeme | AI Backend Engineer | Bangalore, , India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 34 | Upload profile image (photo/image upload - the resume PDF does not belong here), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Description (optional free-text question with no grounded answer - left blank), question (brain: no question text to reason about) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165676359) | after-SAPITBusinessSysteme-744000165676359.png |
+| 2026-12-15 06:11:35 | Vendavo | Software Engineer | Bengaluru, IN | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (hcaptcha challenge visible (1440x900)) - a human must clear it | 17 | Pronouns - He/him (EEO/demographic field - intentionally not answered), Pronouns - She/her (EEO/demographic field - intentionally not answered), Pronouns - They/them (EEO/demographic field - intentionally not answered), Pronouns - Xe/xem (EEO/demographic field - intentionally not answered) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.lever.co/vendavo/9c3db0bf-e8ab-4a33-9d2b-9a1539e01773/apply) | after-vendavo-9c3db0bf-e8ab-4a33-9d2b-9a1539e01773.png |
+| 2026-12-15 06:12:33 | Clickhouse | Full Stack Software Engineer, Support Operations | United States | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: List the tools that you have experience utilziing when shipping and owning production systems | 9 | If yes, give a brief explanation of what you built and shipped. What was your role in the technical work, and what was the outcome from the solution? (conditional follow-up field - not applicable to our answers), List the tools that you have experience utilziing when shipping and owning production systems - JavaScript (brain: no resume fact or job fact grounds this question), List the tools that you have experience utilziing when shipping and owning production systems - Node.js (brain: no resume fact or job fact grounds this question), List the tools that you have experience utilziing when shipping and owning production systems - React (brain: no resume fact or job fact grounds this question) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/clickhouse/40a07d4e-3b7e-49c0-afd4-2f4dff005d1a/application) | missing-clickhouse.png |
 
 ### Companies touched for this candidate
 
@@ -4450,8 +4473,8 @@
 | Sutherland | smartrecruiters | no | 16 | 0 | not yet |
 | Kobie | lever | no | 15 | 0 | not yet |
 | NielsenIQ | smartrecruiters | no | 15 | 0 | not yet |
+| SAP IT Business Systeme | smartrecruiters | no | 15 | 0 | not yet |
 | ION Group | lever | no | 14 | 0 | not yet |
-| SAP IT Business Systeme | smartrecruiters | no | 14 | 0 | not yet |
 | Perforce | lever | no | 13 | 0 | not yet |
 | Rox Data Corp | ashby | no | 12 | 1 | DONE |
 | Informa Group Plc. | smartrecruiters | no | 12 | 0 | not yet |
@@ -4542,8 +4565,10 @@
 | Ramp | ashby | no | 3 | 0 | not yet |
 | Pear VC | ashby | no | 3 | 1 | DONE |
 | Certa | ashby | no | 3 | 1 | DONE |
+| Cin7 | lever | no | 3 | 0 | not yet |
 | G2 | ashby | no | 3 | 0 | not yet |
 | Metaforms | ashby | no | 3 | 1 | DONE |
+| Onit, Inc. | lever | no | 3 | 0 | not yet |
 | Litmus | ashby | no | 3 | 1 | DONE |
 | Allata | lever | no | 3 | 0 | not yet |
 | Kong | ashby | no | 3 | 1 | DONE |
@@ -4568,6 +4593,7 @@
 | Augrade Inc | ashby | no | 3 | 1 | DONE |
 | Clipboard | ashby | no | 3 | 1 | DONE |
 | Protege | ashby | no | 3 | 1 | DONE |
+| Vendavo | lever | no | 3 | 0 | not yet |
 | Atlan | ashby | no | 3 | 0 | not yet |
 | Wonderful | ashby | no | 3 | 0 | not yet |
 | Bosch Group | smartrecruiters | no | 3 | 1 | DONE |
@@ -4618,13 +4644,11 @@
 | Entrata | lever | no | 2 | 0 | not yet |
 | Instead | greenhouse | no | 2 | 0 | not yet |
 | Skild AI | greenhouse | no | 2 | 0 | not yet |
-| Cin7 | lever | no | 2 | 0 | not yet |
 | Point72 | greenhouse | no | 2 | 0 | not yet |
 | Squarepoint Capital | greenhouse | no | 2 | 0 | not yet |
 | Invisible Agency | greenhouse | no | 2 | 0 | not yet |
 | AiDASH, Inc. | greenhouse | no | 2 | 0 | not yet |
 | Model N | lever | no | 2 | 0 | not yet |
-| Onit, Inc. | lever | no | 2 | 0 | not yet |
 | Piston Technologies | greenhouse | no | 2 | 0 | not yet |
 | Platform Science | greenhouse | no | 2 | 0 | not yet |
 | Syndigo | greenhouse | no | 2 | 0 | not yet |
@@ -4688,7 +4712,6 @@
 | Clipbook | ashby | no | 2 | 0 | not yet |
 | Dozee | lever | no | 2 | 0 | not yet |
 | Aera Technology | lever | no | 2 | 0 | not yet |
-| Vendavo | lever | no | 2 | 0 | not yet |
 | FamPay | lever | no | 2 | 0 | not yet |
 | Eurofins | smartrecruiters | no | 2 | 1 | DONE |
 | Shipsy | smartrecruiters | no | 2 | 1 | DONE |
@@ -4834,6 +4857,9 @@
 | Hitachi Solutions | smartrecruiters | no | 1 | 1 | DONE |
 | IFS | smartrecruiters | no | 1 | 1 | DONE |
 | Alma | ashby | no | 1 | 0 | not yet |
+| Eneba | ashby | no | 1 | 1 | DONE |
+| Speechmatics | ashby | yes | 1 | 1 | DONE |
+| Clickhouse | ashby | no | 1 | 0 | not yet |
 
 ---
 
