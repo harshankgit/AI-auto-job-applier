@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15 15:10:47",
+ "generated_at": "2026-12-15 16:16:28",
  "candidates": {
   "harshank": {
    "submitted": 216,
@@ -9844,11 +9844,11 @@
   "divya": {
    "submitted": 203,
    "submitted_companies": 190,
-   "failed": 1012,
+   "failed": 1013,
    "reasons": {
     "needs_answer": 505,
     "captcha": 206,
-    "form_rejected": 167,
+    "form_rejected": 168,
     "error": 66,
     "unconfirmed": 44,
     "closed": 22,
@@ -11937,6 +11937,20 @@
     }
    ],
    "failures": [
+    {
+     "company": "Medfar",
+     "title": "Software Engineer",
+     "location": "Visakhapatnam, Andhra Pradesh, India (Remote)",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-15 15:20:28",
+     "url": "https://jobs.smartrecruiters.com/MEDFAR/744000157988585",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Medfar",
      "title": "Software Engineer",
@@ -17809,20 +17823,6 @@
      "status": "CAPTCHA_BLOCKED",
      "applied_at": "2026-11-26 09:40:02",
      "url": "https://jobs.lever.co/wmg/23de721a-6770-4f63-8287-6b45c1719415",
-     "source": "lever",
-     "score": 55.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Warner Music Group",
-     "title": "Backend Engineer",
-     "location": "Bangalore",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-26 09:38:41",
-     "url": "https://jobs.lever.co/wmg/bd93e552-e497-44a2-bbae-4f2dc318b2f4",
      "source": "lever",
      "score": 55.0,
      "category": "captcha",
