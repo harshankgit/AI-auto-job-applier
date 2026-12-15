@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-15 05:08:26",
+ "generated_at": "2026-12-15 06:08:56",
  "candidates": {
   "harshank": {
    "submitted": 215,
    "submitted_companies": 196,
-   "failed": 1214,
+   "failed": 1215,
    "reasons": {
-    "needs_answer": 627,
+    "needs_answer": 628,
     "form_rejected": 225,
     "captcha": 188,
     "error": 100,
@@ -2227,6 +2227,24 @@
     }
    ],
    "failures": [
+    {
+     "company": "Tieto",
+     "title": "Software Developer- 5G RAN L2- Tieto Tech Consulting ( m/f/d)",
+     "location": "Bangalore, , India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-15 05:13:33",
+     "url": "https://jobs.smartrecruiters.com/Tieto2/744000164547744",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "What specific technologies or tools are you proficient in? (bot could not click/type it)",
+      "Years of experience? (bot could not click/type it)",
+      "The following question helps us gain statistical insight of the diversity of our applicants. Your answer is fully anonymous and not visible to the hiring team. (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
     {
      "company": "Tieto",
      "title": "Junior Software Engineer- 5G RAN- Tieto Tech Consulting ( m/f/d)",
@@ -8273,22 +8291,6 @@
       "Location (bot could not click/type it)"
      ],
      "company_later_succeeded": false
-    },
-    {
-     "company": "ElevenLabs",
-     "title": "Full-Stack Engineer - ElevenCreative Enterprise",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 19:30:21",
-     "url": "https://jobs.ashbyhq.com/ElevenLabs/34dbe44c-9815-40b2-81f4-91c607fd84b2",
-     "source": "ashby",
-     "score": 68.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Location (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
@@ -9744,6 +9746,18 @@
      "count": 5
     },
     {
+     "question": "What specific technologies or tools are you proficient in?",
+     "count": 4
+    },
+    {
+     "question": "Years of experience?",
+     "count": 4
+    },
+    {
+     "question": "The following question helps us gain statistical insight of the diversity of our applicants. Your answer is fully anonymous and not visible to the hiring team.",
+     "count": 4
+    },
+    {
      "question": "City*",
      "count": 4
     },
@@ -9798,18 +9812,6 @@
     {
      "question": "Start date year*",
      "count": 4
-    },
-    {
-     "question": "What specific technologies or tools are you proficient in?",
-     "count": 3
-    },
-    {
-     "question": "Years of experience?",
-     "count": 3
-    },
-    {
-     "question": "The following question helps us gain statistical insight of the diversity of our applicants. Your answer is fully anonymous and not visible to the hiring team.",
-     "count": 3
     },
     {
      "question": "I acknowledge that I have read Rubrik’s Candidate Privacy Notice and understand that the information I submit as part of this application will be used in accordance with this policy.*",
