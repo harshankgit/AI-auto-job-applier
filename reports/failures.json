@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-15 04:38:14",
+ "generated_at": "2026-12-15 05:08:26",
  "candidates": {
   "harshank": {
    "submitted": 215,
    "submitted_companies": 196,
-   "failed": 1213,
+   "failed": 1214,
    "reasons": {
-    "needs_answer": 626,
+    "needs_answer": 627,
     "form_rejected": 225,
     "captcha": 188,
     "error": 100,
@@ -2227,6 +2227,24 @@
     }
    ],
    "failures": [
+    {
+     "company": "Tieto",
+     "title": "Junior Software Engineer- 5G RAN- Tieto Tech Consulting ( m/f/d)",
+     "location": "Bangalore, , India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-15 05:00:08",
+     "url": "https://jobs.smartrecruiters.com/Tieto2/744000166913671",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "What specific technologies or tools are you proficient in? (bot could not click/type it)",
+      "Years of experience? (bot could not click/type it)",
+      "The following question helps us gain statistical insight of the diversity of our applicants. Your answer is fully anonymous and not visible to the hiring team. (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
     {
      "company": "Kafene",
      "title": "Revenue Operations Automation Engineer",
@@ -8271,22 +8289,6 @@
       "Location (bot could not click/type it)"
      ],
      "company_later_succeeded": false
-    },
-    {
-     "company": "ElevenLabs",
-     "title": "Full-Stack Engineer (Frontend Leaning) - Studio",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 19:30:01",
-     "url": "https://jobs.ashbyhq.com/ElevenLabs/e6924f60-c8cc-42b3-9d05-2442ec30e12d",
-     "source": "ashby",
-     "score": 64.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Location (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
@@ -9798,6 +9800,18 @@
      "count": 4
     },
     {
+     "question": "What specific technologies or tools are you proficient in?",
+     "count": 3
+    },
+    {
+     "question": "Years of experience?",
+     "count": 3
+    },
+    {
+     "question": "The following question helps us gain statistical insight of the diversity of our applicants. Your answer is fully anonymous and not visible to the hiring team.",
+     "count": 3
+    },
+    {
      "question": "I acknowledge that I have read Rubrik’s Candidate Privacy Notice and understand that the information I submit as part of this application will be used in accordance with this policy.*",
      "count": 3
     },
@@ -9812,27 +9826,15 @@
     {
      "question": "Are you subject to any employment agreements and/or post-employment restrictions with your current employer or a past employer?*",
      "count": 3
-    },
-    {
-     "question": "Location.*",
-     "count": 3
-    },
-    {
-     "question": "Phone*",
-     "count": 3
-    },
-    {
-     "question": "How many years of experience do you have as an AI Engineer? *",
-     "count": 2
     }
    ]
   },
   "divya": {
    "submitted": 201,
    "submitted_companies": 188,
-   "failed": 1004,
+   "failed": 1006,
    "reasons": {
-    "needs_answer": 502,
+    "needs_answer": 504,
     "captcha": 203,
     "form_rejected": 165,
     "error": 66,
@@ -11903,6 +11905,42 @@
     }
    ],
    "failures": [
+    {
+     "company": "Tieto",
+     "title": "Software Developer- 5G RAN L2- Tieto Tech Consulting ( m/f/d)",
+     "location": "Bangalore, , India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-15 05:01:17",
+     "url": "https://jobs.smartrecruiters.com/Tieto2/744000164547744",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "What specific technologies or tools are you proficient in? (bot could not click/type it)",
+      "Years of experience? (bot could not click/type it)",
+      "The following question helps us gain statistical insight of the diversity of our applicants. Your answer is fully anonymous and not visible to the hiring team. (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Tieto",
+     "title": "Junior Software Engineer- 5G RAN- Tieto Tech Consulting ( m/f/d)",
+     "location": "Bangalore, , India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-15 04:56:45",
+     "url": "https://jobs.smartrecruiters.com/Tieto2/744000166913671",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "What specific technologies or tools are you proficient in? (bot could not click/type it)",
+      "Years of experience? (bot could not click/type it)",
+      "The following question helps us gain statistical insight of the diversity of our applicants. Your answer is fully anonymous and not visible to the hiring team. (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
     {
      "company": "SAP IT Business Systeme",
      "title": "AI Platform Engineering Expert- 12+ years",
@@ -17756,36 +17794,6 @@
       "Are you on location (BLR) or willing to move?"
      ],
      "company_later_succeeded": true
-    },
-    {
-     "company": "ION Group",
-     "title": "Software Developer, 2027 Leadership Development Program, ION Group, India",
-     "location": "Noida",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 09:34:27",
-     "url": "https://jobs.lever.co/ion/6f66cbb4-c882-4234-b84e-68baea56e1ea",
-     "source": "lever",
-     "score": 55.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "University Name ✱"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "ShyftLabs",
-     "title": "Software Developer",
-     "location": "Noida, Uttar Pradesh",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-26 09:33:27",
-     "url": "https://jobs.lever.co/shyftlabs/4547a228-9cd7-4af6-9588-5cd4c8ae1612",
-     "source": "lever",
-     "score": 55.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
@@ -19236,6 +19244,18 @@
      "count": 5
     },
     {
+     "question": "What specific technologies or tools are you proficient in?",
+     "count": 4
+    },
+    {
+     "question": "Years of experience?",
+     "count": 4
+    },
+    {
+     "question": "The following question helps us gain statistical insight of the diversity of our applicants. Your answer is fully anonymous and not visible to the hiring team.",
+     "count": 4
+    },
+    {
      "question": "Які маєш фінансові очікування, на яку суму орієнтуєшся? ($ в gross, тобто до сплати податків)",
      "count": 4
     },
@@ -19290,18 +19310,6 @@
     {
      "question": "Phone*",
      "count": 3
-    },
-    {
-     "question": "What specific technologies or tools are you proficient in?",
-     "count": 2
-    },
-    {
-     "question": "Years of experience?",
-     "count": 2
-    },
-    {
-     "question": "The following question helps us gain statistical insight of the diversity of our applicants. Your answer is fully anonymous and not visible to the hiring team.",
-     "count": 2
     },
     {
      "question": "What type of contract or work arrangement are you looking for? Select all that apply.",
