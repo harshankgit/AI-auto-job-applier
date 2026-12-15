@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-15 16:16:28",
+ "generated_at": "2026-12-15 16:46:34",
  "candidates": {
   "harshank": {
    "submitted": 216,
    "submitted_companies": 197,
-   "failed": 1222,
+   "failed": 1224,
    "reasons": {
-    "needs_answer": 630,
+    "needs_answer": 632,
     "form_rejected": 228,
     "captcha": 190,
     "error": 100,
@@ -2237,6 +2237,38 @@
     }
    ],
    "failures": [
+    {
+     "company": "Medfar",
+     "title": "Software Engineer",
+     "location": "Visakhapatnam, Andhra Pradesh, India (Remote)",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-15 16:37:49",
+     "url": "https://jobs.smartrecruiters.com/MEDFAR/744000157988585",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "Postal code / zip code* (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Medfar",
+     "title": "Software Engineer",
+     "location": "Visakhapatnam, Andhra Pradesh, India (Remote)",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-15 16:33:42",
+     "url": "https://jobs.smartrecruiters.com/MEDFAR/744000157988585",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "Postal code / zip code* (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
     {
      "company": "SignalFire",
      "title": "Forward Deployed Engineer (FDE) - VC Backed Startups",
@@ -8271,36 +8303,6 @@
       "Location (bot could not click/type it)"
      ],
      "company_later_succeeded": false
-    },
-    {
-     "company": "SurveyMonkey",
-     "title": "Software Engineer II - Mobile Engineering - Android",
-     "location": "Bengaluru",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 02:24:36",
-     "url": "https://jobs.ashbyhq.com/surveymonkey/f6222e24-96f9-4515-b519-2ab2cd38449d",
-     "source": "ashby",
-     "score": 84.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "What are your fixed salary expectations? (bot could not click/type it)"
-     ],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "PAR Technology",
-     "title": "Software Engineer II",
-     "location": "Gurugram",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 02:23:55",
-     "url": "https://jobs.ashbyhq.com/PAR%20Technology/1ca0ca4f-94c0-42c4-96be-21a13b621426",
-     "source": "ashby",
-     "score": 60.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": true
     }
    ],
    "questions": [
@@ -9704,6 +9706,10 @@
      "count": 11
     },
     {
+     "question": "Postal code / zip code*",
+     "count": 10
+    },
+    {
      "question": "Do you currently have the legal right to work in the country where the job is based?",
      "count": 10
     },
@@ -9729,10 +9735,6 @@
     },
     {
      "question": "What is your current annual CTC range? (INR) *",
-     "count": 8
-    },
-    {
-     "question": "Postal code / zip code*",
      "count": 8
     },
     {
