@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-16 07:22:08",
+ "generated_at": "2026-12-16 07:52:22",
  "candidates": {
   "harshank": {
    "submitted": 216,
    "submitted_companies": 197,
-   "failed": 1236,
+   "failed": 1240,
    "reasons": {
     "needs_answer": 634,
-    "form_rejected": 238,
+    "form_rejected": 242,
     "captcha": 190,
     "error": 100,
     "unconfirmed": 49,
@@ -2237,6 +2237,62 @@
     }
    ],
    "failures": [
+    {
+     "company": "Brainwonders",
+     "title": "AI Application Engineer ",
+     "location": "bangalore, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-16 07:49:43",
+     "url": "https://jobs.smartrecruiters.com/Brainwonders/744000167369299",
+     "source": "smartrecruiters",
+     "score": 63.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Brainwonders",
+     "title": "AI Application Engineer ",
+     "location": "bangalore, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-16 07:46:56",
+     "url": "https://jobs.smartrecruiters.com/Brainwonders/744000167369299",
+     "source": "smartrecruiters",
+     "score": 63.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Sopra Steria",
+     "title": "Full Stack Developer (Python, AWS & React)",
+     "location": "Bengaluru, Karnataka, , India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-16 07:32:30",
+     "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000167367239",
+     "source": "smartrecruiters",
+     "score": 60.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Sopra Steria",
+     "title": "Full Stack Developer (Python, AWS & React)",
+     "location": "Bengaluru, Karnataka, , India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-16 07:28:22",
+     "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000167367239",
+     "source": "smartrecruiters",
+     "score": 60.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Sutherland",
      "title": "Platform Engineer & Cloud Ops Engineer",
@@ -8230,70 +8286,6 @@
       "Location (bot could not click/type it)"
      ],
      "company_later_succeeded": false
-    },
-    {
-     "company": "ElevenLabs",
-     "title": "Full-Stack Engineer - ElevenCreative Enterprise",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 02:31:16",
-     "url": "https://jobs.ashbyhq.com/ElevenLabs/34dbe44c-9815-40b2-81f4-91c607fd84b2",
-     "source": "ashby",
-     "score": 68.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Location (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "ElevenLabs",
-     "title": "Full-Stack Engineer - Ads Engine",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 02:30:58",
-     "url": "https://jobs.ashbyhq.com/ElevenLabs/3abf96ca-2937-4290-9d23-5208aece08b2",
-     "source": "ashby",
-     "score": 68.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Location (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "PAR Technology",
-     "title": "Software Developer",
-     "location": "Remote - Illinois",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 02:30:42",
-     "url": "https://jobs.ashbyhq.com/PAR%20Technology/cec2db23-b91d-42a6-9b8f-043c773faf56",
-     "source": "ashby",
-     "score": 57.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "What is your desired compensation? (bot could not click/type it)"
-     ],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "ElevenLabs",
-     "title": "Full-Stack Engineer - ElevenMusic",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 02:30:19",
-     "url": "https://jobs.ashbyhq.com/ElevenLabs/0547cf3a-856f-4db2-8307-73db634c4096",
-     "source": "ashby",
-     "score": 69.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Location (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
@@ -9837,11 +9829,11 @@
   "divya": {
    "submitted": 203,
    "submitted_companies": 190,
-   "failed": 1023,
+   "failed": 1028,
    "reasons": {
     "needs_answer": 505,
-    "captcha": 206,
-    "form_rejected": 178,
+    "captcha": 207,
+    "form_rejected": 182,
     "error": 66,
     "unconfirmed": 44,
     "closed": 22,
@@ -11930,6 +11922,76 @@
     }
    ],
    "failures": [
+    {
+     "company": "Brainwonders",
+     "title": "AI Application Engineer ",
+     "location": "bangalore, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-16 07:42:08",
+     "url": "https://jobs.smartrecruiters.com/Brainwonders/744000167369299",
+     "source": "smartrecruiters",
+     "score": 63.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Brainwonders",
+     "title": "AI Application Engineer ",
+     "location": "bangalore, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-16 07:39:20",
+     "url": "https://jobs.smartrecruiters.com/Brainwonders/744000167369299",
+     "source": "smartrecruiters",
+     "score": 63.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Sopra Steria",
+     "title": "Full Stack Developer (Python, AWS & React)",
+     "location": "Bengaluru, Karnataka, , India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-16 07:34:16",
+     "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000167367239",
+     "source": "smartrecruiters",
+     "score": 60.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Inovalon",
+     "title": "Software Engineer - Intern",
+     "location": "Gurugram",
+     "status": "CAPTCHA_BLOCKED",
+     "applied_at": "2026-12-16 07:30:09",
+     "url": "https://jobs.ashbyhq.com/Inovalon/8406b2c2-427e-45ce-8bb0-e705fb2311f6",
+     "source": "ashby",
+     "score": 84.0,
+     "category": "captcha",
+     "why": "The site showed a captcha (robot check) that only a human can solve.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Sopra Steria",
+     "title": "Full Stack Developer (Python, AWS & React)",
+     "location": "Bengaluru, Karnataka, , India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-16 07:28:26",
+     "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000167367239",
+     "source": "smartrecruiters",
+     "score": 60.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Sutherland",
      "title": "Platform Engineer & Cloud Ops Engineer",
@@ -17738,78 +17800,6 @@
      "status": "CAPTCHA_BLOCKED",
      "applied_at": "2026-11-26 09:51:41",
      "url": "https://jobs.lever.co/shyftlabs/4547a228-9cd7-4af6-9588-5cd4c8ae1612",
-     "source": "lever",
-     "score": 55.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "NETGEAR",
-     "title": "SASE Desktop Client Software Developer",
-     "location": "Bengaluru, India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 09:50:53",
-     "url": "https://jobs.ashbyhq.com/netgear/42ed1416-702a-455e-a5ad-9e39cf489fc3",
-     "source": "ashby",
-     "score": 55.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "Warner Music Group",
-     "title": "Backend Engineer",
-     "location": "Bangalore",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-26 09:50:39",
-     "url": "https://jobs.lever.co/wmg/bd93e552-e497-44a2-bbae-4f2dc318b2f4",
-     "source": "lever",
-     "score": 55.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Kobie",
-     "title": "Software Engineer",
-     "location": "Bengaluru, Karnataka",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 09:50:14",
-     "url": "https://jobs.lever.co/kobie/c1563397-e50b-4e33-acec-d2f528722ae8",
-     "source": "lever",
-     "score": 55.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "What is your annual salary expectation for a new opportunity? ✱ (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "ShyftLabs",
-     "title": "Amazon Connect Fullstack Developer",
-     "location": "Noida, Uttar Pradesh",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-26 09:49:53",
-     "url": "https://jobs.lever.co/shyftlabs/f036b8ee-8e4b-4e3a-90d5-7d71683acd04",
-     "source": "lever",
-     "score": 60.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Perforce",
-     "title": "Software Engineer, (Ruby/Clojure) - Puppet",
-     "location": "Pune, Maharashtra",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-26 09:49:51",
-     "url": "https://jobs.lever.co/perforce/88e3048f-7fa2-4052-ba15-f2518d42d654",
      "source": "lever",
      "score": 55.0,
      "category": "captcha",
