@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-16 10:53:19",
+ "generated_at": "2026-12-16 11:23:34",
  "candidates": {
   "harshank": {
    "submitted": 216,
    "submitted_companies": 197,
-   "failed": 1240,
+   "failed": 1242,
    "reasons": {
     "needs_answer": 634,
-    "form_rejected": 242,
+    "form_rejected": 244,
     "captcha": 190,
     "error": 100,
     "unconfirmed": 49,
@@ -2237,6 +2237,34 @@
     }
    ],
    "failures": [
+    {
+     "company": "Syngenta Group",
+     "title": "AI Engineer",
+     "location": "Pune, MAHĀRĀSHTRA, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-16 11:20:09",
+     "url": "https://jobs.smartrecruiters.com/SyngentaGroup/744000167406812",
+     "source": "smartrecruiters",
+     "score": 44.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Syngenta Group",
+     "title": "AI Engineer",
+     "location": "Pune, MAHĀRĀSHTRA, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-16 11:15:35",
+     "url": "https://jobs.smartrecruiters.com/SyngentaGroup/744000167406812",
+     "source": "smartrecruiters",
+     "score": 44.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Brainwonders",
      "title": "AI Application Engineer ",
@@ -8254,38 +8282,6 @@
       "Location (bot could not click/type it)"
      ],
      "company_later_succeeded": false
-    },
-    {
-     "company": "ElevenLabs",
-     "title": "Full-Stack Engineer - ElevenCreative Enterprise",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 02:31:50",
-     "url": "https://jobs.ashbyhq.com/ElevenLabs/34dbe44c-9815-40b2-81f4-91c607fd84b2",
-     "source": "ashby",
-     "score": 68.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Location (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "ElevenLabs",
-     "title": "Full-Stack Engineer (Frontend Leaning) - Studio",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 02:31:33",
-     "url": "https://jobs.ashbyhq.com/ElevenLabs/e6924f60-c8cc-42b3-9d05-2442ec30e12d",
-     "source": "ashby",
-     "score": 64.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Location (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
@@ -9829,11 +9825,11 @@
   "divya": {
    "submitted": 203,
    "submitted_companies": 190,
-   "failed": 1028,
+   "failed": 1031,
    "reasons": {
     "needs_answer": 505,
     "captcha": 207,
-    "form_rejected": 182,
+    "form_rejected": 185,
     "error": 66,
     "unconfirmed": 44,
     "closed": 22,
@@ -11922,6 +11918,48 @@
     }
    ],
    "failures": [
+    {
+     "company": "Syngenta Group",
+     "title": "AI Engineer",
+     "location": "Pune, MAHĀRĀSHTRA, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-16 11:08:09",
+     "url": "https://jobs.smartrecruiters.com/SyngentaGroup/744000167406812",
+     "source": "smartrecruiters",
+     "score": 44.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Syngenta Group",
+     "title": "AI Engineer",
+     "location": "Pune, MAHĀRĀSHTRA, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-16 11:16:00",
+     "url": "https://jobs.smartrecruiters.com/SyngentaGroup/744000167406812",
+     "source": "smartrecruiters",
+     "score": 44.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Syngenta Group",
+     "title": "AI Engineer",
+     "location": "Pune, MAHĀRĀSHTRA, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-16 11:11:24",
+     "url": "https://jobs.smartrecruiters.com/SyngentaGroup/744000167406812",
+     "source": "smartrecruiters",
+     "score": 44.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Brainwonders",
      "title": "AI Application Engineer ",
@@ -17758,52 +17796,6 @@
      "score": 62.0,
      "category": "closed",
      "why": "The job was already closed when the bot opened it.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Rox Data Corp",
-     "title": "Backend Platform Engineer (BLR)",
-     "location": "Bengaluru",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 09:53:36",
-     "url": "https://jobs.ashbyhq.com/Rox-Data-Corp/6e6b44f9-8bc2-4dfa-9432-5a0d2931a113",
-     "source": "ashby",
-     "score": 69.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Are you on location (BLR) or willing to move?"
-     ],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "ION Group",
-     "title": "Software Developer, 2027 Leadership Development Program, ION Group, India",
-     "location": "Noida",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 09:53:22",
-     "url": "https://jobs.lever.co/ion/6f66cbb4-c882-4234-b84e-68baea56e1ea",
-     "source": "lever",
-     "score": 55.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "University Name ✱"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "ShyftLabs",
-     "title": "Software Developer",
-     "location": "Noida, Uttar Pradesh",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-26 09:51:41",
-     "url": "https://jobs.lever.co/shyftlabs/4547a228-9cd7-4af6-9588-5cd4c8ae1612",
-     "source": "lever",
-     "score": 55.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
      "blocking": [],
      "company_later_succeeded": false
     }
