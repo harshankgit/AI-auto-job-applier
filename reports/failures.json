@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-16 13:54:31",
+ "generated_at": "2026-12-16 14:24:32",
  "candidates": {
   "harshank": {
    "submitted": 216,
    "submitted_companies": 197,
-   "failed": 1244,
+   "failed": 1248,
    "reasons": {
-    "needs_answer": 634,
-    "form_rejected": 246,
+    "needs_answer": 636,
+    "form_rejected": 248,
     "captcha": 190,
     "error": 100,
     "unconfirmed": 49,
@@ -2237,6 +2237,70 @@
     }
    ],
    "failures": [
+    {
+     "company": "Coface",
+     "title": "Software Engineer",
+     "location": "Bengaluru, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-16 14:15:19",
+     "url": "https://jobs.smartrecruiters.com/Coface/744000156467709",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Coface",
+     "title": "Software Engineer",
+     "location": "Bengaluru, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-16 14:10:09",
+     "url": "https://jobs.smartrecruiters.com/Coface/744000156467709",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "LinkedIn",
+     "title": "Software Engineer (Data)",
+     "location": "Bengaluru, KA, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-16 14:02:21",
+     "url": "https://jobs.smartrecruiters.com/LinkedIn3/744000166883889",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "question",
+      "Do you currently or have you previously worked at LinkedIn or Microsoft in any capacity? (Select all that apply) (bot could not click/type it)",
+      "If you currently or previously worked at LinkedIn or Microsoft, please select the company and employment type. (Select all that apply) (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "LinkedIn",
+     "title": "Software Engineer- Full stack (MSFT)",
+     "location": "Bengaluru, KA, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-16 13:54:53",
+     "url": "https://jobs.smartrecruiters.com/LinkedIn3/744000167366988",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "question",
+      "Do you currently or have you previously worked at LinkedIn or Microsoft in any capacity? (Select all that apply) (bot could not click/type it)",
+      "If you currently or previously worked at LinkedIn or Microsoft, please select the company and employment type. (Select all that apply) (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
     {
      "company": "Syngenta Group",
      "title": "AI Engineer",
@@ -8216,68 +8280,6 @@
      "why": "Submit was clicked but the site never showed a confirmation (often an email security code / OTP step).",
      "blocking": [],
      "company_later_succeeded": false
-    },
-    {
-     "company": "Continental",
-     "title": "Java Full Stack Developer",
-     "location": "Electronic City,  Bengaluru, Karnataka, India",
-     "status": "ERROR",
-     "applied_at": "2026-11-27 10:21:34",
-     "url": "https://jobs.smartrecruiters.com/Continental/744000154002299",
-     "source": "smartrecruiters",
-     "score": 55.0,
-     "category": "unconfirmed",
-     "why": "Submit was clicked but the site never showed a confirmation (often an email security code / OTP step).",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "ElevenLabs",
-     "title": "Developer Experience Engineer",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 02:33:59",
-     "url": "https://jobs.ashbyhq.com/ElevenLabs/d16a7ad6-ffbd-4655-8716-4872263f99ce",
-     "source": "ashby",
-     "score": 45.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Location (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "ElevenLabs",
-     "title": "Developer Experience Engineer",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 02:33:42",
-     "url": "https://jobs.ashbyhq.com/ElevenLabs/d16a7ad6-ffbd-4655-8716-4872263f99ce",
-     "source": "ashby",
-     "score": 45.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Location (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "ElevenLabs",
-     "title": "Full-Stack Engineer - ElevenAPI",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 02:32:42",
-     "url": "https://jobs.ashbyhq.com/ElevenLabs/108c99e6-ba2b-44a0-b830-7d535e14a152",
-     "source": "ashby",
-     "score": 64.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Location (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
@@ -8313,25 +8315,25 @@
      "maybe_not_eligible": false
     },
     {
+     "question": "question",
+     "count": 21,
+     "companies": [
+      "LinkedIn",
+      "Avaloq",
+      "Rodeo FX",
+      "Dr Reddy's Laboratories Limited",
+      "Endava"
+     ],
+     "learned": false,
+     "maybe_not_eligible": false
+    },
+    {
      "question": "What is your current notice period?",
      "count": 20,
      "companies": [
       "ElevenLabs"
      ],
      "learned": true,
-     "maybe_not_eligible": false
-    },
-    {
-     "question": "question",
-     "count": 19,
-     "companies": [
-      "Avaloq",
-      "LinkedIn",
-      "Rodeo FX",
-      "Dr Reddy's Laboratories Limited",
-      "Endava"
-     ],
-     "learned": false,
      "maybe_not_eligible": false
     },
     {
@@ -9713,19 +9715,19 @@
      "count": 9
     },
     {
+     "question": "Do you currently or have you previously worked at LinkedIn or Microsoft in any capacity? (Select all that apply)",
+     "count": 8
+    },
+    {
+     "question": "If you currently or previously worked at LinkedIn or Microsoft, please select the company and employment type. (Select all that apply)",
+     "count": 8
+    },
+    {
      "question": "Location (City)*",
      "count": 8
     },
     {
      "question": "Are you a citizen of India and currently based in India? *",
-     "count": 6
-    },
-    {
-     "question": "Do you currently or have you previously worked at LinkedIn or Microsoft in any capacity? (Select all that apply)",
-     "count": 6
-    },
-    {
-     "question": "If you currently or previously worked at LinkedIn or Microsoft, please select the company and employment type. (Select all that apply)",
      "count": 6
     },
     {
@@ -9821,11 +9823,11 @@
   "divya": {
    "submitted": 203,
    "submitted_companies": 190,
-   "failed": 1032,
+   "failed": 1036,
    "reasons": {
-    "needs_answer": 505,
+    "needs_answer": 507,
     "captcha": 207,
-    "form_rejected": 186,
+    "form_rejected": 188,
     "error": 66,
     "unconfirmed": 44,
     "closed": 22,
@@ -11914,6 +11916,70 @@
     }
    ],
    "failures": [
+    {
+     "company": "Coface",
+     "title": "Software Engineer",
+     "location": "Bengaluru, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-16 14:18:43",
+     "url": "https://jobs.smartrecruiters.com/Coface/744000156467709",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Coface",
+     "title": "Software Engineer",
+     "location": "Bengaluru, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-16 14:13:29",
+     "url": "https://jobs.smartrecruiters.com/Coface/744000156467709",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "LinkedIn",
+     "title": "Software Engineer (Data)",
+     "location": "Bengaluru, KA, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-16 14:08:50",
+     "url": "https://jobs.smartrecruiters.com/LinkedIn3/744000166883889",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "question",
+      "Do you currently or have you previously worked at LinkedIn or Microsoft in any capacity? (Select all that apply) (bot could not click/type it)",
+      "If you currently or previously worked at LinkedIn or Microsoft, please select the company and employment type. (Select all that apply) (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "LinkedIn",
+     "title": "Software Engineer- Full stack (MSFT)",
+     "location": "Bengaluru, KA, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-16 14:01:09",
+     "url": "https://jobs.smartrecruiters.com/LinkedIn3/744000167366988",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "question",
+      "Do you currently or have you previously worked at LinkedIn or Microsoft in any capacity? (Select all that apply) (bot could not click/type it)",
+      "If you currently or previously worked at LinkedIn or Microsoft, please select the company and employment type. (Select all that apply) (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
     {
      "company": "Syngenta Group",
      "title": "AI Engineer",
@@ -17738,62 +17804,6 @@
      "why": "The form refused the submission because a required field was still empty.",
      "blocking": [],
      "company_later_succeeded": true
-    },
-    {
-     "company": "Warner Music Group",
-     "title": "Backend Engineer",
-     "location": "Bangalore",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-26 10:02:30",
-     "url": "https://jobs.lever.co/wmg/bd93e552-e497-44a2-bbae-4f2dc318b2f4",
-     "source": "lever",
-     "score": 55.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "NETGEAR",
-     "title": "  SASE Firewall QA Automation Engineer",
-     "location": "Bengaluru, India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 09:57:44",
-     "url": "https://jobs.ashbyhq.com/netgear/b272ca70-fb78-4db1-87d7-ef5852394544",
-     "source": "ashby",
-     "score": 45.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "Perforce",
-     "title": "Software Engineer, (Ruby/Clojure) - Puppet",
-     "location": "Pune, Maharashtra",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-26 09:57:18",
-     "url": "https://jobs.lever.co/perforce/88e3048f-7fa2-4052-ba15-f2518d42d654",
-     "source": "lever",
-     "score": 55.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Warner Music Group",
-     "title": "Software Engineer - Data Platform",
-     "location": "Bangalore",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-26 09:54:28",
-     "url": "https://jobs.lever.co/wmg/742bb482-120a-40bb-bec2-65f44e179dd0",
-     "source": "lever",
-     "score": 59.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
@@ -17804,6 +17814,19 @@
       "PAR Technology",
       "Constructor",
       "Supabase"
+     ],
+     "learned": false,
+     "maybe_not_eligible": false
+    },
+    {
+     "question": "question",
+     "count": 22,
+     "companies": [
+      "LinkedIn",
+      "Avaloq",
+      "Rodeo FX",
+      "Dr Reddy's Laboratories Limited",
+      "Endava"
      ],
      "learned": false,
      "maybe_not_eligible": false
@@ -17834,19 +17857,6 @@
       "Quora"
      ],
      "learned": true,
-     "maybe_not_eligible": false
-    },
-    {
-     "question": "question",
-     "count": 20,
-     "companies": [
-      "Avaloq",
-      "LinkedIn",
-      "Rodeo FX",
-      "Dr Reddy's Laboratories Limited",
-      "Endava"
-     ],
-     "learned": false,
      "maybe_not_eligible": false
     },
     {
@@ -19216,16 +19226,16 @@
      "count": 9
     },
     {
-     "question": "Postal code / zip code*",
+     "question": "Do you currently or have you previously worked at LinkedIn or Microsoft in any capacity? (Select all that apply)",
      "count": 8
     },
     {
-     "question": "Do you currently or have you previously worked at LinkedIn or Microsoft in any capacity? (Select all that apply)",
-     "count": 6
+     "question": "If you currently or previously worked at LinkedIn or Microsoft, please select the company and employment type. (Select all that apply)",
+     "count": 8
     },
     {
-     "question": "If you currently or previously worked at LinkedIn or Microsoft, please select the company and employment type. (Select all that apply)",
-     "count": 6
+     "question": "Postal code / zip code*",
+     "count": 8
     },
     {
      "question": "Location",
