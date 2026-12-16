@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-16 22:27:26",
+ "generated_at": "2026-12-16 22:57:24",
  "candidates": {
   "harshank": {
    "submitted": 216,
    "submitted_companies": 197,
-   "failed": 1248,
+   "failed": 1250,
    "reasons": {
     "needs_answer": 636,
-    "form_rejected": 248,
+    "form_rejected": 250,
     "captcha": 190,
     "error": 100,
     "unconfirmed": 49,
@@ -2237,6 +2237,34 @@
     }
    ],
    "failures": [
+    {
+     "company": "Aumovio",
+     "title": "R&D 1979: Vehicle Application Engineer",
+     "location": "Bengaluru Urban, KA, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-16 22:35:38",
+     "url": "https://jobs.smartrecruiters.com/Aumovio/744000165684399",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Aumovio",
+     "title": "R&D 1979: Vehicle Application Engineer",
+     "location": "Bengaluru Urban, KA, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-16 22:32:46",
+     "url": "https://jobs.smartrecruiters.com/Aumovio/744000165684399",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Coface",
      "title": "Software Engineer",
@@ -8252,34 +8280,6 @@
       "How did you hear about this opportunity? * (bot could not click/type it)"
      ],
      "company_later_succeeded": false
-    },
-    {
-     "company": "NielsenIQ",
-     "title": "Software Engineer (Python, GenAI, FastAPi)",
-     "location": "Chennai, TN, India",
-     "status": "ERROR",
-     "applied_at": "2026-11-27 10:23:12",
-     "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000163292094",
-     "source": "smartrecruiters",
-     "score": 63.0,
-     "category": "unconfirmed",
-     "why": "Submit was clicked but the site never showed a confirmation (often an email security code / OTP step).",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Unacademy",
-     "title": "Software Engineer, Backend",
-     "location": "Bengaluru, KA, India",
-     "status": "ERROR",
-     "applied_at": "2026-11-27 10:23:08",
-     "url": "https://jobs.smartrecruiters.com/Unacademy/743999672726735",
-     "source": "smartrecruiters",
-     "score": 55.0,
-     "category": "unconfirmed",
-     "why": "Submit was clicked but the site never showed a confirmation (often an email security code / OTP step).",
-     "blocking": [],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
@@ -9823,11 +9823,11 @@
   "divya": {
    "submitted": 203,
    "submitted_companies": 190,
-   "failed": 1036,
+   "failed": 1038,
    "reasons": {
     "needs_answer": 507,
     "captcha": 207,
-    "form_rejected": 188,
+    "form_rejected": 190,
     "error": 66,
     "unconfirmed": 44,
     "closed": 22,
@@ -11916,6 +11916,34 @@
     }
    ],
    "failures": [
+    {
+     "company": "Aumovio",
+     "title": "R&D 1979: Vehicle Application Engineer",
+     "location": "Bengaluru Urban, KA, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-16 22:37:14",
+     "url": "https://jobs.smartrecruiters.com/Aumovio/744000165684399",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Aumovio",
+     "title": "R&D 1979: Vehicle Application Engineer",
+     "location": "Bengaluru Urban, KA, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-16 22:34:19",
+     "url": "https://jobs.smartrecruiters.com/Aumovio/744000165684399",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Coface",
      "title": "Software Engineer",
@@ -17776,34 +17804,6 @@
      "why": "The site showed a captcha (robot check) that only a human can solve.",
      "blocking": [],
      "company_later_succeeded": false
-    },
-    {
-     "company": "Warner Music Group",
-     "title": "Software Engineer",
-     "location": "Bangalore",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-26 10:03:24",
-     "url": "https://jobs.lever.co/wmg/23de721a-6770-4f63-8287-6b45c1719415",
-     "source": "lever",
-     "score": 55.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "NETGEAR",
-     "title": "  SASE Firewall QA Automation Engineer",
-     "location": "Bengaluru, India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 10:03:01",
-     "url": "https://jobs.ashbyhq.com/netgear/b272ca70-fb78-4db1-87d7-ef5852394544",
-     "source": "ashby",
-     "score": 45.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": true
     }
    ],
    "questions": [
