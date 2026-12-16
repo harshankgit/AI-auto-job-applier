@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-16 11:23:34",
+ "generated_at": "2026-12-16 12:24:02",
  "candidates": {
   "harshank": {
    "submitted": 216,
    "submitted_companies": 197,
-   "failed": 1242,
+   "failed": 1244,
    "reasons": {
     "needs_answer": 634,
-    "form_rejected": 244,
+    "form_rejected": 246,
     "captcha": 190,
     "error": 100,
     "unconfirmed": 49,
@@ -2237,6 +2237,34 @@
     }
    ],
    "failures": [
+    {
+     "company": "Syngenta Group",
+     "title": "AI Engineer",
+     "location": "Pune, MAHĀRĀSHTRA, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-16 11:21:09",
+     "url": "https://jobs.smartrecruiters.com/SyngentaGroup/744000167406812",
+     "source": "smartrecruiters",
+     "score": 44.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Syngenta Group",
+     "title": "AI Engineer",
+     "location": "Pune, MAHĀRĀSHTRA, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-16 11:16:23",
+     "url": "https://jobs.smartrecruiters.com/SyngentaGroup/744000167406812",
+     "source": "smartrecruiters",
+     "score": 44.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Syngenta Group",
      "title": "AI Engineer",
@@ -8250,38 +8278,6 @@
       "Location (bot could not click/type it)"
      ],
      "company_later_succeeded": false
-    },
-    {
-     "company": "ElevenLabs",
-     "title": "Full-Stack Engineer - ElevenAPI",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 02:32:25",
-     "url": "https://jobs.ashbyhq.com/ElevenLabs/108c99e6-ba2b-44a0-b830-7d535e14a152",
-     "source": "ashby",
-     "score": 64.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Location (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "ElevenLabs",
-     "title": "Full-Stack Engineer (Frontend Leaning) - Studio",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 02:32:07",
-     "url": "https://jobs.ashbyhq.com/ElevenLabs/e6924f60-c8cc-42b3-9d05-2442ec30e12d",
-     "source": "ashby",
-     "score": 64.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Location (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
@@ -9825,11 +9821,11 @@
   "divya": {
    "submitted": 203,
    "submitted_companies": 190,
-   "failed": 1031,
+   "failed": 1032,
    "reasons": {
     "needs_answer": 505,
     "captcha": 207,
-    "form_rejected": 185,
+    "form_rejected": 186,
     "error": 66,
     "unconfirmed": 44,
     "closed": 22,
@@ -11918,6 +11914,20 @@
     }
    ],
    "failures": [
+    {
+     "company": "Syngenta Group",
+     "title": "AI Engineer",
+     "location": "Pune, MAHĀRĀSHTRA, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-16 11:13:17",
+     "url": "https://jobs.smartrecruiters.com/SyngentaGroup/744000167406812",
+     "source": "smartrecruiters",
+     "score": 44.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Syngenta Group",
      "title": "AI Engineer",
@@ -17782,20 +17792,6 @@
      "score": 59.0,
      "category": "captcha",
      "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Cursor (Anysphere)",
-     "title": "Forward Deployed Engineer - India",
-     "location": "Bengaluru",
-     "status": "CLOSED",
-     "applied_at": "2026-11-26 09:53:39",
-     "url": "https://jobs.ashbyhq.com/cursor/5f17ee48-29e8-4f48-bbc4-dc250731250b",
-     "source": "ashby",
-     "score": 62.0,
-     "category": "closed",
-     "why": "The job was already closed when the bot opened it.",
      "blocking": [],
      "company_later_succeeded": false
     }

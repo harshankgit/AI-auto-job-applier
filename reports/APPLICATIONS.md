@@ -1,10 +1,10 @@
 # AI Job Application Report
 
-**Report updated (UTC):** 2026-12-16 11:23:34
-**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-16 11:20:09
+**Report updated (UTC):** 2026-12-16 12:24:01
+**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-16 11:21:09
 **Companies applied to (all candidates):** 398
 **Applications submitted (page-confirmed):** 419
-**Total attempts logged:** 2723
+**Total attempts logged:** 2726
 
 > Only applications the job site itself confirmed are counted as done.
 > Every form value came from the candidate's own resume or their
@@ -14,8 +14,8 @@
 
 | Candidate | Companies done | Applications submitted | Total attempts | Not gone through | Dry runs |
 | --- | --- | --- | --- | --- | --- |
-| **Harshank Kanungo** | **203** | 216 | 1474 | 1242 | 10 |
-| **Divya Kanungo** | **195** | 203 | 1249 | 1031 | 10 |
+| **Harshank Kanungo** | **203** | 216 | 1476 | 1244 | 10 |
+| **Divya Kanungo** | **195** | 203 | 1250 | 1032 | 10 |
 
 ## Every company applied to - full details
 
@@ -424,7 +424,7 @@
 
 | Outcome | Count | Meaning |
 | --- | --- | --- |
-| [INCOMPLETE] FAILED_VALIDATION | 1569 | Form asked something we had no resume fact for - not submitted |
+| [INCOMPLETE] FAILED_VALIDATION | 1572 | Form asked something we had no resume fact for - not submitted |
 | [APPLIED] SUBMITTED | 419 | Application sent and confirmed by the company's site |
 | [CAPTCHA] CAPTCHA_BLOCKED | 397 | Form was filled but a captcha needs a human to clear it |
 | [ERROR] ERROR | 259 | Technical failure - not submitted |
@@ -453,7 +453,7 @@
 | Experience | 3 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2024) |
 
-### Companies done: 203 (222 applications out of 1474 attempts)
+### Companies done: 203 (222 applications out of 1476 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1122,7 +1122,7 @@
 - **IFS**: orward Deployed AI Engineer - IFS Loops Application submitted! Your application for Forward Deployed AI Engineer - IFS Loops at IFS has been submitted successfully. You’ll receive a confirmation emai
 - **Niural**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
 
-### Attempts that did not go through (1252)
+### Attempts that did not go through (1254)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2378,6 +2378,8 @@
 | 2026-12-16 07:49:43 | Brainwonders | AI Application Engineer | bangalore, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (Fields marked with * are required. I currently attend Cancel Save; Institution*) | 10 | Upload profile image (photo/image upload - the resume PDF does not belong here), City (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/Brainwonders/744000167369299) | after-Brainwonders-744000167369299.png |
 | 2026-12-16 11:15:35 | Syngenta Group | AI Engineer | Pune, MAHĀRĀSHTRA, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 28 | Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Description (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/SyngentaGroup/744000167406812) | after-SyngentaGroup-744000167406812.png |
 | 2026-12-16 11:20:09 | Syngenta Group | AI Engineer | Pune, MAHĀRĀSHTRA, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 28 | Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Description (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/SyngentaGroup/744000167406812) | after-SyngentaGroup-744000167406812.png |
+| 2026-12-16 11:16:23 | Syngenta Group | AI Engineer | Pune, MAHĀRĀSHTRA, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 28 | Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Description (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/SyngentaGroup/744000167406812) | after-SyngentaGroup-744000167406812.png |
+| 2026-12-16 11:21:09 | Syngenta Group | AI Engineer | Pune, MAHĀRĀSHTRA, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 28 | Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Description (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/SyngentaGroup/744000167406812) | after-SyngentaGroup-744000167406812.png |
 
 ### Companies touched for this candidate
 
@@ -2484,6 +2486,7 @@
 | NECSWS | smartrecruiters | no | 4 | 0 | not yet |
 | H&M Group | smartrecruiters | no | 4 | 0 | not yet |
 | Tieto | smartrecruiters | no | 4 | 0 | not yet |
+| Syngenta Group | smartrecruiters | no | 4 | 0 | not yet |
 | Dust | ashby | no | 3 | 0 | not yet |
 | Scale AI | greenhouse | no | 3 | 0 | not yet |
 | Unstructured | ashby | no | 3 | 1 | DONE |
@@ -2665,7 +2668,6 @@
 | Rodeo FX | smartrecruiters | no | 2 | 0 | not yet |
 | Sopra Steria | smartrecruiters | no | 2 | 0 | not yet |
 | Brainwonders | smartrecruiters | no | 2 | 0 | not yet |
-| Syngenta Group | smartrecruiters | no | 2 | 0 | not yet |
 | LangChain | ashby | no | 1 | 1 | DONE |
 | Baseten | ashby | no | 1 | 0 | not yet |
 | Mercury | greenhouse | no | 1 | 0 | not yet |
@@ -2828,7 +2830,7 @@
 | Experience | 1 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2026) |
 
-### Companies done: 195 (208 applications out of 1249 attempts)
+### Companies done: 195 (208 applications out of 1250 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3458,7 +3460,7 @@
 - **Eneba**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
 - **Speechmatics**: arketing Overview Application Success Thank you for applying. We've received your application and our team will review it carefully. If your experience matches what we're looking for, we'll be in to
 
-### Attempts that did not go through (1041)
+### Attempts that did not go through (1042)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4503,6 +4505,7 @@
 | 2026-12-16 11:11:24 | Syngenta Group | AI Engineer | Pune, MAHĀRĀSHTRA, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 28 | Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Description (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/SyngentaGroup/744000167406812) | after-SyngentaGroup-744000167406812.png |
 | 2026-12-16 11:16:00 | Syngenta Group | AI Engineer | Pune, MAHĀRĀSHTRA, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 28 | Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Description (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/SyngentaGroup/744000167406812) | after-SyngentaGroup-744000167406812.png |
 | 2026-12-16 11:08:09 | Syngenta Group | AI Engineer | Pune, MAHĀRĀSHTRA, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 28 | Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Description (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/SyngentaGroup/744000167406812) | after-SyngentaGroup-744000167406812.png |
+| 2026-12-16 11:13:17 | Syngenta Group | AI Engineer | Pune, MAHĀRĀSHTRA, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 28 | Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Description (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/SyngentaGroup/744000167406812) | after-SyngentaGroup-744000167406812.png |
 
 ### Companies touched for this candidate
 
@@ -4601,6 +4604,7 @@
 | H&M Group | smartrecruiters | no | 4 | 0 | not yet |
 | HAMMOQ | smartrecruiters | no | 4 | 1 | DONE |
 | Tieto | smartrecruiters | no | 4 | 0 | not yet |
+| Syngenta Group | smartrecruiters | no | 4 | 0 | not yet |
 | Starburst | greenhouse | no | 3 | 0 | not yet |
 | Smallest AI | ashby | yes | 3 | 0 | not yet |
 | Agoda | greenhouse | no | 3 | 0 | not yet |
@@ -4648,7 +4652,6 @@
 | QAD, Inc. | smartrecruiters | no | 3 | 1 | DONE |
 | MicroStrategy | smartrecruiters | no | 3 | 1 | DONE |
 | Sia | smartrecruiters | no | 3 | 1 | DONE |
-| Syngenta Group | smartrecruiters | no | 3 | 0 | not yet |
 | Scale AI | greenhouse | yes | 2 | 0 | not yet |
 | Suno | ashby | yes | 2 | 0 | not yet |
 | Databricks | greenhouse | yes | 2 | 0 | not yet |
