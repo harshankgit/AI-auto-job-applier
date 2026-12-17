@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-17 09:00:43",
+ "generated_at": "2026-12-17 09:30:45",
  "candidates": {
   "harshank": {
    "submitted": 217,
    "submitted_companies": 198,
-   "failed": 1252,
+   "failed": 1253,
    "reasons": {
     "needs_answer": 638,
     "form_rejected": 250,
-    "captcha": 190,
+    "captcha": 191,
     "error": 100,
     "unconfirmed": 49,
     "closed": 24,
@@ -2247,6 +2247,20 @@
     }
    ],
    "failures": [
+    {
+     "company": "Smallest AI",
+     "title": "Backend Engineer - Payments",
+     "location": "Bengaluru",
+     "status": "CAPTCHA_BLOCKED",
+     "applied_at": "2026-12-17 09:05:44",
+     "url": "https://jobs.ashbyhq.com/smallest/ee55fa7b-c0b6-47fe-89f6-b1db15b4b00c",
+     "source": "ashby",
+     "score": 82.0,
+     "category": "captcha",
+     "why": "The site showed a captcha (robot check) that only a human can solve.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Avaloq",
      "title": "Software Engineer (AMS)",
@@ -8274,24 +8288,6 @@
       "How do you rate your own skills with native programming such as C++? * (bot could not click/type it)"
      ],
      "company_later_succeeded": false
-    },
-    {
-     "company": "GRID eSports GmbH",
-     "title": "Backend Engineer - Real-Time Esports Data (m/f/x)",
-     "location": "Remote job",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 10:24:48",
-     "url": "https://grid.recruitee.com/o/backend-engineer-real-time-esports-data-mfx",
-     "source": "recruitee",
-     "score": 62.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Are you comfortable participating in an out-of-hours program? * (bot could not click/type it)",
-      "Are you able to work on a B2B contract? * (bot could not click/type it)",
-      "Are you able to work in the European timezone? * (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
@@ -9835,10 +9831,10 @@
   "divya": {
    "submitted": 203,
    "submitted_companies": 190,
-   "failed": 1040,
+   "failed": 1041,
    "reasons": {
     "needs_answer": 509,
-    "captcha": 207,
+    "captcha": 208,
     "form_rejected": 190,
     "error": 66,
     "unconfirmed": 44,
@@ -11928,6 +11924,20 @@
     }
    ],
    "failures": [
+    {
+     "company": "Smallest AI",
+     "title": "Backend Engineer - Payments",
+     "location": "Bengaluru",
+     "status": "CAPTCHA_BLOCKED",
+     "applied_at": "2026-12-17 09:05:17",
+     "url": "https://jobs.ashbyhq.com/smallest/ee55fa7b-c0b6-47fe-89f6-b1db15b4b00c",
+     "source": "ashby",
+     "score": 82.0,
+     "category": "captcha",
+     "why": "The site showed a captcha (robot check) that only a human can solve.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Avaloq",
      "title": "Software Engineer (AMS)",
@@ -17807,22 +17817,6 @@
      "why": "The form refused the submission because a required field was still empty.",
      "blocking": [],
      "company_later_succeeded": true
-    },
-    {
-     "company": "Kobie",
-     "title": "Software Engineer",
-     "location": "Bengaluru, Karnataka",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 10:04:19",
-     "url": "https://jobs.lever.co/kobie/c1563397-e50b-4e33-acec-d2f528722ae8",
-     "source": "lever",
-     "score": 55.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "What is your annual salary expectation for a new opportunity? ✱ (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
