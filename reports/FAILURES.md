@@ -1,6 +1,6 @@
 # Why applications failed
 
-_Generated 2026-12-17 04:29:28_
+_Generated 2026-12-17 04:59:42_
 
 ## Harshank
 
@@ -61,11 +61,11 @@ Submitted: **216** (197 companies) | Failed: **1250**
 
 ## Divya
 
-Submitted: **203** (190 companies) | Failed: **1038**
+Submitted: **203** (190 companies) | Failed: **1039**
 
 | Reason | Count |
 |---|---|
-| Needs an answer from you | 507 |
+| Needs an answer from you | 508 |
 | Captcha | 207 |
 | Form rejected | 190 |
 | Page error | 66 |
@@ -75,8 +75,8 @@ Submitted: **203** (190 companies) | Failed: **1038**
 
 ### Questions waiting for your answer
 
+- (23x) question - Avaloq, LinkedIn, Rodeo FX, Dr Reddy's Laboratories Limited
 - (22x) GitHub Profile - PAR Technology, Constructor, Supabase
-- (22x) question - LinkedIn, Avaloq, Rodeo FX, Dr Reddy's Laboratories Limited
 - (21x) Yes - Onit, Inc., Cin7, Entrata, Portcast
 - (20x) Phone - Horizon3 AI, Talkiatry, Ramp, Quora -> answered (saved privately)
 - (15x) Phone number - Handshake, PAR Technology, Virta Health, The Job Sauce -> answered (saved privately)
