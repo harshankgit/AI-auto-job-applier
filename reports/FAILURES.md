@@ -1,14 +1,14 @@
 # Why applications failed
 
-_Generated 2026-12-17 04:59:42_
+_Generated 2026-12-17 05:29:57_
 
 ## Harshank
 
-Submitted: **216** (197 companies) | Failed: **1250**
+Submitted: **216** (197 companies) | Failed: **1252**
 
 | Reason | Count |
 |---|---|
-| Needs an answer from you | 636 |
+| Needs an answer from you | 638 |
 | Form rejected | 250 |
 | Captcha | 190 |
 | Page error | 100 |
@@ -19,8 +19,8 @@ Submitted: **216** (197 companies) | Failed: **1250**
 ### Questions waiting for your answer
 
 - (24x) Phone Number - PAR Technology, Handshake, The Job Sauce, SimSpace Corporation -> answered (saved privately)
+- (23x) question - Avaloq, LinkedIn, Rodeo FX, Dr Reddy's Laboratories Limited
 - (22x) Yes - Cin7, Entrata, ValGenesis, Onit, Inc.
-- (21x) question - LinkedIn, Avaloq, Rodeo FX, Dr Reddy's Laboratories Limited
 - (20x) What is your current notice period? - ElevenLabs -> answered (saved privately)
 - (16x) Which industries are you interested in? - Consumer - SignalFire
 - (16x) Which industries are you interested in? - Cyber - SignalFire
@@ -61,11 +61,11 @@ Submitted: **216** (197 companies) | Failed: **1250**
 
 ## Divya
 
-Submitted: **203** (190 companies) | Failed: **1039**
+Submitted: **203** (190 companies) | Failed: **1040**
 
 | Reason | Count |
 |---|---|
-| Needs an answer from you | 508 |
+| Needs an answer from you | 509 |
 | Captcha | 207 |
 | Form rejected | 190 |
 | Page error | 66 |
@@ -75,7 +75,7 @@ Submitted: **203** (190 companies) | Failed: **1039**
 
 ### Questions waiting for your answer
 
-- (23x) question - Avaloq, LinkedIn, Rodeo FX, Dr Reddy's Laboratories Limited
+- (24x) question - Avaloq, LinkedIn, Rodeo FX, Dr Reddy's Laboratories Limited
 - (22x) GitHub Profile - PAR Technology, Constructor, Supabase
 - (21x) Yes - Onit, Inc., Cin7, Entrata, Portcast
 - (20x) Phone - Horizon3 AI, Talkiatry, Ramp, Quora -> answered (saved privately)

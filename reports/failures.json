@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-17 04:59:42",
+ "generated_at": "2026-12-17 05:29:57",
  "candidates": {
   "harshank": {
    "submitted": 216,
    "submitted_companies": 197,
-   "failed": 1250,
+   "failed": 1252,
    "reasons": {
-    "needs_answer": 636,
+    "needs_answer": 638,
     "form_rejected": 250,
     "captcha": 190,
     "error": 100,
@@ -2237,6 +2237,40 @@
     }
    ],
    "failures": [
+    {
+     "company": "Avaloq",
+     "title": "Software Engineer (AMS)",
+     "location": "Pune, Maharashtra, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-17 05:09:07",
+     "url": "https://jobs.smartrecruiters.com/Avaloq1/744000164018794",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "question",
+      "In Avaloq we are proud to have colleagues from over 70 different nationalities working with us as Avaloqers. We would love if you would let us know what nationality/nationalities you are by selecting from the list below: (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Avaloq",
+     "title": "Software Developer- PLSQL",
+     "location": "Pune, Maharashtra, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-17 05:03:41",
+     "url": "https://jobs.smartrecruiters.com/Avaloq1/744000165910729",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "question",
+      "In Avaloq we are proud to have colleagues from over 70 different nationalities working with us as Avaloqers. We would love if you would let us know what nationality/nationalities you are by selecting from the list below: (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
     {
      "company": "Aumovio",
      "title": "R&D 1979: Vehicle Application Engineer",
@@ -8248,38 +8282,6 @@
       "Are you able to work in the European timezone? * (bot could not click/type it)"
      ],
      "company_later_succeeded": false
-    },
-    {
-     "company": "Endava",
-     "title": "Full Stack Developer",
-     "location": "Bengaluru, Karnataka, India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 10:24:08",
-     "url": "https://jobs.smartrecruiters.com/Endava/744000163812389",
-     "source": "smartrecruiters",
-     "score": 55.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Do you currently have the legal right to work in the country where the job is based? (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Tether Operations Limited",
-     "title": "Fullstack Engineer - AgenticOps (100% Remote)",
-     "location": "Remote job",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 10:24:06",
-     "url": "https://tether.recruitee.com/o/fullstack-engineer-agenticops-100-remote-15",
-     "source": "recruitee",
-     "score": 80.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "How did you hear about this opportunity? * (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
@@ -8299,6 +8301,19 @@
      "maybe_not_eligible": false
     },
     {
+     "question": "question",
+     "count": 23,
+     "companies": [
+      "Avaloq",
+      "LinkedIn",
+      "Rodeo FX",
+      "Dr Reddy's Laboratories Limited",
+      "Endava"
+     ],
+     "learned": false,
+     "maybe_not_eligible": false
+    },
+    {
      "question": "Yes",
      "count": 22,
      "companies": [
@@ -8310,19 +8325,6 @@
       "Brevo",
       "KlearNow.ai",
       "Zeta"
-     ],
-     "learned": false,
-     "maybe_not_eligible": false
-    },
-    {
-     "question": "question",
-     "count": 21,
-     "companies": [
-      "LinkedIn",
-      "Avaloq",
-      "Rodeo FX",
-      "Dr Reddy's Laboratories Limited",
-      "Endava"
      ],
      "learned": false,
      "maybe_not_eligible": false
@@ -9679,6 +9681,10 @@
      "count": 12
     },
     {
+     "question": "In Avaloq we are proud to have colleagues from over 70 different nationalities working with us as Avaloqers. We would love if you would let us know what nationality/nationalities you are by selecting from the list below:",
+     "count": 11
+    },
+    {
      "question": "What is your final bachelor CGPA? Please convert it to the 10-point scale (e.g. 9.2 / 10). If you haven't graduated yet, state your current CGPA.",
      "count": 11
     },
@@ -9709,10 +9715,6 @@
     {
      "question": "Have you worked on improving mobile UX, app speed, crash rate, loading states, reliability or user journey after launch?",
      "count": 10
-    },
-    {
-     "question": "In Avaloq we are proud to have colleagues from over 70 different nationalities working with us as Avaloqers. We would love if you would let us know what nationality/nationalities you are by selecting from the list below:",
-     "count": 9
     },
     {
      "question": "Do you currently or have you previously worked at LinkedIn or Microsoft in any capacity? (Select all that apply)",
@@ -9823,9 +9825,9 @@
   "divya": {
    "submitted": 203,
    "submitted_companies": 190,
-   "failed": 1039,
+   "failed": 1040,
    "reasons": {
-    "needs_answer": 508,
+    "needs_answer": 509,
     "captcha": 207,
     "form_rejected": 190,
     "error": 66,
@@ -11916,6 +11918,23 @@
     }
    ],
    "failures": [
+    {
+     "company": "Avaloq",
+     "title": "Software Engineer (AMS)",
+     "location": "Pune, Maharashtra, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-17 05:04:02",
+     "url": "https://jobs.smartrecruiters.com/Avaloq1/744000164018794",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "question",
+      "In Avaloq we are proud to have colleagues from over 70 different nationalities working with us as Avaloqers. We would love if you would let us know what nationality/nationalities you are by selecting from the list below: (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
     {
      "company": "Avaloq",
      "title": "Software Developer- PLSQL",
@@ -17794,26 +17813,12 @@
       "What is your annual salary expectation for a new opportunity? ✱ (bot could not click/type it)"
      ],
      "company_later_succeeded": false
-    },
-    {
-     "company": "Warner Music Group",
-     "title": "Software Engineer  - .NET Core Backend",
-     "location": "Bangalore",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-26 10:04:11",
-     "url": "https://jobs.lever.co/wmg/9ddb5708-7ae8-4fbe-9179-331b1998a30e",
-     "source": "lever",
-     "score": 55.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
     {
      "question": "question",
-     "count": 23,
+     "count": 24,
      "companies": [
       "Avaloq",
       "LinkedIn",
@@ -19198,6 +19203,10 @@
      "count": 12
     },
     {
+     "question": "In Avaloq we are proud to have colleagues from over 70 different nationalities working with us as Avaloqers. We would love if you would let us know what nationality/nationalities you are by selecting from the list below:",
+     "count": 11
+    },
+    {
      "question": "Do you currently have the legal right to work in the country where the job is based?",
      "count": 11
     },
@@ -19212,10 +19221,6 @@
     {
      "question": "Have you worked on improving mobile UX, app speed, crash rate, loading states, reliability or user journey after launch?",
      "count": 11
-    },
-    {
-     "question": "In Avaloq we are proud to have colleagues from over 70 different nationalities working with us as Avaloqers. We would love if you would let us know what nationality/nationalities you are by selecting from the list below:",
-     "count": 10
     },
     {
      "question": "Is your current Employer a Partner of Avaloq? Here is the list of our partners: https://www.avaloq.com/en/implementation#implementation-partners",
