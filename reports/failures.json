@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-17 17:33:58",
+ "generated_at": "2026-12-17 18:34:25",
  "candidates": {
   "harshank": {
    "submitted": 217,
    "submitted_companies": 198,
-   "failed": 1253,
+   "failed": 1254,
    "reasons": {
     "needs_answer": 638,
-    "form_rejected": 250,
+    "form_rejected": 251,
     "captcha": 191,
     "error": 100,
     "unconfirmed": 49,
@@ -2247,6 +2247,20 @@
     }
    ],
    "failures": [
+    {
+     "company": "CRUX",
+     "title": "Full Stack Developer",
+     "location": "Chennai, Tamil Nadu, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-17 17:42:37",
+     "url": "https://jobs.smartrecruiters.com/CRUX1/744000163388419",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Smallest AI",
      "title": "Backend Engineer - Payments",
@@ -8272,22 +8286,6 @@
      "why": "Submit was clicked but the site never showed a confirmation (often an email security code / OTP step).",
      "blocking": [],
      "company_later_succeeded": false
-    },
-    {
-     "company": "Holepunch",
-     "title": "P2P Node.js Engineer (100% Remote, Worldwide)",
-     "location": "Remote job",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 10:25:40",
-     "url": "https://holepunch.recruitee.com/o/p2p-nodejs-engineer",
-     "source": "recruitee",
-     "score": 62.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "How do you rate your own skills with native programming such as C++? * (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
@@ -9831,11 +9829,11 @@
   "divya": {
    "submitted": 203,
    "submitted_companies": 190,
-   "failed": 1041,
+   "failed": 1043,
    "reasons": {
     "needs_answer": 509,
     "captcha": 208,
-    "form_rejected": 190,
+    "form_rejected": 192,
     "error": 66,
     "unconfirmed": 44,
     "closed": 22,
@@ -11924,6 +11922,34 @@
     }
    ],
    "failures": [
+    {
+     "company": "SAP IT Business Systeme",
+     "title": "Platform Engineering Specialist",
+     "location": "Bangalore, , India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-17 17:49:24",
+     "url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000167631009",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "SAP IT Business Systeme",
+     "title": "AI Platform Engineering Expert- 12+ years",
+     "location": "Bangalore, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-17 17:44:36",
+     "url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165226128",
+     "source": "smartrecruiters",
+     "score": 63.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Smallest AI",
      "title": "Backend Engineer - Payments",
@@ -17789,34 +17815,6 @@
       "University Name ✱"
      ],
      "company_later_succeeded": false
-    },
-    {
-     "company": "ShyftLabs",
-     "title": "Software Developer",
-     "location": "Noida, Uttar Pradesh",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-26 10:05:44",
-     "url": "https://jobs.lever.co/shyftlabs/4547a228-9cd7-4af6-9588-5cd4c8ae1612",
-     "source": "lever",
-     "score": 55.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "NETGEAR",
-     "title": "SASE Desktop Client Software Developer",
-     "location": "Bengaluru, India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 10:04:58",
-     "url": "https://jobs.ashbyhq.com/netgear/42ed1416-702a-455e-a5ad-9e39cf489fc3",
-     "source": "ashby",
-     "score": 55.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": true
     }
    ],
    "questions": [
