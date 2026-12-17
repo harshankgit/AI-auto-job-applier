@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-17 19:34:51",
+ "generated_at": "2026-12-17 20:05:01",
  "candidates": {
   "harshank": {
    "submitted": 217,
    "submitted_companies": 198,
-   "failed": 1254,
+   "failed": 1256,
    "reasons": {
     "needs_answer": 638,
-    "form_rejected": 251,
+    "form_rejected": 253,
     "captcha": 191,
     "error": 100,
     "unconfirmed": 49,
@@ -2247,6 +2247,34 @@
     }
    ],
    "failures": [
+    {
+     "company": "SAP IT Business Systeme",
+     "title": "AI Platform Engineering Specialist- 3- 6 yrs.",
+     "location": "Bangalore, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-17 19:57:42",
+     "url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165223584",
+     "source": "smartrecruiters",
+     "score": 63.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "SAP IT Business Systeme",
+     "title": "AI Platform Engineering Expert- 12+ years",
+     "location": "Bangalore, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-17 19:52:39",
+     "url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165226128",
+     "source": "smartrecruiters",
+     "score": 63.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "CRUX",
      "title": "Full Stack Developer",
@@ -8252,39 +8280,6 @@
       "Are you able to work on a B2B contract? * (bot could not click/type it)",
       "Are you able to work in the European timezone? * (bot could not click/type it)"
      ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Tether Operations Limited",
-     "title": "Frontend Desktop Engineer",
-     "location": "Remote job",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 10:26:53",
-     "url": "https://tether.recruitee.com/o/frontend-desktop-engineer-nigeria",
-     "source": "recruitee",
-     "score": 77.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Which of the following best describes your experience working with React/Preact and JavaScript/TypeScript? * (bot could not click/type it)",
-      "Which of the following best describes your experience with state management libraries such as Redux, Redux Toolkit, Zustand, or similar? * (bot could not click/type it)",
-      "Which of the following best describes your experience developing cross-platform desktop applications using technologies such as Electron, Tauri, or similar runtimes? * (bot could not click/type it)",
-      "Do you have experience working with peer-to-peer (P2P) technologies or distributed systems? * (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Lendingkart",
-     "title": "Backend Developer",
-     "location": "Bengaluru, , India",
-     "status": "ERROR",
-     "applied_at": "2026-11-27 10:25:43",
-     "url": "https://jobs.smartrecruiters.com/Lendingkart/82097348",
-     "source": "smartrecruiters",
-     "score": 55.0,
-     "category": "unconfirmed",
-     "why": "Submit was clicked but the site never showed a confirmation (often an email security code / OTP step).",
-     "blocking": [],
      "company_later_succeeded": false
     }
    ],
