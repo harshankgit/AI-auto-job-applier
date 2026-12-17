@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-17 06:30:24",
+ "generated_at": "2026-12-17 07:00:37",
  "candidates": {
   "harshank": {
-   "submitted": 216,
-   "submitted_companies": 197,
+   "submitted": 217,
+   "submitted_companies": 198,
    "failed": 1252,
    "reasons": {
     "needs_answer": 638,
@@ -15,6 +15,16 @@
     "other": 1
    },
    "successes": [
+    {
+     "company": "top.legal",
+     "title": "AI - enabled Fullstack Engineer - SDE I/II/III",
+     "location": "Pune, MH, India",
+     "status": "SUBMITTED",
+     "applied_at": "2026-12-17 06:55:00",
+     "url": "https://jobs.smartrecruiters.com/toplegal/744000167420659",
+     "source": "smartrecruiters",
+     "score": 63.0
+    },
     {
      "company": "Niural",
      "title": "Software Engineer - Applied AI",

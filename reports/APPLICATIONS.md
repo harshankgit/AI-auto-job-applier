@@ -1,10 +1,10 @@
 # AI Job Application Report
 
-**Report updated (UTC):** 2026-12-17 06:30:24
-**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-17 05:09:07
-**Companies applied to (all candidates):** 398
-**Applications submitted (page-confirmed):** 419
-**Total attempts logged:** 2742
+**Report updated (UTC):** 2026-12-17 07:00:37
+**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-17 06:55:00
+**Companies applied to (all candidates):** 399
+**Applications submitted (page-confirmed):** 420
+**Total attempts logged:** 2743
 
 > Only applications the job site itself confirmed are counted as done.
 > Every form value came from the candidate's own resume or their
@@ -14,7 +14,7 @@
 
 | Candidate | Companies done | Applications submitted | Total attempts | Not gone through | Dry runs |
 | --- | --- | --- | --- | --- | --- |
-| **Harshank Kanungo** | **203** | 216 | 1484 | 1252 | 10 |
+| **Harshank Kanungo** | **204** | 217 | 1485 | 1252 | 10 |
 | **Divya Kanungo** | **195** | 203 | 1258 | 1040 | 10 |
 
 ## Every company applied to - full details
@@ -419,13 +419,14 @@
 | 396 | Divya Kanungo | **Eneba** | Software Engineer (paid internship) | Kaunas | Tech | 2026-12-15 06:11:48 | divyakanungo008@gmail.com | +91 9109625701 | Gurugram, Haryana, India | https://linkedin.com/in/divya-kanungo-29b407339 | - | `divya-eneba-7165fca1-a4a9-4dde-a4fd-2d2e2a7ada60.pdf` (attached) | 8 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/eneba/7165fca1-a4a9-4dde-a4fd-2d2e2a7ada60/application) |
 | 397 | Divya Kanungo | **Speechmatics** | Software Engineer | Belgrade | AI company | 2026-12-15 06:12:01 | divyakanungo008@gmail.com | +91 9109625701 | Gurugram, Haryana, India | https://linkedin.com/in/divya-kanungo-29b407339 | - | `divya-speechmatics-a5051da8-8367-4579-aa3f-4db8ee3dea87.pdf` (attached) | 9 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/speechmatics/a5051da8-8367-4579-aa3f-4db8ee3dea87/application) |
 | 398 | Harshank Kanungo | **Niural** | Software Engineer - Applied AI | Niural Nepal | Tech | 2026-12-15 06:13:07 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `harshank-niural-4ca76614-7865-43b7-a9dc-8f5aa4c63771.pdf` (attached) | 5 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/Niural/4ca76614-7865-43b7-a9dc-8f5aa4c63771/application) |
+| 399 | Harshank Kanungo | **top.legal** | AI - enabled Fullstack Engineer - SDE I/II/III | Pune, MH, India | Tech | 2026-12-17 06:55:00 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `harshank-top-legal-744000167420659.pdf` (attached) | 23 | [APPLIED] SUBMITTED | [open](https://jobs.smartrecruiters.com/toplegal/744000167420659) |
 
 ## Outcome summary (all runs)
 
 | Outcome | Count | Meaning |
 | --- | --- | --- |
 | [INCOMPLETE] FAILED_VALIDATION | 1588 | Form asked something we had no resume fact for - not submitted |
-| [APPLIED] SUBMITTED | 419 | Application sent and confirmed by the company's site |
+| [APPLIED] SUBMITTED | 420 | Application sent and confirmed by the company's site |
 | [CAPTCHA] CAPTCHA_BLOCKED | 397 | Form was filled but a captcha needs a human to clear it |
 | [ERROR] ERROR | 259 | Technical failure - not submitted |
 | [CLOSED] CLOSED | 46 | Posting was closed by the time we opened it |
@@ -435,7 +436,7 @@
 
 ---
 
-## Harshank Kanungo - 203 companies done
+## Harshank Kanungo - 204 companies done
 
 ### Contact details used on every form
 
@@ -453,7 +454,7 @@
 | Experience | 3 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2024) |
 
-### Companies done: 203 (222 applications out of 1484 attempts)
+### Companies done: 204 (223 applications out of 1485 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -679,6 +680,7 @@
 | 220 | 2026-12-08 15:45:40 | **Sectigo** | Technical Support Engineer II | Chennai, TN, India | smartrecruiters | Tech | 42 | attached | 30 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.smartrecruiters.com/Sectigo/3743990017307546) |
 | 221 | 2026-12-10 05:44:37 | **IFS** | Forward Deployed AI Engineer - IFS Loops | Pune, Maharashtra, India | smartrecruiters | Tech | 44 | attached | 31 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.smartrecruiters.com/IFS1/744000149824979) |
 | 222 | 2026-12-15 06:13:07 | **Niural** | Software Engineer - Applied AI | Niural Nepal | ashby | Tech | 79 | attached | 5 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.ashbyhq.com/Niural/4ca76614-7865-43b7-a9dc-8f5aa4c63771/application) |
+| 223 | 2026-12-17 06:55:00 | **top.legal** | AI - enabled Fullstack Engineer - SDE I/II/III | Pune, MH, India | smartrecruiters | Tech | 63 | attached | 23 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.smartrecruiters.com/toplegal/744000167420659) |
 
 #### Why each of those jobs was chosen
 
@@ -904,6 +906,7 @@
 220. **Sectigo - Technical Support Engineer II** (score 42): adjacent role 'technical support engineer'; seniority suits candidate ('ii'); India location (Chennai, TN, India)
 221. **IFS - Forward Deployed AI Engineer - IFS Loops** (score 44): adjacent role 'forward deployed'; AI role keyword 'ai'; India location (Pune, Maharashtra, India)
 222. **Niural - Software Engineer - Applied AI** (score 79): core role match 'software engineer'; 5 resume skills in posting (authentication, git, next.js, react, typescript); AI role keyword 'ai'; onsite abroad - would need relocation/visa (Niural Nepal)
+223. **top.legal - AI - enabled Fullstack Engineer - SDE I/II/III** (score 63): core role match 'fullstack'; seniority suits candidate ('ii'); AI role keyword 'ai'; India location (Pune, MH, India)
 
 #### Confirmation text shown by the company site
 
@@ -1121,6 +1124,7 @@
 - **Sectigo**: u, India Technical Support Engineer II Application submitted! Your application for Technical Support Engineer II at Sectigo has been submitted successfully. You’ll receive a confirmation email short
 - **IFS**: orward Deployed AI Engineer - IFS Loops Application submitted! Your application for Forward Deployed AI Engineer - IFS Loops at IFS has been submitted successfully. You’ll receive a confirmation emai
 - **Niural**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
+- **top.legal**: abled Fullstack Engineer - SDE I/II/III Application submitted! Your application for AI - enabled Fullstack Engineer - SDE I/II/III at top.legal has been submitted successfully. You’ll receive a confi
 
 ### Attempts that did not go through (1262)
 
@@ -2817,6 +2821,7 @@
 | Alma | ashby | no | 1 | 0 | not yet |
 | Kafene | ashby | no | 1 | 0 | not yet |
 | Niural | ashby | no | 1 | 1 | DONE |
+| top.legal | smartrecruiters | no | 1 | 1 | DONE |
 
 ---
 
