@@ -1,10 +1,10 @@
 # AI Job Application Report
 
-**Report updated (UTC):** 2026-12-18 16:12:58
-**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-18 15:29:56
+**Report updated (UTC):** 2026-12-18 16:43:06
+**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-18 16:40:39
 **Companies applied to (all candidates):** 399
 **Applications submitted (page-confirmed):** 420
-**Total attempts logged:** 2763
+**Total attempts logged:** 2764
 
 > Only applications the job site itself confirmed are counted as done.
 > Every form value came from the candidate's own resume or their
@@ -14,7 +14,7 @@
 
 | Candidate | Companies done | Applications submitted | Total attempts | Not gone through | Dry runs |
 | --- | --- | --- | --- | --- | --- |
-| **Harshank Kanungo** | **204** | 217 | 1496 | 1263 | 10 |
+| **Harshank Kanungo** | **204** | 217 | 1497 | 1264 | 10 |
 | **Divya Kanungo** | **195** | 203 | 1267 | 1049 | 10 |
 
 ## Every company applied to - full details
@@ -425,7 +425,7 @@
 
 | Outcome | Count | Meaning |
 | --- | --- | --- |
-| [INCOMPLETE] FAILED_VALIDATION | 1604 | Form asked something we had no resume fact for - not submitted |
+| [INCOMPLETE] FAILED_VALIDATION | 1605 | Form asked something we had no resume fact for - not submitted |
 | [APPLIED] SUBMITTED | 420 | Application sent and confirmed by the company's site |
 | [CAPTCHA] CAPTCHA_BLOCKED | 399 | Form was filled but a captcha needs a human to clear it |
 | [ERROR] ERROR | 261 | Technical failure - not submitted |
@@ -454,7 +454,7 @@
 | Experience | 3 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2024) |
 
-### Companies done: 204 (223 applications out of 1496 attempts)
+### Companies done: 204 (223 applications out of 1497 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1126,7 +1126,7 @@
 - **Niural**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
 - **top.legal**: abled Fullstack Engineer - SDE I/II/III Application submitted! Your application for AI - enabled Fullstack Engineer - SDE I/II/III at top.legal has been submitted successfully. You’ll receive a confi
 
-### Attempts that did not go through (1273)
+### Attempts that did not go through (1274)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2403,6 +2403,7 @@
 | 2026-12-18 06:16:42 | CRUX | Full Stack Developer | Chennai, Tamil Nadu, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (Fields marked with * are required. I currently attend Cancel Save; Institution*) | 10 | Upload profile image (photo/image upload - the resume PDF does not belong here), City (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/CRUX1/744000163388419) | after-CRUX1-744000163388419.png |
 | 2026-12-18 13:49:42 | SignalFire | Forward Deployed Engineer (FDE) - VC Backed Startups | Remote - No Preference | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: Which industries are you interested in? - Consumer, Which industries are you interested in? - | 14 | Which industries are you interested in? - Consumer (brain: no resume fact or job fact grounds this question), Which industries are you interested in? - Cyber (brain: no resume fact or job fact grounds this question), Which industries are you interested in? - Enterprise SaaS (brain: no resume fact or job fact grounds this question), Which industries are you interested in? - FinTech (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/SignalFire/ecfd70ab-44a8-4e78-a7ae-5a4efe187e4d/application) | missing-signalfire.png |
 | 2026-12-18 14:55:51 | SignalFire | Forward Deployed Engineer (FDE) - VC Backed Startups | Remote - No Preference | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: Which industries are you interested in? - Consumer, Which industries are you interested in? - | 14 | Which industries are you interested in? - Consumer (brain: no resume fact or job fact grounds this question), Which industries are you interested in? - Cyber (brain: no resume fact or job fact grounds this question), Which industries are you interested in? - Enterprise SaaS (brain: no resume fact or job fact grounds this question), Which industries are you interested in? - FinTech (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/SignalFire/ecfd70ab-44a8-4e78-a7ae-5a4efe187e4d/application) | missing-signalfire.png |
+| 2026-12-18 16:40:39 | Medfar | Software Engineer | Visakhapatnam, Andhra Pradesh, India (Remote) | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: Postal code / zip code* | 7 | Upload profile image (photo/image upload - the resume PDF does not belong here), Postal code / zip code* (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/MEDFAR/744000157988585) | missing-MEDFAR.png |
 
 ### Companies touched for this candidate
 
@@ -2432,11 +2433,11 @@
 | Mercor | ashby | no | 11 | 1 | DONE |
 | ION Group | lever | no | 11 | 0 | not yet |
 | LinkedIn | smartrecruiters | no | 11 | 0 | not yet |
+| Medfar | smartrecruiters | no | 11 | 0 | not yet |
 | Alan | ashby | no | 10 | 1 | DONE |
 | Turnkey | ashby | no | 10 | 0 | not yet |
 | Array Behavioral Care | ashby | no | 10 | 0 | not yet |
 | Endava | smartrecruiters | no | 10 | 0 | not yet |
-| Medfar | smartrecruiters | no | 10 | 0 | not yet |
 | Coface | smartrecruiters | no | 10 | 0 | not yet |
 | Bitgo | greenhouse | no | 9 | 0 | not yet |
 | Rox Data Corp | ashby | no | 9 | 1 | DONE |
