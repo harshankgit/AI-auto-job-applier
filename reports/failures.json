@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-18 13:42:24",
+ "generated_at": "2026-12-18 14:42:45",
  "candidates": {
   "harshank": {
    "submitted": 217,
    "submitted_companies": 198,
-   "failed": 1261,
+   "failed": 1262,
    "reasons": {
-    "needs_answer": 641,
+    "needs_answer": 642,
     "form_rejected": 254,
     "captcha": 191,
     "error": 101,
@@ -2247,6 +2247,26 @@
     }
    ],
    "failures": [
+    {
+     "company": "SignalFire",
+     "title": "Forward Deployed Engineer (FDE) - VC Backed Startups",
+     "location": "Remote - No Preference",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-18 13:49:42",
+     "url": "https://jobs.ashbyhq.com/SignalFire/ecfd70ab-44a8-4e78-a7ae-5a4efe187e4d",
+     "source": "ashby",
+     "score": 62.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "Which industries are you interested in? - Consumer",
+      "Which industries are you interested in? - Cyber",
+      "Which industries are you interested in? - Enterprise SaaS",
+      "Which industries are you interested in? - FinTech",
+      "Which industries are you interested in? - Health and PharmaTech"
+     ],
+     "company_later_succeeded": false
+    },
     {
      "company": "CRUX",
      "title": "Full Stack Developer",
@@ -8271,20 +8291,6 @@
      "why": "The page crashed or timed out: no form fields found on the apply page (form on main page)",
      "blocking": [],
      "company_later_succeeded": true
-    },
-    {
-     "company": "Shipsy",
-     "title": "Software Engineer (Fullstack/NodeJs/ReactJs)",
-     "location": "Gurugram, HR, India",
-     "status": "ERROR",
-     "applied_at": "2026-11-29 10:12:16",
-     "url": "https://jobs.smartrecruiters.com/Shipsy/744000002694405",
-     "source": "smartrecruiters",
-     "score": 65.0,
-     "category": "error",
-     "why": "The page crashed or timed out: could not load https://jobs.smartrecruiters.com/oneclick-ui/company/Shipsy/publication/1389660f-f5c2-47dc-9ce6-64273137b832?dcr_ci=Shipsy",
-     "blocking": [],
-     "company_later_succeeded": true
     }
    ],
    "questions": [
@@ -8343,7 +8349,7 @@
     },
     {
      "question": "Which industries are you interested in? - Consumer",
-     "count": 16,
+     "count": 17,
      "companies": [
       "SignalFire"
      ],
@@ -8352,7 +8358,7 @@
     },
     {
      "question": "Which industries are you interested in? - Cyber",
-     "count": 16,
+     "count": 17,
      "companies": [
       "SignalFire"
      ],
@@ -8361,7 +8367,7 @@
     },
     {
      "question": "Which industries are you interested in? - Enterprise SaaS",
-     "count": 16,
+     "count": 17,
      "companies": [
       "SignalFire"
      ],
@@ -8381,17 +8387,8 @@
      "maybe_not_eligible": false
     },
     {
-     "question": "What is your notice period?",
-     "count": 14,
-     "companies": [
-      "SurveyMonkey"
-     ],
-     "learned": true,
-     "maybe_not_eligible": false
-    },
-    {
      "question": "Which industries are you interested in? - FinTech",
-     "count": 14,
+     "count": 15,
      "companies": [
       "SignalFire"
      ],
@@ -8400,11 +8397,20 @@
     },
     {
      "question": "Which industries are you interested in? - Health and PharmaTech",
-     "count": 14,
+     "count": 15,
      "companies": [
       "SignalFire"
      ],
      "learned": false,
+     "maybe_not_eligible": false
+    },
+    {
+     "question": "What is your notice period?",
+     "count": 14,
+     "companies": [
+      "SurveyMonkey"
+     ],
+     "learned": true,
      "maybe_not_eligible": false
     },
     {
