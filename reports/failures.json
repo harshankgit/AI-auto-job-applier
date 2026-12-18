@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-18 16:43:06",
+ "generated_at": "2026-12-18 17:13:12",
  "candidates": {
   "harshank": {
    "submitted": 217,
    "submitted_companies": 198,
-   "failed": 1264,
+   "failed": 1267,
    "reasons": {
-    "needs_answer": 644,
+    "needs_answer": 647,
     "form_rejected": 254,
     "captcha": 191,
     "error": 101,
@@ -2247,6 +2247,62 @@
     }
    ],
    "failures": [
+    {
+     "company": "CLANX",
+     "title": "Backend Engineer (NodeJS/TypeScript/Python) - Bengaluru",
+     "location": "Bengaluru, Karnātaka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-18 16:58:44",
+     "url": "https://jobs.clanx.ai/o/backend-engineer-nodejstypescriptpython-bengaluru",
+     "source": "recruitee",
+     "score": 75.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "What is your notice period? (We are looking for candidates who can join within 30 days) * (bot could not click/type it)",
+      "Is your notice period negotiable? * (bot could not click/type it)",
+      "Do you have experience working at a product-based company? * (bot could not click/type it)",
+      "Are you a citizen of India and currently based in India? * (bot could not click/type it)",
+      "What is your current annual CTC range? (INR) * (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "CLANX",
+     "title": "Backend Engineer (NodeJS/TypeScript/Python) - Bengaluru",
+     "location": "Bengaluru, Karnātaka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-18 16:57:14",
+     "url": "https://jobs.clanx.ai/o/backend-engineer-nodejstypescriptpython-bengaluru",
+     "source": "recruitee",
+     "score": 75.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "What is your notice period? (We are looking for candidates who can join within 30 days) * (bot could not click/type it)",
+      "Are you a citizen of India and currently based in India? * (bot could not click/type it)",
+      "What does your current or most recent company mainly do? * (bot could not click/type it)",
+      "What is your current annual CTC range? (INR) * (bot could not click/type it)",
+      "Do you have experience architecting a backend system end to end? * (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Medfar",
+     "title": "Software Engineer",
+     "location": "Visakhapatnam, Andhra Pradesh, India (Remote)",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-18 16:44:40",
+     "url": "https://jobs.smartrecruiters.com/MEDFAR/744000157988585",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "Postal code / zip code* (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
     {
      "company": "Medfar",
      "title": "Software Engineer",
@@ -8257,48 +8313,6 @@
      "why": "The page crashed or timed out: could not load https://jobs.smartrecruiters.com/InterviewBit/108121718",
      "blocking": [],
      "company_later_succeeded": true
-    },
-    {
-     "company": "Granica",
-     "title": "Software Engineer, Data Platform (Bengaluru)",
-     "location": "Bengaluru Urban",
-     "status": "ERROR",
-     "applied_at": "2026-11-29 10:21:14",
-     "url": "https://jobs.ashbyhq.com/granica/8712e354-0bd6-4706-8d30-45b6ff4bf7d4",
-     "source": "ashby",
-     "score": 55.0,
-     "category": "error",
-     "why": "The page crashed or timed out: could not load https://jobs.ashbyhq.com/granica/8712e354-0bd6-4706-8d30-45b6ff4bf7d4/application",
-     "blocking": [],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "Quest Global Technologies",
-     "title": "Node.js Developer",
-     "location": "Indore, Madhya Pradesh, India (Remote)",
-     "status": "ERROR",
-     "applied_at": "2026-11-29 10:21:13",
-     "url": "https://jobs.smartrecruiters.com/QuESTGlobalTechnologies/743999738287709",
-     "source": "smartrecruiters",
-     "score": 60.0,
-     "category": "error",
-     "why": "The page crashed or timed out: could not load https://jobs.smartrecruiters.com/QuESTGlobalTechnologies/743999738287709",
-     "blocking": [],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "Eurofins",
-     "title": ".Net Fullstack Developer",
-     "location": "Bengaluru, KA, India",
-     "status": "ERROR",
-     "applied_at": "2026-11-29 10:21:12",
-     "url": "https://jobs.smartrecruiters.com/Eurofins/744000163285909",
-     "source": "smartrecruiters",
-     "score": 55.0,
-     "category": "error",
-     "why": "The page crashed or timed out: could not load https://jobs.smartrecruiters.com/Eurofins/744000163285909",
-     "blocking": [],
-     "company_later_succeeded": true
     }
    ],
    "questions": [
@@ -9694,12 +9708,20 @@
      "count": 14
     },
     {
-     "question": "Have you shipped at least one production mobile app used by real users?",
+     "question": "What is your notice period? (We are looking for candidates who can join within 30 days) *",
+     "count": 12
+    },
+    {
+     "question": "What is your current annual CTC range? (INR) *",
      "count": 12
     },
     {
      "question": "Postal code / zip code*",
-     "count": 11
+     "count": 12
+    },
+    {
+     "question": "Have you shipped at least one production mobile app used by real users?",
+     "count": 12
     },
     {
      "question": "In Avaloq we are proud to have colleagues from over 70 different nationalities working with us as Avaloqers. We would love if you would let us know what nationality/nationalities you are by selecting from the list below:",
@@ -9708,14 +9730,6 @@
     {
      "question": "What is your final bachelor CGPA? Please convert it to the 10-point scale (e.g. 9.2 / 10). If you haven't graduated yet, state your current CGPA.",
      "count": 11
-    },
-    {
-     "question": "What is your notice period? (We are looking for candidates who can join within 30 days) *",
-     "count": 10
-    },
-    {
-     "question": "What is your current annual CTC range? (INR) *",
-     "count": 10
     },
     {
      "question": "Do you currently have the legal right to work in the country where the job is based?",
@@ -9732,6 +9746,10 @@
     {
      "question": "Have you worked on improving mobile UX, app speed, crash rate, loading states, reliability or user journey after launch?",
      "count": 10
+    },
+    {
+     "question": "Are you a citizen of India and currently based in India? *",
+     "count": 8
     },
     {
      "question": "Do you currently or have you previously worked at LinkedIn or Microsoft in any capacity? (Select all that apply)",
@@ -9758,12 +9776,12 @@
      "count": 6
     },
     {
-     "question": "Are you a citizen of India and currently based in India? *",
+     "question": "What is your desired compensation?",
      "count": 6
     },
     {
-     "question": "What is your desired compensation?",
-     "count": 6
+     "question": "Is your notice period negotiable? *",
+     "count": 5
     },
     {
      "question": "City*",
@@ -9774,11 +9792,11 @@
      "count": 5
     },
     {
-     "question": "Are you willing to relocate to Mumbai and work from office? *",
+     "question": "Do you have experience working at a product-based company? *",
      "count": 4
     },
     {
-     "question": "Is your notice period negotiable? *",
+     "question": "Are you willing to relocate to Mumbai and work from office? *",
      "count": 4
     },
     {
@@ -9820,10 +9838,6 @@
     {
      "question": "Start date year*",
      "count": 4
-    },
-    {
-     "question": "Do you have experience working at a product-based company? *",
-     "count": 3
     },
     {
      "question": "I acknowledge that I have read Rubrik’s Candidate Privacy Notice and understand that the information I submit as part of this application will be used in accordance with this policy.*",
