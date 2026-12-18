@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18 15:12:51",
+ "generated_at": "2026-12-18 15:42:58",
  "candidates": {
   "harshank": {
    "submitted": 217,
@@ -9840,11 +9840,11 @@
   "divya": {
    "submitted": 203,
    "submitted_companies": 190,
-   "failed": 1048,
+   "failed": 1049,
    "reasons": {
     "needs_answer": 512,
     "captcha": 208,
-    "form_rejected": 193,
+    "form_rejected": 194,
     "error": 67,
     "unconfirmed": 44,
     "closed": 22,
@@ -11933,6 +11933,20 @@
     }
    ],
    "failures": [
+    {
+     "company": "Medfar",
+     "title": "Software Engineer",
+     "location": "Visakhapatnam, Andhra Pradesh, India (Remote)",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-18 15:29:56",
+     "url": "https://jobs.smartrecruiters.com/MEDFAR/744000157988585",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Medfar",
      "title": "Software Engineer",
@@ -17820,20 +17834,6 @@
      "blocking": [
       "What is your annual salary expectation for a new opportunity? ✱ (bot could not click/type it)"
      ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Warner Music Group",
-     "title": "Software Engineer - Data Platform",
-     "location": "Bangalore",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-26 10:07:40",
-     "url": "https://jobs.lever.co/wmg/742bb482-120a-40bb-bec2-65f44e179dd0",
-     "source": "lever",
-     "score": 59.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
      "company_later_succeeded": false
     }
    ],
