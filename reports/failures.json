@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-18 14:42:45",
+ "generated_at": "2026-12-18 15:12:51",
  "candidates": {
   "harshank": {
    "submitted": 217,
    "submitted_companies": 198,
-   "failed": 1262,
+   "failed": 1263,
    "reasons": {
-    "needs_answer": 642,
+    "needs_answer": 643,
     "form_rejected": 254,
     "captcha": 191,
     "error": 101,
@@ -2247,6 +2247,26 @@
     }
    ],
    "failures": [
+    {
+     "company": "SignalFire",
+     "title": "Forward Deployed Engineer (FDE) - VC Backed Startups",
+     "location": "Remote - No Preference",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-18 14:55:51",
+     "url": "https://jobs.ashbyhq.com/SignalFire/ecfd70ab-44a8-4e78-a7ae-5a4efe187e4d",
+     "source": "ashby",
+     "score": 62.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "Which industries are you interested in? - Consumer",
+      "Which industries are you interested in? - Cyber",
+      "Which industries are you interested in? - Enterprise SaaS",
+      "Which industries are you interested in? - FinTech",
+      "Which industries are you interested in? - Health and PharmaTech"
+     ],
+     "company_later_succeeded": false
+    },
     {
      "company": "SignalFire",
      "title": "Forward Deployed Engineer (FDE) - VC Backed Startups",
@@ -8277,20 +8297,6 @@
      "why": "The page crashed or timed out: could not load https://jobs.ashbyhq.com/secfix/583140f4-b26c-47b4-a9be-c7a88dc3c0f5/application",
      "blocking": [],
      "company_later_succeeded": false
-    },
-    {
-     "company": "Sardine",
-     "title": "Software Engineer - Backend",
-     "location": "India",
-     "status": "ERROR",
-     "applied_at": "2026-11-29 10:12:17",
-     "url": "https://jobs.ashbyhq.com/sardine/2524d206-42cb-4202-8d85-59e47c72d704",
-     "source": "ashby",
-     "score": 70.0,
-     "category": "error",
-     "why": "The page crashed or timed out: no form fields found on the apply page (form on main page)",
-     "blocking": [],
-     "company_later_succeeded": true
     }
    ],
    "questions": [
@@ -8349,7 +8355,7 @@
     },
     {
      "question": "Which industries are you interested in? - Consumer",
-     "count": 17,
+     "count": 18,
      "companies": [
       "SignalFire"
      ],
@@ -8358,7 +8364,7 @@
     },
     {
      "question": "Which industries are you interested in? - Cyber",
-     "count": 17,
+     "count": 18,
      "companies": [
       "SignalFire"
      ],
@@ -8367,7 +8373,25 @@
     },
     {
      "question": "Which industries are you interested in? - Enterprise SaaS",
-     "count": 17,
+     "count": 18,
+     "companies": [
+      "SignalFire"
+     ],
+     "learned": false,
+     "maybe_not_eligible": false
+    },
+    {
+     "question": "Which industries are you interested in? - FinTech",
+     "count": 16,
+     "companies": [
+      "SignalFire"
+     ],
+     "learned": false,
+     "maybe_not_eligible": false
+    },
+    {
+     "question": "Which industries are you interested in? - Health and PharmaTech",
+     "count": 16,
      "companies": [
       "SignalFire"
      ],
@@ -8384,24 +8408,6 @@
       "Quora"
      ],
      "learned": true,
-     "maybe_not_eligible": false
-    },
-    {
-     "question": "Which industries are you interested in? - FinTech",
-     "count": 15,
-     "companies": [
-      "SignalFire"
-     ],
-     "learned": false,
-     "maybe_not_eligible": false
-    },
-    {
-     "question": "Which industries are you interested in? - Health and PharmaTech",
-     "count": 15,
-     "companies": [
-      "SignalFire"
-     ],
-     "learned": false,
      "maybe_not_eligible": false
     },
     {
@@ -9834,11 +9840,11 @@
   "divya": {
    "submitted": 203,
    "submitted_companies": 190,
-   "failed": 1047,
+   "failed": 1048,
    "reasons": {
     "needs_answer": 512,
     "captcha": 208,
-    "form_rejected": 192,
+    "form_rejected": 193,
     "error": 67,
     "unconfirmed": 44,
     "closed": 22,
@@ -11927,6 +11933,20 @@
     }
    ],
    "failures": [
+    {
+     "company": "Medfar",
+     "title": "Software Engineer",
+     "location": "Visakhapatnam, Andhra Pradesh, India (Remote)",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-18 14:47:16",
+     "url": "https://jobs.smartrecruiters.com/MEDFAR/744000157988585",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Tieto",
      "title": "Software Developer- 5G RAN L2- Tieto Tech Consulting ( m/f/d)",
@@ -17811,20 +17831,6 @@
      "url": "https://jobs.lever.co/wmg/742bb482-120a-40bb-bec2-65f44e179dd0",
      "source": "lever",
      "score": 59.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "ShyftLabs",
-     "title": "Amazon Connect Fullstack Developer",
-     "location": "Noida, Uttar Pradesh",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-26 10:07:38",
-     "url": "https://jobs.lever.co/shyftlabs/f036b8ee-8e4b-4e3a-90d5-7d71683acd04",
-     "source": "lever",
-     "score": 60.0,
      "category": "captcha",
      "why": "The site showed a captcha (robot check) that only a human can solve.",
      "blocking": [],

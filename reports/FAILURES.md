@@ -1,14 +1,14 @@
 # Why applications failed
 
-_Generated 2026-12-18 14:42:45_
+_Generated 2026-12-18 15:12:51_
 
 ## Harshank
 
-Submitted: **217** (198 companies) | Failed: **1262**
+Submitted: **217** (198 companies) | Failed: **1263**
 
 | Reason | Count |
 |---|---|
-| Needs an answer from you | 642 |
+| Needs an answer from you | 643 |
 | Form rejected | 254 |
 | Captcha | 191 |
 | Page error | 101 |
@@ -22,12 +22,12 @@ Submitted: **217** (198 companies) | Failed: **1262**
 - (23x) question - Avaloq, LinkedIn, Rodeo FX, Dr Reddy's Laboratories Limited
 - (22x) Yes - Cin7, Entrata, ValGenesis, Onit, Inc.
 - (20x) What is your current notice period? - ElevenLabs -> answered (saved privately)
-- (17x) Which industries are you interested in? - Consumer - SignalFire
-- (17x) Which industries are you interested in? - Cyber - SignalFire
-- (17x) Which industries are you interested in? - Enterprise SaaS - SignalFire
+- (18x) Which industries are you interested in? - Consumer - SignalFire
+- (18x) Which industries are you interested in? - Cyber - SignalFire
+- (18x) Which industries are you interested in? - Enterprise SaaS - SignalFire
+- (16x) Which industries are you interested in? - FinTech - SignalFire
+- (16x) Which industries are you interested in? - Health and PharmaTech - SignalFire
 - (15x) Phone - Horizon3 AI, Talkiatry, Ramp, Quora -> answered (saved privately)
-- (15x) Which industries are you interested in? - FinTech - SignalFire
-- (15x) Which industries are you interested in? - Health and PharmaTech - SignalFire
 - (14x) What is your notice period? - SurveyMonkey -> answered (saved privately)
 - (12x) Contact Phone Number - NETGEAR -> answered (saved privately)
 - (11x) Current Location: - OpenGov -> answered (saved privately)
@@ -61,13 +61,13 @@ Submitted: **217** (198 companies) | Failed: **1262**
 
 ## Divya
 
-Submitted: **203** (190 companies) | Failed: **1047**
+Submitted: **203** (190 companies) | Failed: **1048**
 
 | Reason | Count |
 |---|---|
 | Needs an answer from you | 512 |
 | Captcha | 208 |
-| Form rejected | 192 |
+| Form rejected | 193 |
 | Page error | 67 |
 | No confirmation / OTP | 44 |
 | Job closed | 22 |
