@@ -1,17 +1,17 @@
 # Why applications failed
 
-_Generated 2026-12-18 03:38:38_
+_Generated 2026-12-18 09:40:47_
 
 ## Harshank
 
-Submitted: **217** (198 companies) | Failed: **1256**
+Submitted: **217** (198 companies) | Failed: **1261**
 
 | Reason | Count |
 |---|---|
-| Needs an answer from you | 638 |
-| Form rejected | 253 |
+| Needs an answer from you | 641 |
+| Form rejected | 254 |
 | Captcha | 191 |
-| Page error | 100 |
+| Page error | 101 |
 | No confirmation / OTP | 49 |
 | Job closed | 24 |
 | Other | 1 |
@@ -61,21 +61,21 @@ Submitted: **217** (198 companies) | Failed: **1256**
 
 ## Divya
 
-Submitted: **203** (190 companies) | Failed: **1043**
+Submitted: **203** (190 companies) | Failed: **1047**
 
 | Reason | Count |
 |---|---|
-| Needs an answer from you | 509 |
+| Needs an answer from you | 512 |
 | Captcha | 208 |
 | Form rejected | 192 |
-| Page error | 66 |
+| Page error | 67 |
 | No confirmation / OTP | 44 |
 | Job closed | 22 |
 | Other | 2 |
 
 ### Questions waiting for your answer
 
-- (24x) question - Avaloq, LinkedIn, Rodeo FX, Dr Reddy's Laboratories Limited
+- (25x) question - Avaloq, LinkedIn, Rodeo FX, Dr Reddy's Laboratories Limited
 - (22x) GitHub Profile - PAR Technology, Constructor, Supabase
 - (21x) Yes - Onit, Inc., Cin7, Entrata, Portcast
 - (20x) Phone - Horizon3 AI, Talkiatry, Ramp, Quora -> answered (saved privately)
