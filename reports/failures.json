@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19 05:49:52",
+ "generated_at": "2026-12-19 06:20:06",
  "candidates": {
   "harshank": {
    "submitted": 217,
@@ -9856,11 +9856,11 @@
   "divya": {
    "submitted": 203,
    "submitted_companies": 190,
-   "failed": 1050,
+   "failed": 1051,
    "reasons": {
     "needs_answer": 512,
     "captcha": 208,
-    "form_rejected": 195,
+    "form_rejected": 196,
     "error": 67,
     "unconfirmed": 44,
     "closed": 22,
@@ -11949,6 +11949,20 @@
     }
    ],
    "failures": [
+    {
+     "company": "NielsenIQ",
+     "title": "Software Engineer (Core Python, PLSQL)",
+     "location": "Chennai, TN, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-19 05:52:14",
+     "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000164863204",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Sutherland",
      "title": "Platform Engineer & Cloud Ops Engineer",
@@ -17835,20 +17849,6 @@
      "why": "The form refused the submission because a required field was still empty.",
      "blocking": [],
      "company_later_succeeded": true
-    },
-    {
-     "company": "Perforce",
-     "title": "Software Engineer, (Ruby/Clojure) - Puppet",
-     "location": "Pune, Maharashtra",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-26 10:08:31",
-     "url": "https://jobs.lever.co/perforce/88e3048f-7fa2-4052-ba15-f2518d42d654",
-     "source": "lever",
-     "score": 55.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
