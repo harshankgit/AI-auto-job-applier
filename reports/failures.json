@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-19 07:50:32",
+ "generated_at": "2026-12-19 08:20:47",
  "candidates": {
   "harshank": {
    "submitted": 217,
    "submitted_companies": 198,
-   "failed": 1275,
+   "failed": 1277,
    "reasons": {
     "needs_answer": 647,
-    "form_rejected": 262,
+    "form_rejected": 264,
     "captcha": 191,
     "error": 101,
     "unconfirmed": 49,
@@ -2247,6 +2247,34 @@
     }
    ],
    "failures": [
+    {
+     "company": "Brainwonders",
+     "title": "AI Application Engineer ",
+     "location": "bangalore, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-19 08:01:44",
+     "url": "https://jobs.smartrecruiters.com/Brainwonders/744000167369299",
+     "source": "smartrecruiters",
+     "score": 63.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Brainwonders",
+     "title": "AI Application Engineer ",
+     "location": "bangalore, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-19 07:58:54",
+     "url": "https://jobs.smartrecruiters.com/Brainwonders/744000167369299",
+     "source": "smartrecruiters",
+     "score": 63.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Sopra Steria",
      "title": "Full Stack Developer (Python, AWS & React)",
@@ -8280,34 +8308,6 @@
      "why": "The form refused the submission because a required field was still empty.",
      "blocking": [],
      "company_later_succeeded": false
-    },
-    {
-     "company": "Neural Concept",
-     "title": "Platform Engineer - Security & Reliability",
-     "location": "Pune",
-     "status": "ERROR",
-     "applied_at": "2026-11-27 13:05:37",
-     "url": "https://jobs.ashbyhq.com/neuralconcept/c93995c1-84a7-4a73-a12c-e167090c36b2",
-     "source": "ashby",
-     "score": 65.0,
-     "category": "error",
-     "why": "The page crashed or timed out: no form fields found on the apply page (form on main page)",
-     "blocking": [],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "Commure",
-     "title": "Software Engineer (India)",
-     "location": "Bengaluru, India",
-     "status": "ERROR",
-     "applied_at": "2026-11-27 13:05:34",
-     "url": "https://jobs.ashbyhq.com/Commure/b7f99d0b-e511-41ba-a585-ce636f454e99",
-     "source": "ashby",
-     "score": 65.0,
-     "category": "error",
-     "why": "The page crashed or timed out: no form fields found on the apply page (form on main page)",
-     "blocking": [],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
@@ -9851,11 +9851,11 @@
   "divya": {
    "submitted": 203,
    "submitted_companies": 190,
-   "failed": 1058,
+   "failed": 1059,
    "reasons": {
     "needs_answer": 512,
     "captcha": 208,
-    "form_rejected": 203,
+    "form_rejected": 204,
     "error": 67,
     "unconfirmed": 44,
     "closed": 22,
@@ -11944,6 +11944,20 @@
     }
    ],
    "failures": [
+    {
+     "company": "Brainwonders",
+     "title": "AI Application Engineer ",
+     "location": "bangalore, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-19 07:51:39",
+     "url": "https://jobs.smartrecruiters.com/Brainwonders/744000167369299",
+     "source": "smartrecruiters",
+     "score": 63.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Brainwonders",
      "title": "AI Application Engineer ",
@@ -17828,20 +17842,6 @@
      "score": 55.0,
      "category": "captcha",
      "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Cursor (Anysphere)",
-     "title": "Forward Deployed Engineer - India",
-     "location": "Bengaluru",
-     "status": "CLOSED",
-     "applied_at": "2026-11-26 10:19:12",
-     "url": "https://jobs.ashbyhq.com/cursor/5f17ee48-29e8-4f48-bbc4-dc250731250b",
-     "source": "ashby",
-     "score": 62.0,
-     "category": "closed",
-     "why": "The job was already closed when the bot opened it.",
      "blocking": [],
      "company_later_succeeded": false
     }
