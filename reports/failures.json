@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-19 04:47:09",
+ "generated_at": "2026-12-19 05:49:52",
  "candidates": {
   "harshank": {
    "submitted": 217,
    "submitted_companies": 198,
-   "failed": 1267,
+   "failed": 1269,
    "reasons": {
     "needs_answer": 647,
-    "form_rejected": 254,
+    "form_rejected": 256,
     "captcha": 191,
     "error": 101,
     "unconfirmed": 49,
@@ -2247,6 +2247,34 @@
     }
    ],
    "failures": [
+    {
+     "company": "NielsenIQ",
+     "title": "Software Engineer (Core Python, PLSQL)",
+     "location": "Chennai, TN, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-19 05:48:35",
+     "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000164863204",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Sutherland",
+     "title": "Platform Engineer & Cloud Ops Engineer",
+     "location": "Hyderabad, //TS, India (Remote)",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-19 05:18:26",
+     "url": "https://jobs.smartrecruiters.com/Sutherland/744000152885943",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "CLANX",
      "title": "Backend Engineer (NodeJS/TypeScript/Python) - Bengaluru",
@@ -8285,34 +8313,6 @@
      "why": "The page crashed or timed out: no form fields found on the apply page (form on main page)",
      "blocking": [],
      "company_later_succeeded": true
-    },
-    {
-     "company": "Spellbook",
-     "title": "Product Engineer",
-     "location": "Remote - Ontario",
-     "status": "ERROR",
-     "applied_at": "2026-11-29 10:36:29",
-     "url": "https://jobs.ashbyhq.com/spellbook.com/381788d0-507c-4232-b9ca-8c5b39070276",
-     "source": "ashby",
-     "score": 81.0,
-     "category": "error",
-     "why": "The page crashed or timed out: no form fields found on the apply page (form on main page)",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "InterviewBit",
-     "title": "Software Engineer",
-     "location": "Pune, MH, India",
-     "status": "ERROR",
-     "applied_at": "2026-11-29 10:21:15",
-     "url": "https://jobs.smartrecruiters.com/InterviewBit/108121718",
-     "source": "smartrecruiters",
-     "score": 55.0,
-     "category": "error",
-     "why": "The page crashed or timed out: could not load https://jobs.smartrecruiters.com/InterviewBit/108121718",
-     "blocking": [],
-     "company_later_succeeded": true
     }
    ],
    "questions": [
@@ -9856,11 +9856,11 @@
   "divya": {
    "submitted": 203,
    "submitted_companies": 190,
-   "failed": 1049,
+   "failed": 1050,
    "reasons": {
     "needs_answer": 512,
     "captcha": 208,
-    "form_rejected": 194,
+    "form_rejected": 195,
     "error": 67,
     "unconfirmed": 44,
     "closed": 22,
@@ -11949,6 +11949,20 @@
     }
    ],
    "failures": [
+    {
+     "company": "Sutherland",
+     "title": "Platform Engineer & Cloud Ops Engineer",
+     "location": "Hyderabad, //TS, India (Remote)",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-19 05:37:35",
+     "url": "https://jobs.smartrecruiters.com/Sutherland/744000152885943",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Medfar",
      "title": "Software Engineer",
@@ -17834,22 +17848,6 @@
      "category": "captcha",
      "why": "The site showed a captcha (robot check) that only a human can solve.",
      "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Kobie",
-     "title": "Software Engineer",
-     "location": "Bengaluru, Karnataka",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 10:07:55",
-     "url": "https://jobs.lever.co/kobie/c1563397-e50b-4e33-acec-d2f528722ae8",
-     "source": "lever",
-     "score": 55.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "What is your annual salary expectation for a new opportunity? ✱ (bot could not click/type it)"
-     ],
      "company_later_succeeded": false
     }
    ],
