@@ -1,10 +1,10 @@
 # AI Job Application Report
 
-**Report updated (UTC):** 2026-12-19 07:20:18
-**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-19 06:44:37
+**Report updated (UTC):** 2026-12-19 07:50:32
+**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-19 07:48:48
 **Companies applied to (all candidates):** 399
 **Applications submitted (page-confirmed):** 420
-**Total attempts logged:** 2779
+**Total attempts logged:** 2784
 
 > Only applications the job site itself confirmed are counted as done.
 > Every form value came from the candidate's own resume or their
@@ -14,8 +14,8 @@
 
 | Candidate | Companies done | Applications submitted | Total attempts | Not gone through | Dry runs |
 | --- | --- | --- | --- | --- | --- |
-| **Harshank Kanungo** | **204** | 217 | 1506 | 1273 | 10 |
-| **Divya Kanungo** | **195** | 203 | 1273 | 1055 | 10 |
+| **Harshank Kanungo** | **204** | 217 | 1508 | 1275 | 10 |
+| **Divya Kanungo** | **195** | 203 | 1276 | 1058 | 10 |
 
 ## Every company applied to - full details
 
@@ -425,7 +425,7 @@
 
 | Outcome | Count | Meaning |
 | --- | --- | --- |
-| [INCOMPLETE] FAILED_VALIDATION | 1620 | Form asked something we had no resume fact for - not submitted |
+| [INCOMPLETE] FAILED_VALIDATION | 1625 | Form asked something we had no resume fact for - not submitted |
 | [APPLIED] SUBMITTED | 420 | Application sent and confirmed by the company's site |
 | [CAPTCHA] CAPTCHA_BLOCKED | 399 | Form was filled but a captcha needs a human to clear it |
 | [ERROR] ERROR | 261 | Technical failure - not submitted |
@@ -454,7 +454,7 @@
 | Experience | 3 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2024) |
 
-### Companies done: 204 (223 applications out of 1506 attempts)
+### Companies done: 204 (223 applications out of 1508 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1126,7 +1126,7 @@
 - **Niural**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
 - **top.legal**: abled Fullstack Engineer - SDE I/II/III Application submitted! Your application for AI - enabled Fullstack Engineer - SDE I/II/III at top.legal has been submitted successfully. You’ll receive a confi
 
-### Attempts that did not go through (1283)
+### Attempts that did not go through (1285)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2413,6 +2413,8 @@
 | 2026-12-19 06:39:32 | NielsenIQ | Software Engineer (Core Python, PLSQL) | Chennai, TN, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 32 | City* (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/NielsenIQ/744000164863204) | after-NielsenIQ-744000164863204.png |
 | 2026-12-19 06:41:04 | Informa Group Plc. | Full Stack Engineer | Bengaluru, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 32 | Upload profile image (photo/image upload - the resume PDF does not belong here), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259) | after-InformaGroupPlc-744000163624259.png |
 | 2026-12-19 06:44:37 | Sutherland | Platform Engineer & Cloud Ops Engineer | Hyderabad, //TS, India (Remote) | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 23 | Upload profile image (photo/image upload - the resume PDF does not belong here), City* (could not set), Description (optional free-text question with no grounded answer - left blank), From (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/Sutherland/744000152885943) | after-Sutherland-744000152885943.png |
+| 2026-12-19 07:40:50 | Sopra Steria | Full Stack Developer (Python, AWS & React) | Bengaluru, Karnataka, , India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 39 | Upload profile image (photo/image upload - the resume PDF does not belong here), City (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/SopraSteria1/744000167367239) | after-SopraSteria1-744000167367239.png |
+| 2026-12-19 07:45:10 | Sopra Steria | Full Stack Developer (Python, AWS & React) | Bengaluru, Karnataka, , India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 39 | Upload profile image (photo/image upload - the resume PDF does not belong here), City (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/SopraSteria1/744000167367239) | after-SopraSteria1-744000167367239.png |
 
 ### Companies touched for this candidate
 
@@ -2520,6 +2522,7 @@
 | Fastjobs.io | smartrecruiters | no | 4 | 1 | DONE |
 | NECSWS | smartrecruiters | no | 4 | 0 | not yet |
 | H&M Group | smartrecruiters | no | 4 | 0 | not yet |
+| Sopra Steria | smartrecruiters | no | 4 | 0 | not yet |
 | Syngenta Group | smartrecruiters | no | 4 | 0 | not yet |
 | Dust | ashby | no | 3 | 0 | not yet |
 | Scale AI | greenhouse | no | 3 | 0 | not yet |
@@ -2699,7 +2702,6 @@
 | Chabez Tech | smartrecruiters | no | 2 | 0 | not yet |
 | Dr Reddy's Laboratories Limited | smartrecruiters | no | 2 | 0 | not yet |
 | Rodeo FX | smartrecruiters | no | 2 | 0 | not yet |
-| Sopra Steria | smartrecruiters | no | 2 | 0 | not yet |
 | Brainwonders | smartrecruiters | no | 2 | 0 | not yet |
 | LangChain | ashby | no | 1 | 1 | DONE |
 | Baseten | ashby | no | 1 | 0 | not yet |
@@ -2864,7 +2866,7 @@
 | Experience | 1 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2026) |
 
-### Companies done: 195 (208 applications out of 1273 attempts)
+### Companies done: 195 (208 applications out of 1276 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3494,7 +3496,7 @@
 - **Eneba**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
 - **Speechmatics**: arketing Overview Application Success Thank you for applying. We've received your application and our team will review it carefully. If your experience matches what we're looking for, we'll be in to
 
-### Attempts that did not go through (1065)
+### Attempts that did not go through (1068)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4563,6 +4565,9 @@
 | 2026-12-19 06:39:22 | NielsenIQ | Software Engineer (Core Python, PLSQL) | Chennai, TN, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 32 | City* (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/NielsenIQ/744000164863204) | after-NielsenIQ-744000164863204.png |
 | 2026-12-19 06:44:05 | Informa Group Plc. | Full Stack Engineer | Bengaluru, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 31 | Upload profile image (photo/image upload - the resume PDF does not belong here), City* (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259) | after-InformaGroupPlc-744000163624259.png |
 | 2026-12-19 06:44:23 | Sutherland | Platform Engineer & Cloud Ops Engineer | Hyderabad, //TS, India (Remote) | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 23 | Upload profile image (photo/image upload - the resume PDF does not belong here), City* (could not set), Description (optional free-text question with no grounded answer - left blank), From (brain: no resume fact or job fact grounds this question) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Sutherland/744000152885943) | after-Sutherland-744000152885943.png |
+| 2026-12-19 07:39:20 | Sopra Steria | Full Stack Developer (Python, AWS & React) | Bengaluru, Karnataka, , India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 40 | Upload profile image (photo/image upload - the resume PDF does not belong here), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/SopraSteria1/744000167367239) | after-SopraSteria1-744000167367239.png |
+| 2026-12-19 07:43:52 | Sopra Steria | Full Stack Developer (Python, AWS & React) | Bengaluru, Karnataka, , India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 39 | Upload profile image (photo/image upload - the resume PDF does not belong here), City (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/SopraSteria1/744000167367239) | after-SopraSteria1-744000167367239.png |
+| 2026-12-19 07:48:48 | Brainwonders | AI Application Engineer | bangalore, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (Fields marked with * are required. I currently attend Cancel Save; Institution*) | 10 | Upload profile image (photo/image upload - the resume PDF does not belong here), City (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Brainwonders/744000167369299) | after-Brainwonders-744000167369299.png |
 
 ### Companies touched for this candidate
 
@@ -4662,6 +4667,7 @@
 | NECSWS | smartrecruiters | no | 4 | 0 | not yet |
 | H&M Group | smartrecruiters | no | 4 | 0 | not yet |
 | HAMMOQ | smartrecruiters | no | 4 | 1 | DONE |
+| Sopra Steria | smartrecruiters | no | 4 | 0 | not yet |
 | Syngenta Group | smartrecruiters | no | 4 | 0 | not yet |
 | Starburst | greenhouse | no | 3 | 0 | not yet |
 | Agoda | greenhouse | no | 3 | 0 | not yet |
@@ -4709,6 +4715,7 @@
 | QAD, Inc. | smartrecruiters | no | 3 | 1 | DONE |
 | MicroStrategy | smartrecruiters | no | 3 | 1 | DONE |
 | Sia | smartrecruiters | no | 3 | 1 | DONE |
+| Brainwonders | smartrecruiters | no | 3 | 0 | not yet |
 | Scale AI | greenhouse | yes | 2 | 0 | not yet |
 | Suno | ashby | yes | 2 | 0 | not yet |
 | Databricks | greenhouse | yes | 2 | 0 | not yet |
@@ -4825,8 +4832,6 @@
 | Chabez Tech | smartrecruiters | no | 2 | 0 | not yet |
 | Dr Reddy's Laboratories Limited | smartrecruiters | no | 2 | 0 | not yet |
 | Rodeo FX | smartrecruiters | no | 2 | 0 | not yet |
-| Sopra Steria | smartrecruiters | no | 2 | 0 | not yet |
-| Brainwonders | smartrecruiters | no | 2 | 0 | not yet |
 | Baseten | ashby | yes | 1 | 1 | DONE |
 | Planetscale | greenhouse | no | 1 | 0 | not yet |
 | Adyen | greenhouse | no | 1 | 1 | DONE |
