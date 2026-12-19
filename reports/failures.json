@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-19 11:21:17",
+ "generated_at": "2026-12-19 11:51:27",
  "candidates": {
   "harshank": {
    "submitted": 217,
    "submitted_companies": 198,
-   "failed": 1277,
+   "failed": 1279,
    "reasons": {
-    "needs_answer": 647,
+    "needs_answer": 649,
     "form_rejected": 264,
     "captcha": 191,
     "error": 101,
@@ -2247,6 +2247,46 @@
     }
    ],
    "failures": [
+    {
+     "company": "Syngenta Group",
+     "title": "AI Engineer",
+     "location": "Pune, MAHĀRĀSHTRA, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-19 11:40:12",
+     "url": "https://jobs.smartrecruiters.com/SyngentaGroup/744000167406812",
+     "source": "smartrecruiters",
+     "score": 44.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "question",
+      "Which of the following agentic AI frameworks do you have practical, hands-on experience with? (Select all that apply) (bot could not click/type it)",
+      "What is your level of experience with AWS cloud architecture and services? (bot could not click/type it)",
+      "Which of the following DevOps practices and tools do you have strong hands-on experience with? (Select all that apply) (bot could not click/type it)",
+      "What is your level of experience with SQL and NoSQL databases? (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Syngenta Group",
+     "title": "AI Engineer",
+     "location": "Pune, MAHĀRĀSHTRA, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-19 11:31:30",
+     "url": "https://jobs.smartrecruiters.com/SyngentaGroup/744000167406812",
+     "source": "smartrecruiters",
+     "score": 44.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "question",
+      "Which of the following agentic AI frameworks do you have practical, hands-on experience with? (Select all that apply) (bot could not click/type it)",
+      "What is your level of experience with AWS cloud architecture and services? (bot could not click/type it)",
+      "Which of the following DevOps practices and tools do you have strong hands-on experience with? (Select all that apply) (bot could not click/type it)",
+      "What is your level of experience with SQL and NoSQL databases? (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
     {
      "company": "Brainwonders",
      "title": "AI Application Engineer ",
@@ -8280,37 +8320,23 @@
       "Are you willing to work from our Bangalore office (at Church Street, near MG Road & St. Marks) five days a week? (bot could not click/type it)"
      ],
      "company_later_succeeded": false
-    },
-    {
-     "company": "SPAN",
-     "title": "Backend Engineer",
-     "location": "Bengaluru",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 13:06:08",
-     "url": "https://jobs.ashbyhq.com/span/67453505-6717-4eb4-aad7-791470a01198",
-     "source": "ashby",
-     "score": 65.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "Provenir",
-     "title": "Full-Stack Software Engineer",
-     "location": "Bengaluru",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 13:05:53",
-     "url": "https://jobs.ashbyhq.com/ProvenirInc/d5773a1e-c403-4413-ac2b-c61c35823cf8",
-     "source": "ashby",
-     "score": 84.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
+    {
+     "question": "question",
+     "count": 25,
+     "companies": [
+      "Syngenta Group",
+      "Avaloq",
+      "LinkedIn",
+      "Rodeo FX",
+      "Dr Reddy's Laboratories Limited",
+      "Endava"
+     ],
+     "learned": false,
+     "maybe_not_eligible": false
+    },
     {
      "question": "Phone Number",
      "count": 24,
@@ -8324,19 +8350,6 @@
       "Socure"
      ],
      "learned": true,
-     "maybe_not_eligible": false
-    },
-    {
-     "question": "question",
-     "count": 23,
-     "companies": [
-      "Avaloq",
-      "LinkedIn",
-      "Rodeo FX",
-      "Dr Reddy's Laboratories Limited",
-      "Endava"
-     ],
-     "learned": false,
      "maybe_not_eligible": false
     },
     {
@@ -9851,9 +9864,9 @@
   "divya": {
    "submitted": 203,
    "submitted_companies": 190,
-   "failed": 1059,
+   "failed": 1061,
    "reasons": {
-    "needs_answer": 512,
+    "needs_answer": 514,
     "captcha": 208,
     "form_rejected": 204,
     "error": 67,
@@ -11944,6 +11957,46 @@
     }
    ],
    "failures": [
+    {
+     "company": "Syngenta Group",
+     "title": "AI Engineer",
+     "location": "Pune, MAHĀRĀSHTRA, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-19 11:33:02",
+     "url": "https://jobs.smartrecruiters.com/SyngentaGroup/744000167406812",
+     "source": "smartrecruiters",
+     "score": 44.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "question",
+      "Which of the following agentic AI frameworks do you have practical, hands-on experience with? (Select all that apply) (bot could not click/type it)",
+      "What is your level of experience with AWS cloud architecture and services? (bot could not click/type it)",
+      "Which of the following DevOps practices and tools do you have strong hands-on experience with? (Select all that apply) (bot could not click/type it)",
+      "What is your level of experience with SQL and NoSQL databases? (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Syngenta Group",
+     "title": "AI Engineer",
+     "location": "Pune, MAHĀRĀSHTRA, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-19 11:24:26",
+     "url": "https://jobs.smartrecruiters.com/SyngentaGroup/744000167406812",
+     "source": "smartrecruiters",
+     "score": 44.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "question",
+      "Which of the following agentic AI frameworks do you have practical, hands-on experience with? (Select all that apply) (bot could not click/type it)",
+      "What is your level of experience with AWS cloud architecture and services? (bot could not click/type it)",
+      "Which of the following DevOps practices and tools do you have strong hands-on experience with? (Select all that apply) (bot could not click/type it)",
+      "What is your level of experience with SQL and NoSQL databases? (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
     {
      "company": "Brainwonders",
      "title": "AI Application Engineer ",
@@ -17816,41 +17869,14 @@
      "why": "The site showed a captcha (robot check) that only a human can solve.",
      "blocking": [],
      "company_later_succeeded": false
-    },
-    {
-     "company": "Warner Music Group",
-     "title": "Software Engineer - Data Platform",
-     "location": "Bangalore",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-26 10:19:59",
-     "url": "https://jobs.lever.co/wmg/742bb482-120a-40bb-bec2-65f44e179dd0",
-     "source": "lever",
-     "score": 59.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "ShyftLabs",
-     "title": "Software Developer",
-     "location": "Noida, Uttar Pradesh",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-26 10:19:46",
-     "url": "https://jobs.lever.co/shyftlabs/4547a228-9cd7-4af6-9588-5cd4c8ae1612",
-     "source": "lever",
-     "score": 55.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
     {
      "question": "question",
-     "count": 25,
+     "count": 27,
      "companies": [
+      "Syngenta Group",
       "Avaloq",
       "LinkedIn",
       "Rodeo FX",
@@ -19362,27 +19388,27 @@
      "count": 3
     },
     {
+     "question": "Which of the following agentic AI frameworks do you have practical, hands-on experience with? (Select all that apply)",
+     "count": 2
+    },
+    {
+     "question": "What is your level of experience with AWS cloud architecture and services?",
+     "count": 2
+    },
+    {
+     "question": "Which of the following DevOps practices and tools do you have strong hands-on experience with? (Select all that apply)",
+     "count": 2
+    },
+    {
+     "question": "What is your level of experience with SQL and NoSQL databases?",
+     "count": 2
+    },
+    {
      "question": "What type of contract or work arrangement are you looking for? Select all that apply.",
      "count": 2
     },
     {
      "question": "What is your current work authorization status for the country or region of this opportunity?",
-     "count": 2
-    },
-    {
-     "question": "This position is based in our Bengaluru studio and requires on-site presence five days per week to support close collaboration, knowledge sharing, and the creative energy of our teams. Are you able and willing to work from our Bengaluru studio five days per week, including relocating to Bengaluru if",
-     "count": 2
-    },
-    {
-     "question": "What are your expected annual CTC (Cost to Company) in INR?",
-     "count": 2
-    },
-    {
-     "question": "What is your primary artistic specialty?",
-     "count": 2
-    },
-    {
-     "question": "What is your current CTC?",
      "count": 2
     }
    ]
