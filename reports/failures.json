@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-19 22:25:08",
+ "generated_at": "2026-12-19 22:55:10",
  "candidates": {
   "harshank": {
    "submitted": 217,
    "submitted_companies": 198,
-   "failed": 1283,
+   "failed": 1285,
    "reasons": {
     "needs_answer": 651,
-    "form_rejected": 266,
+    "form_rejected": 268,
     "captcha": 191,
     "error": 101,
     "unconfirmed": 49,
@@ -2247,6 +2247,34 @@
     }
    ],
    "failures": [
+    {
+     "company": "Aumovio",
+     "title": "R&D 1979: Vehicle Application Engineer",
+     "location": "Bengaluru Urban, KA, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-19 22:45:48",
+     "url": "https://jobs.smartrecruiters.com/Aumovio/744000165684399",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Aumovio",
+     "title": "R&D 1979: Vehicle Application Engineer",
+     "location": "Bengaluru Urban, KA, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-19 22:42:54",
+     "url": "https://jobs.smartrecruiters.com/Aumovio/744000165684399",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Coface",
      "title": "Software Engineer",
@@ -8293,39 +8321,6 @@
       "What is your final bachelor CGPA? Please convert it to the 10-point scale (e.g. 9.2 / 10). If you haven't graduated yet, state your current CGPA. (bot could not click/type it)"
      ],
      "company_later_succeeded": false
-    },
-    {
-     "company": "Certa",
-     "title": "Forward Deployed Engineer",
-     "location": "India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 13:09:15",
-     "url": "https://jobs.ashbyhq.com/certa/0b101c4d-6e2e-4711-9a70-6302d0c094e1",
-     "source": "ashby",
-     "score": 55.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "Bjak",
-     "title": "Android Software Engineer - AI Finance Agent ",
-     "location": "India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 13:09:12",
-     "url": "https://jobs.ashbyhq.com/bjakcareer/8ae8267f-b14a-4762-af95-0a933eea9fcf",
-     "source": "ashby",
-     "score": 73.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Have you shipped at least one production mobile app used by real users? (bot could not click/type it)",
-      "For iOS: Swift / iOS (bot could not click/type it)",
-      "Have you personally owned a mobile feature from development to production release? (bot could not click/type it)",
-      "Have you worked on improving mobile UX, app speed, crash rate, loading states, reliability or user journey after launch? (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
@@ -9870,11 +9865,11 @@
   "divya": {
    "submitted": 203,
    "submitted_companies": 190,
-   "failed": 1065,
+   "failed": 1067,
    "reasons": {
     "needs_answer": 516,
+    "form_rejected": 208,
     "captcha": 208,
-    "form_rejected": 206,
     "error": 67,
     "unconfirmed": 44,
     "closed": 22,
@@ -11963,6 +11958,34 @@
     }
    ],
    "failures": [
+    {
+     "company": "Aumovio",
+     "title": "R&D 1979: Vehicle Application Engineer",
+     "location": "Bengaluru Urban, KA, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-19 22:44:49",
+     "url": "https://jobs.smartrecruiters.com/Aumovio/744000165684399",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Aumovio",
+     "title": "R&D 1979: Vehicle Application Engineer",
+     "location": "Bengaluru Urban, KA, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-19 22:41:51",
+     "url": "https://jobs.smartrecruiters.com/Aumovio/744000165684399",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Coface",
      "title": "Software Engineer",
@@ -17855,34 +17878,6 @@
      "why": "The site showed a captcha (robot check) that only a human can solve.",
      "blocking": [],
      "company_later_succeeded": false
-    },
-    {
-     "company": "ShyftLabs",
-     "title": "Software Developer",
-     "location": "Noida, Uttar Pradesh",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-26 10:23:45",
-     "url": "https://jobs.lever.co/shyftlabs/4547a228-9cd7-4af6-9588-5cd4c8ae1612",
-     "source": "lever",
-     "score": 55.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "NETGEAR",
-     "title": "SASE Desktop Client Software Developer",
-     "location": "Bengaluru, India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 10:22:57",
-     "url": "https://jobs.ashbyhq.com/netgear/42ed1416-702a-455e-a5ad-9e39cf489fc3",
-     "source": "ashby",
-     "score": 55.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": true
     }
    ],
    "questions": [
