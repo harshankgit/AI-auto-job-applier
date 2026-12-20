@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-20 17:32:20",
+ "generated_at": "2026-12-20 18:02:23",
  "candidates": {
   "harshank": {
    "submitted": 217,
    "submitted_companies": 198,
-   "failed": 1286,
+   "failed": 1287,
    "reasons": {
     "needs_answer": 652,
-    "form_rejected": 268,
+    "form_rejected": 269,
     "captcha": 191,
     "error": 101,
     "unconfirmed": 49,
@@ -2247,6 +2247,20 @@
     }
    ],
    "failures": [
+    {
+     "company": "CRUX",
+     "title": "Full Stack Developer",
+     "location": "Chennai, Tamil Nadu, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-20 17:48:57",
+     "url": "https://jobs.smartrecruiters.com/CRUX1/744000163388419",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Tieto",
      "title": "Junior Software Engineer- 5G RAN- Tieto Tech Consulting ( m/f/d)",
@@ -8309,20 +8323,6 @@
      "why": "The site showed a captcha (robot check) that only a human can solve.",
      "blocking": [],
      "company_later_succeeded": false
-    },
-    {
-     "company": "Cardboard",
-     "title": "Backend Engineer",
-     "location": "Bengaluru",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 13:10:28",
-     "url": "https://jobs.ashbyhq.com/cardboard/71a37ec3-d1df-4769-b018-a1c8f986bc1f",
-     "source": "ashby",
-     "score": 60.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": true
     }
    ],
    "questions": [
@@ -9867,10 +9867,10 @@
   "divya": {
    "submitted": 203,
    "submitted_companies": 190,
-   "failed": 1068,
+   "failed": 1070,
    "reasons": {
     "needs_answer": 517,
-    "form_rejected": 208,
+    "form_rejected": 210,
     "captcha": 208,
     "error": 67,
     "unconfirmed": 44,
@@ -11960,6 +11960,34 @@
     }
    ],
    "failures": [
+    {
+     "company": "SAP IT Business Systeme",
+     "title": "Platform Engineering Specialist",
+     "location": "Bangalore, , India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-20 18:01:29",
+     "url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000167631009",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "SAP IT Business Systeme",
+     "title": "AI Platform Engineering Expert- 12+ years",
+     "location": "Bangalore, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-20 17:56:24",
+     "url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165226128",
+     "source": "smartrecruiters",
+     "score": 63.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Tieto",
      "title": "Junior Software Engineer- 5G RAN- Tieto Tech Consulting ( m/f/d)",
@@ -17854,34 +17882,6 @@
      "score": 55.0,
      "category": "captcha",
      "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Warner Music Group",
-     "title": "Software Engineer - Data Platform",
-     "location": "Bangalore",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-26 10:25:33",
-     "url": "https://jobs.lever.co/wmg/742bb482-120a-40bb-bec2-65f44e179dd0",
-     "source": "lever",
-     "score": 59.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Cursor (Anysphere)",
-     "title": "Forward Deployed Engineer - India",
-     "location": "Bengaluru",
-     "status": "CLOSED",
-     "applied_at": "2026-11-26 10:24:36",
-     "url": "https://jobs.ashbyhq.com/cursor/5f17ee48-29e8-4f48-bbc4-dc250731250b",
-     "source": "ashby",
-     "score": 62.0,
-     "category": "closed",
-     "why": "The job was already closed when the bot opened it.",
      "blocking": [],
      "company_later_succeeded": false
     }
