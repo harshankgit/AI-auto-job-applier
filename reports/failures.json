@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-20 11:00:06",
+ "generated_at": "2026-12-20 17:02:20",
  "candidates": {
   "harshank": {
    "submitted": 217,
    "submitted_companies": 198,
-   "failed": 1285,
+   "failed": 1286,
    "reasons": {
-    "needs_answer": 651,
+    "needs_answer": 652,
     "form_rejected": 268,
     "captcha": 191,
     "error": 101,
@@ -2247,6 +2247,24 @@
     }
    ],
    "failures": [
+    {
+     "company": "Tieto",
+     "title": "Junior Software Engineer- 5G RAN- Tieto Tech Consulting ( m/f/d)",
+     "location": "Bangalore, , India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-19 04:36:50",
+     "url": "https://jobs.smartrecruiters.com/Tieto2/744000166913671",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "What specific technologies or tools are you proficient in? (bot could not click/type it)",
+      "Years of experience? (bot could not click/type it)",
+      "The following question helps us gain statistical insight of the diversity of our applicants. Your answer is fully anonymous and not visible to the hiring team. (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
     {
      "company": "Aumovio",
      "title": "R&D 1979: Vehicle Application Engineer",
@@ -8305,22 +8323,6 @@
      "why": "The form refused the submission because a required field was still empty.",
      "blocking": [],
      "company_later_succeeded": true
-    },
-    {
-     "company": "Secfix",
-     "title": "Backend Engineer – GTM Engineering (Fresh grad, India)",
-     "location": "Remote - India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 13:09:46",
-     "url": "https://jobs.ashbyhq.com/secfix/583140f4-b26c-47b4-a9be-c7a88dc3c0f5",
-     "source": "ashby",
-     "score": 69.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "What is your final bachelor CGPA? Please convert it to the 10-point scale (e.g. 9.2 / 10). If you haven't graduated yet, state your current CGPA. (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
@@ -9774,15 +9776,15 @@
     },
     {
      "question": "What specific technologies or tools are you proficient in?",
-     "count": 6
+     "count": 7
     },
     {
      "question": "Years of experience?",
-     "count": 6
+     "count": 7
     },
     {
      "question": "The following question helps us gain statistical insight of the diversity of our applicants. Your answer is fully anonymous and not visible to the hiring team.",
-     "count": 6
+     "count": 7
     },
     {
      "question": "What is your desired compensation?",
@@ -9865,9 +9867,9 @@
   "divya": {
    "submitted": 203,
    "submitted_companies": 190,
-   "failed": 1067,
+   "failed": 1068,
    "reasons": {
-    "needs_answer": 516,
+    "needs_answer": 517,
     "form_rejected": 208,
     "captcha": 208,
     "error": 67,
@@ -11958,6 +11960,24 @@
     }
    ],
    "failures": [
+    {
+     "company": "Tieto",
+     "title": "Junior Software Engineer- 5G RAN- Tieto Tech Consulting ( m/f/d)",
+     "location": "Bangalore, , India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-19 04:37:00",
+     "url": "https://jobs.smartrecruiters.com/Tieto2/744000166913671",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "What specific technologies or tools are you proficient in? (bot could not click/type it)",
+      "Years of experience? (bot could not click/type it)",
+      "The following question helps us gain statistical insight of the diversity of our applicants. Your answer is fully anonymous and not visible to the hiring team. (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
     {
      "company": "Aumovio",
      "title": "R&D 1979: Vehicle Application Engineer",
@@ -17864,20 +17884,6 @@
      "why": "The job was already closed when the bot opened it.",
      "blocking": [],
      "company_later_succeeded": false
-    },
-    {
-     "company": "ION Group",
-     "title": "Software Developer, 2027 Leadership Development Program, ION Group, India",
-     "location": "Noida",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-26 10:24:31",
-     "url": "https://jobs.lever.co/ion/6f66cbb4-c882-4234-b84e-68baea56e1ea",
-     "source": "lever",
-     "score": 55.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
@@ -19314,15 +19320,15 @@
     },
     {
      "question": "What specific technologies or tools are you proficient in?",
-     "count": 6
+     "count": 7
     },
     {
      "question": "Years of experience?",
-     "count": 6
+     "count": 7
     },
     {
      "question": "The following question helps us gain statistical insight of the diversity of our applicants. Your answer is fully anonymous and not visible to the hiring team.",
-     "count": 6
+     "count": 7
     },
     {
      "question": "Are you currently serving your notice?",

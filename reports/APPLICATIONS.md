@@ -1,10 +1,10 @@
 # AI Job Application Report
 
-**Report updated (UTC):** 2026-12-20 11:00:06
+**Report updated (UTC):** 2026-12-20 17:02:19
 **History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-19 22:45:48
 **Companies applied to (all candidates):** 399
 **Applications submitted (page-confirmed):** 420
-**Total attempts logged:** 2803
+**Total attempts logged:** 2805
 
 > Only applications the job site itself confirmed are counted as done.
 > Every form value came from the candidate's own resume or their
@@ -14,8 +14,8 @@
 
 | Candidate | Companies done | Applications submitted | Total attempts | Not gone through | Dry runs |
 | --- | --- | --- | --- | --- | --- |
-| **Harshank Kanungo** | **204** | 217 | 1518 | 1285 | 10 |
-| **Divya Kanungo** | **195** | 203 | 1285 | 1067 | 10 |
+| **Harshank Kanungo** | **204** | 217 | 1519 | 1286 | 10 |
+| **Divya Kanungo** | **195** | 203 | 1286 | 1068 | 10 |
 
 ## Every company applied to - full details
 
@@ -425,7 +425,7 @@
 
 | Outcome | Count | Meaning |
 | --- | --- | --- |
-| [INCOMPLETE] FAILED_VALIDATION | 1644 | Form asked something we had no resume fact for - not submitted |
+| [INCOMPLETE] FAILED_VALIDATION | 1646 | Form asked something we had no resume fact for - not submitted |
 | [APPLIED] SUBMITTED | 420 | Application sent and confirmed by the company's site |
 | [CAPTCHA] CAPTCHA_BLOCKED | 399 | Form was filled but a captcha needs a human to clear it |
 | [ERROR] ERROR | 261 | Technical failure - not submitted |
@@ -454,7 +454,7 @@
 | Experience | 3 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2024) |
 
-### Companies done: 204 (223 applications out of 1518 attempts)
+### Companies done: 204 (223 applications out of 1519 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1126,7 +1126,7 @@
 - **Niural**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
 - **top.legal**: abled Fullstack Engineer - SDE I/II/III Application submitted! Your application for AI - enabled Fullstack Engineer - SDE I/II/III at top.legal has been submitted successfully. You’ll receive a confi
 
-### Attempts that did not go through (1295)
+### Attempts that did not go through (1296)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2425,6 +2425,7 @@
 | 2026-12-19 14:25:36 | Coface | Software Engineer | Bengaluru, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 31 | Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Description (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/Coface/744000156467709) | after-Coface-744000156467709.png |
 | 2026-12-19 22:42:54 | Aumovio | R&D 1979: Vehicle Application Engineer | Bengaluru Urban, KA, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (Fields marked with * are required. I currently attend Cancel Save; Institution*) | 11 | Upload profile image (photo/image upload - the resume PDF does not belong here), City (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/Aumovio/744000165684399) | after-Aumovio-744000165684399.png |
 | 2026-12-19 22:45:48 | Aumovio | R&D 1979: Vehicle Application Engineer | Bengaluru Urban, KA, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (Fields marked with * are required. I currently attend Cancel Save; Institution*) | 11 | Upload profile image (photo/image upload - the resume PDF does not belong here), City (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/Aumovio/744000165684399) | after-Aumovio-744000165684399.png |
+| 2026-12-19 04:36:50 | Tieto | Junior Software Engineer- 5G RAN- Tieto Tech Consulting ( m/f/d) | Bangalore, , India | [INCOMPLETE] FAILED_VALIDATION | step 2: required questions we have no resume fact or confirmed answer for: What specific technologies or tools are you proficient in?, Years of experience?, The | 11 | Upload profile image (photo/image upload - the resume PDF does not belong here), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), What specific technologies or tools are you proficient in? (could not set), Years of experience? (could not set) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/Tieto2/744000166913671) | missing-Tieto2.png |
 
 ### Companies touched for this candidate
 
@@ -2471,6 +2472,7 @@
 | Ncontracts | ashby | no | 7 | 2 | DONE |
 | Crux | ashby | no | 7 | 0 | not yet |
 | Neural Concept | ashby | no | 7 | 2 | DONE |
+| Tieto | smartrecruiters | no | 7 | 0 | not yet |
 | OpenAI | ashby | no | 6 | 3 | DONE |
 | Quora | ashby | no | 6 | 0 | not yet |
 | Atlys | ashby | no | 6 | 0 | not yet |
@@ -2484,7 +2486,6 @@
 | webAI | ashby | no | 6 | 2 | DONE |
 | Universe | ashby | no | 6 | 0 | not yet |
 | Applied | ashby | no | 6 | 0 | not yet |
-| Tieto | smartrecruiters | no | 6 | 0 | not yet |
 | Syngenta Group | smartrecruiters | no | 6 | 0 | not yet |
 | Stripe | greenhouse | no | 5 | 0 | not yet |
 | Sophos | ashby | no | 5 | 1 | DONE |
@@ -2876,7 +2877,7 @@
 | Experience | 1 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2026) |
 
-### Companies done: 195 (208 applications out of 1285 attempts)
+### Companies done: 195 (208 applications out of 1286 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3506,7 +3507,7 @@
 - **Eneba**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
 - **Speechmatics**: arketing Overview Application Success Thank you for applying. We've received your application and our team will review it carefully. If your experience matches what we're looking for, we'll be in to
 
-### Attempts that did not go through (1077)
+### Attempts that did not go through (1078)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4587,6 +4588,7 @@
 | 2026-12-19 14:32:39 | Coface | Software Engineer | Bengaluru, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 31 | Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Description (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Coface/744000156467709) | after-Coface-744000156467709.png |
 | 2026-12-19 22:41:51 | Aumovio | R&D 1979: Vehicle Application Engineer | Bengaluru Urban, KA, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (Fields marked with * are required. I currently attend Cancel Save; Institution*) | 11 | Upload profile image (photo/image upload - the resume PDF does not belong here), City (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Aumovio/744000165684399) | after-Aumovio-744000165684399.png |
 | 2026-12-19 22:44:49 | Aumovio | R&D 1979: Vehicle Application Engineer | Bengaluru Urban, KA, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (Fields marked with * are required. I currently attend Cancel Save; Institution*) | 11 | Upload profile image (photo/image upload - the resume PDF does not belong here), City (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Aumovio/744000165684399) | after-Aumovio-744000165684399.png |
+| 2026-12-19 04:37:00 | Tieto | Junior Software Engineer- 5G RAN- Tieto Tech Consulting ( m/f/d) | Bangalore, , India | [INCOMPLETE] FAILED_VALIDATION | step 2: required questions we have no resume fact or confirmed answer for: What specific technologies or tools are you proficient in?, Years of experience?, The | 11 | Upload profile image (photo/image upload - the resume PDF does not belong here), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), What specific technologies or tools are you proficient in? (could not set), Years of experience? (could not set) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Tieto2/744000166913671) | missing-Tieto2.png |
 
 ### Companies touched for this candidate
 
@@ -4624,6 +4626,7 @@
 | Horizon3 AI | ashby | no | 7 | 1 | DONE |
 | Reteam | ashby | no | 7 | 1 | DONE |
 | webAI | ashby | no | 7 | 1 | DONE |
+| Tieto | smartrecruiters | no | 7 | 0 | not yet |
 | Stripe | greenhouse | no | 6 | 0 | not yet |
 | Atlys | ashby | no | 6 | 0 | not yet |
 | Plotline | ashby | no | 6 | 0 | not yet |
@@ -4642,7 +4645,6 @@
 | Payabli | ashby | no | 6 | 1 | DONE |
 | Array Behavioral Care | ashby | no | 6 | 0 | not yet |
 | HackerRank | smartrecruiters | no | 6 | 0 | not yet |
-| Tieto | smartrecruiters | no | 6 | 0 | not yet |
 | Syngenta Group | smartrecruiters | no | 6 | 0 | not yet |
 | Turing | greenhouse | no | 5 | 1 | DONE |
 | OpenAI | ashby | yes | 5 | 2 | DONE |
