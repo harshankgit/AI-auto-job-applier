@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-21 03:36:26",
+ "generated_at": "2026-12-21 04:06:31",
  "candidates": {
   "harshank": {
    "submitted": 217,
    "submitted_companies": 198,
-   "failed": 1293,
+   "failed": 1295,
    "reasons": {
-    "needs_answer": 652,
+    "needs_answer": 654,
     "form_rejected": 271,
     "captcha": 191,
     "error": 105,
@@ -2247,6 +2247,41 @@
     }
    ],
    "failures": [
+    {
+     "company": "Avaloq",
+     "title": "Software Engineer (AMS)",
+     "location": "Pune, Maharashtra, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-21 03:52:10",
+     "url": "https://jobs.smartrecruiters.com/Avaloq1/744000164018794",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "question",
+      "In Avaloq we are proud to have colleagues from over 70 different nationalities working with us as Avaloqers. We would love if you would let us know what nationality/nationalities you are by selecting from the list below: (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Avaloq",
+     "title": "Software Developer- PLSQL",
+     "location": "Pune, Maharashtra, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-21 03:46:03",
+     "url": "https://jobs.smartrecruiters.com/Avaloq1/744000165910729",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "question",
+      "In Avaloq we are proud to have colleagues from over 70 different nationalities working with us as Avaloqers. We would love if you would let us know what nationality/nationalities you are by selecting from the list below: (bot could not click/type it)",
+      "Is your current Employer a Partner of Avaloq? Here is the list of our partners: https://www.avaloq.com/en/implementation#implementation-partners (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
     {
      "company": "KODO",
      "title": "web developer",
@@ -8295,44 +8330,16 @@
       "Notice period (bot could not click/type it)"
      ],
      "company_later_succeeded": true
-    },
-    {
-     "company": "Notion",
-     "title": "Forward Deployed Engineer, India",
-     "location": "Hyderabad, India",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-27 13:14:58",
-     "url": "https://jobs.ashbyhq.com/notion/79c18580-c927-456c-9d5f-72efbc6c43cb",
-     "source": "ashby",
-     "score": 56.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "OpenRouter",
-     "title": "Software Engineer, Trust & Safety",
-     "location": "Remote (US)",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 13:14:55",
-     "url": "https://jobs.ashbyhq.com/openrouter/cd5340a1-e787-4916-abb8-a08ab1bb229b",
-     "source": "ashby",
-     "score": 76.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": true
     }
    ],
    "questions": [
     {
      "question": "question",
-     "count": 27,
+     "count": 29,
      "companies": [
+      "Avaloq",
       "LinkedIn",
       "Syngenta Group",
-      "Avaloq",
       "Rodeo FX",
       "Dr Reddy's Laboratories Limited",
       "Endava"
@@ -9719,6 +9726,10 @@
      "count": 14
     },
     {
+     "question": "In Avaloq we are proud to have colleagues from over 70 different nationalities working with us as Avaloqers. We would love if you would let us know what nationality/nationalities you are by selecting from the list below:",
+     "count": 13
+    },
+    {
      "question": "What is your notice period? (We are looking for candidates who can join within 30 days) *",
      "count": 12
     },
@@ -9733,10 +9744,6 @@
     {
      "question": "Have you shipped at least one production mobile app used by real users?",
      "count": 12
-    },
-    {
-     "question": "In Avaloq we are proud to have colleagues from over 70 different nationalities working with us as Avaloqers. We would love if you would let us know what nationality/nationalities you are by selecting from the list below:",
-     "count": 11
     },
     {
      "question": "What is your final bachelor CGPA? Please convert it to the 10-point scale (e.g. 9.2 / 10). If you haven't graduated yet, state your current CGPA.",
@@ -9787,6 +9794,10 @@
      "count": 7
     },
     {
+     "question": "Is your current Employer a Partner of Avaloq? Here is the list of our partners: https://www.avaloq.com/en/implementation#implementation-partners",
+     "count": 6
+    },
+    {
      "question": "What is your desired compensation?",
      "count": 6
     },
@@ -9796,10 +9807,6 @@
     },
     {
      "question": "City*",
-     "count": 5
-    },
-    {
-     "question": "Is your current Employer a Partner of Avaloq? Here is the list of our partners: https://www.avaloq.com/en/implementation#implementation-partners",
      "count": 5
     },
     {
@@ -9867,9 +9874,9 @@
   "divya": {
    "submitted": 203,
    "submitted_companies": 190,
-   "failed": 1074,
+   "failed": 1076,
    "reasons": {
-    "needs_answer": 517,
+    "needs_answer": 519,
     "form_rejected": 210,
     "captcha": 208,
     "error": 71,
@@ -11960,6 +11967,42 @@
     }
    ],
    "failures": [
+    {
+     "company": "Avaloq",
+     "title": "Software Engineer (AMS)",
+     "location": "Pune, Maharashtra, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-21 03:56:10",
+     "url": "https://jobs.smartrecruiters.com/Avaloq1/744000164018794",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "question",
+      "In Avaloq we are proud to have colleagues from over 70 different nationalities working with us as Avaloqers. We would love if you would let us know what nationality/nationalities you are by selecting from the list below: (bot could not click/type it)",
+      "Is your current Employer a Partner of Avaloq? Here is the list of our partners: https://www.avaloq.com/en/implementation#implementation-partners (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Avaloq",
+     "title": "Software Developer- PLSQL",
+     "location": "Pune, Maharashtra, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-21 03:50:05",
+     "url": "https://jobs.smartrecruiters.com/Avaloq1/744000165910729",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "question",
+      "In Avaloq we are proud to have colleagues from over 70 different nationalities working with us as Avaloqers. We would love if you would let us know what nationality/nationalities you are by selecting from the list below: (bot could not click/type it)",
+      "Is your current Employer a Partner of Avaloq? Here is the list of our partners: https://www.avaloq.com/en/implementation#implementation-partners (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
     {
      "company": "Albert-Learning",
      "title": "Web Developer",
@@ -17856,44 +17899,16 @@
      "why": "The site showed a captcha (robot check) that only a human can solve.",
      "blocking": [],
      "company_later_succeeded": false
-    },
-    {
-     "company": "NETGEAR",
-     "title": "  SASE Firewall QA Automation Engineer",
-     "location": "Bengaluru, India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 10:39:52",
-     "url": "https://jobs.ashbyhq.com/netgear/b272ca70-fb78-4db1-87d7-ef5852394544",
-     "source": "ashby",
-     "score": 45.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "NETGEAR",
-     "title": "  SASE Firewall QA Automation Engineer",
-     "location": "Bengaluru, India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-26 10:38:04",
-     "url": "https://jobs.ashbyhq.com/netgear/b272ca70-fb78-4db1-87d7-ef5852394544",
-     "source": "ashby",
-     "score": 45.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": true
     }
    ],
    "questions": [
     {
      "question": "question",
-     "count": 29,
+     "count": 31,
      "companies": [
+      "Avaloq",
       "LinkedIn",
       "Syngenta Group",
-      "Avaloq",
       "Rodeo FX",
       "Dr Reddy's Laboratories Limited",
       "Endava"
@@ -19267,20 +19282,20 @@
    ],
    "form_control_issues": [
     {
+     "question": "In Avaloq we are proud to have colleagues from over 70 different nationalities working with us as Avaloqers. We would love if you would let us know what nationality/nationalities you are by selecting from the list below:",
+     "count": 14
+    },
+    {
+     "question": "Is your current Employer a Partner of Avaloq? Here is the list of our partners: https://www.avaloq.com/en/implementation#implementation-partners",
+     "count": 13
+    },
+    {
      "question": "Have you shipped at least one production mobile app used by real users?",
      "count": 13
     },
     {
-     "question": "In Avaloq we are proud to have colleagues from over 70 different nationalities working with us as Avaloqers. We would love if you would let us know what nationality/nationalities you are by selecting from the list below:",
-     "count": 12
-    },
-    {
      "question": "What is your annual salary expectation for a new opportunity? ✱",
      "count": 12
-    },
-    {
-     "question": "Is your current Employer a Partner of Avaloq? Here is the list of our partners: https://www.avaloq.com/en/implementation#implementation-partners",
-     "count": 11
     },
     {
      "question": "Do you currently have the legal right to work in the country where the job is based?",

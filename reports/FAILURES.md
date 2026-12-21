@@ -1,14 +1,14 @@
 # Why applications failed
 
-_Generated 2026-12-21 03:36:26_
+_Generated 2026-12-21 04:06:31_
 
 ## Harshank
 
-Submitted: **217** (198 companies) | Failed: **1293**
+Submitted: **217** (198 companies) | Failed: **1295**
 
 | Reason | Count |
 |---|---|
-| Needs an answer from you | 652 |
+| Needs an answer from you | 654 |
 | Form rejected | 271 |
 | Captcha | 191 |
 | Page error | 105 |
@@ -18,7 +18,7 @@ Submitted: **217** (198 companies) | Failed: **1293**
 
 ### Questions waiting for your answer
 
-- (27x) question - LinkedIn, Syngenta Group, Avaloq, Rodeo FX
+- (29x) question - Avaloq, LinkedIn, Syngenta Group, Rodeo FX
 - (24x) Phone Number - PAR Technology, Handshake, The Job Sauce, SimSpace Corporation -> answered (saved privately)
 - (22x) Yes - Cin7, Entrata, ValGenesis, Onit, Inc.
 - (20x) What is your current notice period? - ElevenLabs -> answered (saved privately)
@@ -61,11 +61,11 @@ Submitted: **217** (198 companies) | Failed: **1293**
 
 ## Divya
 
-Submitted: **203** (190 companies) | Failed: **1074**
+Submitted: **203** (190 companies) | Failed: **1076**
 
 | Reason | Count |
 |---|---|
-| Needs an answer from you | 517 |
+| Needs an answer from you | 519 |
 | Form rejected | 210 |
 | Captcha | 208 |
 | Page error | 71 |
@@ -75,7 +75,7 @@ Submitted: **203** (190 companies) | Failed: **1074**
 
 ### Questions waiting for your answer
 
-- (29x) question - LinkedIn, Syngenta Group, Avaloq, Rodeo FX
+- (31x) question - Avaloq, LinkedIn, Syngenta Group, Rodeo FX
 - (22x) GitHub Profile - PAR Technology, Constructor, Supabase
 - (21x) Yes - Onit, Inc., Cin7, Entrata, Portcast
 - (20x) Phone - Horizon3 AI, Talkiatry, Ramp, Quora -> answered (saved privately)
