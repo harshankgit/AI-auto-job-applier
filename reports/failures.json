@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-21 05:06:42",
+ "generated_at": "2026-12-21 05:36:47",
  "candidates": {
   "harshank": {
    "submitted": 217,
    "submitted_companies": 198,
-   "failed": 1295,
+   "failed": 1297,
    "reasons": {
-    "needs_answer": 654,
+    "needs_answer": 656,
     "form_rejected": 271,
     "captcha": 191,
     "error": 105,
@@ -2247,6 +2247,42 @@
     }
    ],
    "failures": [
+    {
+     "company": "Tieto",
+     "title": "Software Developer- 5G RAN L2- Tieto Tech Consulting ( m/f/d)",
+     "location": "Bangalore, , India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-21 05:30:53",
+     "url": "https://jobs.smartrecruiters.com/Tieto2/744000164547744",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "What specific technologies or tools are you proficient in? (bot could not click/type it)",
+      "Years of experience? (bot could not click/type it)",
+      "The following question helps us gain statistical insight of the diversity of our applicants. Your answer is fully anonymous and not visible to the hiring team. (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Tieto",
+     "title": "Junior Software Engineer- 5G RAN- Tieto Tech Consulting ( m/f/d)",
+     "location": "Bangalore, , India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-21 05:26:09",
+     "url": "https://jobs.smartrecruiters.com/Tieto2/744000166913671",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "What specific technologies or tools are you proficient in? (bot could not click/type it)",
+      "Years of experience? (bot could not click/type it)",
+      "The following question helps us gain statistical insight of the diversity of our applicants. Your answer is fully anonymous and not visible to the hiring team. (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
     {
      "company": "Avaloq",
      "title": "Software Engineer (AMS)",
@@ -8294,42 +8330,6 @@
      "why": "The page crashed or timed out: no form fields found on the apply page (form on main page)",
      "blocking": [],
      "company_later_succeeded": true
-    },
-    {
-     "company": "Protegrity",
-     "title": "Software Engineer, Big Data (829)",
-     "location": "Navi Mumbai",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 13:15:53",
-     "url": "https://jobs.ashbyhq.com/protegrity/132ede34-6b5d-422d-a45b-df400294aacb",
-     "source": "ashby",
-     "score": 55.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "What color is the sky - Orange",
-      "What color is the sky - Blue",
-      "What color is the sky - White",
-      "What color is the sky - Green",
-      "What color is the sky - Other"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "CUBE",
-     "title": "QA Engineer",
-     "location": "Bangalore",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 13:15:14",
-     "url": "https://jobs.ashbyhq.com/CUBE/d047c79a-f461-4702-a54d-1437ba9b992f",
-     "source": "ashby",
-     "score": 55.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Notice period (bot could not click/type it)"
-     ],
-     "company_later_succeeded": true
     }
    ],
    "questions": [
@@ -9774,24 +9774,24 @@
      "count": 10
     },
     {
+     "question": "What specific technologies or tools are you proficient in?",
+     "count": 9
+    },
+    {
+     "question": "Years of experience?",
+     "count": 9
+    },
+    {
+     "question": "The following question helps us gain statistical insight of the diversity of our applicants. Your answer is fully anonymous and not visible to the hiring team.",
+     "count": 9
+    },
+    {
      "question": "Are you a citizen of India and currently based in India? *",
      "count": 8
     },
     {
      "question": "Location (City)*",
      "count": 8
-    },
-    {
-     "question": "What specific technologies or tools are you proficient in?",
-     "count": 7
-    },
-    {
-     "question": "Years of experience?",
-     "count": 7
-    },
-    {
-     "question": "The following question helps us gain statistical insight of the diversity of our applicants. Your answer is fully anonymous and not visible to the hiring team.",
-     "count": 7
     },
     {
      "question": "Is your current Employer a Partner of Avaloq? Here is the list of our partners: https://www.avaloq.com/en/implementation#implementation-partners",
@@ -9874,9 +9874,9 @@
   "divya": {
    "submitted": 203,
    "submitted_companies": 190,
-   "failed": 1076,
+   "failed": 1078,
    "reasons": {
-    "needs_answer": 519,
+    "needs_answer": 521,
     "form_rejected": 210,
     "captcha": 208,
     "error": 71,
@@ -11967,6 +11967,42 @@
     }
    ],
    "failures": [
+    {
+     "company": "Tieto",
+     "title": "Software Developer- 5G RAN L2- Tieto Tech Consulting ( m/f/d)",
+     "location": "Bangalore, , India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-21 05:26:02",
+     "url": "https://jobs.smartrecruiters.com/Tieto2/744000164547744",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "What specific technologies or tools are you proficient in? (bot could not click/type it)",
+      "Years of experience? (bot could not click/type it)",
+      "The following question helps us gain statistical insight of the diversity of our applicants. Your answer is fully anonymous and not visible to the hiring team. (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Tieto",
+     "title": "Junior Software Engineer- 5G RAN- Tieto Tech Consulting ( m/f/d)",
+     "location": "Bangalore, , India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-21 05:21:33",
+     "url": "https://jobs.smartrecruiters.com/Tieto2/744000166913671",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "What specific technologies or tools are you proficient in? (bot could not click/type it)",
+      "Years of experience? (bot could not click/type it)",
+      "The following question helps us gain statistical insight of the diversity of our applicants. Your answer is fully anonymous and not visible to the hiring team. (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
     {
      "company": "Avaloq",
      "title": "Software Engineer (AMS)",
@@ -17871,34 +17907,6 @@
      "why": "The site showed a captcha (robot check) that only a human can solve.",
      "blocking": [],
      "company_later_succeeded": false
-    },
-    {
-     "company": "Warner Music Group",
-     "title": "Software Engineer  - .NET Core Backend",
-     "location": "Bangalore",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-26 10:40:50",
-     "url": "https://jobs.lever.co/wmg/9ddb5708-7ae8-4fbe-9179-331b1998a30e",
-     "source": "lever",
-     "score": 55.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Warner Music Group",
-     "title": "Software Engineer",
-     "location": "Bangalore",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-26 10:40:02",
-     "url": "https://jobs.lever.co/wmg/23de721a-6770-4f63-8287-6b45c1719415",
-     "source": "lever",
-     "score": 55.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
@@ -19322,6 +19330,18 @@
      "count": 10
     },
     {
+     "question": "What specific technologies or tools are you proficient in?",
+     "count": 9
+    },
+    {
+     "question": "Years of experience?",
+     "count": 9
+    },
+    {
+     "question": "The following question helps us gain statistical insight of the diversity of our applicants. Your answer is fully anonymous and not visible to the hiring team.",
+     "count": 9
+    },
+    {
      "question": "City*",
      "count": 9
     },
@@ -19332,18 +19352,6 @@
     {
      "question": "Postal code / zip code*",
      "count": 8
-    },
-    {
-     "question": "What specific technologies or tools are you proficient in?",
-     "count": 7
-    },
-    {
-     "question": "Years of experience?",
-     "count": 7
-    },
-    {
-     "question": "The following question helps us gain statistical insight of the diversity of our applicants. Your answer is fully anonymous and not visible to the hiring team.",
-     "count": 7
     },
     {
      "question": "Are you currently serving your notice?",
