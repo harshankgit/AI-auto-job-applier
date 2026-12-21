@@ -1,10 +1,10 @@
 # AI Job Application Report
 
-**Report updated (UTC):** 2026-12-21 03:06:24
-**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-20 20:08:25
+**Report updated (UTC):** 2026-12-21 03:36:26
+**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-21 03:19:26
 **Companies applied to (all candidates):** 399
 **Applications submitted (page-confirmed):** 420
-**Total attempts logged:** 2810
+**Total attempts logged:** 2818
 
 > Only applications the job site itself confirmed are counted as done.
 > Every form value came from the candidate's own resume or their
@@ -14,8 +14,8 @@
 
 | Candidate | Companies done | Applications submitted | Total attempts | Not gone through | Dry runs |
 | --- | --- | --- | --- | --- | --- |
-| **Harshank Kanungo** | **204** | 217 | 1522 | 1289 | 10 |
-| **Divya Kanungo** | **195** | 203 | 1288 | 1070 | 10 |
+| **Harshank Kanungo** | **204** | 217 | 1526 | 1293 | 10 |
+| **Divya Kanungo** | **195** | 203 | 1292 | 1074 | 10 |
 
 ## Every company applied to - full details
 
@@ -428,7 +428,7 @@
 | [INCOMPLETE] FAILED_VALIDATION | 1651 | Form asked something we had no resume fact for - not submitted |
 | [APPLIED] SUBMITTED | 420 | Application sent and confirmed by the company's site |
 | [CAPTCHA] CAPTCHA_BLOCKED | 399 | Form was filled but a captcha needs a human to clear it |
-| [ERROR] ERROR | 261 | Technical failure - not submitted |
+| [ERROR] ERROR | 269 | Technical failure - not submitted |
 | [CLOSED] CLOSED | 46 | Posting was closed by the time we opened it |
 | [DRY RUN] SKIPPED | 20 | Dry run - filled but deliberately not submitted |
 | [DUPLICATE] ALREADY_APPLIED | 11 | Company site says this candidate already applied |
@@ -454,7 +454,7 @@
 | Experience | 3 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2024) |
 
-### Companies done: 204 (223 applications out of 1522 attempts)
+### Companies done: 204 (223 applications out of 1526 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1126,7 +1126,7 @@
 - **Niural**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
 - **top.legal**: abled Fullstack Engineer - SDE I/II/III Application submitted! Your application for AI - enabled Fullstack Engineer - SDE I/II/III at top.legal has been submitted successfully. You’ll receive a confi
 
-### Attempts that did not go through (1299)
+### Attempts that did not go through (1303)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2429,6 +2429,10 @@
 | 2026-12-20 17:48:57 | CRUX | Full Stack Developer | Chennai, Tamil Nadu, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (Fields marked with * are required. I currently attend Cancel Save; Institution*) | 10 | Upload profile image (photo/image upload - the resume PDF does not belong here), City (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/CRUX1/744000163388419) | after-CRUX1-744000163388419.png |
 | 2026-12-20 20:03:17 | SAP IT Business Systeme | AI Platform Engineering Expert- 12+ years | Bangalore, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 34 | Upload profile image (photo/image upload - the resume PDF does not belong here), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Description (optional free-text question with no grounded answer - left blank), question (brain: no question text to reason about) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165226128) | after-SAPITBusinessSysteme-744000165226128.png |
 | 2026-12-20 20:08:25 | SAP IT Business Systeme | AI Platform Engineering Specialist- 3- 6 yrs. | Bangalore, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 33 | Upload profile image (photo/image upload - the resume PDF does not belong here), City* (could not set), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Description (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165223584) | after-SAPITBusinessSysteme-744000165223584.png |
+| 2026-12-21 03:19:02 | Albert-Learning | Full stack web developer | Mumbai, MH, India (Remote) | [ERROR] ERROR | form filled but no submit button found | 9 | Upload profile image (photo/image upload - the resume PDF does not belong here), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/Albert-Learning/743999822920145) | filled-Albert-Learning-743999822920145.png |
+| 2026-12-21 03:19:03 | KODO | web developer | Hyderabad, Telangana, India | [ERROR] ERROR | form filled but no submit button found | 9 | Upload profile image (photo/image upload - the resume PDF does not belong here), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/Kodo/743999677117049) | filled-Kodo-743999677117049.png |
+| 2026-12-21 03:19:21 | Albert-Learning | Web Developer | Mumbai, MH, India | [ERROR] ERROR | form filled but no submit button found | 9 | Upload profile image (photo/image upload - the resume PDF does not belong here), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/Albert-Learning/112642870) | filled-Albert-Learning-112642870.png |
+| 2026-12-21 03:19:26 | KODO | web developer | Hyderabad, Telangana, India | [ERROR] ERROR | form filled but no submit button found | 9 | Upload profile image (photo/image upload - the resume PDF does not belong here), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/Kodo/743999677117049) | filled-Kodo-743999677117049.png |
 
 ### Companies touched for this candidate
 
@@ -2717,6 +2721,8 @@
 | Chabez Tech | smartrecruiters | no | 2 | 0 | not yet |
 | Dr Reddy's Laboratories Limited | smartrecruiters | no | 2 | 0 | not yet |
 | Rodeo FX | smartrecruiters | no | 2 | 0 | not yet |
+| Albert-Learning | smartrecruiters | no | 2 | 0 | not yet |
+| KODO | smartrecruiters | no | 2 | 0 | not yet |
 | LangChain | ashby | no | 1 | 1 | DONE |
 | Baseten | ashby | no | 1 | 0 | not yet |
 | Mercury | greenhouse | no | 1 | 0 | not yet |
@@ -2880,7 +2886,7 @@
 | Experience | 1 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2026) |
 
-### Companies done: 195 (208 applications out of 1288 attempts)
+### Companies done: 195 (208 applications out of 1292 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3510,7 +3516,7 @@
 - **Eneba**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
 - **Speechmatics**: arketing Overview Application Success Thank you for applying. We've received your application and our team will review it carefully. If your experience matches what we're looking for, we'll be in to
 
-### Attempts that did not go through (1080)
+### Attempts that did not go through (1084)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4594,6 +4600,10 @@
 | 2026-12-19 04:37:00 | Tieto | Junior Software Engineer- 5G RAN- Tieto Tech Consulting ( m/f/d) | Bangalore, , India | [INCOMPLETE] FAILED_VALIDATION | step 2: required questions we have no resume fact or confirmed answer for: What specific technologies or tools are you proficient in?, Years of experience?, The | 11 | Upload profile image (photo/image upload - the resume PDF does not belong here), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), What specific technologies or tools are you proficient in? (could not set), Years of experience? (could not set) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Tieto2/744000166913671) | missing-Tieto2.png |
 | 2026-12-20 17:56:24 | SAP IT Business Systeme | AI Platform Engineering Expert- 12+ years | Bangalore, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 33 | Upload profile image (photo/image upload - the resume PDF does not belong here), City* (could not set), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Description (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165226128) | after-SAPITBusinessSysteme-744000165226128.png |
 | 2026-12-20 18:01:29 | SAP IT Business Systeme | Platform Engineering Specialist | Bangalore, , India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 34 | Upload profile image (photo/image upload - the resume PDF does not belong here), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Description (optional free-text question with no grounded answer - left blank), question (brain: no question text to reason about) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000167631009) | after-SAPITBusinessSysteme-744000167631009.png |
+| 2026-12-21 03:10:43 | KODO | web developer | Hyderabad, Telangana, India | [ERROR] ERROR | form filled but no submit button found | 9 | Upload profile image (photo/image upload - the resume PDF does not belong here), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Kodo/743999677117049) | filled-Kodo-743999677117049.png |
+| 2026-12-21 03:11:02 | KODO | web developer | Hyderabad, Telangana, India | [ERROR] ERROR | form filled but no submit button found | 9 | Upload profile image (photo/image upload - the resume PDF does not belong here), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Kodo/743999677117049) | filled-Kodo-743999677117049.png |
+| 2026-12-21 03:19:02 | Albert-Learning | Full stack web developer | Mumbai, MH, India (Remote) | [ERROR] ERROR | form filled but no submit button found | 9 | Upload profile image (photo/image upload - the resume PDF does not belong here), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Albert-Learning/743999822920145) | filled-Albert-Learning-743999822920145.png |
+| 2026-12-21 03:19:20 | Albert-Learning | Web Developer | Mumbai, MH, India | [ERROR] ERROR | form filled but no submit button found | 9 | Upload profile image (photo/image upload - the resume PDF does not belong here), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Albert-Learning/112642870) | filled-Albert-Learning-112642870.png |
 
 ### Companies touched for this candidate
 
@@ -4858,6 +4868,8 @@
 | Chabez Tech | smartrecruiters | no | 2 | 0 | not yet |
 | Dr Reddy's Laboratories Limited | smartrecruiters | no | 2 | 0 | not yet |
 | Rodeo FX | smartrecruiters | no | 2 | 0 | not yet |
+| KODO | smartrecruiters | no | 2 | 0 | not yet |
+| Albert-Learning | smartrecruiters | no | 2 | 0 | not yet |
 | Baseten | ashby | yes | 1 | 1 | DONE |
 | Planetscale | greenhouse | no | 1 | 0 | not yet |
 | Adyen | greenhouse | no | 1 | 1 | DONE |
