@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-21 13:40:27",
+ "generated_at": "2026-12-21 14:10:24",
  "candidates": {
   "harshank": {
    "submitted": 217,
    "submitted_companies": 198,
-   "failed": 1298,
+   "failed": 1299,
    "reasons": {
-    "needs_answer": 656,
+    "needs_answer": 657,
     "form_rejected": 272,
     "captcha": 191,
     "error": 105,
@@ -2247,6 +2247,26 @@
     }
    ],
    "failures": [
+    {
+     "company": "SignalFire",
+     "title": "Forward Deployed Engineer (FDE) - VC Backed Startups",
+     "location": "Remote - No Preference",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-21 13:54:05",
+     "url": "https://jobs.ashbyhq.com/SignalFire/ecfd70ab-44a8-4e78-a7ae-5a4efe187e4d",
+     "source": "ashby",
+     "score": 62.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "Which industries are you interested in? - Consumer",
+      "Which industries are you interested in? - Cyber",
+      "Which industries are you interested in? - Enterprise SaaS",
+      "Which industries are you interested in? - FinTech",
+      "Which industries are you interested in? - Health and PharmaTech"
+     ],
+     "company_later_succeeded": false
+    },
     {
      "company": "CRUX",
      "title": "Full Stack Developer",
@@ -8316,20 +8336,6 @@
      "why": "The form refused the submission because a required field was still empty.",
      "blocking": [],
      "company_later_succeeded": false
-    },
-    {
-     "company": "Spellbook",
-     "title": "Product Engineer",
-     "location": "Remote - Ontario",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 13:16:32",
-     "url": "https://jobs.ashbyhq.com/spellbook.com/381788d0-507c-4232-b9ca-8c5b39070276",
-     "source": "ashby",
-     "score": 81.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
@@ -8389,7 +8395,7 @@
     },
     {
      "question": "Which industries are you interested in? - Consumer",
-     "count": 18,
+     "count": 19,
      "companies": [
       "SignalFire"
      ],
@@ -8398,7 +8404,7 @@
     },
     {
      "question": "Which industries are you interested in? - Cyber",
-     "count": 18,
+     "count": 19,
      "companies": [
       "SignalFire"
      ],
@@ -8407,7 +8413,7 @@
     },
     {
      "question": "Which industries are you interested in? - Enterprise SaaS",
-     "count": 18,
+     "count": 19,
      "companies": [
       "SignalFire"
      ],
@@ -8416,7 +8422,7 @@
     },
     {
      "question": "Which industries are you interested in? - FinTech",
-     "count": 16,
+     "count": 17,
      "companies": [
       "SignalFire"
      ],
@@ -8425,7 +8431,7 @@
     },
     {
      "question": "Which industries are you interested in? - Health and PharmaTech",
-     "count": 16,
+     "count": 17,
      "companies": [
       "SignalFire"
      ],
