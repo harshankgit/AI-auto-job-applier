@@ -1,14 +1,14 @@
 # Why applications failed
 
-_Generated 2026-12-21 14:40:39_
+_Generated 2026-12-21 15:10:40_
 
 ## Harshank
 
-Submitted: **217** (198 companies) | Failed: **1299**
+Submitted: **218** (199 companies) | Failed: **1300**
 
 | Reason | Count |
 |---|---|
-| Needs an answer from you | 657 |
+| Needs an answer from you | 658 |
 | Form rejected | 272 |
 | Captcha | 191 |
 | Page error | 105 |
@@ -22,11 +22,11 @@ Submitted: **217** (198 companies) | Failed: **1299**
 - (24x) Phone Number - PAR Technology, Handshake, The Job Sauce, SimSpace Corporation -> answered (saved privately)
 - (22x) Yes - Cin7, Entrata, ValGenesis, Onit, Inc.
 - (20x) What is your current notice period? - ElevenLabs -> answered (saved privately)
-- (19x) Which industries are you interested in? - Consumer - SignalFire
-- (19x) Which industries are you interested in? - Cyber - SignalFire
-- (19x) Which industries are you interested in? - Enterprise SaaS - SignalFire
-- (17x) Which industries are you interested in? - FinTech - SignalFire
-- (17x) Which industries are you interested in? - Health and PharmaTech - SignalFire
+- (20x) Which industries are you interested in? - Consumer - SignalFire
+- (20x) Which industries are you interested in? - Cyber - SignalFire
+- (20x) Which industries are you interested in? - Enterprise SaaS - SignalFire
+- (18x) Which industries are you interested in? - FinTech - SignalFire
+- (18x) Which industries are you interested in? - Health and PharmaTech - SignalFire
 - (15x) Phone - Horizon3 AI, Talkiatry, Ramp, Quora -> answered (saved privately)
 - (14x) What is your notice period? - SurveyMonkey -> answered (saved privately)
 - (12x) Contact Phone Number - NETGEAR -> answered (saved privately)
@@ -61,12 +61,12 @@ Submitted: **217** (198 companies) | Failed: **1299**
 
 ## Divya
 
-Submitted: **203** (190 companies) | Failed: **1078**
+Submitted: **203** (190 companies) | Failed: **1079**
 
 | Reason | Count |
 |---|---|
 | Needs an answer from you | 521 |
-| Form rejected | 210 |
+| Form rejected | 211 |
 | Captcha | 208 |
 | Page error | 71 |
 | No confirmation / OTP | 44 |

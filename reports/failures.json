@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-21 14:40:39",
+ "generated_at": "2026-12-21 15:10:40",
  "candidates": {
   "harshank": {
-   "submitted": 217,
-   "submitted_companies": 198,
-   "failed": 1299,
+   "submitted": 218,
+   "submitted_companies": 199,
+   "failed": 1300,
    "reasons": {
-    "needs_answer": 657,
+    "needs_answer": 658,
     "form_rejected": 272,
     "captcha": 191,
     "error": 105,
@@ -15,6 +15,16 @@
     "other": 1
    },
    "successes": [
+    {
+     "company": "Lovable",
+     "title": "Technical Support Engineer (APAC)",
+     "location": "Remote",
+     "status": "SUBMITTED",
+     "applied_at": "2026-12-21 14:45:14",
+     "url": "https://jobs.ashbyhq.com/lovable/38ca4208-27ff-487e-b98e-6c8f7ed71cf6",
+     "source": "ashby",
+     "score": 55.0
+    },
     {
      "company": "top.legal",
      "title": "AI - enabled Fullstack Engineer - SDE I/II/III",
@@ -2247,6 +2257,26 @@
     }
    ],
    "failures": [
+    {
+     "company": "SignalFire",
+     "title": "Forward Deployed Engineer (FDE) - VC Backed Startups",
+     "location": "Remote - No Preference",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-21 15:05:36",
+     "url": "https://jobs.ashbyhq.com/SignalFire/ecfd70ab-44a8-4e78-a7ae-5a4efe187e4d",
+     "source": "ashby",
+     "score": 62.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "Which industries are you interested in? - Consumer",
+      "Which industries are you interested in? - Cyber",
+      "Which industries are you interested in? - Enterprise SaaS",
+      "Which industries are you interested in? - FinTech",
+      "Which industries are you interested in? - Health and PharmaTech"
+     ],
+     "company_later_succeeded": false
+    },
     {
      "company": "SignalFire",
      "title": "Forward Deployed Engineer (FDE) - VC Backed Startups",
@@ -8322,20 +8352,6 @@
      "why": "The form refused the submission because a required field was still empty.",
      "blocking": [],
      "company_later_succeeded": false
-    },
-    {
-     "company": "Quora",
-     "title": "Full Stack Software Engineer, New Grad - Quora (Remote)",
-     "location": "Remote - Multiple Locations",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 13:17:02",
-     "url": "https://jobs.ashbyhq.com/quora/5494e6a1-a973-46af-b9f3-57208eb91b52",
-     "source": "ashby",
-     "score": 66.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
@@ -8395,7 +8411,7 @@
     },
     {
      "question": "Which industries are you interested in? - Consumer",
-     "count": 19,
+     "count": 20,
      "companies": [
       "SignalFire"
      ],
@@ -8404,7 +8420,7 @@
     },
     {
      "question": "Which industries are you interested in? - Cyber",
-     "count": 19,
+     "count": 20,
      "companies": [
       "SignalFire"
      ],
@@ -8413,7 +8429,7 @@
     },
     {
      "question": "Which industries are you interested in? - Enterprise SaaS",
-     "count": 19,
+     "count": 20,
      "companies": [
       "SignalFire"
      ],
@@ -8422,7 +8438,7 @@
     },
     {
      "question": "Which industries are you interested in? - FinTech",
-     "count": 17,
+     "count": 18,
      "companies": [
       "SignalFire"
      ],
@@ -8431,7 +8447,7 @@
     },
     {
      "question": "Which industries are you interested in? - Health and PharmaTech",
-     "count": 17,
+     "count": 18,
      "companies": [
       "SignalFire"
      ],
@@ -9880,10 +9896,10 @@
   "divya": {
    "submitted": 203,
    "submitted_companies": 190,
-   "failed": 1078,
+   "failed": 1079,
    "reasons": {
     "needs_answer": 521,
-    "form_rejected": 210,
+    "form_rejected": 211,
     "captcha": 208,
     "error": 71,
     "unconfirmed": 44,
@@ -11973,6 +11989,20 @@
     }
    ],
    "failures": [
+    {
+     "company": "Medfar",
+     "title": "Software Engineer",
+     "location": "Visakhapatnam, Andhra Pradesh, India (Remote)",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-21 14:58:14",
+     "url": "https://jobs.smartrecruiters.com/MEDFAR/744000157988585",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Tieto",
      "title": "Software Developer- 5G RAN L2- Tieto Tech Consulting ( m/f/d)",
@@ -17895,20 +17925,6 @@
      "url": "https://jobs.lever.co/kobie/c1563397-e50b-4e33-acec-d2f528722ae8",
      "source": "lever",
      "score": 55.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "ShyftLabs",
-     "title": "Amazon Connect Fullstack Developer",
-     "location": "Noida, Uttar Pradesh",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-26 10:40:56",
-     "url": "https://jobs.lever.co/shyftlabs/f036b8ee-8e4b-4e3a-90d5-7d71683acd04",
-     "source": "lever",
-     "score": 60.0,
      "category": "captcha",
      "why": "The site showed a captcha (robot check) that only a human can solve.",
      "blocking": [],

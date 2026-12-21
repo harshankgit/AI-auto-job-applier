@@ -1,10 +1,10 @@
 # AI Job Application Report
 
-**Report updated (UTC):** 2026-12-21 14:40:39
-**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-21 13:54:05
-**Companies applied to (all candidates):** 399
-**Applications submitted (page-confirmed):** 420
-**Total attempts logged:** 2828
+**Report updated (UTC):** 2026-12-21 15:10:39
+**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-21 15:05:36
+**Companies applied to (all candidates):** 400
+**Applications submitted (page-confirmed):** 421
+**Total attempts logged:** 2831
 
 > Only applications the job site itself confirmed are counted as done.
 > Every form value came from the candidate's own resume or their
@@ -14,8 +14,8 @@
 
 | Candidate | Companies done | Applications submitted | Total attempts | Not gone through | Dry runs |
 | --- | --- | --- | --- | --- | --- |
-| **Harshank Kanungo** | **204** | 217 | 1532 | 1299 | 10 |
-| **Divya Kanungo** | **195** | 203 | 1296 | 1078 | 10 |
+| **Harshank Kanungo** | **205** | 218 | 1534 | 1300 | 10 |
+| **Divya Kanungo** | **195** | 203 | 1297 | 1079 | 10 |
 
 ## Every company applied to - full details
 
@@ -420,13 +420,14 @@
 | 397 | Divya Kanungo | **Speechmatics** | Software Engineer | Belgrade | AI company | 2026-12-15 06:12:01 | divyakanungo008@gmail.com | +91 9109625701 | Gurugram, Haryana, India | https://linkedin.com/in/divya-kanungo-29b407339 | - | `divya-speechmatics-a5051da8-8367-4579-aa3f-4db8ee3dea87.pdf` (attached) | 9 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/speechmatics/a5051da8-8367-4579-aa3f-4db8ee3dea87/application) |
 | 398 | Harshank Kanungo | **Niural** | Software Engineer - Applied AI | Niural Nepal | Tech | 2026-12-15 06:13:07 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `harshank-niural-4ca76614-7865-43b7-a9dc-8f5aa4c63771.pdf` (attached) | 5 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/Niural/4ca76614-7865-43b7-a9dc-8f5aa4c63771/application) |
 | 399 | Harshank Kanungo | **top.legal** | AI - enabled Fullstack Engineer - SDE I/II/III | Pune, MH, India | Tech | 2026-12-17 06:55:00 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `harshank-top-legal-744000167420659.pdf` (attached) | 23 | [APPLIED] SUBMITTED | [open](https://jobs.smartrecruiters.com/toplegal/744000167420659) |
+| 400 | Harshank Kanungo | **Lovable** | Technical Support Engineer (APAC) | Remote | AI company | 2026-12-21 14:45:14 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `harshank-lovable-38ca4208-27ff-487e-b98e-6c8f7ed71cf6.pdf` (attached) | 16 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/lovable/38ca4208-27ff-487e-b98e-6c8f7ed71cf6/application) |
 
 ## Outcome summary (all runs)
 
 | Outcome | Count | Meaning |
 | --- | --- | --- |
-| [INCOMPLETE] FAILED_VALIDATION | 1661 | Form asked something we had no resume fact for - not submitted |
-| [APPLIED] SUBMITTED | 420 | Application sent and confirmed by the company's site |
+| [INCOMPLETE] FAILED_VALIDATION | 1663 | Form asked something we had no resume fact for - not submitted |
+| [APPLIED] SUBMITTED | 421 | Application sent and confirmed by the company's site |
 | [CAPTCHA] CAPTCHA_BLOCKED | 399 | Form was filled but a captcha needs a human to clear it |
 | [ERROR] ERROR | 269 | Technical failure - not submitted |
 | [CLOSED] CLOSED | 46 | Posting was closed by the time we opened it |
@@ -436,7 +437,7 @@
 
 ---
 
-## Harshank Kanungo - 204 companies done
+## Harshank Kanungo - 205 companies done
 
 ### Contact details used on every form
 
@@ -454,7 +455,7 @@
 | Experience | 3 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2024) |
 
-### Companies done: 204 (223 applications out of 1532 attempts)
+### Companies done: 205 (224 applications out of 1534 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -681,6 +682,7 @@
 | 221 | 2026-12-10 05:44:37 | **IFS** | Forward Deployed AI Engineer - IFS Loops | Pune, Maharashtra, India | smartrecruiters | Tech | 44 | attached | 31 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.smartrecruiters.com/IFS1/744000149824979) |
 | 222 | 2026-12-15 06:13:07 | **Niural** | Software Engineer - Applied AI | Niural Nepal | ashby | Tech | 79 | attached | 5 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.ashbyhq.com/Niural/4ca76614-7865-43b7-a9dc-8f5aa4c63771/application) |
 | 223 | 2026-12-17 06:55:00 | **top.legal** | AI - enabled Fullstack Engineer - SDE I/II/III | Pune, MH, India | smartrecruiters | Tech | 63 | attached | 23 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.smartrecruiters.com/toplegal/744000167420659) |
+| 224 | 2026-12-21 14:45:14 | **Lovable** | Technical Support Engineer (APAC) | Remote | ashby | AI company | 55 | attached | 16 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.ashbyhq.com/lovable/38ca4208-27ff-487e-b98e-6c8f7ed71cf6/application) |
 
 #### Why each of those jobs was chosen
 
@@ -907,6 +909,7 @@
 221. **IFS - Forward Deployed AI Engineer - IFS Loops** (score 44): adjacent role 'forward deployed'; AI role keyword 'ai'; India location (Pune, Maharashtra, India)
 222. **Niural - Software Engineer - Applied AI** (score 79): core role match 'software engineer'; 5 resume skills in posting (authentication, git, next.js, react, typescript); AI role keyword 'ai'; onsite abroad - would need relocation/visa (Niural Nepal)
 223. **top.legal - AI - enabled Fullstack Engineer - SDE I/II/III** (score 63): core role match 'fullstack'; seniority suits candidate ('ii'); AI role keyword 'ai'; India location (Pune, MH, India)
+224. **Lovable - Technical Support Engineer (APAC)** (score 55): adjacent role 'technical support engineer'; 2 resume skills in posting (authentication, supabase); AI company; remote, no country restriction stated (Remote)
 
 #### Confirmation text shown by the company site
 
@@ -1125,8 +1128,9 @@
 - **IFS**: orward Deployed AI Engineer - IFS Loops Application submitted! Your application for Forward Deployed AI Engineer - IFS Loops at IFS has been submitted successfully. You’ll receive a confirmation emai
 - **Niural**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
 - **top.legal**: abled Fullstack Engineer - SDE I/II/III Application submitted! Your application for AI - enabled Fullstack Engineer - SDE I/II/III at top.legal has been submitted successfully. You’ll receive a confi
+- **Lovable**: perience Overview Application Success Thank you for your interest in joining Lovable! Your application was received and we'll contact you if there are next steps. Powered by Privacy PolicySecurit
 
-### Attempts that did not go through (1309)
+### Attempts that did not go through (1310)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2439,6 +2443,7 @@
 | 2026-12-21 05:30:53 | Tieto | Software Developer- 5G RAN L2- Tieto Tech Consulting ( m/f/d) | Bangalore, , India | [INCOMPLETE] FAILED_VALIDATION | step 2: required questions we have no resume fact or confirmed answer for: What specific technologies or tools are you proficient in?, Years of experience?, The | 11 | Upload profile image (photo/image upload - the resume PDF does not belong here), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), What specific technologies or tools are you proficient in? (could not set), Years of experience? (could not set) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/Tieto2/744000164547744) | missing-Tieto2.png |
 | 2026-12-21 06:24:04 | CRUX | Full Stack Developer | Chennai, Tamil Nadu, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (Fields marked with * are required. I currently attend Cancel Save; Institution*) | 10 | Upload profile image (photo/image upload - the resume PDF does not belong here), City (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/CRUX1/744000163388419) | after-CRUX1-744000163388419.png |
 | 2026-12-21 13:54:05 | SignalFire | Forward Deployed Engineer (FDE) - VC Backed Startups | Remote - No Preference | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: Which industries are you interested in? - Consumer, Which industries are you interested in? - | 14 | Which industries are you interested in? - Consumer (brain: no resume fact or job fact grounds this question), Which industries are you interested in? - Cyber (brain: no resume fact or job fact grounds this question), Which industries are you interested in? - Enterprise SaaS (brain: no resume fact or job fact grounds this question), Which industries are you interested in? - FinTech (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/SignalFire/ecfd70ab-44a8-4e78-a7ae-5a4efe187e4d/application) | missing-signalfire.png |
+| 2026-12-21 15:05:36 | SignalFire | Forward Deployed Engineer (FDE) - VC Backed Startups | Remote - No Preference | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: Which industries are you interested in? - Consumer, Which industries are you interested in? - | 14 | Which industries are you interested in? - Consumer (brain: no resume fact or job fact grounds this question), Which industries are you interested in? - Cyber (brain: no resume fact or job fact grounds this question), Which industries are you interested in? - Enterprise SaaS (brain: no resume fact or job fact grounds this question), Which industries are you interested in? - FinTech (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/SignalFire/ecfd70ab-44a8-4e78-a7ae-5a4efe187e4d/application) | missing-signalfire.png |
 
 ### Companies touched for this candidate
 
@@ -2452,8 +2457,8 @@
 | ShyftLabs | lever | no | 22 | 0 | not yet |
 | SAP IT Business Systeme | smartrecruiters | no | 22 | 0 | not yet |
 | Bjak | ashby | no | 21 | 0 | not yet |
+| SignalFire | ashby | no | 20 | 0 | not yet |
 | NielsenIQ | smartrecruiters | no | 20 | 0 | not yet |
-| SignalFire | ashby | no | 19 | 0 | not yet |
 | Sutherland | smartrecruiters | no | 19 | 0 | not yet |
 | Informa Group Plc. | smartrecruiters | no | 18 | 0 | not yet |
 | Secfix | ashby | no | 17 | 0 | not yet |
@@ -2871,6 +2876,7 @@
 | Kafene | ashby | no | 1 | 0 | not yet |
 | Niural | ashby | no | 1 | 1 | DONE |
 | top.legal | smartrecruiters | no | 1 | 1 | DONE |
+| Lovable | ashby | yes | 1 | 1 | DONE |
 
 ---
 
@@ -2892,7 +2898,7 @@
 | Experience | 1 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2026) |
 
-### Companies done: 195 (208 applications out of 1296 attempts)
+### Companies done: 195 (208 applications out of 1297 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3522,7 +3528,7 @@
 - **Eneba**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
 - **Speechmatics**: arketing Overview Application Success Thank you for applying. We've received your application and our team will review it carefully. If your experience matches what we're looking for, we'll be in to
 
-### Attempts that did not go through (1088)
+### Attempts that did not go through (1089)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4614,6 +4620,7 @@
 | 2026-12-21 03:56:10 | Avaloq | Software Engineer (AMS) | Pune, Maharashtra, India | [INCOMPLETE] FAILED_VALIDATION | step 3: required questions we have no resume fact or confirmed answer for: In Avaloq we are proud to have colleagues from over 70 different nationalities workin | 30 | Upload profile image (photo/image upload - the resume PDF does not belong here), City* (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Avaloq1/744000164018794) | missing-Avaloq1.png |
 | 2026-12-21 05:21:33 | Tieto | Junior Software Engineer- 5G RAN- Tieto Tech Consulting ( m/f/d) | Bangalore, , India | [INCOMPLETE] FAILED_VALIDATION | step 2: required questions we have no resume fact or confirmed answer for: What specific technologies or tools are you proficient in?, Years of experience?, The | 11 | Upload profile image (photo/image upload - the resume PDF does not belong here), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), What specific technologies or tools are you proficient in? (could not set), Years of experience? (could not set) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Tieto2/744000166913671) | missing-Tieto2.png |
 | 2026-12-21 05:26:02 | Tieto | Software Developer- 5G RAN L2- Tieto Tech Consulting ( m/f/d) | Bangalore, , India | [INCOMPLETE] FAILED_VALIDATION | step 2: required questions we have no resume fact or confirmed answer for: What specific technologies or tools are you proficient in?, Years of experience?, The | 11 | Upload profile image (photo/image upload - the resume PDF does not belong here), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), What specific technologies or tools are you proficient in? (could not set), Years of experience? (could not set) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Tieto2/744000164547744) | missing-Tieto2.png |
+| 2026-12-21 14:58:14 | Medfar | Software Engineer | Visakhapatnam, Andhra Pradesh, India (Remote) | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 16 | Upload profile image (photo/image upload - the resume PDF does not belong here), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/MEDFAR/744000157988585) | after-MEDFAR-744000157988585.png |
 
 ### Companies touched for this candidate
 
@@ -4635,8 +4642,8 @@
 | LinkedIn | smartrecruiters | no | 15 | 0 | not yet |
 | ION Group | lever | no | 14 | 0 | not yet |
 | Perforce | lever | no | 13 | 0 | not yet |
+| Medfar | smartrecruiters | no | 13 | 0 | not yet |
 | Rox Data Corp | ashby | no | 12 | 1 | DONE |
-| Medfar | smartrecruiters | no | 12 | 0 | not yet |
 | Coface | smartrecruiters | no | 12 | 0 | not yet |
 | Endava | smartrecruiters | no | 11 | 0 | not yet |
 | Mercor | ashby | yes | 10 | 2 | DONE |
