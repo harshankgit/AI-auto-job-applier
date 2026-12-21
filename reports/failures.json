@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21 15:40:55",
+ "generated_at": "2026-12-21 16:10:55",
  "candidates": {
   "harshank": {
    "submitted": 218,
@@ -9896,10 +9896,10 @@
   "divya": {
    "submitted": 203,
    "submitted_companies": 190,
-   "failed": 1079,
+   "failed": 1080,
    "reasons": {
     "needs_answer": 521,
-    "form_rejected": 211,
+    "form_rejected": 212,
     "captcha": 208,
     "error": 71,
     "unconfirmed": 44,
@@ -11989,6 +11989,20 @@
     }
    ],
    "failures": [
+    {
+     "company": "Medfar",
+     "title": "Software Engineer",
+     "location": "Visakhapatnam, Andhra Pradesh, India (Remote)",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-21 15:41:12",
+     "url": "https://jobs.smartrecruiters.com/MEDFAR/744000157988585",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Medfar",
      "title": "Software Engineer",
@@ -17915,20 +17929,6 @@
      "why": "The form refused the submission because a required field was still empty.",
      "blocking": [],
      "company_later_succeeded": true
-    },
-    {
-     "company": "Kobie",
-     "title": "Software Engineer",
-     "location": "Bengaluru, Karnataka",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-26 10:41:52",
-     "url": "https://jobs.lever.co/kobie/c1563397-e50b-4e33-acec-d2f528722ae8",
-     "source": "lever",
-     "score": 55.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
