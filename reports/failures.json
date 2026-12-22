@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-22 14:24:58",
+ "generated_at": "2026-12-22 14:55:05",
  "candidates": {
   "harshank": {
    "submitted": 218,
    "submitted_companies": 199,
-   "failed": 1315,
+   "failed": 1318,
    "reasons": {
-    "needs_answer": 663,
-    "form_rejected": 282,
+    "needs_answer": 664,
+    "form_rejected": 284,
     "captcha": 191,
     "error": 105,
     "unconfirmed": 49,
@@ -2257,6 +2257,52 @@
     }
    ],
    "failures": [
+    {
+     "company": "Coface",
+     "title": "Software Engineer",
+     "location": "Bengaluru, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-22 14:37:05",
+     "url": "https://jobs.smartrecruiters.com/Coface/744000156467709",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "LinkedIn",
+     "title": "Software Engineer- Full stack (MSFT)",
+     "location": "Bengaluru, KA, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-22 14:32:05",
+     "url": "https://jobs.smartrecruiters.com/LinkedIn3/744000167366988",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "question",
+      "Do you currently or have you previously worked at LinkedIn or Microsoft in any capacity? (Select all that apply) (bot could not click/type it)",
+      "If you currently or previously worked at LinkedIn or Microsoft, please select the company and employment type. (Select all that apply) (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Coface",
+     "title": "Software Engineer",
+     "location": "Bengaluru, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-22 14:31:45",
+     "url": "https://jobs.smartrecruiters.com/Coface/744000156467709",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "LinkedIn",
      "title": "Software Engineer- Full stack (MSFT)",
@@ -8316,56 +8362,12 @@
      "why": "The form refused the submission because a required field was still empty.",
      "blocking": [],
      "company_later_succeeded": false
-    },
-    {
-     "company": "Neural Concept",
-     "title": "Platform Engineer - Release and Distribution",
-     "location": "Pune",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 13:27:14",
-     "url": "https://jobs.ashbyhq.com/neuralconcept/d55dc112-aa6c-49ae-a088-20c4ecef6fc8",
-     "source": "ashby",
-     "score": 65.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "Ramp",
-     "title": "Software Engineer, Backend, Comms Platform",
-     "location": "Remote (US)",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 13:27:06",
-     "url": "https://jobs.ashbyhq.com/ramp/939892e5-5273-4bfc-8c41-a6c51cabb228",
-     "source": "ashby",
-     "score": 52.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "Universe",
-     "title": "Data Platform Engineer ",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 13:26:18",
-     "url": "https://jobs.ashbyhq.com/universe/720f76e0-2cf0-4d58-833a-9e8a167ae5bf",
-     "source": "ashby",
-     "score": 52.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Які маєш фінансові очікування, на яку суму орієнтуєшся? ($ в gross, тобто до сплати податків) (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
     {
      "question": "question",
-     "count": 30,
+     "count": 31,
      "companies": [
       "LinkedIn",
       "Avaloq",
@@ -9772,16 +9774,16 @@
      "count": 13
     },
     {
-     "question": "Have you shipped at least one production mobile app used by real users?",
+     "question": "Do you currently or have you previously worked at LinkedIn or Microsoft in any capacity? (Select all that apply)",
      "count": 12
     },
     {
-     "question": "Do you currently or have you previously worked at LinkedIn or Microsoft in any capacity? (Select all that apply)",
-     "count": 11
+     "question": "If you currently or previously worked at LinkedIn or Microsoft, please select the company and employment type. (Select all that apply)",
+     "count": 12
     },
     {
-     "question": "If you currently or previously worked at LinkedIn or Microsoft, please select the company and employment type. (Select all that apply)",
-     "count": 11
+     "question": "Have you shipped at least one production mobile app used by real users?",
+     "count": 12
     },
     {
      "question": "What is your final bachelor CGPA? Please convert it to the 10-point scale (e.g. 9.2 / 10). If you haven't graduated yet, state your current CGPA.",
@@ -9904,10 +9906,10 @@
   "divya": {
    "submitted": 203,
    "submitted_companies": 190,
-   "failed": 1090,
+   "failed": 1094,
    "reasons": {
-    "needs_answer": 521,
-    "form_rejected": 222,
+    "needs_answer": 523,
+    "form_rejected": 224,
     "captcha": 208,
     "error": 71,
     "unconfirmed": 44,
@@ -11997,6 +11999,70 @@
     }
    ],
    "failures": [
+    {
+     "company": "Coface",
+     "title": "Software Engineer",
+     "location": "Bengaluru, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-22 14:47:42",
+     "url": "https://jobs.smartrecruiters.com/Coface/744000156467709",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "LinkedIn",
+     "title": "Software Engineer- Full stack (MSFT)",
+     "location": "Bengaluru, KA, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-22 14:33:23",
+     "url": "https://jobs.smartrecruiters.com/LinkedIn3/744000167366988",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "question",
+      "Do you currently or have you previously worked at LinkedIn or Microsoft in any capacity? (Select all that apply) (bot could not click/type it)",
+      "If you currently or previously worked at LinkedIn or Microsoft, please select the company and employment type. (Select all that apply) (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Coface",
+     "title": "Software Engineer",
+     "location": "Bengaluru, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-22 14:31:51",
+     "url": "https://jobs.smartrecruiters.com/Coface/744000156467709",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "LinkedIn",
+     "title": "Software Engineer- Full stack (MSFT)",
+     "location": "Bengaluru, KA, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-22 14:25:30",
+     "url": "https://jobs.smartrecruiters.com/LinkedIn3/744000167366988",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "question",
+      "Do you currently or have you previously worked at LinkedIn or Microsoft in any capacity? (Select all that apply) (bot could not click/type it)",
+      "If you currently or previously worked at LinkedIn or Microsoft, please select the company and employment type. (Select all that apply) (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
     {
      "company": "Brainwonders",
      "title": "AI Application Engineer ",
@@ -17869,76 +17935,15 @@
       "Are you able to work on a B2B contract? * (bot could not click/type it)"
      ],
      "company_later_succeeded": false
-    },
-    {
-     "company": "Holepunch",
-     "title": "P2P Node.js Engineer (100% Remote, Worldwide)",
-     "location": "Remote job",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-27 10:30:10",
-     "url": "https://holepunch.recruitee.com/o/p2p-nodejs-engineer",
-     "source": "recruitee",
-     "score": 62.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "ServiceNow",
-     "title": "Software Engineer (Go & Kubernetes)",
-     "location": "Hyderabad, , India",
-     "status": "ERROR",
-     "applied_at": "2026-11-27 10:29:15",
-     "url": "https://jobs.smartrecruiters.com/ServiceNow/744000163146999",
-     "source": "smartrecruiters",
-     "score": 55.0,
-     "category": "unconfirmed",
-     "why": "Submit was clicked but the site never showed a confirmation (often an email security code / OTP step).",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Tether Operations Limited",
-     "title": "Frontend Desktop Engineer",
-     "location": "Remote job",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 10:28:34",
-     "url": "https://tether.recruitee.com/o/frontend-desktop-engineer-nigeria",
-     "source": "recruitee",
-     "score": 77.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Which of the following best describes your experience working with React/Preact and JavaScript/TypeScript? * (bot could not click/type it)",
-      "Which of the following best describes your experience with state management libraries such as Redux, Redux Toolkit, Zustand, or similar? * (bot could not click/type it)",
-      "Which of the following best describes your experience developing cross-platform desktop applications using technologies such as Electron, Tauri, or similar runtimes? * (bot could not click/type it)",
-      "Do you have experience working with peer-to-peer (P2P) technologies or distributed systems? * (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Unacademy",
-     "title": "Software Engineer, Backend",
-     "location": "Bengaluru, KA, India",
-     "status": "ERROR",
-     "applied_at": "2026-11-27 10:27:54",
-     "url": "https://jobs.smartrecruiters.com/Unacademy/743999672726735",
-     "source": "smartrecruiters",
-     "score": 55.0,
-     "category": "unconfirmed",
-     "why": "Submit was clicked but the site never showed a confirmation (often an email security code / OTP step).",
-     "blocking": [],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
     {
      "question": "question",
-     "count": 31,
+     "count": 33,
      "companies": [
-      "Avaloq",
       "LinkedIn",
+      "Avaloq",
       "Syngenta Group",
       "Rodeo FX",
       "Dr Reddy's Laboratories Limited",
@@ -19325,6 +19330,14 @@
      "count": 13
     },
     {
+     "question": "Do you currently or have you previously worked at LinkedIn or Microsoft in any capacity? (Select all that apply)",
+     "count": 12
+    },
+    {
+     "question": "If you currently or previously worked at LinkedIn or Microsoft, please select the company and employment type. (Select all that apply)",
+     "count": 12
+    },
+    {
      "question": "What is your annual salary expectation for a new opportunity? ✱",
      "count": 12
     },
@@ -19343,14 +19356,6 @@
     {
      "question": "Have you worked on improving mobile UX, app speed, crash rate, loading states, reliability or user journey after launch?",
      "count": 11
-    },
-    {
-     "question": "Do you currently or have you previously worked at LinkedIn or Microsoft in any capacity? (Select all that apply)",
-     "count": 10
-    },
-    {
-     "question": "If you currently or previously worked at LinkedIn or Microsoft, please select the company and employment type. (Select all that apply)",
-     "count": 10
     },
     {
      "question": "What specific technologies or tools are you proficient in?",
