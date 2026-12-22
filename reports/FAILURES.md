@@ -1,6 +1,6 @@
 # Why applications failed
 
-_Generated 2026-12-22 11:49:01_
+_Generated 2026-12-22 12:19:15_
 
 ## Harshank
 
