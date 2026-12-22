@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-22 06:16:32",
+ "generated_at": "2026-12-22 06:46:38",
  "candidates": {
   "harshank": {
    "submitted": 218,
    "submitted_companies": 199,
-   "failed": 1306,
+   "failed": 1308,
    "reasons": {
     "needs_answer": 662,
-    "form_rejected": 274,
+    "form_rejected": 276,
     "captcha": 191,
     "error": 105,
     "unconfirmed": 49,
@@ -2257,6 +2257,34 @@
     }
    ],
    "failures": [
+    {
+     "company": "NielsenIQ",
+     "title": "Software Engineer (Core Python, PLSQL)",
+     "location": "Chennai, TN, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-22 06:46:26",
+     "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000164863204",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Informa Group Plc.",
+     "title": "Full Stack Engineer",
+     "location": "Bengaluru, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-22 06:44:59",
+     "url": "https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "NielsenIQ",
      "title": "Software Engineer (Core Python, PLSQL)",
@@ -8334,34 +8362,6 @@
      "score": 65.0,
      "category": "form_rejected",
      "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "Reteam",
-     "title": "Backend Engineer",
-     "location": "EU - Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 13:20:32",
-     "url": "https://jobs.ashbyhq.com/reteam/8123c705-74fe-42e9-b190-23375928f64b",
-     "source": "ashby",
-     "score": 57.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Rain",
-     "title": "Software Engineer - Wallets  ",
-     "location": "Remote",
-     "status": "ERROR",
-     "applied_at": "2026-11-27 13:19:25",
-     "url": "https://jobs.ashbyhq.com/rain/6393bceb-88cf-4806-a51c-401be580c59e",
-     "source": "ashby",
-     "score": 57.0,
-     "category": "error",
-     "why": "The page crashed or timed out: no form fields found on the apply page (form on main page)",
      "blocking": [],
      "company_later_succeeded": true
     }
