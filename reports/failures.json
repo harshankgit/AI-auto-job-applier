@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-22 05:16:21",
+ "generated_at": "2026-12-22 05:46:26",
  "candidates": {
   "harshank": {
    "submitted": 218,
    "submitted_companies": 199,
-   "failed": 1304,
+   "failed": 1305,
    "reasons": {
     "needs_answer": 662,
-    "form_rejected": 272,
+    "form_rejected": 273,
     "captcha": 191,
     "error": 105,
     "unconfirmed": 49,
@@ -2257,6 +2257,20 @@
     }
    ],
    "failures": [
+    {
+     "company": "Sutherland",
+     "title": "Platform Engineer & Cloud Ops Engineer",
+     "location": "Hyderabad, //TS, India (Remote)",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-22 05:23:14",
+     "url": "https://jobs.smartrecruiters.com/Sutherland/744000152885943",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "CLANX",
      "title": "Backend Engineer (NodeJS/TypeScript/Python) - Bengaluru",
@@ -8348,20 +8362,6 @@
      "score": 62.0,
      "category": "error",
      "why": "The page crashed or timed out: no form fields found on the apply page (form on main page)",
-     "blocking": [],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "Second Front Systems",
-     "title": "AI Software Engineer ",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 13:19:21",
-     "url": "https://jobs.ashbyhq.com/Second-Front-Systems/e75017ca-8bfb-4c2f-bdce-b0f0cc8bf4ef",
-     "source": "ashby",
-     "score": 65.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
      "blocking": [],
      "company_later_succeeded": true
     }

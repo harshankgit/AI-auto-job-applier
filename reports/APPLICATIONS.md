@@ -1,10 +1,10 @@
 # AI Job Application Report
 
-**Report updated (UTC):** 2026-12-22 05:16:20
-**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-21 17:00:09
+**Report updated (UTC):** 2026-12-22 05:46:25
+**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-22 05:23:14
 **Companies applied to (all candidates):** 400
 **Applications submitted (page-confirmed):** 421
-**Total attempts logged:** 2836
+**Total attempts logged:** 2837
 
 > Only applications the job site itself confirmed are counted as done.
 > Every form value came from the candidate's own resume or their
@@ -14,7 +14,7 @@
 
 | Candidate | Companies done | Applications submitted | Total attempts | Not gone through | Dry runs |
 | --- | --- | --- | --- | --- | --- |
-| **Harshank Kanungo** | **205** | 218 | 1538 | 1304 | 10 |
+| **Harshank Kanungo** | **205** | 218 | 1539 | 1305 | 10 |
 | **Divya Kanungo** | **195** | 203 | 1298 | 1080 | 10 |
 
 ## Every company applied to - full details
@@ -426,7 +426,7 @@
 
 | Outcome | Count | Meaning |
 | --- | --- | --- |
-| [INCOMPLETE] FAILED_VALIDATION | 1668 | Form asked something we had no resume fact for - not submitted |
+| [INCOMPLETE] FAILED_VALIDATION | 1669 | Form asked something we had no resume fact for - not submitted |
 | [APPLIED] SUBMITTED | 421 | Application sent and confirmed by the company's site |
 | [CAPTCHA] CAPTCHA_BLOCKED | 399 | Form was filled but a captcha needs a human to clear it |
 | [ERROR] ERROR | 269 | Technical failure - not submitted |
@@ -455,7 +455,7 @@
 | Experience | 3 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2024) |
 
-### Companies done: 205 (224 applications out of 1538 attempts)
+### Companies done: 205 (224 applications out of 1539 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1130,7 +1130,7 @@
 - **top.legal**: abled Fullstack Engineer - SDE I/II/III Application submitted! Your application for AI - enabled Fullstack Engineer - SDE I/II/III at top.legal has been submitted successfully. You’ll receive a confi
 - **Lovable**: perience Overview Application Success Thank you for your interest in joining Lovable! Your application was received and we'll contact you if there are next steps. Powered by Privacy PolicySecurit
 
-### Attempts that did not go through (1314)
+### Attempts that did not go through (1315)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2448,6 +2448,7 @@
 | 2026-12-21 16:55:43 | Medfar | Software Engineer | Visakhapatnam, Andhra Pradesh, India (Remote) | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: Postal code / zip code* | 7 | Upload profile image (photo/image upload - the resume PDF does not belong here), Postal code / zip code* (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/MEDFAR/744000157988585) | missing-MEDFAR.png |
 | 2026-12-21 16:58:42 | CLANX | Backend Engineer (NodeJS/TypeScript/Python) - Bengaluru | Bengaluru, Karnātaka, India | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: How many years of experience do you have as a Backend Engineer? *, Are you willing to relocat | 13 | Select country calling code: India (could not set), How many years of experience do you have as a Backend Engineer? * (could not set), Are you willing to relocate to Bengaluru * (could not set), Is your notice period negotiable? * (could not set) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.clanx.ai/o/backend-engineer-nodejstypescriptpython-bengaluru/c/new) | missing-clanx.png |
 | 2026-12-21 17:00:09 | CLANX | Backend Engineer (NodeJS/TypeScript/Python) - Bengaluru | Bengaluru, Karnātaka, India | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: What is your notice period? (We are looking for candidates who can join within 30 days) *, Is | 14 | Select country calling code: India (could not set), What is your notice period? (We are looking for candidates who can join within 30 days) * (could not set), Is your notice period negotiable? * (could not set), Are you a citizen of India and currently based in India? * (could not set) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.clanx.ai/o/backend-engineer-nodejstypescriptpython-bengaluru/c/new) | missing-clanx.png |
+| 2026-12-22 05:23:14 | Sutherland | Platform Engineer & Cloud Ops Engineer | Hyderabad, //TS, India (Remote) | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 23 | Upload profile image (photo/image upload - the resume PDF does not belong here), City* (could not set), Description (optional free-text question with no grounded answer - left blank), From (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/Sutherland/744000152885943) | after-Sutherland-744000152885943.png |
 
 ### Companies touched for this candidate
 
@@ -2463,7 +2464,7 @@
 | Bjak | ashby | no | 21 | 0 | not yet |
 | SignalFire | ashby | no | 20 | 0 | not yet |
 | NielsenIQ | smartrecruiters | no | 20 | 0 | not yet |
-| Sutherland | smartrecruiters | no | 19 | 0 | not yet |
+| Sutherland | smartrecruiters | no | 20 | 0 | not yet |
 | Informa Group Plc. | smartrecruiters | no | 18 | 0 | not yet |
 | Secfix | ashby | no | 17 | 0 | not yet |
 | Avaloq | smartrecruiters | no | 17 | 0 | not yet |
