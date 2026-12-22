@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-22 07:46:49",
+ "generated_at": "2026-12-22 08:16:56",
  "candidates": {
   "harshank": {
    "submitted": 218,
    "submitted_companies": 199,
-   "failed": 1310,
+   "failed": 1314,
    "reasons": {
     "needs_answer": 662,
-    "form_rejected": 278,
+    "form_rejected": 282,
     "captcha": 191,
     "error": 105,
     "unconfirmed": 49,
@@ -2257,6 +2257,62 @@
     }
    ],
    "failures": [
+    {
+     "company": "Brainwonders",
+     "title": "AI Application Engineer ",
+     "location": "bangalore, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-22 08:07:36",
+     "url": "https://jobs.smartrecruiters.com/Brainwonders/744000167369299",
+     "source": "smartrecruiters",
+     "score": 63.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Brainwonders",
+     "title": "AI Application Engineer ",
+     "location": "bangalore, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-22 08:04:43",
+     "url": "https://jobs.smartrecruiters.com/Brainwonders/744000167369299",
+     "source": "smartrecruiters",
+     "score": 63.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Sopra Steria",
+     "title": "Full Stack Developer (Python, AWS & React)",
+     "location": "Bengaluru, Karnataka, , India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-22 07:52:16",
+     "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000167367239",
+     "source": "smartrecruiters",
+     "score": 60.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Sopra Steria",
+     "title": "Full Stack Developer (Python, AWS & React)",
+     "location": "Bengaluru, Karnataka, , India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-22 07:48:06",
+     "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000167367239",
+     "source": "smartrecruiters",
+     "score": 60.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Sutherland",
      "title": "Platform Engineer & Cloud Ops Engineer",
@@ -8300,64 +8356,6 @@
      "why": "The form refused the submission because a required field was still empty.",
      "blocking": [],
      "company_later_succeeded": true
-    },
-    {
-     "company": "Camunda",
-     "title": "Software Engineer - Engineering Operations",
-     "location": "Remote",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-27 13:25:18",
-     "url": "https://jobs.ashbyhq.com/camunda/327f13d9-6054-46e5-96cd-bd757554f478",
-     "source": "ashby",
-     "score": 57.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Virta Health",
-     "title": "Software Engineer",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 13:24:00",
-     "url": "https://jobs.ashbyhq.com/virtahealth/0cd02f05-28be-4d24-abb6-46fddc487971",
-     "source": "ashby",
-     "score": 56.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Location (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Phantom",
-     "title": "Software Engineer, Backend (Trading)",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 13:23:59",
-     "url": "https://jobs.ashbyhq.com/phantom/d8ee7f59-0f80-437f-908e-bfe603cb078a",
-     "source": "ashby",
-     "score": 61.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "webAI",
-     "title": "Peer to Peer Software Engineer - Product",
-     "location": "Remote Office",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 13:22:23",
-     "url": "https://jobs.ashbyhq.com/webAI/96678445-0459-48fe-8266-59518805b0f8",
-     "source": "ashby",
-     "score": 57.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": true
     }
    ],
    "questions": [
@@ -9902,10 +9900,10 @@
   "divya": {
    "submitted": 203,
    "submitted_companies": 190,
-   "failed": 1086,
+   "failed": 1090,
    "reasons": {
     "needs_answer": 521,
-    "form_rejected": 218,
+    "form_rejected": 222,
     "captcha": 208,
     "error": 71,
     "unconfirmed": 44,
@@ -11995,6 +11993,62 @@
     }
    ],
    "failures": [
+    {
+     "company": "Brainwonders",
+     "title": "AI Application Engineer ",
+     "location": "bangalore, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-22 08:03:09",
+     "url": "https://jobs.smartrecruiters.com/Brainwonders/744000167369299",
+     "source": "smartrecruiters",
+     "score": 63.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Brainwonders",
+     "title": "AI Application Engineer ",
+     "location": "bangalore, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-22 08:00:22",
+     "url": "https://jobs.smartrecruiters.com/Brainwonders/744000167369299",
+     "source": "smartrecruiters",
+     "score": 63.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Sopra Steria",
+     "title": "Full Stack Developer (Python, AWS & React)",
+     "location": "Bengaluru, Karnataka, , India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-22 07:52:15",
+     "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000167367239",
+     "source": "smartrecruiters",
+     "score": 60.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Sopra Steria",
+     "title": "Full Stack Developer (Python, AWS & React)",
+     "location": "Bengaluru, Karnataka, , India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-22 07:48:04",
+     "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000167367239",
+     "source": "smartrecruiters",
+     "score": 60.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Sutherland",
      "title": "Platform Engineer & Cloud Ops Engineer",
@@ -17871,69 +17925,6 @@
      "category": "unconfirmed",
      "why": "Submit was clicked but the site never showed a confirmation (often an email security code / OTP step).",
      "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Bosch Group",
-     "title": "AI & Backend Software Engineer – Intellectual Property Rights(Python / FastAPI / GenAI)",
-     "location": "bengaluru, , India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 10:25:58",
-     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162220979",
-     "source": "smartrecruiters",
-     "score": 63.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Which of the following REST API frameworks do you have hands-on production experience with? (Select all that apply) (bot could not click/type it)",
-      "Which of the following technologies do you have experience with? (Select all that apply) (bot could not click/type it)"
-     ],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "Lendingkart",
-     "title": "Backend Developer",
-     "location": "Bengaluru, , India",
-     "status": "ERROR",
-     "applied_at": "2026-11-27 10:25:42",
-     "url": "https://jobs.smartrecruiters.com/Lendingkart/82097348",
-     "source": "smartrecruiters",
-     "score": 55.0,
-     "category": "unconfirmed",
-     "why": "Submit was clicked but the site never showed a confirmation (often an email security code / OTP step).",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Endava",
-     "title": "Full Stack Developer",
-     "location": "Bengaluru, Karnataka, India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 10:24:08",
-     "url": "https://jobs.smartrecruiters.com/Endava/744000163812389",
-     "source": "smartrecruiters",
-     "score": 55.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Do you currently have the legal right to work in the country where the job is based? (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "NielsenIQ",
-     "title": "Software Engineer (Python, GenAI, FastAPi)",
-     "location": "Chennai, TN, India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 10:23:11",
-     "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000163292094",
-     "source": "smartrecruiters",
-     "score": 63.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "City* (bot could not click/type it)"
-     ],
      "company_later_succeeded": false
     }
    ],
