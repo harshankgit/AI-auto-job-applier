@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-22 13:19:42",
+ "generated_at": "2026-12-22 14:24:58",
  "candidates": {
   "harshank": {
    "submitted": 218,
    "submitted_companies": 199,
-   "failed": 1314,
+   "failed": 1315,
    "reasons": {
-    "needs_answer": 662,
+    "needs_answer": 663,
     "form_rejected": 282,
     "captcha": 191,
     "error": 105,
@@ -2257,6 +2257,24 @@
     }
    ],
    "failures": [
+    {
+     "company": "LinkedIn",
+     "title": "Software Engineer- Full stack (MSFT)",
+     "location": "Bengaluru, KA, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-22 14:24:15",
+     "url": "https://jobs.smartrecruiters.com/LinkedIn3/744000167366988",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "question",
+      "Do you currently or have you previously worked at LinkedIn or Microsoft in any capacity? (Select all that apply) (bot could not click/type it)",
+      "If you currently or previously worked at LinkedIn or Microsoft, please select the company and employment type. (Select all that apply) (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
     {
      "company": "Brainwonders",
      "title": "AI Application Engineer ",
@@ -8342,29 +8360,15 @@
       "Які маєш фінансові очікування, на яку суму орієнтуєшся? ($ в gross, тобто до сплати податків) (bot could not click/type it)"
      ],
      "company_later_succeeded": false
-    },
-    {
-     "company": "HavocAI",
-     "title": "Field Software Engineer ",
-     "location": "Remote ",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 13:26:15",
-     "url": "https://jobs.ashbyhq.com/havocai/f7e2a1b3-8999-40ae-93d7-fc3ed79750f5",
-     "source": "ashby",
-     "score": 57.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": true
     }
    ],
    "questions": [
     {
      "question": "question",
-     "count": 29,
+     "count": 30,
      "companies": [
-      "Avaloq",
       "LinkedIn",
+      "Avaloq",
       "Syngenta Group",
       "Rodeo FX",
       "Dr Reddy's Laboratories Limited",
@@ -9772,19 +9776,19 @@
      "count": 12
     },
     {
+     "question": "Do you currently or have you previously worked at LinkedIn or Microsoft in any capacity? (Select all that apply)",
+     "count": 11
+    },
+    {
+     "question": "If you currently or previously worked at LinkedIn or Microsoft, please select the company and employment type. (Select all that apply)",
+     "count": 11
+    },
+    {
      "question": "What is your final bachelor CGPA? Please convert it to the 10-point scale (e.g. 9.2 / 10). If you haven't graduated yet, state your current CGPA.",
      "count": 11
     },
     {
      "question": "Are you a citizen of India and currently based in India? *",
-     "count": 10
-    },
-    {
-     "question": "Do you currently or have you previously worked at LinkedIn or Microsoft in any capacity? (Select all that apply)",
-     "count": 10
-    },
-    {
-     "question": "If you currently or previously worked at LinkedIn or Microsoft, please select the company and employment type. (Select all that apply)",
      "count": 10
     },
     {

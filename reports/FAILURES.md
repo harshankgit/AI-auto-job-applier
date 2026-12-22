@@ -1,14 +1,14 @@
 # Why applications failed
 
-_Generated 2026-12-22 13:19:42_
+_Generated 2026-12-22 14:24:58_
 
 ## Harshank
 
-Submitted: **218** (199 companies) | Failed: **1314**
+Submitted: **218** (199 companies) | Failed: **1315**
 
 | Reason | Count |
 |---|---|
-| Needs an answer from you | 662 |
+| Needs an answer from you | 663 |
 | Form rejected | 282 |
 | Captcha | 191 |
 | Page error | 105 |
@@ -18,7 +18,7 @@ Submitted: **218** (199 companies) | Failed: **1314**
 
 ### Questions waiting for your answer
 
-- (29x) question - Avaloq, LinkedIn, Syngenta Group, Rodeo FX
+- (30x) question - LinkedIn, Avaloq, Syngenta Group, Rodeo FX
 - (24x) Phone Number - PAR Technology, Handshake, The Job Sauce, SimSpace Corporation -> answered (saved privately)
 - (22x) Yes - Cin7, Entrata, ValGenesis, Onit, Inc.
 - (20x) What is your current notice period? - ElevenLabs -> answered (saved privately)
