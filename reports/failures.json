@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23 18:08:04",
+ "generated_at": "2026-12-23 18:38:05",
  "candidates": {
   "harshank": {
    "submitted": 218,
@@ -9904,10 +9904,10 @@
   "divya": {
    "submitted": 203,
    "submitted_companies": 190,
-   "failed": 1096,
+   "failed": 1098,
    "reasons": {
     "needs_answer": 523,
-    "form_rejected": 226,
+    "form_rejected": 228,
     "captcha": 208,
     "error": 71,
     "unconfirmed": 44,
@@ -11997,6 +11997,34 @@
     }
    ],
    "failures": [
+    {
+     "company": "SAP IT Business Systeme",
+     "title": "Application Engineering Specialist",
+     "location": "Bengaluru, , India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-23 18:14:41",
+     "url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000166588877",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "SAP IT Business Systeme",
+     "title": "AI Platform Engineering Expert- 12+ years",
+     "location": "Bangalore, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-23 18:09:49",
+     "url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165226128",
+     "source": "smartrecruiters",
+     "score": 63.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Aumovio",
      "title": "R&D 1979: Vehicle Application Engineer",
@@ -17899,38 +17927,6 @@
       "Which of the following technologies do you have experience with? (Select all that apply) (bot could not click/type it)"
      ],
      "company_later_succeeded": true
-    },
-    {
-     "company": "Endava",
-     "title": "Full Stack Java Developer",
-     "location": "Pune, MH, India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 10:35:26",
-     "url": "https://jobs.smartrecruiters.com/Endava/744000162668429",
-     "source": "smartrecruiters",
-     "score": 55.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Do you currently have the legal right to work in the country where the job is based? (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Endava",
-     "title": "Full Stack Developer",
-     "location": "Bengaluru, Karnataka, India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 10:34:30",
-     "url": "https://jobs.smartrecruiters.com/Endava/744000163812389",
-     "source": "smartrecruiters",
-     "score": 55.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Do you currently have the legal right to work in the country where the job is based? (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
