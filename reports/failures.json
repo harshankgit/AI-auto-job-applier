@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-23 19:38:09",
+ "generated_at": "2026-12-23 20:40:26",
  "candidates": {
   "harshank": {
    "submitted": 218,
    "submitted_companies": 199,
-   "failed": 1321,
+   "failed": 1324,
    "reasons": {
     "needs_answer": 664,
-    "form_rejected": 287,
+    "form_rejected": 290,
     "captcha": 191,
     "error": 105,
     "unconfirmed": 49,
@@ -2257,6 +2257,48 @@
     }
    ],
    "failures": [
+    {
+     "company": "SAP IT Business Systeme",
+     "title": "AI Platform Engineering Specialist- 3- 6 yrs.",
+     "location": "Bangalore, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-23 20:21:40",
+     "url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165223584",
+     "source": "smartrecruiters",
+     "score": 63.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "SAP IT Business Systeme",
+     "title": "AI Platform Engineering Expert- 12+ years",
+     "location": "Bangalore, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-23 20:16:48",
+     "url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165226128",
+     "source": "smartrecruiters",
+     "score": 63.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "SAP IT Business Systeme",
+     "title": "AI Platform Engineering Expert- 12+ years",
+     "location": "Bangalore, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-23 20:08:58",
+     "url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165226128",
+     "source": "smartrecruiters",
+     "score": 63.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "CRUX",
      "title": "Full Stack Developer",
@@ -8318,48 +8360,6 @@
       "Cover Letter"
      ],
      "company_later_succeeded": false
-    },
-    {
-     "company": "webAI",
-     "title": "CRDT Software Engineer - Product",
-     "location": "Remote Office",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 13:31:01",
-     "url": "https://jobs.ashbyhq.com/webAI/ac849bd2-1fd6-4fef-bbbb-a903d3813214",
-     "source": "ashby",
-     "score": 57.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "Plotline",
-     "title": "Founding SDET",
-     "location": "Bengaluru Office",
-     "status": "ERROR",
-     "applied_at": "2026-11-27 13:29:38",
-     "url": "https://jobs.ashbyhq.com/plotlineso/a1b58fd5-ea48-4be1-9dd8-e8119d19e933",
-     "source": "ashby",
-     "score": 55.0,
-     "category": "unconfirmed",
-     "why": "Submit was clicked but the site never showed a confirmation (often an email security code / OTP step).",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Cardboard",
-     "title": "Product Engineer (Mobile)",
-     "location": "Bengaluru",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 13:28:37",
-     "url": "https://jobs.ashbyhq.com/cardboard/a18a5b6c-8b4a-4418-be14-55235744313f",
-     "source": "ashby",
-     "score": 60.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": true
     }
    ],
    "questions": [
