@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-23 17:38:04",
+ "generated_at": "2026-12-23 18:08:04",
  "candidates": {
   "harshank": {
    "submitted": 218,
    "submitted_companies": 199,
-   "failed": 1320,
+   "failed": 1321,
    "reasons": {
     "needs_answer": 664,
-    "form_rejected": 286,
+    "form_rejected": 287,
     "captcha": 191,
     "error": 105,
     "unconfirmed": 49,
@@ -2257,6 +2257,20 @@
     }
    ],
    "failures": [
+    {
+     "company": "CRUX",
+     "title": "Full Stack Developer",
+     "location": "Chennai, Tamil Nadu, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-23 17:55:16",
+     "url": "https://jobs.smartrecruiters.com/CRUX1/744000163388419",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Aumovio",
      "title": "R&D 1979: Vehicle Application Engineer",
@@ -8342,20 +8356,6 @@
      "url": "https://jobs.ashbyhq.com/cardboard/a18a5b6c-8b4a-4418-be14-55235744313f",
      "source": "ashby",
      "score": 60.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "Certa",
-     "title": "Software Development Engineer II (SDE-2) Backend",
-     "location": "India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 13:28:33",
-     "url": "https://jobs.ashbyhq.com/certa/7045409d-3a8f-493f-b76f-113b849db8a4",
-     "source": "ashby",
-     "score": 55.0,
      "category": "form_rejected",
      "why": "The form refused the submission because a required field was still empty.",
      "blocking": [],
