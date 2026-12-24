@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24 04:42:17",
+ "generated_at": "2026-12-24 05:12:24",
  "candidates": {
   "harshank": {
    "submitted": 219,
@@ -9910,8 +9910,8 @@
    ]
   },
   "divya": {
-   "submitted": 203,
-   "submitted_companies": 190,
+   "submitted": 204,
+   "submitted_companies": 191,
    "failed": 1106,
    "reasons": {
     "needs_answer": 525,
@@ -9923,6 +9923,16 @@
     "other": 2
    },
    "successes": [
+    {
+     "company": "ixigo",
+     "title": "Growth Engineer (Full stack)",
+     "location": "Gurgaon, , India",
+     "status": "SUBMITTED",
+     "applied_at": "2026-12-24 04:49:09",
+     "url": "https://jobs.smartrecruiters.com/Ixigo/744000168853789",
+     "source": "smartrecruiters",
+     "score": 55.0
+    },
     {
      "company": "Speechmatics",
      "title": "Software Engineer ",

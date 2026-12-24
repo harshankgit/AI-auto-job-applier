@@ -1,6 +1,6 @@
 # Why applications failed
 
-_Generated 2026-12-24 04:42:17_
+_Generated 2026-12-24 05:12:24_
 
 ## Harshank
 
@@ -61,7 +61,7 @@ Submitted: **219** (200 companies) | Failed: **1332**
 
 ## Divya
 
-Submitted: **203** (190 companies) | Failed: **1106**
+Submitted: **204** (191 companies) | Failed: **1106**
 
 | Reason | Count |
 |---|---|

@@ -1,10 +1,10 @@
 # AI Job Application Report
 
-**Report updated (UTC):** 2026-12-24 04:42:17
-**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-24 04:40:01
-**Companies applied to (all candidates):** 401
-**Applications submitted (page-confirmed):** 422
-**Total attempts logged:** 2891
+**Report updated (UTC):** 2026-12-24 05:12:23
+**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-24 04:49:09
+**Companies applied to (all candidates):** 402
+**Applications submitted (page-confirmed):** 423
+**Total attempts logged:** 2892
 
 > Only applications the job site itself confirmed are counted as done.
 > Every form value came from the candidate's own resume or their
@@ -15,7 +15,7 @@
 | Candidate | Companies done | Applications submitted | Total attempts | Not gone through | Dry runs |
 | --- | --- | --- | --- | --- | --- |
 | **Harshank Kanungo** | **206** | 219 | 1567 | 1332 | 10 |
-| **Divya Kanungo** | **195** | 203 | 1324 | 1106 | 10 |
+| **Divya Kanungo** | **196** | 204 | 1325 | 1106 | 10 |
 
 ## Every company applied to - full details
 
@@ -422,13 +422,14 @@
 | 399 | Harshank Kanungo | **top.legal** | AI - enabled Fullstack Engineer - SDE I/II/III | Pune, MH, India | Tech | 2026-12-17 06:55:00 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `harshank-top-legal-744000167420659.pdf` (attached) | 23 | [APPLIED] SUBMITTED | [open](https://jobs.smartrecruiters.com/toplegal/744000167420659) |
 | 400 | Harshank Kanungo | **Lovable** | Technical Support Engineer (APAC) | Remote | AI company | 2026-12-21 14:45:14 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `harshank-lovable-38ca4208-27ff-487e-b98e-6c8f7ed71cf6.pdf` (attached) | 16 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/lovable/38ca4208-27ff-487e-b98e-6c8f7ed71cf6/application) |
 | 401 | Harshank Kanungo | **ixigo** | Growth Engineer (Full stack) | Gurgaon, , India | Tech | 2026-12-24 04:40:01 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `harshank-ixigo-744000168853789.pdf` (attached) | 24 | [APPLIED] SUBMITTED | [open](https://jobs.smartrecruiters.com/Ixigo/744000168853789) |
+| 402 | Divya Kanungo | **ixigo** | Growth Engineer (Full stack) | Gurgaon, , India | Tech | 2026-12-24 04:49:09 | divyakanungo008@gmail.com | +91 9109625701 | Gurugram, Haryana, India | https://linkedin.com/in/divya-kanungo-29b407339 | - | `divya-ixigo-744000168853789.pdf` (attached) | 24 | [APPLIED] SUBMITTED | [open](https://jobs.smartrecruiters.com/Ixigo/744000168853789) |
 
 ## Outcome summary (all runs)
 
 | Outcome | Count | Meaning |
 | --- | --- | --- |
 | [INCOMPLETE] FAILED_VALIDATION | 1710 | Form asked something we had no resume fact for - not submitted |
-| [APPLIED] SUBMITTED | 422 | Application sent and confirmed by the company's site |
+| [APPLIED] SUBMITTED | 423 | Application sent and confirmed by the company's site |
 | [CAPTCHA] CAPTCHA_BLOCKED | 399 | Form was filled but a captcha needs a human to clear it |
 | [ERROR] ERROR | 281 | Technical failure - not submitted |
 | [CLOSED] CLOSED | 46 | Posting was closed by the time we opened it |
@@ -2917,7 +2918,7 @@
 
 ---
 
-## Divya Kanungo - 195 companies done
+## Divya Kanungo - 196 companies done
 
 ### Contact details used on every form
 
@@ -2935,7 +2936,7 @@
 | Experience | 1 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2026) |
 
-### Companies done: 195 (208 applications out of 1324 attempts)
+### Companies done: 196 (209 applications out of 1325 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3147,6 +3148,7 @@
 | 206 | 2026-12-10 05:46:50 | **IFS** | Forward Deployed AI Engineer - IFS Loops | Pune, Maharashtra, India | smartrecruiters | Tech | 44 | attached | 31 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.smartrecruiters.com/IFS1/744000149824979) |
 | 207 | 2026-12-15 06:11:48 | **Eneba** | Software Engineer (paid internship) | Kaunas | ashby | Tech | 79 | attached | 8 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.ashbyhq.com/eneba/7165fca1-a4a9-4dde-a4fd-2d2e2a7ada60/application) |
 | 208 | 2026-12-15 06:12:01 | **Speechmatics** | Software Engineer | Belgrade | ashby | AI company | 77 | attached | 9 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.ashbyhq.com/speechmatics/a5051da8-8367-4579-aa3f-4db8ee3dea87/application) |
+| 209 | 2026-12-24 04:49:09 | **ixigo** | Growth Engineer (Full stack) | Gurgaon, , India | smartrecruiters | Tech | 55 | attached | 24 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.smartrecruiters.com/Ixigo/744000168853789) |
 
 #### Why each of those jobs was chosen
 
@@ -3358,6 +3360,7 @@
 206. **IFS - Forward Deployed AI Engineer - IFS Loops** (score 44): adjacent role 'forward deployed'; AI role keyword 'ai'; India location (Pune, Maharashtra, India)
 207. **Eneba - Software Engineer (paid internship)** (score 79): core role match 'software engineer'; 6 resume skills in posting (css, html, javascript, node, react); AI role keyword 'ai'; onsite abroad - would need relocation/visa (Kaunas)
 208. **Speechmatics - Software Engineer** (score 77): core role match 'software engineer'; 3 resume skills in posting (express, javascript, typescript); AI company; AI mentioned in description; onsite abroad - would need relocation/visa (Belgrade)
+209. **ixigo - Growth Engineer (Full stack)** (score 55): core role match 'full stack'; India location (Gurgaon, , India)
 
 #### Confirmation text shown by the company site
 
@@ -3564,6 +3567,7 @@
 - **IFS**: orward Deployed AI Engineer - IFS Loops Application submitted! Your application for Forward Deployed AI Engineer - IFS Loops at IFS has been submitted successfully. You’ll receive a confirmation emai
 - **Eneba**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
 - **Speechmatics**: arketing Overview Application Success Thank you for applying. We've received your application and our team will review it carefully. If your experience matches what we're looking for, we'll be in to
+- **ixigo**: on, India Growth Engineer (Full stack) Application submitted! Your application for Growth Engineer (Full stack) at ixigo has been submitted successfully. You’ll receive a confirmation email shortly.
 
 ### Attempts that did not go through (1116)
 
@@ -5093,6 +5097,7 @@
 | Speechmatics | ashby | yes | 1 | 1 | DONE |
 | Clickhouse | ashby | no | 1 | 0 | not yet |
 | Inovalon | ashby | no | 1 | 0 | not yet |
+| ixigo | smartrecruiters | no | 1 | 1 | DONE |
 
 ---
 
