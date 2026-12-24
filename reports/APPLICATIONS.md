@@ -1,10 +1,10 @@
 # AI Job Application Report
 
-**Report updated (UTC):** 2026-12-24 04:12:11
-**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-24 04:05:59
-**Companies applied to (all candidates):** 400
-**Applications submitted (page-confirmed):** 421
-**Total attempts logged:** 2886
+**Report updated (UTC):** 2026-12-24 04:42:17
+**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-24 04:40:01
+**Companies applied to (all candidates):** 401
+**Applications submitted (page-confirmed):** 422
+**Total attempts logged:** 2891
 
 > Only applications the job site itself confirmed are counted as done.
 > Every form value came from the candidate's own resume or their
@@ -14,8 +14,8 @@
 
 | Candidate | Companies done | Applications submitted | Total attempts | Not gone through | Dry runs |
 | --- | --- | --- | --- | --- | --- |
-| **Harshank Kanungo** | **205** | 218 | 1564 | 1330 | 10 |
-| **Divya Kanungo** | **195** | 203 | 1322 | 1104 | 10 |
+| **Harshank Kanungo** | **206** | 219 | 1567 | 1332 | 10 |
+| **Divya Kanungo** | **195** | 203 | 1324 | 1106 | 10 |
 
 ## Every company applied to - full details
 
@@ -421,15 +421,16 @@
 | 398 | Harshank Kanungo | **Niural** | Software Engineer - Applied AI | Niural Nepal | Tech | 2026-12-15 06:13:07 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `harshank-niural-4ca76614-7865-43b7-a9dc-8f5aa4c63771.pdf` (attached) | 5 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/Niural/4ca76614-7865-43b7-a9dc-8f5aa4c63771/application) |
 | 399 | Harshank Kanungo | **top.legal** | AI - enabled Fullstack Engineer - SDE I/II/III | Pune, MH, India | Tech | 2026-12-17 06:55:00 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `harshank-top-legal-744000167420659.pdf` (attached) | 23 | [APPLIED] SUBMITTED | [open](https://jobs.smartrecruiters.com/toplegal/744000167420659) |
 | 400 | Harshank Kanungo | **Lovable** | Technical Support Engineer (APAC) | Remote | AI company | 2026-12-21 14:45:14 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `harshank-lovable-38ca4208-27ff-487e-b98e-6c8f7ed71cf6.pdf` (attached) | 16 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/lovable/38ca4208-27ff-487e-b98e-6c8f7ed71cf6/application) |
+| 401 | Harshank Kanungo | **ixigo** | Growth Engineer (Full stack) | Gurgaon, , India | Tech | 2026-12-24 04:40:01 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `harshank-ixigo-744000168853789.pdf` (attached) | 24 | [APPLIED] SUBMITTED | [open](https://jobs.smartrecruiters.com/Ixigo/744000168853789) |
 
 ## Outcome summary (all runs)
 
 | Outcome | Count | Meaning |
 | --- | --- | --- |
 | [INCOMPLETE] FAILED_VALIDATION | 1710 | Form asked something we had no resume fact for - not submitted |
-| [APPLIED] SUBMITTED | 421 | Application sent and confirmed by the company's site |
+| [APPLIED] SUBMITTED | 422 | Application sent and confirmed by the company's site |
 | [CAPTCHA] CAPTCHA_BLOCKED | 399 | Form was filled but a captcha needs a human to clear it |
-| [ERROR] ERROR | 277 | Technical failure - not submitted |
+| [ERROR] ERROR | 281 | Technical failure - not submitted |
 | [CLOSED] CLOSED | 46 | Posting was closed by the time we opened it |
 | [DRY RUN] SKIPPED | 20 | Dry run - filled but deliberately not submitted |
 | [DUPLICATE] ALREADY_APPLIED | 11 | Company site says this candidate already applied |
@@ -437,7 +438,7 @@
 
 ---
 
-## Harshank Kanungo - 205 companies done
+## Harshank Kanungo - 206 companies done
 
 ### Contact details used on every form
 
@@ -455,7 +456,7 @@
 | Experience | 3 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2024) |
 
-### Companies done: 205 (224 applications out of 1564 attempts)
+### Companies done: 206 (225 applications out of 1567 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -683,6 +684,7 @@
 | 222 | 2026-12-15 06:13:07 | **Niural** | Software Engineer - Applied AI | Niural Nepal | ashby | Tech | 79 | attached | 5 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.ashbyhq.com/Niural/4ca76614-7865-43b7-a9dc-8f5aa4c63771/application) |
 | 223 | 2026-12-17 06:55:00 | **top.legal** | AI - enabled Fullstack Engineer - SDE I/II/III | Pune, MH, India | smartrecruiters | Tech | 63 | attached | 23 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.smartrecruiters.com/toplegal/744000167420659) |
 | 224 | 2026-12-21 14:45:14 | **Lovable** | Technical Support Engineer (APAC) | Remote | ashby | AI company | 55 | attached | 16 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.ashbyhq.com/lovable/38ca4208-27ff-487e-b98e-6c8f7ed71cf6/application) |
+| 225 | 2026-12-24 04:40:01 | **ixigo** | Growth Engineer (Full stack) | Gurgaon, , India | smartrecruiters | Tech | 55 | attached | 24 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.smartrecruiters.com/Ixigo/744000168853789) |
 
 #### Why each of those jobs was chosen
 
@@ -910,6 +912,7 @@
 222. **Niural - Software Engineer - Applied AI** (score 79): core role match 'software engineer'; 5 resume skills in posting (authentication, git, next.js, react, typescript); AI role keyword 'ai'; onsite abroad - would need relocation/visa (Niural Nepal)
 223. **top.legal - AI - enabled Fullstack Engineer - SDE I/II/III** (score 63): core role match 'fullstack'; seniority suits candidate ('ii'); AI role keyword 'ai'; India location (Pune, MH, India)
 224. **Lovable - Technical Support Engineer (APAC)** (score 55): adjacent role 'technical support engineer'; 2 resume skills in posting (authentication, supabase); AI company; remote, no country restriction stated (Remote)
+225. **ixigo - Growth Engineer (Full stack)** (score 55): core role match 'full stack'; India location (Gurgaon, , India)
 
 #### Confirmation text shown by the company site
 
@@ -1129,8 +1132,9 @@
 - **Niural**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
 - **top.legal**: abled Fullstack Engineer - SDE I/II/III Application submitted! Your application for AI - enabled Fullstack Engineer - SDE I/II/III at top.legal has been submitted successfully. You’ll receive a confi
 - **Lovable**: perience Overview Application Success Thank you for your interest in joining Lovable! Your application was received and we'll contact you if there are next steps. Powered by Privacy PolicySecurit
+- **ixigo**: on, India Growth Engineer (Full stack) Application submitted! Your application for Growth Engineer (Full stack) at ixigo has been submitted successfully. You’ll receive a confirmation email shortly.
 
-### Attempts that did not go through (1340)
+### Attempts that did not go through (1342)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2474,6 +2478,8 @@
 | 2026-12-24 03:25:05 | Albert-Learning | Web Developer | Mumbai, MH, India | [ERROR] ERROR | form filled but no submit button found | 9 | Upload profile image (photo/image upload - the resume PDF does not belong here), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/Albert-Learning/112642870) | filled-Albert-Learning-112642870.png |
 | 2026-12-24 04:00:28 | Avaloq | Software Engineer - ACP/Avaloq/PLSQL Developer | Pune, Maharashtra, India | [INCOMPLETE] FAILED_VALIDATION | step 3: required questions we have no resume fact or confirmed answer for: In Avaloq we are proud to have colleagues from over 70 different nationalities workin | 33 | Upload profile image (photo/image upload - the resume PDF does not belong here), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/Avaloq1/744000168684439) | missing-Avaloq1.png |
 | 2026-12-24 04:05:59 | Avaloq | Software Developer- PLSQL | Pune, Maharashtra, India | [INCOMPLETE] FAILED_VALIDATION | step 3: required questions we have no resume fact or confirmed answer for: In Avaloq we are proud to have colleagues from over 70 different nationalities workin | 33 | Upload profile image (photo/image upload - the resume PDF does not belong here), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/Avaloq1/744000165910729) | missing-Avaloq1.png |
+| 2026-12-24 04:20:58 | Albert-Learning | Full stack web developer | Mumbai, MH, India (Remote) | [ERROR] ERROR | form filled but no submit button found | 9 | Upload profile image (photo/image upload - the resume PDF does not belong here), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/Albert-Learning/743999822920145) | filled-Albert-Learning-743999822920145.png |
+| 2026-12-24 04:21:19 | Albert-Learning | Web Developer | Mumbai, MH, India | [ERROR] ERROR | form filled but no submit button found | 9 | Upload profile image (photo/image upload - the resume PDF does not belong here), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/Albert-Learning/112642870) | filled-Albert-Learning-112642870.png |
 
 ### Companies touched for this candidate
 
@@ -2537,6 +2543,7 @@
 | Sopra Steria | smartrecruiters | no | 6 | 0 | not yet |
 | Brainwonders | smartrecruiters | no | 6 | 0 | not yet |
 | Syngenta Group | smartrecruiters | no | 6 | 0 | not yet |
+| Albert-Learning | smartrecruiters | no | 6 | 0 | not yet |
 | Stripe | greenhouse | no | 5 | 0 | not yet |
 | Sophos | ashby | no | 5 | 1 | DONE |
 | Ramp | ashby | no | 5 | 1 | DONE |
@@ -2584,7 +2591,6 @@
 | Fastjobs.io | smartrecruiters | no | 4 | 1 | DONE |
 | NECSWS | smartrecruiters | no | 4 | 0 | not yet |
 | H&M Group | smartrecruiters | no | 4 | 0 | not yet |
-| Albert-Learning | smartrecruiters | no | 4 | 0 | not yet |
 | KODO | smartrecruiters | no | 4 | 0 | not yet |
 | Dust | ashby | no | 3 | 0 | not yet |
 | Scale AI | greenhouse | no | 3 | 0 | not yet |
@@ -2907,6 +2913,7 @@
 | Niural | ashby | no | 1 | 1 | DONE |
 | top.legal | smartrecruiters | no | 1 | 1 | DONE |
 | Lovable | ashby | yes | 1 | 1 | DONE |
+| ixigo | smartrecruiters | no | 1 | 1 | DONE |
 
 ---
 
@@ -2928,7 +2935,7 @@
 | Experience | 1 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2026) |
 
-### Companies done: 195 (208 applications out of 1322 attempts)
+### Companies done: 195 (208 applications out of 1324 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3558,7 +3565,7 @@
 - **Eneba**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
 - **Speechmatics**: arketing Overview Application Success Thank you for applying. We've received your application and our team will review it carefully. If your experience matches what we're looking for, we'll be in to
 
-### Attempts that did not go through (1114)
+### Attempts that did not go through (1116)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4676,6 +4683,8 @@
 | 2026-12-24 03:26:38 | Albert-Learning | Web Developer | Mumbai, MH, India | [ERROR] ERROR | form filled but no submit button found | 8 | Upload profile image (photo/image upload - the resume PDF does not belong here), City (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Albert-Learning/112642870) | filled-Albert-Learning-112642870.png |
 | 2026-12-24 03:59:56 | Avaloq | Software Engineer - ACP/Avaloq/PLSQL Developer | Pune, Maharashtra, India | [INCOMPLETE] FAILED_VALIDATION | step 3: required questions we have no resume fact or confirmed answer for: In Avaloq we are proud to have colleagues from over 70 different nationalities workin | 33 | Upload profile image (photo/image upload - the resume PDF does not belong here), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Avaloq1/744000168684439) | missing-Avaloq1.png |
 | 2026-12-24 04:05:37 | Avaloq | Software Developer- PLSQL | Pune, Maharashtra, India | [INCOMPLETE] FAILED_VALIDATION | step 3: required questions we have no resume fact or confirmed answer for: In Avaloq we are proud to have colleagues from over 70 different nationalities workin | 33 | Upload profile image (photo/image upload - the resume PDF does not belong here), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Avaloq1/744000165910729) | missing-Avaloq1.png |
+| 2026-12-24 04:20:57 | Albert-Learning | Full stack web developer | Mumbai, MH, India (Remote) | [ERROR] ERROR | form filled but no submit button found | 9 | Upload profile image (photo/image upload - the resume PDF does not belong here), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Albert-Learning/743999822920145) | filled-Albert-Learning-743999822920145.png |
+| 2026-12-24 04:21:15 | Albert-Learning | Web Developer | Mumbai, MH, India | [ERROR] ERROR | form filled but no submit button found | 9 | Upload profile image (photo/image upload - the resume PDF does not belong here), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Albert-Learning/112642870) | filled-Albert-Learning-112642870.png |
 
 ### Companies touched for this candidate
 
@@ -4735,6 +4744,7 @@
 | Sopra Steria | smartrecruiters | no | 6 | 0 | not yet |
 | Brainwonders | smartrecruiters | no | 6 | 0 | not yet |
 | Syngenta Group | smartrecruiters | no | 6 | 0 | not yet |
+| Albert-Learning | smartrecruiters | no | 6 | 0 | not yet |
 | Turing | greenhouse | no | 5 | 1 | DONE |
 | OpenAI | ashby | yes | 5 | 2 | DONE |
 | Rubrik | greenhouse | no | 5 | 0 | not yet |
@@ -4779,7 +4789,6 @@
 | H&M Group | smartrecruiters | no | 4 | 0 | not yet |
 | HAMMOQ | smartrecruiters | no | 4 | 1 | DONE |
 | KODO | smartrecruiters | no | 4 | 0 | not yet |
-| Albert-Learning | smartrecruiters | no | 4 | 0 | not yet |
 | Starburst | greenhouse | no | 3 | 0 | not yet |
 | Agoda | greenhouse | no | 3 | 0 | not yet |
 | MongoDB | greenhouse | no | 3 | 0 | not yet |
