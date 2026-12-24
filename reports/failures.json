@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24 15:50:32",
+ "generated_at": "2026-12-24 16:49:09",
  "candidates": {
   "harshank": {
    "submitted": 219,
@@ -9930,10 +9930,10 @@
   "divya": {
    "submitted": 204,
    "submitted_companies": 191,
-   "failed": 1108,
+   "failed": 1110,
    "reasons": {
     "needs_answer": 527,
-    "form_rejected": 228,
+    "form_rejected": 230,
     "captcha": 208,
     "error": 77,
     "unconfirmed": 44,
@@ -12033,6 +12033,34 @@
     }
    ],
    "failures": [
+    {
+     "company": "Medfar",
+     "title": "Software Engineer",
+     "location": "Visakhapatnam, Andhra Pradesh, India (Remote)",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-24 16:24:59",
+     "url": "https://jobs.smartrecruiters.com/MEDFAR/744000157988585",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Medfar",
+     "title": "Software Engineer",
+     "location": "Visakhapatnam, Andhra Pradesh, India (Remote)",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-24 16:22:50",
+     "url": "https://jobs.smartrecruiters.com/MEDFAR/744000157988585",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Tieto",
      "title": "Software Developer- 5G RAN L2- Tieto Tech Consulting ( m/f/d)",
@@ -17941,34 +17969,6 @@
      "why": "The form refused the submission because a required field was still empty.",
      "blocking": [],
      "company_later_succeeded": true
-    },
-    {
-     "company": "Commure",
-     "title": "Software Engineer (India)",
-     "location": "Bengaluru, India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 13:05:56",
-     "url": "https://jobs.ashbyhq.com/Commure/b7f99d0b-e511-41ba-a585-ce636f454e99",
-     "source": "ashby",
-     "score": 65.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Provenir",
-     "title": "Full-Stack Software Engineer",
-     "location": "Bengaluru",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 13:05:25",
-     "url": "https://jobs.ashbyhq.com/ProvenirInc/d5773a1e-c403-4413-ac2b-c61c35823cf8",
-     "source": "ashby",
-     "score": 84.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
