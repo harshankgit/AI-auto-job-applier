@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-24 05:42:31",
+ "generated_at": "2026-12-24 06:43:30",
  "candidates": {
   "harshank": {
    "submitted": 219,
    "submitted_companies": 200,
-   "failed": 1333,
+   "failed": 1335,
    "reasons": {
-    "needs_answer": 667,
-    "form_rejected": 290,
+    "needs_answer": 668,
+    "form_rejected": 291,
     "captcha": 191,
     "error": 111,
     "unconfirmed": 49,
@@ -2267,6 +2267,38 @@
     }
    ],
    "failures": [
+    {
+     "company": "CRUX",
+     "title": "Full Stack Developer",
+     "location": "Chennai, Tamil Nadu, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-24 06:27:49",
+     "url": "https://jobs.smartrecruiters.com/CRUX1/744000163388419",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Tieto",
+     "title": "Software Developer- 5G RAN L2- Tieto Tech Consulting ( m/f/d)",
+     "location": "Bangalore, , India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-24 05:43:34",
+     "url": "https://jobs.smartrecruiters.com/Tieto2/744000164547744",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "What specific technologies or tools are you proficient in? (bot could not click/type it)",
+      "Years of experience? (bot could not click/type it)",
+      "The following question helps us gain statistical insight of the diversity of our applicants. Your answer is fully anonymous and not visible to the hiring team. (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
     {
      "company": "Tieto",
      "title": "Junior Software Engineer- 5G RAN- Tieto Tech Consulting ( m/f/d)",
@@ -8344,34 +8376,6 @@
      "why": "The site showed a captcha (robot check) that only a human can solve.",
      "blocking": [],
      "company_later_succeeded": false
-    },
-    {
-     "company": "MultiplyMii",
-     "title": "Full Stack Developer",
-     "location": "Remote Philippines",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 13:37:47",
-     "url": "https://jobs.ashbyhq.com/multiplymii/c2034ab4-c455-4d22-bc49-a8cb403071e7",
-     "source": "ashby",
-     "score": 77.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Techtorch",
-     "title": "Forward Deployed Engineer ",
-     "location": "India",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-27 13:35:35",
-     "url": "https://jobs.ashbyhq.com/techtorch/db625e79-1dc4-495e-8a16-aa0f4a962a2d",
-     "source": "ashby",
-     "score": 50.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
@@ -9796,20 +9800,20 @@
      "count": 12
     },
     {
-     "question": "What is your final bachelor CGPA? Please convert it to the 10-point scale (e.g. 9.2 / 10). If you haven't graduated yet, state your current CGPA.",
+     "question": "What specific technologies or tools are you proficient in?",
      "count": 11
     },
     {
-     "question": "What specific technologies or tools are you proficient in?",
-     "count": 10
-    },
-    {
      "question": "Years of experience?",
-     "count": 10
+     "count": 11
     },
     {
      "question": "The following question helps us gain statistical insight of the diversity of our applicants. Your answer is fully anonymous and not visible to the hiring team.",
-     "count": 10
+     "count": 11
+    },
+    {
+     "question": "What is your final bachelor CGPA? Please convert it to the 10-point scale (e.g. 9.2 / 10). If you haven't graduated yet, state your current CGPA.",
+     "count": 11
     },
     {
      "question": "Are you a citizen of India and currently based in India? *",
@@ -9916,9 +9920,9 @@
   "divya": {
    "submitted": 204,
    "submitted_companies": 191,
-   "failed": 1107,
+   "failed": 1108,
    "reasons": {
-    "needs_answer": 526,
+    "needs_answer": 527,
     "form_rejected": 228,
     "captcha": 208,
     "error": 77,
@@ -12019,6 +12023,24 @@
     }
    ],
    "failures": [
+    {
+     "company": "Tieto",
+     "title": "Software Developer- 5G RAN L2- Tieto Tech Consulting ( m/f/d)",
+     "location": "Bangalore, , India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-24 05:52:25",
+     "url": "https://jobs.smartrecruiters.com/Tieto2/744000164547744",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "What specific technologies or tools are you proficient in? (bot could not click/type it)",
+      "Years of experience? (bot could not click/type it)",
+      "The following question helps us gain statistical insight of the diversity of our applicants. Your answer is fully anonymous and not visible to the hiring team. (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
     {
      "company": "Tieto",
      "title": "Junior Software Engineer- 5G RAN- Tieto Tech Consulting ( m/f/d)",
@@ -17937,23 +17959,6 @@
      "why": "The form refused the submission because a required field was still empty.",
      "blocking": [],
      "company_later_succeeded": false
-    },
-    {
-     "company": "G2",
-     "title": "AI Engineer",
-     "location": "Bengaluru",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 13:05:25",
-     "url": "https://jobs.ashbyhq.com/G2/70a1442d-d5bc-4dca-9c4e-c7d41ac9b0c0",
-     "source": "ashby",
-     "score": 69.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Location (bot could not click/type it)",
-      "How many days is your notice period? (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
@@ -19361,6 +19366,18 @@
      "count": 12
     },
     {
+     "question": "What specific technologies or tools are you proficient in?",
+     "count": 11
+    },
+    {
+     "question": "Years of experience?",
+     "count": 11
+    },
+    {
+     "question": "The following question helps us gain statistical insight of the diversity of our applicants. Your answer is fully anonymous and not visible to the hiring team.",
+     "count": 11
+    },
+    {
      "question": "Do you currently have the legal right to work in the country where the job is based?",
      "count": 11
     },
@@ -19375,18 +19392,6 @@
     {
      "question": "Have you worked on improving mobile UX, app speed, crash rate, loading states, reliability or user journey after launch?",
      "count": 11
-    },
-    {
-     "question": "What specific technologies or tools are you proficient in?",
-     "count": 10
-    },
-    {
-     "question": "Years of experience?",
-     "count": 10
-    },
-    {
-     "question": "The following question helps us gain statistical insight of the diversity of our applicants. Your answer is fully anonymous and not visible to the hiring team.",
-     "count": 10
     },
     {
      "question": "City*",
