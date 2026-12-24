@@ -1,10 +1,10 @@
 # AI Job Application Report
 
-**Report updated (UTC):** 2026-12-24 16:49:08
-**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-24 16:24:59
+**Report updated (UTC):** 2026-12-24 17:19:24
+**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-24 17:08:32
 **Companies applied to (all candidates):** 402
 **Applications submitted (page-confirmed):** 423
-**Total attempts logged:** 2901
+**Total attempts logged:** 2905
 
 > Only applications the job site itself confirmed are counted as done.
 > Every form value came from the candidate's own resume or their
@@ -14,7 +14,7 @@
 
 | Candidate | Companies done | Applications submitted | Total attempts | Not gone through | Dry runs |
 | --- | --- | --- | --- | --- | --- |
-| **Harshank Kanungo** | **206** | 219 | 1572 | 1337 | 10 |
+| **Harshank Kanungo** | **206** | 219 | 1576 | 1341 | 10 |
 | **Divya Kanungo** | **196** | 204 | 1329 | 1110 | 10 |
 
 ## Every company applied to - full details
@@ -428,7 +428,7 @@
 
 | Outcome | Count | Meaning |
 | --- | --- | --- |
-| [INCOMPLETE] FAILED_VALIDATION | 1719 | Form asked something we had no resume fact for - not submitted |
+| [INCOMPLETE] FAILED_VALIDATION | 1723 | Form asked something we had no resume fact for - not submitted |
 | [APPLIED] SUBMITTED | 423 | Application sent and confirmed by the company's site |
 | [CAPTCHA] CAPTCHA_BLOCKED | 399 | Form was filled but a captcha needs a human to clear it |
 | [ERROR] ERROR | 281 | Technical failure - not submitted |
@@ -457,7 +457,7 @@
 | Experience | 3 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2024) |
 
-### Companies done: 206 (225 applications out of 1572 attempts)
+### Companies done: 206 (225 applications out of 1576 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1135,7 +1135,7 @@
 - **Lovable**: perience Overview Application Success Thank you for your interest in joining Lovable! Your application was received and we'll contact you if there are next steps. Powered by Privacy PolicySecurit
 - **ixigo**: on, India Growth Engineer (Full stack) Application submitted! Your application for Growth Engineer (Full stack) at ixigo has been submitted successfully. You’ll receive a confirmation email shortly.
 
-### Attempts that did not go through (1347)
+### Attempts that did not go through (1351)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2486,6 +2486,10 @@
 | 2026-12-24 06:27:49 | CRUX | Full Stack Developer | Chennai, Tamil Nadu, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (Fields marked with * are required. I currently attend Cancel Save; Institution*) | 10 | Upload profile image (photo/image upload - the resume PDF does not belong here), City (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/CRUX1/744000163388419) | after-CRUX1-744000163388419.png |
 | 2026-12-24 14:02:01 | SignalFire | Forward Deployed Engineer (FDE) - VC Backed Startups | Remote - No Preference | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: Which industries are you interested in? - Consumer, Which industries are you interested in? - | 14 | Which industries are you interested in? - Consumer (brain: no resume fact or job fact grounds this question), Which industries are you interested in? - Cyber (brain: no resume fact or job fact grounds this question), Which industries are you interested in? - Enterprise SaaS (brain: no resume fact or job fact grounds this question), Which industries are you interested in? - FinTech (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/SignalFire/ecfd70ab-44a8-4e78-a7ae-5a4efe187e4d/application) | missing-signalfire.png |
 | 2026-12-24 15:12:49 | SignalFire | Forward Deployed Engineer (FDE) - VC Backed Startups | Remote - No Preference | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: Which industries are you interested in? - Consumer, Which industries are you interested in? - | 14 | Which industries are you interested in? - Consumer (brain: no resume fact or job fact grounds this question), Which industries are you interested in? - Cyber (brain: no resume fact or job fact grounds this question), Which industries are you interested in? - Enterprise SaaS (brain: no resume fact or job fact grounds this question), Which industries are you interested in? - FinTech (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/SignalFire/ecfd70ab-44a8-4e78-a7ae-5a4efe187e4d/application) | missing-signalfire.png |
+| 2026-12-24 16:55:51 | Medfar | Software Engineer | Visakhapatnam, Andhra Pradesh, India (Remote) | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: Postal code / zip code* | 7 | Upload profile image (photo/image upload - the resume PDF does not belong here), Postal code / zip code* (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/MEDFAR/744000157988585) | missing-MEDFAR.png |
+| 2026-12-24 16:59:57 | Medfar | Software Engineer | Visakhapatnam, Andhra Pradesh, India (Remote) | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: Postal code / zip code* | 7 | Upload profile image (photo/image upload - the resume PDF does not belong here), Postal code / zip code* (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/MEDFAR/744000157988585) | missing-MEDFAR.png |
+| 2026-12-24 17:07:04 | CLANX | Backend Engineer (NodeJS/TypeScript/Python) - Bengaluru | Bengaluru, Karnātaka, India | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: What is your notice period? (We are looking for candidates who can join within 30 days) *, Is | 14 | Select country calling code: India (could not set), What is your notice period? (We are looking for candidates who can join within 30 days) * (could not set), Is your notice period negotiable? * (could not set), Are you a citizen of India and currently based in India? * (could not set) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.clanx.ai/o/backend-engineer-nodejstypescriptpython-bengaluru/c/new) | missing-clanx.png |
+| 2026-12-24 17:08:32 | CLANX | Backend Engineer (NodeJS/TypeScript/Python) - Bengaluru | Bengaluru, Karnātaka, India | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: What is your notice period? (We are looking for candidates who can join within 30 days) *, Ar | 16 | Select country calling code: India (could not set), What is your notice period? (We are looking for candidates who can join within 30 days) * (could not set), Are you a citizen of India and currently based in India? * (could not set), What is your current annual CTC range? (INR) * (could not set) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.clanx.ai/o/backend-engineer-nodejstypescriptpython-bengaluru/c/new) | missing-clanx.png |
 
 ### Companies touched for this candidate
 
@@ -2505,13 +2509,13 @@
 | Informa Group Plc. | smartrecruiters | no | 20 | 0 | not yet |
 | Avaloq | smartrecruiters | no | 19 | 0 | not yet |
 | CRUX | smartrecruiters | no | 18 | 0 | not yet |
+| CLANX | recruitee | no | 18 | 0 | not yet |
 | Secfix | ashby | no | 17 | 0 | not yet |
-| CLANX | recruitee | no | 16 | 0 | not yet |
+| Medfar | smartrecruiters | no | 16 | 0 | not yet |
 | MongoDB | greenhouse | no | 15 | 0 | not yet |
 | LinkedIn | smartrecruiters | no | 15 | 0 | not yet |
 | Cursor (Anysphere) | ashby | no | 14 | 0 | not yet |
 | Smart Working Solutions | lever | no | 14 | 0 | not yet |
-| Medfar | smartrecruiters | no | 14 | 0 | not yet |
 | Coface | smartrecruiters | no | 14 | 0 | not yet |
 | OpenGov | ashby | no | 13 | 1 | DONE |
 | Mactores | lever | no | 12 | 0 | not yet |

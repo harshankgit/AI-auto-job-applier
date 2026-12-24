@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-24 16:49:09",
+ "generated_at": "2026-12-24 17:19:24",
  "candidates": {
   "harshank": {
    "submitted": 219,
    "submitted_companies": 200,
-   "failed": 1337,
+   "failed": 1341,
    "reasons": {
-    "needs_answer": 670,
+    "needs_answer": 674,
     "form_rejected": 291,
     "captcha": 191,
     "error": 111,
@@ -2267,6 +2267,76 @@
     }
    ],
    "failures": [
+    {
+     "company": "CLANX",
+     "title": "Backend Engineer (NodeJS/TypeScript/Python) - Bengaluru",
+     "location": "Bengaluru, Karnātaka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-24 17:08:32",
+     "url": "https://jobs.clanx.ai/o/backend-engineer-nodejstypescriptpython-bengaluru",
+     "source": "recruitee",
+     "score": 75.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "What is your notice period? (We are looking for candidates who can join within 30 days) * (bot could not click/type it)",
+      "Are you a citizen of India and currently based in India? * (bot could not click/type it)",
+      "What is your current annual CTC range? (INR) * (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "CLANX",
+     "title": "Backend Engineer (NodeJS/TypeScript/Python) - Bengaluru",
+     "location": "Bengaluru, Karnātaka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-24 17:07:04",
+     "url": "https://jobs.clanx.ai/o/backend-engineer-nodejstypescriptpython-bengaluru",
+     "source": "recruitee",
+     "score": 75.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "What is your notice period? (We are looking for candidates who can join within 30 days) * (bot could not click/type it)",
+      "Is your notice period negotiable? * (bot could not click/type it)",
+      "Are you a citizen of India and currently based in India? * (bot could not click/type it)",
+      "What is your current annual CTC range? (INR) * (bot could not click/type it)",
+      "Do you have experience architecting a backend system end to end? * (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Medfar",
+     "title": "Software Engineer",
+     "location": "Visakhapatnam, Andhra Pradesh, India (Remote)",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-24 16:59:57",
+     "url": "https://jobs.smartrecruiters.com/MEDFAR/744000157988585",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "Postal code / zip code* (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Medfar",
+     "title": "Software Engineer",
+     "location": "Visakhapatnam, Andhra Pradesh, India (Remote)",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-24 16:55:51",
+     "url": "https://jobs.smartrecruiters.com/MEDFAR/744000157988585",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "Postal code / zip code* (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
     {
      "company": "SignalFire",
      "title": "Forward Deployed Engineer (FDE) - VC Backed Startups",
@@ -8326,66 +8396,6 @@
      "why": "The form refused the submission because a required field was still empty.",
      "blocking": [],
      "company_later_succeeded": true
-    },
-    {
-     "company": "Protegrity",
-     "title": "Software Engineer, Big Data (829)",
-     "location": "Navi Mumbai",
-     "status": "ERROR",
-     "applied_at": "2026-11-27 13:40:02",
-     "url": "https://jobs.ashbyhq.com/protegrity/132ede34-6b5d-422d-a45b-df400294aacb",
-     "source": "ashby",
-     "score": 55.0,
-     "category": "error",
-     "why": "The page crashed or timed out: no form fields found on the apply page (form on main page)",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "CUBE",
-     "title": "QA Engineer",
-     "location": "Bangalore",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 13:39:59",
-     "url": "https://jobs.ashbyhq.com/CUBE/d047c79a-f461-4702-a54d-1437ba9b992f",
-     "source": "ashby",
-     "score": 55.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Notice period (bot could not click/type it)"
-     ],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "Quora",
-     "title": "Full Stack Software Engineer, New Grad - Quora (Remote)",
-     "location": "Remote - Multiple Locations",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 13:39:49",
-     "url": "https://jobs.ashbyhq.com/quora/5494e6a1-a973-46af-b9f3-57208eb91b52",
-     "source": "ashby",
-     "score": 66.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Secfix",
-     "title": "Backend Engineer – GTM Engineering (Fresh grad, India)",
-     "location": "Remote - India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 13:39:43",
-     "url": "https://jobs.ashbyhq.com/secfix/583140f4-b26c-47b4-a9be-c7a88dc3c0f5",
-     "source": "ashby",
-     "score": 69.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "What is your final bachelor CGPA? Please convert it to the 10-point scale (e.g. 9.2 / 10). If you haven't graduated yet, state your current CGPA. (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
@@ -9774,28 +9784,32 @@
      "count": 17
     },
     {
+     "question": "What is your current annual CTC range? (INR) *",
+     "count": 16
+    },
+    {
+     "question": "Postal code / zip code*",
+     "count": 16
+    },
+    {
      "question": "Education History",
      "count": 16
+    },
+    {
+     "question": "What is your notice period? (We are looking for candidates who can join within 30 days) *",
+     "count": 15
     },
     {
      "question": "In Avaloq we are proud to have colleagues from over 70 different nationalities working with us as Avaloqers. We would love if you would let us know what nationality/nationalities you are by selecting from the list below:",
      "count": 15
     },
     {
-     "question": "What is your current annual CTC range? (INR) *",
-     "count": 14
-    },
-    {
-     "question": "Postal code / zip code*",
-     "count": 14
-    },
-    {
      "question": "Please respond truthfully. How much hands-on experience do you have with MCP servers (such as GitHub MCP Server) and agent-based workflow automation? ✱",
      "count": 14
     },
     {
-     "question": "What is your notice period? (We are looking for candidates who can join within 30 days) *",
-     "count": 13
+     "question": "Are you a citizen of India and currently based in India? *",
+     "count": 12
     },
     {
      "question": "Do you currently or have you previously worked at LinkedIn or Microsoft in any capacity? (Select all that apply)",
@@ -9826,10 +9840,6 @@
      "count": 11
     },
     {
-     "question": "Are you a citizen of India and currently based in India? *",
-     "count": 10
-    },
-    {
      "question": "Do you currently have the legal right to work in the country where the job is based?",
      "count": 10
     },
@@ -9846,12 +9856,12 @@
      "count": 10
     },
     {
-     "question": "Location (City)*",
+     "question": "Is your notice period negotiable? *",
      "count": 8
     },
     {
-     "question": "Is your notice period negotiable? *",
-     "count": 7
+     "question": "Location (City)*",
+     "count": 8
     },
     {
      "question": "Is your current Employer a Partner of Avaloq? Here is the list of our partners: https://www.avaloq.com/en/implementation#implementation-partners",
@@ -9864,6 +9874,10 @@
     {
      "question": "City*",
      "count": 5
+    },
+    {
+     "question": "Do you have experience architecting a backend system end to end? *",
+     "count": 4
     },
     {
      "question": "Do you have experience working at a product-based company? *",
@@ -9912,10 +9926,6 @@
     {
      "question": "Start date year*",
      "count": 4
-    },
-    {
-     "question": "Do you have experience architecting a backend system end to end? *",
-     "count": 3
     },
     {
      "question": "I acknowledge that I have read Rubrik’s Candidate Privacy Notice and understand that the information I submit as part of this application will be used in accordance with this policy.*",
