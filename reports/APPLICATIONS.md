@@ -1,10 +1,10 @@
 # AI Job Application Report
 
-**Report updated (UTC):** 2026-12-24 05:12:23
-**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-24 04:49:09
+**Report updated (UTC):** 2026-12-24 05:42:31
+**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-24 05:39:22
 **Companies applied to (all candidates):** 402
 **Applications submitted (page-confirmed):** 423
-**Total attempts logged:** 2892
+**Total attempts logged:** 2894
 
 > Only applications the job site itself confirmed are counted as done.
 > Every form value came from the candidate's own resume or their
@@ -14,8 +14,8 @@
 
 | Candidate | Companies done | Applications submitted | Total attempts | Not gone through | Dry runs |
 | --- | --- | --- | --- | --- | --- |
-| **Harshank Kanungo** | **206** | 219 | 1567 | 1332 | 10 |
-| **Divya Kanungo** | **196** | 204 | 1325 | 1106 | 10 |
+| **Harshank Kanungo** | **206** | 219 | 1568 | 1333 | 10 |
+| **Divya Kanungo** | **196** | 204 | 1326 | 1107 | 10 |
 
 ## Every company applied to - full details
 
@@ -428,7 +428,7 @@
 
 | Outcome | Count | Meaning |
 | --- | --- | --- |
-| [INCOMPLETE] FAILED_VALIDATION | 1710 | Form asked something we had no resume fact for - not submitted |
+| [INCOMPLETE] FAILED_VALIDATION | 1712 | Form asked something we had no resume fact for - not submitted |
 | [APPLIED] SUBMITTED | 423 | Application sent and confirmed by the company's site |
 | [CAPTCHA] CAPTCHA_BLOCKED | 399 | Form was filled but a captcha needs a human to clear it |
 | [ERROR] ERROR | 281 | Technical failure - not submitted |
@@ -457,7 +457,7 @@
 | Experience | 3 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2024) |
 
-### Companies done: 206 (225 applications out of 1567 attempts)
+### Companies done: 206 (225 applications out of 1568 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1135,7 +1135,7 @@
 - **Lovable**: perience Overview Application Success Thank you for your interest in joining Lovable! Your application was received and we'll contact you if there are next steps. Powered by Privacy PolicySecurit
 - **ixigo**: on, India Growth Engineer (Full stack) Application submitted! Your application for Growth Engineer (Full stack) at ixigo has been submitted successfully. You’ll receive a confirmation email shortly.
 
-### Attempts that did not go through (1342)
+### Attempts that did not go through (1343)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2481,6 +2481,7 @@
 | 2026-12-24 04:05:59 | Avaloq | Software Developer- PLSQL | Pune, Maharashtra, India | [INCOMPLETE] FAILED_VALIDATION | step 3: required questions we have no resume fact or confirmed answer for: In Avaloq we are proud to have colleagues from over 70 different nationalities workin | 33 | Upload profile image (photo/image upload - the resume PDF does not belong here), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/Avaloq1/744000165910729) | missing-Avaloq1.png |
 | 2026-12-24 04:20:58 | Albert-Learning | Full stack web developer | Mumbai, MH, India (Remote) | [ERROR] ERROR | form filled but no submit button found | 9 | Upload profile image (photo/image upload - the resume PDF does not belong here), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/Albert-Learning/743999822920145) | filled-Albert-Learning-743999822920145.png |
 | 2026-12-24 04:21:19 | Albert-Learning | Web Developer | Mumbai, MH, India | [ERROR] ERROR | form filled but no submit button found | 9 | Upload profile image (photo/image upload - the resume PDF does not belong here), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/Albert-Learning/112642870) | filled-Albert-Learning-112642870.png |
+| 2026-12-24 05:39:22 | Tieto | Junior Software Engineer- 5G RAN- Tieto Tech Consulting ( m/f/d) | Bangalore, , India | [INCOMPLETE] FAILED_VALIDATION | step 2: required questions we have no resume fact or confirmed answer for: What specific technologies or tools are you proficient in?, Years of experience?, The | 10 | Upload profile image (photo/image upload - the resume PDF does not belong here), City* (could not set), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), What specific technologies or tools are you proficient in? (could not set) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/Tieto2/744000166913671) | missing-Tieto2.png |
 
 ### Companies touched for this candidate
 
@@ -2517,10 +2518,10 @@
 | Turnkey | ashby | no | 10 | 0 | not yet |
 | Array Behavioral Care | ashby | no | 10 | 0 | not yet |
 | Endava | smartrecruiters | no | 10 | 0 | not yet |
+| Tieto | smartrecruiters | no | 10 | 0 | not yet |
 | Bitgo | greenhouse | no | 9 | 0 | not yet |
 | Rox Data Corp | ashby | no | 9 | 1 | DONE |
 | Talkiatry | ashby | no | 9 | 0 | not yet |
-| Tieto | smartrecruiters | no | 9 | 0 | not yet |
 | Writer | ashby | no | 8 | 0 | not yet |
 | Supabase | ashby | no | 8 | 4 | DONE |
 | Reteam | ashby | no | 8 | 0 | not yet |
@@ -2936,7 +2937,7 @@
 | Experience | 1 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2026) |
 
-### Companies done: 196 (209 applications out of 1325 attempts)
+### Companies done: 196 (209 applications out of 1326 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3569,7 +3570,7 @@
 - **Speechmatics**: arketing Overview Application Success Thank you for applying. We've received your application and our team will review it carefully. If your experience matches what we're looking for, we'll be in to
 - **ixigo**: on, India Growth Engineer (Full stack) Application submitted! Your application for Growth Engineer (Full stack) at ixigo has been submitted successfully. You’ll receive a confirmation email shortly.
 
-### Attempts that did not go through (1116)
+### Attempts that did not go through (1117)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4689,6 +4690,7 @@
 | 2026-12-24 04:05:37 | Avaloq | Software Developer- PLSQL | Pune, Maharashtra, India | [INCOMPLETE] FAILED_VALIDATION | step 3: required questions we have no resume fact or confirmed answer for: In Avaloq we are proud to have colleagues from over 70 different nationalities workin | 33 | Upload profile image (photo/image upload - the resume PDF does not belong here), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Avaloq1/744000165910729) | missing-Avaloq1.png |
 | 2026-12-24 04:20:57 | Albert-Learning | Full stack web developer | Mumbai, MH, India (Remote) | [ERROR] ERROR | form filled but no submit button found | 9 | Upload profile image (photo/image upload - the resume PDF does not belong here), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Albert-Learning/743999822920145) | filled-Albert-Learning-743999822920145.png |
 | 2026-12-24 04:21:15 | Albert-Learning | Web Developer | Mumbai, MH, India | [ERROR] ERROR | form filled but no submit button found | 9 | Upload profile image (photo/image upload - the resume PDF does not belong here), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Albert-Learning/112642870) | filled-Albert-Learning-112642870.png |
+| 2026-12-24 05:39:08 | Tieto | Junior Software Engineer- 5G RAN- Tieto Tech Consulting ( m/f/d) | Bangalore, , India | [INCOMPLETE] FAILED_VALIDATION | step 2: required questions we have no resume fact or confirmed answer for: What specific technologies or tools are you proficient in?, Years of experience?, The | 10 | Upload profile image (photo/image upload - the resume PDF does not belong here), City* (could not set), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), What specific technologies or tools are you proficient in? (could not set) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Tieto2/744000166913671) | missing-Tieto2.png |
 
 ### Companies touched for this candidate
 
@@ -4716,9 +4718,9 @@
 | Aumovio | smartrecruiters | no | 12 | 0 | not yet |
 | Endava | smartrecruiters | no | 11 | 0 | not yet |
 | Mercor | ashby | yes | 10 | 2 | DONE |
+| Tieto | smartrecruiters | no | 10 | 0 | not yet |
 | Alan | ashby | no | 9 | 1 | DONE |
 | Talkiatry | ashby | no | 9 | 0 | not yet |
-| Tieto | smartrecruiters | no | 9 | 0 | not yet |
 | Bitgo | greenhouse | no | 8 | 0 | not yet |
 | Cardboard | ashby | no | 8 | 0 | not yet |
 | Secfix | ashby | no | 7 | 0 | not yet |

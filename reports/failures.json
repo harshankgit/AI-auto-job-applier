@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-24 05:12:24",
+ "generated_at": "2026-12-24 05:42:31",
  "candidates": {
   "harshank": {
    "submitted": 219,
    "submitted_companies": 200,
-   "failed": 1332,
+   "failed": 1333,
    "reasons": {
-    "needs_answer": 666,
+    "needs_answer": 667,
     "form_rejected": 290,
     "captcha": 191,
     "error": 111,
@@ -2267,6 +2267,24 @@
     }
    ],
    "failures": [
+    {
+     "company": "Tieto",
+     "title": "Junior Software Engineer- 5G RAN- Tieto Tech Consulting ( m/f/d)",
+     "location": "Bangalore, , India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-24 05:39:22",
+     "url": "https://jobs.smartrecruiters.com/Tieto2/744000166913671",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "What specific technologies or tools are you proficient in? (bot could not click/type it)",
+      "Years of experience? (bot could not click/type it)",
+      "The following question helps us gain statistical insight of the diversity of our applicants. Your answer is fully anonymous and not visible to the hiring team. (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
     {
      "company": "Albert-Learning",
      "title": "Web Developer",
@@ -8354,20 +8372,6 @@
      "why": "The site showed a captcha (robot check) that only a human can solve.",
      "blocking": [],
      "company_later_succeeded": false
-    },
-    {
-     "company": "Vesta Innovations Inc.",
-     "title": "Software Engineer - Backend",
-     "location": "Remote",
-     "status": "ERROR",
-     "applied_at": "2026-11-27 13:35:04",
-     "url": "https://jobs.ashbyhq.com/vesta/8b1a6e67-9a28-460f-b2bb-37f2e1069e94",
-     "source": "ashby",
-     "score": 52.0,
-     "category": "unconfirmed",
-     "why": "Submit was clicked but the site never showed a confirmation (often an email security code / OTP step).",
-     "blocking": [],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
@@ -9796,6 +9800,18 @@
      "count": 11
     },
     {
+     "question": "What specific technologies or tools are you proficient in?",
+     "count": 10
+    },
+    {
+     "question": "Years of experience?",
+     "count": 10
+    },
+    {
+     "question": "The following question helps us gain statistical insight of the diversity of our applicants. Your answer is fully anonymous and not visible to the hiring team.",
+     "count": 10
+    },
+    {
      "question": "Are you a citizen of India and currently based in India? *",
      "count": 10
     },
@@ -9814,18 +9830,6 @@
     {
      "question": "Have you worked on improving mobile UX, app speed, crash rate, loading states, reliability or user journey after launch?",
      "count": 10
-    },
-    {
-     "question": "What specific technologies or tools are you proficient in?",
-     "count": 9
-    },
-    {
-     "question": "Years of experience?",
-     "count": 9
-    },
-    {
-     "question": "The following question helps us gain statistical insight of the diversity of our applicants. Your answer is fully anonymous and not visible to the hiring team.",
-     "count": 9
     },
     {
      "question": "Location (City)*",
@@ -9912,9 +9916,9 @@
   "divya": {
    "submitted": 204,
    "submitted_companies": 191,
-   "failed": 1106,
+   "failed": 1107,
    "reasons": {
-    "needs_answer": 525,
+    "needs_answer": 526,
     "form_rejected": 228,
     "captcha": 208,
     "error": 77,
@@ -12015,6 +12019,24 @@
     }
    ],
    "failures": [
+    {
+     "company": "Tieto",
+     "title": "Junior Software Engineer- 5G RAN- Tieto Tech Consulting ( m/f/d)",
+     "location": "Bangalore, , India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-24 05:39:08",
+     "url": "https://jobs.smartrecruiters.com/Tieto2/744000166913671",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "What specific technologies or tools are you proficient in? (bot could not click/type it)",
+      "Years of experience? (bot could not click/type it)",
+      "The following question helps us gain statistical insight of the diversity of our applicants. Your answer is fully anonymous and not visible to the hiring team. (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
     {
      "company": "Albert-Learning",
      "title": "Web Developer",
@@ -17932,20 +17954,6 @@
       "How many days is your notice period? (bot could not click/type it)"
      ],
      "company_later_succeeded": false
-    },
-    {
-     "company": "Atlys",
-     "title": "Backend Engineer AI",
-     "location": "Delhi HQ",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-27 13:03:57",
-     "url": "https://jobs.ashbyhq.com/atlys/bef534e3-4ab4-4c61-a93c-5182d1d70e8c",
-     "source": "ashby",
-     "score": 63.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
@@ -19370,15 +19378,15 @@
     },
     {
      "question": "What specific technologies or tools are you proficient in?",
-     "count": 9
+     "count": 10
     },
     {
      "question": "Years of experience?",
-     "count": 9
+     "count": 10
     },
     {
      "question": "The following question helps us gain statistical insight of the diversity of our applicants. Your answer is fully anonymous and not visible to the hiring team.",
-     "count": 9
+     "count": 10
     },
     {
      "question": "City*",
