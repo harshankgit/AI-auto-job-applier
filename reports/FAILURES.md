@@ -1,14 +1,14 @@
 # Why applications failed
 
-_Generated 2026-12-24 13:49:54_
+_Generated 2026-12-24 14:19:52_
 
 ## Harshank
 
-Submitted: **219** (200 companies) | Failed: **1335**
+Submitted: **219** (200 companies) | Failed: **1336**
 
 | Reason | Count |
 |---|---|
-| Needs an answer from you | 668 |
+| Needs an answer from you | 669 |
 | Form rejected | 291 |
 | Captcha | 191 |
 | Page error | 111 |
@@ -21,12 +21,12 @@ Submitted: **219** (200 companies) | Failed: **1335**
 - (33x) question - Avaloq, LinkedIn, Syngenta Group, Rodeo FX
 - (24x) Phone Number - PAR Technology, Handshake, The Job Sauce, SimSpace Corporation -> answered (saved privately)
 - (22x) Yes - Cin7, Entrata, ValGenesis, Onit, Inc.
+- (21x) Which industries are you interested in? - Consumer - SignalFire
+- (21x) Which industries are you interested in? - Cyber - SignalFire
+- (21x) Which industries are you interested in? - Enterprise SaaS - SignalFire
 - (20x) What is your current notice period? - ElevenLabs -> answered (saved privately)
-- (20x) Which industries are you interested in? - Consumer - SignalFire
-- (20x) Which industries are you interested in? - Cyber - SignalFire
-- (20x) Which industries are you interested in? - Enterprise SaaS - SignalFire
-- (18x) Which industries are you interested in? - FinTech - SignalFire
-- (18x) Which industries are you interested in? - Health and PharmaTech - SignalFire
+- (19x) Which industries are you interested in? - FinTech - SignalFire
+- (19x) Which industries are you interested in? - Health and PharmaTech - SignalFire
 - (15x) Phone - Horizon3 AI, Talkiatry, Ramp, Quora -> answered (saved privately)
 - (14x) What is your notice period? - SurveyMonkey -> answered (saved privately)
 - (12x) Contact Phone Number - NETGEAR -> answered (saved privately)
