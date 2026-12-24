@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-24 03:42:03",
+ "generated_at": "2026-12-24 04:12:11",
  "candidates": {
   "harshank": {
    "submitted": 218,
    "submitted_companies": 199,
-   "failed": 1328,
+   "failed": 1330,
    "reasons": {
-    "needs_answer": 664,
+    "needs_answer": 666,
     "form_rejected": 290,
     "captcha": 191,
     "error": 109,
@@ -2257,6 +2257,40 @@
     }
    ],
    "failures": [
+    {
+     "company": "Avaloq",
+     "title": "Software Developer- PLSQL",
+     "location": "Pune, Maharashtra, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-24 04:05:59",
+     "url": "https://jobs.smartrecruiters.com/Avaloq1/744000165910729",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "question",
+      "In Avaloq we are proud to have colleagues from over 70 different nationalities working with us as Avaloqers. We would love if you would let us know what nationality/nationalities you are by selecting from the list below: (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Avaloq",
+     "title": "Software Engineer - ACP/Avaloq/PLSQL Developer",
+     "location": "Pune, Maharashtra, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-24 04:00:28",
+     "url": "https://jobs.smartrecruiters.com/Avaloq1/744000168684439",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "question",
+      "In Avaloq we are proud to have colleagues from over 70 different nationalities working with us as Avaloqers. We would love if you would let us know what nationality/nationalities you are by selecting from the list below: (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
     {
      "company": "Albert-Learning",
      "title": "Web Developer",
@@ -8329,43 +8363,15 @@
      "why": "The form refused the submission because a required field was still empty.",
      "blocking": [],
      "company_later_succeeded": true
-    },
-    {
-     "company": "Gen Digital Inc.",
-     "title": "Princ Software Engineer - Mobile",
-     "location": "IND - Chennai",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 13:33:45",
-     "url": "https://jobs.ashbyhq.com/gen-digital/17ade73e-17cd-4d21-a8ba-91368fefef13",
-     "source": "ashby",
-     "score": 60.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "Socure",
-     "title": "Software Engineer -II",
-     "location": "Hub - Bangalore",
-     "status": "ERROR",
-     "applied_at": "2026-11-27 13:32:58",
-     "url": "https://jobs.ashbyhq.com/socure/5fd23982-574e-4213-9b99-9eab3cd43902",
-     "source": "ashby",
-     "score": 65.0,
-     "category": "error",
-     "why": "The page crashed or timed out: no form fields found on the apply page (form on main page)",
-     "blocking": [],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
     {
      "question": "question",
-     "count": 31,
+     "count": 33,
      "companies": [
-      "LinkedIn",
       "Avaloq",
+      "LinkedIn",
       "Syngenta Group",
       "Rodeo FX",
       "Dr Reddy's Laboratories Limited",
@@ -9749,6 +9755,10 @@
      "count": 16
     },
     {
+     "question": "In Avaloq we are proud to have colleagues from over 70 different nationalities working with us as Avaloqers. We would love if you would let us know what nationality/nationalities you are by selecting from the list below:",
+     "count": 15
+    },
+    {
      "question": "What is your current annual CTC range? (INR) *",
      "count": 14
     },
@@ -9762,10 +9772,6 @@
     },
     {
      "question": "What is your notice period? (We are looking for candidates who can join within 30 days) *",
-     "count": 13
-    },
-    {
-     "question": "In Avaloq we are proud to have colleagues from over 70 different nationalities working with us as Avaloqers. We would love if you would let us know what nationality/nationalities you are by selecting from the list below:",
      "count": 13
     },
     {
@@ -9901,9 +9907,9 @@
   "divya": {
    "submitted": 203,
    "submitted_companies": 190,
-   "failed": 1102,
+   "failed": 1104,
    "reasons": {
-    "needs_answer": 523,
+    "needs_answer": 525,
     "form_rejected": 228,
     "captcha": 208,
     "error": 75,
@@ -11994,6 +12000,40 @@
     }
    ],
    "failures": [
+    {
+     "company": "Avaloq",
+     "title": "Software Developer- PLSQL",
+     "location": "Pune, Maharashtra, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-24 04:05:37",
+     "url": "https://jobs.smartrecruiters.com/Avaloq1/744000165910729",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "question",
+      "In Avaloq we are proud to have colleagues from over 70 different nationalities working with us as Avaloqers. We would love if you would let us know what nationality/nationalities you are by selecting from the list below: (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Avaloq",
+     "title": "Software Engineer - ACP/Avaloq/PLSQL Developer",
+     "location": "Pune, Maharashtra, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-24 03:59:56",
+     "url": "https://jobs.smartrecruiters.com/Avaloq1/744000168684439",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "question",
+      "In Avaloq we are proud to have colleagues from over 70 different nationalities working with us as Avaloqers. We would love if you would let us know what nationality/nationalities you are by selecting from the list below: (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
     {
      "company": "Albert-Learning",
      "title": "Web Developer",
@@ -17893,43 +17933,15 @@
       "What is your final bachelor CGPA? Please convert it to the 10-point scale (e.g. 9.2 / 10). If you haven't graduated yet, state your current CGPA. (bot could not click/type it)"
      ],
      "company_later_succeeded": false
-    },
-    {
-     "company": "Shipsy",
-     "title": "Software Engineer (Fullstack/NodeJs/ReactJs)",
-     "location": "Gurugram, HR, India",
-     "status": "ERROR",
-     "applied_at": "2026-11-29 10:21:24",
-     "url": "https://jobs.smartrecruiters.com/Shipsy/744000002694405",
-     "source": "smartrecruiters",
-     "score": 65.0,
-     "category": "error",
-     "why": "The page crashed or timed out: could not load https://jobs.smartrecruiters.com/oneclick-ui/company/Shipsy/publication/1389660f-f5c2-47dc-9ce6-64273137b832?dcr_ci=Shipsy",
-     "blocking": [],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "HackerRank",
-     "title": "Software Engineer",
-     "location": "Kurnool, AP, India (Remote)",
-     "status": "ERROR",
-     "applied_at": "2026-11-29 10:21:14",
-     "url": "https://jobs.smartrecruiters.com/HackerRank/743999791095679",
-     "source": "smartrecruiters",
-     "score": 55.0,
-     "category": "error",
-     "why": "The page crashed or timed out: could not load https://jobs.smartrecruiters.com/HackerRank/743999791095679",
-     "blocking": [],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
     {
      "question": "question",
-     "count": 33,
+     "count": 35,
      "companies": [
-      "LinkedIn",
       "Avaloq",
+      "LinkedIn",
       "Syngenta Group",
       "Rodeo FX",
       "Dr Reddy's Laboratories Limited",
@@ -19305,7 +19317,7 @@
    "form_control_issues": [
     {
      "question": "In Avaloq we are proud to have colleagues from over 70 different nationalities working with us as Avaloqers. We would love if you would let us know what nationality/nationalities you are by selecting from the list below:",
-     "count": 14
+     "count": 16
     },
     {
      "question": "Is your current Employer a Partner of Avaloq? Here is the list of our partners: https://www.avaloq.com/en/implementation#implementation-partners",
