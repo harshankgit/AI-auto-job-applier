@@ -1,15 +1,15 @@
 # Why applications failed
 
-_Generated 2026-12-25 14:25:56_
+_Generated 2026-12-25 14:56:11_
 
 ## Harshank
 
-Submitted: **219** (200 companies) | Failed: **1351**
+Submitted: **219** (200 companies) | Failed: **1355**
 
 | Reason | Count |
 |---|---|
-| Needs an answer from you | 674 |
-| Form rejected | 301 |
+| Needs an answer from you | 676 |
+| Form rejected | 303 |
 | Captcha | 191 |
 | Page error | 111 |
 | No confirmation / OTP | 49 |
@@ -18,7 +18,7 @@ Submitted: **219** (200 companies) | Failed: **1351**
 
 ### Questions waiting for your answer
 
-- (33x) question - Avaloq, LinkedIn, Syngenta Group, Rodeo FX
+- (35x) question - LinkedIn, Avaloq, Syngenta Group, Rodeo FX
 - (24x) Phone Number - PAR Technology, Handshake, The Job Sauce, SimSpace Corporation -> answered (saved privately)
 - (22x) Which industries are you interested in? - Consumer - SignalFire
 - (22x) Which industries are you interested in? - Cyber - SignalFire
@@ -61,12 +61,12 @@ Submitted: **219** (200 companies) | Failed: **1351**
 
 ## Divya
 
-Submitted: **204** (191 companies) | Failed: **1120**
+Submitted: **204** (191 companies) | Failed: **1123**
 
 | Reason | Count |
 |---|---|
-| Needs an answer from you | 527 |
-| Form rejected | 240 |
+| Needs an answer from you | 529 |
+| Form rejected | 241 |
 | Captcha | 208 |
 | Page error | 77 |
 | No confirmation / OTP | 44 |
@@ -75,7 +75,7 @@ Submitted: **204** (191 companies) | Failed: **1120**
 
 ### Questions waiting for your answer
 
-- (35x) question - Avaloq, LinkedIn, Syngenta Group, Rodeo FX
+- (37x) question - LinkedIn, Avaloq, Syngenta Group, Rodeo FX
 - (22x) GitHub Profile - PAR Technology, Constructor, Supabase
 - (21x) Yes - Onit, Inc., Cin7, Entrata, Portcast
 - (20x) Phone - Horizon3 AI, Talkiatry, Ramp, Quora -> answered (saved privately)
