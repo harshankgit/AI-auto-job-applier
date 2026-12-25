@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-25 07:53:48",
+ "generated_at": "2026-12-25 08:24:03",
  "candidates": {
   "harshank": {
    "submitted": 219,
    "submitted_companies": 200,
-   "failed": 1347,
+   "failed": 1351,
    "reasons": {
     "needs_answer": 674,
-    "form_rejected": 297,
+    "form_rejected": 301,
     "captcha": 191,
     "error": 111,
     "unconfirmed": 49,
@@ -2267,6 +2267,62 @@
     }
    ],
    "failures": [
+    {
+     "company": "Brainwonders",
+     "title": "AI Application Engineer ",
+     "location": "bangalore, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-25 08:13:05",
+     "url": "https://jobs.smartrecruiters.com/Brainwonders/744000167369299",
+     "source": "smartrecruiters",
+     "score": 63.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Brainwonders",
+     "title": "AI Application Engineer ",
+     "location": "bangalore, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-25 08:09:51",
+     "url": "https://jobs.smartrecruiters.com/Brainwonders/744000167369299",
+     "source": "smartrecruiters",
+     "score": 63.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Sopra Steria",
+     "title": "Full Stack Developer (Python, AWS & React)",
+     "location": "Bengaluru, Karnataka, , India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-25 08:06:41",
+     "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000167367239",
+     "source": "smartrecruiters",
+     "score": 60.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Sopra Steria",
+     "title": "Full Stack Developer (Python, AWS & React)",
+     "location": "Bengaluru, Karnataka, , India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-25 08:01:55",
+     "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000167367239",
+     "source": "smartrecruiters",
+     "score": 60.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "NielsenIQ",
      "title": "Software Engineer (Core Python, PLSQL)",
@@ -8336,62 +8392,6 @@
       "Які маєш фінансові очікування, на яку суму орієнтуєшся? ($ в gross, тобто до сплати податків) (bot could not click/type it)"
      ],
      "company_later_succeeded": false
-    },
-    {
-     "company": "Plotline",
-     "title": "Technical Support Engineer",
-     "location": "Bengaluru Office",
-     "status": "ERROR",
-     "applied_at": "2026-11-27 13:47:44",
-     "url": "https://jobs.ashbyhq.com/plotlineso/f20b5b6c-0792-43ed-adc2-b750fa94f2b2",
-     "source": "ashby",
-     "score": 50.0,
-     "category": "unconfirmed",
-     "why": "Submit was clicked but the site never showed a confirmation (often an email security code / OTP step).",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Virta Health",
-     "title": "Software Engineer",
-     "location": "Remote",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-27 13:47:41",
-     "url": "https://jobs.ashbyhq.com/virtahealth/0cd02f05-28be-4d24-abb6-46fddc487971",
-     "source": "ashby",
-     "score": 56.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Ramp",
-     "title": "Software Engineer, Backend, Comms Platform",
-     "location": "Remote (US)",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 13:46:37",
-     "url": "https://jobs.ashbyhq.com/ramp/939892e5-5273-4bfc-8c41-a6c51cabb228",
-     "source": "ashby",
-     "score": 52.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "Phantom",
-     "title": "Software Engineer, Backend (Trading)",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 13:45:01",
-     "url": "https://jobs.ashbyhq.com/phantom/d8ee7f59-0f80-437f-908e-bfe603cb078a",
-     "source": "ashby",
-     "score": 61.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": true
     }
    ],
    "questions": [
@@ -9936,10 +9936,10 @@
   "divya": {
    "submitted": 204,
    "submitted_companies": 191,
-   "failed": 1116,
+   "failed": 1120,
    "reasons": {
     "needs_answer": 527,
-    "form_rejected": 236,
+    "form_rejected": 240,
     "captcha": 208,
     "error": 77,
     "unconfirmed": 44,
@@ -12039,6 +12039,62 @@
     }
    ],
    "failures": [
+    {
+     "company": "Brainwonders",
+     "title": "AI Application Engineer ",
+     "location": "bangalore, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-25 08:16:14",
+     "url": "https://jobs.smartrecruiters.com/Brainwonders/744000167369299",
+     "source": "smartrecruiters",
+     "score": 63.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Brainwonders",
+     "title": "AI Application Engineer ",
+     "location": "bangalore, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-25 08:13:12",
+     "url": "https://jobs.smartrecruiters.com/Brainwonders/744000167369299",
+     "source": "smartrecruiters",
+     "score": 63.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Sopra Steria",
+     "title": "Full Stack Developer (Python, AWS & React)",
+     "location": "Bengaluru, Karnataka, , India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-25 08:06:38",
+     "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000167367239",
+     "source": "smartrecruiters",
+     "score": 60.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Sopra Steria",
+     "title": "Full Stack Developer (Python, AWS & React)",
+     "location": "Bengaluru, Karnataka, , India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-25 08:02:00",
+     "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000167367239",
+     "source": "smartrecruiters",
+     "score": 60.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "NielsenIQ",
      "title": "Software Engineer (Core Python, PLSQL)",
@@ -17917,64 +17973,6 @@
      "why": "The form refused the submission because a required field was still empty.",
      "blocking": [],
      "company_later_succeeded": true
-    },
-    {
-     "company": "Secfix",
-     "title": "Backend Engineer – GTM Engineering (Fresh grad, India)",
-     "location": "Remote - India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 13:10:28",
-     "url": "https://jobs.ashbyhq.com/secfix/583140f4-b26c-47b4-a9be-c7a88dc3c0f5",
-     "source": "ashby",
-     "score": 64.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "What is your final bachelor CGPA? Please convert it to the 10-point scale (e.g. 9.2 / 10). If you haven't graduated yet, state your current CGPA. (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Bjak",
-     "title": "Android Software Engineer - AI Finance Agent ",
-     "location": "India",
-     "status": "ERROR",
-     "applied_at": "2026-11-27 13:09:55",
-     "url": "https://jobs.ashbyhq.com/bjakcareer/8ae8267f-b14a-4762-af95-0a933eea9fcf",
-     "source": "ashby",
-     "score": 68.0,
-     "category": "error",
-     "why": "The page crashed or timed out: no form fields found on the apply page (form on main page)",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Anyone AI",
-     "title": "Full-Stack Developer - AI Trainer (India)",
-     "location": "India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 13:09:52",
-     "url": "https://jobs.ashbyhq.com/anyone-ai/e825df23-e721-465b-87d7-04a569f7269e",
-     "source": "ashby",
-     "score": 73.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "Gen Digital Inc.",
-     "title": "Princ Software Engineer - Mobile",
-     "location": "IND - Chennai",
-     "status": "ERROR",
-     "applied_at": "2026-11-27 13:09:45",
-     "url": "https://jobs.ashbyhq.com/gen-digital/17ade73e-17cd-4d21-a8ba-91368fefef13",
-     "source": "ashby",
-     "score": 55.0,
-     "category": "error",
-     "why": "The page crashed or timed out: no form fields found on the apply page (form on main page)",
-     "blocking": [],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
