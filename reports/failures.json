@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-25 21:58:52",
+ "generated_at": "2026-12-25 22:58:59",
  "candidates": {
   "harshank": {
    "submitted": 219,
    "submitted_companies": 200,
-   "failed": 1355,
+   "failed": 1357,
    "reasons": {
     "needs_answer": 676,
-    "form_rejected": 303,
+    "form_rejected": 305,
     "captcha": 191,
     "error": 111,
     "unconfirmed": 49,
@@ -2267,6 +2267,34 @@
     }
    ],
    "failures": [
+    {
+     "company": "Aumovio",
+     "title": "R&D 1979: Vehicle Application Engineer",
+     "location": "Bengaluru Urban, KA, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-25 22:57:40",
+     "url": "https://jobs.smartrecruiters.com/Aumovio/744000165684399",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Aumovio",
+     "title": "R&D 1979: Vehicle Application Engineer",
+     "location": "Bengaluru Urban, KA, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-25 22:54:39",
+     "url": "https://jobs.smartrecruiters.com/Aumovio/744000165684399",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Coface",
      "title": "Software Engineer",
@@ -8365,39 +8393,6 @@
      "why": "The site showed a captcha (robot check) that only a human can solve.",
      "blocking": [],
      "company_later_succeeded": false
-    },
-    {
-     "company": "Clipboard",
-     "title": "Technical Support Engineer",
-     "location": "Remote (APAC)",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-27 13:54:55",
-     "url": "https://jobs.ashbyhq.com/clipboard/64936960-e9e5-4294-b09b-194a562d09f0",
-     "source": "ashby",
-     "score": 41.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Applied",
-     "title": "Electrical Integration Engineer",
-     "location": "Bangalore",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 13:53:37",
-     "url": "https://jobs.ashbyhq.com/applied/2ffcb384-3729-450c-8363-25818c76f2c7",
-     "source": "ashby",
-     "score": 41.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Education History (bot could not click/type it)",
-      "Education History (bot could not click/type it)",
-      "Education History (bot could not click/type it)",
-      "Education History (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
@@ -9942,10 +9937,10 @@
   "divya": {
    "submitted": 204,
    "submitted_companies": 191,
-   "failed": 1124,
+   "failed": 1126,
    "reasons": {
     "needs_answer": 529,
-    "form_rejected": 242,
+    "form_rejected": 244,
     "captcha": 208,
     "error": 77,
     "unconfirmed": 44,
@@ -12045,6 +12040,34 @@
     }
    ],
    "failures": [
+    {
+     "company": "Aumovio",
+     "title": "R&D 1979: Vehicle Application Engineer",
+     "location": "Bengaluru Urban, KA, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-25 22:57:46",
+     "url": "https://jobs.smartrecruiters.com/Aumovio/744000165684399",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Aumovio",
+     "title": "R&D 1979: Vehicle Application Engineer",
+     "location": "Bengaluru Urban, KA, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-25 22:54:45",
+     "url": "https://jobs.smartrecruiters.com/Aumovio/744000165684399",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Coface",
      "title": "Software Engineer",
@@ -17953,38 +17976,6 @@
      "why": "The form refused the submission because a required field was still empty.",
      "blocking": [],
      "company_later_succeeded": true
-    },
-    {
-     "company": "Techtorch",
-     "title": "Forward Deployed Engineer ",
-     "location": "India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 13:13:33",
-     "url": "https://jobs.ashbyhq.com/techtorch/db625e79-1dc4-495e-8a16-aa0f4a962a2d",
-     "source": "ashby",
-     "score": 50.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Protegrity",
-     "title": "Software Engineer, Big Data (829)",
-     "location": "Navi Mumbai",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 13:12:55",
-     "url": "https://jobs.ashbyhq.com/protegrity/132ede34-6b5d-422d-a45b-df400294aacb",
-     "source": "ashby",
-     "score": 55.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "What's APP Number (bot could not click/type it)",
-      "What color is the sky - Green",
-      "What color is the sky - Other"
-     ],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
