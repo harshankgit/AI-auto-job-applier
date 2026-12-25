@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-25 05:22:42",
+ "generated_at": "2026-12-25 05:52:45",
  "candidates": {
   "harshank": {
    "submitted": 219,
    "submitted_companies": 200,
-   "failed": 1341,
+   "failed": 1343,
    "reasons": {
     "needs_answer": 674,
-    "form_rejected": 291,
+    "form_rejected": 293,
     "captcha": 191,
     "error": 111,
     "unconfirmed": 49,
@@ -2267,6 +2267,34 @@
     }
    ],
    "failures": [
+    {
+     "company": "Sutherland",
+     "title": "Quality Assurance Engineer (Forward Deployed / Agentic AI) - L3",
+     "location": "Bengaluru, KA, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-25 05:39:27",
+     "url": "https://jobs.smartrecruiters.com/Sutherland/744000168854519",
+     "source": "smartrecruiters",
+     "score": 44.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Sutherland",
+     "title": "Platform Engineer & Cloud Ops Engineer",
+     "location": "Hyderabad, //TS, India (Remote)",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-25 05:33:12",
+     "url": "https://jobs.smartrecruiters.com/Sutherland/744000152885943",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "CLANX",
      "title": "Backend Engineer (NodeJS/TypeScript/Python) - Bengaluru",
@@ -8368,34 +8396,6 @@
      "why": "The form refused the submission because a required field was still empty.",
      "blocking": [],
      "company_later_succeeded": false
-    },
-    {
-     "company": "Mudflap",
-     "title": "Software Engineer, Ruby on Rails",
-     "location": "Remote",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-27 13:41:53",
-     "url": "https://jobs.ashbyhq.com/mudflap/6d599ccc-4566-4cd3-9721-2273601acba6",
-     "source": "ashby",
-     "score": 65.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Sophos",
-     "title": "Software Engineer 1 (Java Developer)",
-     "location": "India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 13:41:09",
-     "url": "https://jobs.ashbyhq.com/sophos/6b42a0ac-2500-4559-a813-2bfa43eb2ea6",
-     "source": "ashby",
-     "score": 55.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": true
     }
    ],
    "questions": [
