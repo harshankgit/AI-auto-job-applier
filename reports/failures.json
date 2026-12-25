@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25 14:56:11",
+ "generated_at": "2026-12-25 15:26:22",
  "candidates": {
   "harshank": {
    "submitted": 219,
@@ -9942,10 +9942,10 @@
   "divya": {
    "submitted": 204,
    "submitted_companies": 191,
-   "failed": 1123,
+   "failed": 1124,
    "reasons": {
     "needs_answer": 529,
-    "form_rejected": 241,
+    "form_rejected": 242,
     "captcha": 208,
     "error": 77,
     "unconfirmed": 44,
@@ -12045,6 +12045,20 @@
     }
    ],
    "failures": [
+    {
+     "company": "Coface",
+     "title": "Software Engineer",
+     "location": "Bengaluru, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-25 14:58:22",
+     "url": "https://jobs.smartrecruiters.com/Coface/744000156467709",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Coface",
      "title": "Software Engineer",
@@ -17970,20 +17984,6 @@
       "What color is the sky - Green",
       "What color is the sky - Other"
      ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "CertifyOS",
-     "title": "SDET",
-     "location": "Bengaluru, India",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-27 13:12:51",
-     "url": "https://jobs.ashbyhq.com/certifyos/3ac954c0-376b-41ad-953b-e3df7e835114",
-     "source": "ashby",
-     "score": 50.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
      "company_later_succeeded": false
     }
    ],
