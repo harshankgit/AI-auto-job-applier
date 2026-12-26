@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-26 18:42:53",
+ "generated_at": "2026-12-26 19:13:08",
  "candidates": {
   "harshank": {
    "submitted": 219,
    "submitted_companies": 200,
-   "failed": 1357,
+   "failed": 1358,
    "reasons": {
     "needs_answer": 676,
-    "form_rejected": 305,
+    "form_rejected": 306,
     "captcha": 191,
     "error": 111,
     "unconfirmed": 49,
@@ -2267,6 +2267,20 @@
     }
    ],
    "failures": [
+    {
+     "company": "CRUX",
+     "title": "Full Stack Developer",
+     "location": "Chennai, Tamil Nadu, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-26 18:49:09",
+     "url": "https://jobs.smartrecruiters.com/CRUX1/744000163388419",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Aumovio",
      "title": "R&D 1979: Vehicle Application Engineer",
@@ -8373,20 +8387,6 @@
      "status": "CAPTCHA_BLOCKED",
      "applied_at": "2026-11-27 13:58:46",
      "url": "https://jobs.ashbyhq.com/hopper/01f96f61-a4c5-49e4-afcc-cbe39a098969",
-     "source": "ashby",
-     "score": 41.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Hopper",
-     "title": "Ingénieur(e) IA en déploiement avancé, Travel Intelligence// Forward Deployed AI Engineer, Travel Intelligence",
-     "location": "Montréal - Remote",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-27 13:56:51",
-     "url": "https://jobs.ashbyhq.com/hopper/2dfa4941-c72f-4154-83f4-2fd4354e7259",
      "source": "ashby",
      "score": 41.0,
      "category": "captcha",
