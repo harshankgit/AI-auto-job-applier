@@ -1,10 +1,10 @@
 # AI Job Application Report
 
-**Report updated (UTC):** 2026-12-26 19:43:08
-**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-26 18:49:09
+**Report updated (UTC):** 2026-12-27 01:46:10
+**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-26 20:37:00
 **Companies applied to (all candidates):** 402
 **Applications submitted (page-confirmed):** 423
-**Total attempts logged:** 2938
+**Total attempts logged:** 2942
 
 > Only applications the job site itself confirmed are counted as done.
 > Every form value came from the candidate's own resume or their
@@ -14,8 +14,8 @@
 
 | Candidate | Companies done | Applications submitted | Total attempts | Not gone through | Dry runs |
 | --- | --- | --- | --- | --- | --- |
-| **Harshank Kanungo** | **206** | 219 | 1593 | 1358 | 10 |
-| **Divya Kanungo** | **196** | 204 | 1345 | 1126 | 10 |
+| **Harshank Kanungo** | **206** | 219 | 1595 | 1360 | 10 |
+| **Divya Kanungo** | **196** | 204 | 1347 | 1128 | 10 |
 
 ## Every company applied to - full details
 
@@ -428,7 +428,7 @@
 
 | Outcome | Count | Meaning |
 | --- | --- | --- |
-| [INCOMPLETE] FAILED_VALIDATION | 1756 | Form asked something we had no resume fact for - not submitted |
+| [INCOMPLETE] FAILED_VALIDATION | 1760 | Form asked something we had no resume fact for - not submitted |
 | [APPLIED] SUBMITTED | 423 | Application sent and confirmed by the company's site |
 | [CAPTCHA] CAPTCHA_BLOCKED | 399 | Form was filled but a captcha needs a human to clear it |
 | [ERROR] ERROR | 281 | Technical failure - not submitted |
@@ -457,7 +457,7 @@
 | Experience | 3 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2024) |
 
-### Companies done: 206 (225 applications out of 1593 attempts)
+### Companies done: 206 (225 applications out of 1595 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1135,7 +1135,7 @@
 - **Lovable**: perience Overview Application Success Thank you for your interest in joining Lovable! Your application was received and we'll contact you if there are next steps. Powered by Privacy PolicySecurit
 - **ixigo**: on, India Growth Engineer (Full stack) Application submitted! Your application for Growth Engineer (Full stack) at ixigo has been submitted successfully. You’ll receive a confirmation email shortly.
 
-### Attempts that did not go through (1368)
+### Attempts that did not go through (1370)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2507,6 +2507,8 @@
 | 2026-12-25 22:54:39 | Aumovio | R&D 1979: Vehicle Application Engineer | Bengaluru Urban, KA, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (Fields marked with * are required. I currently attend Cancel Save; Institution*) | 11 | Upload profile image (photo/image upload - the resume PDF does not belong here), City (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/Aumovio/744000165684399) | after-Aumovio-744000165684399.png |
 | 2026-12-25 22:57:40 | Aumovio | R&D 1979: Vehicle Application Engineer | Bengaluru Urban, KA, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (Fields marked with * are required. I currently attend Cancel Save; Institution*) | 11 | Upload profile image (photo/image upload - the resume PDF does not belong here), City (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/Aumovio/744000165684399) | after-Aumovio-744000165684399.png |
 | 2026-12-26 18:49:09 | CRUX | Full Stack Developer | Chennai, Tamil Nadu, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (Fields marked with * are required. I currently attend Cancel Save; Institution*) | 11 | Upload profile image (photo/image upload - the resume PDF does not belong here), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/CRUX1/744000163388419) | after-CRUX1-744000163388419.png |
+| 2026-12-26 20:32:03 | SAP IT Business Systeme | AI Platform Engineering Expert- 12+ years | Bangalore, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 33 | Upload profile image (photo/image upload - the resume PDF does not belong here), City* (could not set), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Description (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165226128) | after-SAPITBusinessSysteme-744000165226128.png |
+| 2026-12-26 20:37:00 | SAP IT Business Systeme | AI Platform Engineering Specialist- 3- 6 yrs. | Bangalore, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 33 | Upload profile image (photo/image upload - the resume PDF does not belong here), City* (could not set), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Description (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165223584) | after-SAPITBusinessSysteme-744000165223584.png |
 
 ### Companies touched for this candidate
 
@@ -2516,7 +2518,7 @@
 | PAR Technology | ashby | no | 51 | 1 | DONE |
 | SurveyMonkey | ashby | no | 37 | 1 | DONE |
 | Warner Music Group | lever | no | 27 | 0 | not yet |
-| SAP IT Business Systeme | smartrecruiters | no | 25 | 0 | not yet |
+| SAP IT Business Systeme | smartrecruiters | no | 27 | 0 | not yet |
 | NielsenIQ | smartrecruiters | no | 24 | 0 | not yet |
 | NETGEAR | ashby | no | 23 | 1 | DONE |
 | Sutherland | smartrecruiters | no | 23 | 0 | not yet |
@@ -2962,7 +2964,7 @@
 | Experience | 1 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2026) |
 
-### Companies done: 196 (209 applications out of 1345 attempts)
+### Companies done: 196 (209 applications out of 1347 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3595,7 +3597,7 @@
 - **Speechmatics**: arketing Overview Application Success Thank you for applying. We've received your application and our team will review it carefully. If your experience matches what we're looking for, we'll be in to
 - **ixigo**: on, India Growth Engineer (Full stack) Application submitted! Your application for Growth Engineer (Full stack) at ixigo has been submitted successfully. You’ll receive a confirmation email shortly.
 
-### Attempts that did not go through (1136)
+### Attempts that did not go through (1138)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4735,6 +4737,8 @@
 | 2026-12-25 14:58:22 | Coface | Software Engineer | Bengaluru, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 31 | Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Description (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Coface/744000156467709) | after-Coface-744000156467709.png |
 | 2026-12-25 22:54:45 | Aumovio | R&D 1979: Vehicle Application Engineer | Bengaluru Urban, KA, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (Fields marked with * are required. I currently attend Cancel Save; Institution*) | 12 | Upload profile image (photo/image upload - the resume PDF does not belong here), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Aumovio/744000165684399) | after-Aumovio-744000165684399.png |
 | 2026-12-25 22:57:46 | Aumovio | R&D 1979: Vehicle Application Engineer | Bengaluru Urban, KA, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (Fields marked with * are required. I currently attend Cancel Save; Institution*) | 11 | Upload profile image (photo/image upload - the resume PDF does not belong here), City (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Aumovio/744000165684399) | after-Aumovio-744000165684399.png |
+| 2026-12-26 19:46:04 | SAP IT Business Systeme | AI Platform Engineering Expert- 12+ years | Bangalore, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 34 | Upload profile image (photo/image upload - the resume PDF does not belong here), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Description (optional free-text question with no grounded answer - left blank), question (brain: no question text to reason about) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165226128) | after-SAPITBusinessSysteme-744000165226128.png |
+| 2026-12-26 19:50:44 | SAP IT Business Systeme | Application Engineering Specialist | Bengaluru, , India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 34 | Upload profile image (photo/image upload - the resume PDF does not belong here), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Description (optional free-text question with no grounded answer - left blank), question (brain: no question text to reason about) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000166588877) | after-SAPITBusinessSysteme-744000166588877.png |
 
 ### Companies touched for this candidate
 
@@ -4745,9 +4749,9 @@
 | NETGEAR | ashby | no | 27 | 1 | DONE |
 | Sutherland | smartrecruiters | no | 25 | 0 | not yet |
 | NielsenIQ | smartrecruiters | no | 24 | 0 | not yet |
+| SAP IT Business Systeme | smartrecruiters | no | 23 | 0 | not yet |
 | Informa Group Plc. | smartrecruiters | no | 22 | 0 | not yet |
 | Supabase | ashby | no | 21 | 1 | DONE |
-| SAP IT Business Systeme | smartrecruiters | no | 21 | 0 | not yet |
 | Bjak | ashby | no | 20 | 0 | not yet |
 | ElevenLabs | ashby | no | 19 | 1 | DONE |
 | Cursor (Anysphere) | ashby | no | 19 | 0 | not yet |

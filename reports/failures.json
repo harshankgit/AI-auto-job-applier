@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-26 19:43:08",
+ "generated_at": "2026-12-27 01:46:10",
  "candidates": {
   "harshank": {
    "submitted": 219,
    "submitted_companies": 200,
-   "failed": 1358,
+   "failed": 1360,
    "reasons": {
     "needs_answer": 676,
-    "form_rejected": 306,
+    "form_rejected": 308,
     "captcha": 191,
     "error": 111,
     "unconfirmed": 49,
@@ -2267,6 +2267,34 @@
     }
    ],
    "failures": [
+    {
+     "company": "SAP IT Business Systeme",
+     "title": "AI Platform Engineering Specialist- 3- 6 yrs.",
+     "location": "Bangalore, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-26 20:37:00",
+     "url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165223584",
+     "source": "smartrecruiters",
+     "score": 63.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "SAP IT Business Systeme",
+     "title": "AI Platform Engineering Expert- 12+ years",
+     "location": "Bangalore, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-26 20:32:03",
+     "url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165226128",
+     "source": "smartrecruiters",
+     "score": 63.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "CRUX",
      "title": "Full Stack Developer",
@@ -8360,39 +8388,6 @@
      "why": "The page crashed or timed out: form filled but no submit button found",
      "blocking": [],
      "company_later_succeeded": false
-    },
-    {
-     "company": "Applied",
-     "title": "Electrical Integration Engineer",
-     "location": "Bangalore",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 14:00:35",
-     "url": "https://jobs.ashbyhq.com/applied/2ffcb384-3729-450c-8363-25818c76f2c7",
-     "source": "ashby",
-     "score": 41.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Education History (bot could not click/type it)",
-      "Education History (bot could not click/type it)",
-      "Education History (bot could not click/type it)",
-      "Education History (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Hopper",
-     "title": "L'ingénieur(e) en déploiement avancé// Forward Deployed Enginee Applied ML and Data",
-     "location": "Montréal - Remote",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-27 13:58:46",
-     "url": "https://jobs.ashbyhq.com/hopper/01f96f61-a4c5-49e4-afcc-cbe39a098969",
-     "source": "ashby",
-     "score": 41.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
@@ -9937,10 +9932,10 @@
   "divya": {
    "submitted": 204,
    "submitted_companies": 191,
-   "failed": 1126,
+   "failed": 1128,
    "reasons": {
     "needs_answer": 529,
-    "form_rejected": 244,
+    "form_rejected": 246,
     "captcha": 208,
     "error": 77,
     "unconfirmed": 44,
@@ -12040,6 +12035,34 @@
     }
    ],
    "failures": [
+    {
+     "company": "SAP IT Business Systeme",
+     "title": "Application Engineering Specialist",
+     "location": "Bengaluru, , India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-26 19:50:44",
+     "url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000166588877",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "SAP IT Business Systeme",
+     "title": "AI Platform Engineering Expert- 12+ years",
+     "location": "Bangalore, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-26 19:46:04",
+     "url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165226128",
+     "source": "smartrecruiters",
+     "score": 63.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Aumovio",
      "title": "R&D 1979: Vehicle Application Engineer",
@@ -17944,34 +17967,6 @@
      "url": "https://jobs.ashbyhq.com/supabase/9f2ba0b2-6d3b-43ea-990f-5b4bf3930520",
      "source": "ashby",
      "score": 80.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "Silver.dev",
-     "title": "Siena - Fullstack Engineer",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 13:14:11",
-     "url": "https://jobs.ashbyhq.com/Silver/f69efa5f-3be5-4a6c-addd-6e5f43811e4f",
-     "source": "ashby",
-     "score": 81.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "Sophos",
-     "title": "Software Engineer 1 (Java Developer)",
-     "location": "India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 13:14:01",
-     "url": "https://jobs.ashbyhq.com/sophos/6b42a0ac-2500-4559-a813-2bfa43eb2ea6",
-     "source": "ashby",
-     "score": 55.0,
      "category": "form_rejected",
      "why": "The form refused the submission because a required field was still empty.",
      "blocking": [],
