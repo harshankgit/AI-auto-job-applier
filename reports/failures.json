@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-27 03:16:41",
+ "generated_at": "2026-12-27 03:46:55",
  "candidates": {
   "harshank": {
    "submitted": 219,
    "submitted_companies": 200,
-   "failed": 1360,
+   "failed": 1362,
    "reasons": {
     "needs_answer": 676,
     "form_rejected": 308,
     "captcha": 191,
-    "error": 111,
+    "error": 113,
     "unconfirmed": 49,
     "closed": 24,
     "other": 1
@@ -2267,6 +2267,34 @@
     }
    ],
    "failures": [
+    {
+     "company": "KODO",
+     "title": "web developer",
+     "location": "Hyderabad, Telangana, India",
+     "status": "ERROR",
+     "applied_at": "2026-12-27 03:30:10",
+     "url": "https://jobs.smartrecruiters.com/Kodo/743999677117049",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "error",
+     "why": "The page crashed or timed out: form filled but no submit button found",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "KODO",
+     "title": "web developer",
+     "location": "Hyderabad, Telangana, India",
+     "status": "ERROR",
+     "applied_at": "2026-12-27 03:29:53",
+     "url": "https://jobs.smartrecruiters.com/Kodo/743999677117049",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "error",
+     "why": "The page crashed or timed out: form filled but no submit button found",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "SAP IT Business Systeme",
      "title": "AI Platform Engineering Specialist- 3- 6 yrs.",
@@ -8360,34 +8388,6 @@
      "why": "Submit was clicked but the site never showed a confirmation (often an email security code / OTP step).",
      "blocking": [],
      "company_later_succeeded": false
-    },
-    {
-     "company": "Sutherland",
-     "title": "Software Full stack Developer",
-     "location": "Bengaluru, KA, India",
-     "status": "ERROR",
-     "applied_at": "2026-11-27 14:03:16",
-     "url": "https://jobs.smartrecruiters.com/Sutherland/744000161998729",
-     "source": "smartrecruiters",
-     "score": 55.0,
-     "category": "error",
-     "why": "The page crashed or timed out: form filled but no submit button found",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "HackerRank",
-     "title": "Software Engineer",
-     "location": "Kurnool, AP, India (Remote)",
-     "status": "ERROR",
-     "applied_at": "2026-11-27 14:02:50",
-     "url": "https://jobs.smartrecruiters.com/HackerRank/743999791095679",
-     "source": "smartrecruiters",
-     "score": 55.0,
-     "category": "error",
-     "why": "The page crashed or timed out: form filled but no submit button found",
-     "blocking": [],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
@@ -9932,12 +9932,12 @@
   "divya": {
    "submitted": 204,
    "submitted_companies": 191,
-   "failed": 1128,
+   "failed": 1130,
    "reasons": {
     "needs_answer": 529,
     "form_rejected": 246,
     "captcha": 208,
-    "error": 77,
+    "error": 79,
     "unconfirmed": 44,
     "closed": 22,
     "other": 2
@@ -12035,6 +12035,34 @@
     }
    ],
    "failures": [
+    {
+     "company": "KODO",
+     "title": "web developer",
+     "location": "Hyderabad, Telangana, India",
+     "status": "ERROR",
+     "applied_at": "2026-12-27 03:26:54",
+     "url": "https://jobs.smartrecruiters.com/Kodo/743999677117049",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "error",
+     "why": "The page crashed or timed out: form filled but no submit button found",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "KODO",
+     "title": "web developer",
+     "location": "Hyderabad, Telangana, India",
+     "status": "ERROR",
+     "applied_at": "2026-12-27 03:25:51",
+     "url": "https://jobs.smartrecruiters.com/Kodo/743999677117049",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "error",
+     "why": "The page crashed or timed out: form filled but no submit button found",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "SAP IT Business Systeme",
      "title": "Application Engineering Specialist",
@@ -17939,34 +17967,6 @@
      "url": "https://jobs.ashbyhq.com/SearchApi/597a1f05-d9bd-4827-82f1-794c0d861fff",
      "source": "ashby",
      "score": 77.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "Notion",
-     "title": "Forward Deployed Engineer, India",
-     "location": "Hyderabad, India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 13:14:56",
-     "url": "https://jobs.ashbyhq.com/notion/79c18580-c927-456c-9d5f-72efbc6c43cb",
-     "source": "ashby",
-     "score": 51.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Supabase",
-     "title": "Software Engineer - Storage",
-     "location": "Remote, Global",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 13:14:49",
-     "url": "https://jobs.ashbyhq.com/supabase/9f2ba0b2-6d3b-43ea-990f-5b4bf3930520",
-     "source": "ashby",
-     "score": 80.0,
      "category": "form_rejected",
      "why": "The form refused the submission because a required field was still empty.",
      "blocking": [],
