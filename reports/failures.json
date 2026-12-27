@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-27 14:49:56",
+ "generated_at": "2026-12-27 15:19:58",
  "candidates": {
   "harshank": {
    "submitted": 219,
    "submitted_companies": 200,
-   "failed": 1370,
+   "failed": 1371,
    "reasons": {
-    "needs_answer": 681,
+    "needs_answer": 682,
     "form_rejected": 309,
     "captcha": 191,
     "error": 115,
@@ -2267,6 +2267,26 @@
     }
    ],
    "failures": [
+    {
+     "company": "SignalFire",
+     "title": "Forward Deployed Engineer (FDE) - VC Backed Startups",
+     "location": "Remote - No Preference",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-27 15:15:16",
+     "url": "https://jobs.ashbyhq.com/SignalFire/ecfd70ab-44a8-4e78-a7ae-5a4efe187e4d",
+     "source": "ashby",
+     "score": 62.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "Which industries are you interested in? - Consumer",
+      "Which industries are you interested in? - Cyber",
+      "Which industries are you interested in? - Enterprise SaaS",
+      "Which industries are you interested in? - FinTech",
+      "Which industries are you interested in? - Health and PharmaTech"
+     ],
+     "company_later_succeeded": false
+    },
     {
      "company": "SignalFire",
      "title": "Forward Deployed Engineer (FDE) - VC Backed Startups",
@@ -8388,20 +8408,6 @@
      "why": "The page crashed or timed out: no form fields found on the apply page (form found in embedded frame: https://geo.captcha-delivery.com/captcha/?initialCid=AHrlqAAAAAMAQo66H",
      "blocking": [],
      "company_later_succeeded": true
-    },
-    {
-     "company": "Vesta Innovations Inc.",
-     "title": "Software Engineer - Platform",
-     "location": "Remote",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-27 14:17:21",
-     "url": "https://jobs.ashbyhq.com/vesta/deee60e6-d180-41aa-8d0e-f7e9e4baf0ba",
-     "source": "ashby",
-     "score": 52.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
@@ -8436,7 +8442,7 @@
     },
     {
      "question": "Which industries are you interested in? - Consumer",
-     "count": 23,
+     "count": 24,
      "companies": [
       "SignalFire"
      ],
@@ -8445,7 +8451,7 @@
     },
     {
      "question": "Which industries are you interested in? - Cyber",
-     "count": 23,
+     "count": 24,
      "companies": [
       "SignalFire"
      ],
@@ -8454,7 +8460,25 @@
     },
     {
      "question": "Which industries are you interested in? - Enterprise SaaS",
-     "count": 23,
+     "count": 24,
+     "companies": [
+      "SignalFire"
+     ],
+     "learned": false,
+     "maybe_not_eligible": false
+    },
+    {
+     "question": "Which industries are you interested in? - FinTech",
+     "count": 22,
+     "companies": [
+      "SignalFire"
+     ],
+     "learned": false,
+     "maybe_not_eligible": false
+    },
+    {
+     "question": "Which industries are you interested in? - Health and PharmaTech",
+     "count": 22,
      "companies": [
       "SignalFire"
      ],
@@ -8473,24 +8497,6 @@
       "Brevo",
       "KlearNow.ai",
       "Zeta"
-     ],
-     "learned": false,
-     "maybe_not_eligible": false
-    },
-    {
-     "question": "Which industries are you interested in? - FinTech",
-     "count": 21,
-     "companies": [
-      "SignalFire"
-     ],
-     "learned": false,
-     "maybe_not_eligible": false
-    },
-    {
-     "question": "Which industries are you interested in? - Health and PharmaTech",
-     "count": 21,
-     "companies": [
-      "SignalFire"
      ],
      "learned": false,
      "maybe_not_eligible": false
