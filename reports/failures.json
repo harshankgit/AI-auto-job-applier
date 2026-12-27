@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27 15:49:59",
+ "generated_at": "2026-12-27 16:58:46",
  "candidates": {
   "harshank": {
    "submitted": 219,
@@ -9952,10 +9952,10 @@
   "divya": {
    "submitted": 204,
    "submitted_companies": 191,
-   "failed": 1136,
+   "failed": 1138,
    "reasons": {
     "needs_answer": 533,
-    "form_rejected": 246,
+    "form_rejected": 248,
     "captcha": 208,
     "error": 81,
     "unconfirmed": 44,
@@ -12055,6 +12055,34 @@
     }
    ],
    "failures": [
+    {
+     "company": "Medfar",
+     "title": "Software Engineer",
+     "location": "Visakhapatnam, Andhra Pradesh, India (Remote)",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-27 16:36:22",
+     "url": "https://jobs.smartrecruiters.com/MEDFAR/744000157988585",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Medfar",
+     "title": "Software Engineer",
+     "location": "Visakhapatnam, Andhra Pradesh, India (Remote)",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-27 16:33:08",
+     "url": "https://jobs.smartrecruiters.com/MEDFAR/744000157988585",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Tieto",
      "title": "Software Developer- 5G RAN L2- Tieto Tech Consulting ( m/f/d)",
@@ -17976,34 +18004,6 @@
      "score": 66.0,
      "category": "form_rejected",
      "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "Oneleet",
-     "title": "Fullstack Engineer, AI Implementation",
-     "location": "US/EU - Remote",
-     "status": "ERROR",
-     "applied_at": "2026-11-27 13:19:24",
-     "url": "https://jobs.ashbyhq.com/oneleet/e178bb4b-b402-4630-aaba-89a3c2841518",
-     "source": "ashby",
-     "score": 70.0,
-     "category": "error",
-     "why": "The page crashed or timed out: no form fields found on the apply page (form on main page)",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Crux",
-     "title": "AI Product Engineer",
-     "location": "Remote (US)",
-     "status": "ERROR",
-     "applied_at": "2026-11-27 13:19:20",
-     "url": "https://jobs.ashbyhq.com/cruxclimate/de7fb381-026b-420a-8366-f04dffd64f61",
-     "source": "ashby",
-     "score": 70.0,
-     "category": "error",
-     "why": "The page crashed or timed out: no form fields found on the apply page (form on main page)",
      "blocking": [],
      "company_later_succeeded": true
     }
