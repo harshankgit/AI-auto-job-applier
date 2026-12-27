@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-27 05:47:27",
+ "generated_at": "2026-12-27 11:49:35",
  "candidates": {
   "harshank": {
    "submitted": 219,
    "submitted_companies": 200,
-   "failed": 1366,
+   "failed": 1369,
    "reasons": {
-    "needs_answer": 678,
-    "form_rejected": 308,
+    "needs_answer": 680,
+    "form_rejected": 309,
     "captcha": 191,
     "error": 115,
     "unconfirmed": 49,
@@ -2267,6 +2267,56 @@
     }
    ],
    "failures": [
+    {
+     "company": "CRUX",
+     "title": "Full Stack Developer",
+     "location": "Chennai, Tamil Nadu, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-27 06:31:44",
+     "url": "https://jobs.smartrecruiters.com/CRUX1/744000163388419",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Tieto",
+     "title": "Software Developer- 5G RAN L2- Tieto Tech Consulting ( m/f/d)",
+     "location": "Bangalore, , India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-27 05:55:40",
+     "url": "https://jobs.smartrecruiters.com/Tieto2/744000164547744",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "What specific technologies or tools are you proficient in? (bot could not click/type it)",
+      "Years of experience? (bot could not click/type it)",
+      "The following question helps us gain statistical insight of the diversity of our applicants. Your answer is fully anonymous and not visible to the hiring team. (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Tieto",
+     "title": "Junior Software Engineer- 5G RAN- Tieto Tech Consulting ( m/f/d)",
+     "location": "Bangalore, , India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-27 05:51:20",
+     "url": "https://jobs.smartrecruiters.com/Tieto2/744000166913671",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "What specific technologies or tools are you proficient in? (bot could not click/type it)",
+      "Years of experience? (bot could not click/type it)",
+      "The following question helps us gain statistical insight of the diversity of our applicants. Your answer is fully anonymous and not visible to the hiring team. (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
     {
      "company": "Albert-Learning",
      "title": "Web Developer",
@@ -8352,48 +8402,6 @@
       "Which industries are you interested in? - Health and PharmaTech"
      ],
      "company_later_succeeded": false
-    },
-    {
-     "company": "Spellbook",
-     "title": "Product Engineer",
-     "location": "Remote - Ontario",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-27 14:14:07",
-     "url": "https://jobs.ashbyhq.com/spellbook.com/381788d0-507c-4232-b9ca-8c5b39070276",
-     "source": "ashby",
-     "score": 81.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "InterviewBit",
-     "title": "Software Engineer",
-     "location": "Pune, MH, India",
-     "status": "ERROR",
-     "applied_at": "2026-11-27 14:13:10",
-     "url": "https://jobs.smartrecruiters.com/InterviewBit/108121718",
-     "source": "smartrecruiters",
-     "score": 55.0,
-     "category": "error",
-     "why": "The page crashed or timed out: no form fields found on the apply page (form found in embedded frame: https://geo.captcha-delivery.com/captcha/?initialCid=AHrlqAAAAAMAQo66H",
-     "blocking": [],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "Quest Global Technologies",
-     "title": "Node.js Developer",
-     "location": "Indore, Madhya Pradesh, India (Remote)",
-     "status": "ERROR",
-     "applied_at": "2026-11-27 14:13:05",
-     "url": "https://jobs.smartrecruiters.com/QuESTGlobalTechnologies/743999738287709",
-     "source": "smartrecruiters",
-     "score": 60.0,
-     "category": "error",
-     "why": "The page crashed or timed out: no form fields found on the apply page (form found in embedded frame: https://geo.captcha-delivery.com/captcha/?initialCid=AHrlqAAAAAMAQo66H",
-     "blocking": [],
-     "company_later_succeeded": true
     }
    ],
    "questions": [
@@ -9814,24 +9822,24 @@
      "count": 14
     },
     {
+     "question": "What specific technologies or tools are you proficient in?",
+     "count": 13
+    },
+    {
+     "question": "Years of experience?",
+     "count": 13
+    },
+    {
+     "question": "The following question helps us gain statistical insight of the diversity of our applicants. Your answer is fully anonymous and not visible to the hiring team.",
+     "count": 13
+    },
+    {
      "question": "Are you a citizen of India and currently based in India? *",
      "count": 12
     },
     {
      "question": "Have you shipped at least one production mobile app used by real users?",
      "count": 12
-    },
-    {
-     "question": "What specific technologies or tools are you proficient in?",
-     "count": 11
-    },
-    {
-     "question": "Years of experience?",
-     "count": 11
-    },
-    {
-     "question": "The following question helps us gain statistical insight of the diversity of our applicants. Your answer is fully anonymous and not visible to the hiring team.",
-     "count": 11
     },
     {
      "question": "What is your final bachelor CGPA? Please convert it to the 10-point scale (e.g. 9.2 / 10). If you haven't graduated yet, state your current CGPA.",
@@ -9938,9 +9946,9 @@
   "divya": {
    "submitted": 204,
    "submitted_companies": 191,
-   "failed": 1134,
+   "failed": 1136,
    "reasons": {
-    "needs_answer": 531,
+    "needs_answer": 533,
     "form_rejected": 246,
     "captcha": 208,
     "error": 81,
@@ -12041,6 +12049,42 @@
     }
    ],
    "failures": [
+    {
+     "company": "Tieto",
+     "title": "Software Developer- 5G RAN L2- Tieto Tech Consulting ( m/f/d)",
+     "location": "Bangalore, , India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-27 05:52:21",
+     "url": "https://jobs.smartrecruiters.com/Tieto2/744000164547744",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "What specific technologies or tools are you proficient in? (bot could not click/type it)",
+      "Years of experience? (bot could not click/type it)",
+      "The following question helps us gain statistical insight of the diversity of our applicants. Your answer is fully anonymous and not visible to the hiring team. (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Tieto",
+     "title": "Junior Software Engineer- 5G RAN- Tieto Tech Consulting ( m/f/d)",
+     "location": "Bangalore, , India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-27 05:47:55",
+     "url": "https://jobs.smartrecruiters.com/Tieto2/744000166913671",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "What specific technologies or tools are you proficient in? (bot could not click/type it)",
+      "Years of experience? (bot could not click/type it)",
+      "The following question helps us gain statistical insight of the diversity of our applicants. Your answer is fully anonymous and not visible to the hiring team. (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
     {
      "company": "Albert-Learning",
      "title": "Web Developer",
@@ -17956,34 +18000,6 @@
      "why": "The page crashed or timed out: no form fields found on the apply page (form on main page)",
      "blocking": [],
      "company_later_succeeded": true
-    },
-    {
-     "company": "Ncontracts",
-     "title": "Software Developer L5",
-     "location": "Remote",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-27 13:19:17",
-     "url": "https://jobs.ashbyhq.com/ncontracts/142b0d39-5d02-45b5-a835-5cb74f3590bf",
-     "source": "ashby",
-     "score": 71.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "TensorWave",
-     "title": "Software Engineer (Full Stack)",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 13:18:26",
-     "url": "https://jobs.ashbyhq.com/TensorWave/e10b179f-c569-46ff-a0d9-01d20f731d30",
-     "source": "ashby",
-     "score": 77.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": true
     }
    ],
    "questions": [
@@ -19383,24 +19399,24 @@
      "count": 14
     },
     {
+     "question": "What specific technologies or tools are you proficient in?",
+     "count": 13
+    },
+    {
+     "question": "Years of experience?",
+     "count": 13
+    },
+    {
+     "question": "The following question helps us gain statistical insight of the diversity of our applicants. Your answer is fully anonymous and not visible to the hiring team.",
+     "count": 13
+    },
+    {
      "question": "Have you shipped at least one production mobile app used by real users?",
      "count": 13
     },
     {
      "question": "What is your annual salary expectation for a new opportunity? ✱",
      "count": 12
-    },
-    {
-     "question": "What specific technologies or tools are you proficient in?",
-     "count": 11
-    },
-    {
-     "question": "Years of experience?",
-     "count": 11
-    },
-    {
-     "question": "The following question helps us gain statistical insight of the diversity of our applicants. Your answer is fully anonymous and not visible to the hiring team.",
-     "count": 11
     },
     {
      "question": "Do you currently have the legal right to work in the country where the job is based?",
