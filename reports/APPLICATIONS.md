@@ -1,10 +1,10 @@
 # AI Job Application Report
 
-**Report updated (UTC):** 2026-12-28 06:33:46
-**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-28 06:26:20
+**Report updated (UTC):** 2026-12-28 07:03:52
+**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-28 06:59:31
 **Companies applied to (all candidates):** 402
 **Applications submitted (page-confirmed):** 423
-**Total attempts logged:** 2973
+**Total attempts logged:** 2974
 
 > Only applications the job site itself confirmed are counted as done.
 > Every form value came from the candidate's own resume or their
@@ -14,7 +14,7 @@
 
 | Candidate | Companies done | Applications submitted | Total attempts | Not gone through | Dry runs |
 | --- | --- | --- | --- | --- | --- |
-| **Harshank Kanungo** | **206** | 219 | 1613 | 1378 | 10 |
+| **Harshank Kanungo** | **206** | 219 | 1614 | 1379 | 10 |
 | **Divya Kanungo** | **196** | 204 | 1360 | 1141 | 10 |
 
 ## Every company applied to - full details
@@ -428,7 +428,7 @@
 
 | Outcome | Count | Meaning |
 | --- | --- | --- |
-| [INCOMPLETE] FAILED_VALIDATION | 1783 | Form asked something we had no resume fact for - not submitted |
+| [INCOMPLETE] FAILED_VALIDATION | 1784 | Form asked something we had no resume fact for - not submitted |
 | [APPLIED] SUBMITTED | 423 | Application sent and confirmed by the company's site |
 | [CAPTCHA] CAPTCHA_BLOCKED | 399 | Form was filled but a captcha needs a human to clear it |
 | [ERROR] ERROR | 289 | Technical failure - not submitted |
@@ -457,7 +457,7 @@
 | Experience | 3 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2024) |
 
-### Companies done: 206 (225 applications out of 1613 attempts)
+### Companies done: 206 (225 applications out of 1614 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1135,7 +1135,7 @@
 - **Lovable**: perience Overview Application Success Thank you for your interest in joining Lovable! Your application was received and we'll contact you if there are next steps. Powered by Privacy PolicySecurit
 - **ixigo**: on, India Growth Engineer (Full stack) Application submitted! Your application for Growth Engineer (Full stack) at ixigo has been submitted successfully. You’ll receive a confirmation email shortly.
 
-### Attempts that did not go through (1388)
+### Attempts that did not go through (1389)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2527,6 +2527,7 @@
 | 2026-12-28 05:38:23 | Sutherland | Platform Engineer & Cloud Ops Engineer | Hyderabad, //TS, India (Remote) | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 12 | Upload profile image (photo/image upload - the resume PDF does not belong here), Have you cleared Intermediate (XII) or X plus 2 years diploma? (brain: no resume fact or job fact grounds this question), Have you worked for Sutherland before? (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/Sutherland/744000152885943) | after-Sutherland-744000152885943.png |
 | 2026-12-28 05:40:58 | Sutherland | Quality Assurance Engineer (Forward Deployed / Agentic AI) - L3 | Bengaluru, KA, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 10 | Upload profile image (photo/image upload - the resume PDF does not belong here), Total years of experience (could not set), Relevant years of experience (could not set), Current CTC (could not set) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/Sutherland/744000168854519) | after-Sutherland-744000168854519.png |
 | 2026-12-28 06:14:55 | NielsenIQ | Software Engineer (Core Python, PLSQL) | Chennai, TN, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 20 | Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Have you worked with Nielsen in the past ? (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/NielsenIQ/744000164863204) | after-NielsenIQ-744000164863204.png |
+| 2026-12-28 06:59:31 | Informa Group Plc. | Full Stack Engineer | Bengaluru, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 19 | Upload profile image (photo/image upload - the resume PDF does not belong here), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259) | after-InformaGroupPlc-744000163624259.png |
 
 ### Companies touched for this candidate
 
@@ -2541,8 +2542,8 @@
 | Sutherland | smartrecruiters | no | 25 | 0 | not yet |
 | SignalFire | ashby | no | 24 | 0 | not yet |
 | NETGEAR | ashby | no | 23 | 1 | DONE |
+| Informa Group Plc. | smartrecruiters | no | 23 | 0 | not yet |
 | ShyftLabs | lever | no | 22 | 0 | not yet |
-| Informa Group Plc. | smartrecruiters | no | 22 | 0 | not yet |
 | Bjak | ashby | no | 21 | 0 | not yet |
 | Avaloq | smartrecruiters | no | 21 | 0 | not yet |
 | CRUX | smartrecruiters | no | 20 | 0 | not yet |

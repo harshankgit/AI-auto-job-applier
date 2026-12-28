@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-28 06:33:46",
+ "generated_at": "2026-12-28 07:03:52",
  "candidates": {
   "harshank": {
    "submitted": 219,
    "submitted_companies": 200,
-   "failed": 1378,
+   "failed": 1379,
    "reasons": {
     "needs_answer": 686,
-    "form_rejected": 312,
+    "form_rejected": 313,
     "captcha": 191,
     "error": 115,
     "unconfirmed": 49,
@@ -2267,6 +2267,20 @@
     }
    ],
    "failures": [
+    {
+     "company": "Informa Group Plc.",
+     "title": "Full Stack Engineer",
+     "location": "Bengaluru, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-28 06:59:31",
+     "url": "https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "NielsenIQ",
      "title": "Software Engineer (Core Python, PLSQL)",
@@ -8408,20 +8422,6 @@
      "score": 80.0,
      "category": "form_rejected",
      "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Wonderful",
-     "title": "Forward Deployed Engineer",
-     "location": "India",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-29 09:41:12",
-     "url": "https://jobs.ashbyhq.com/wonderful/486126ff-8df1-485c-b136-f221968b4559",
-     "source": "ashby",
-     "score": 40.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
      "blocking": [],
      "company_later_succeeded": false
     }
