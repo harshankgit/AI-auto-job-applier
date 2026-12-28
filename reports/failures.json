@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-28 22:52:15",
+ "generated_at": "2026-12-28 23:22:15",
  "candidates": {
   "harshank": {
    "submitted": 219,
    "submitted_companies": 200,
-   "failed": 1388,
+   "failed": 1390,
    "reasons": {
     "needs_answer": 688,
-    "form_rejected": 319,
+    "form_rejected": 321,
     "captcha": 192,
     "error": 115,
     "unconfirmed": 49,
@@ -2267,6 +2267,34 @@
     }
    ],
    "failures": [
+    {
+     "company": "Aumovio",
+     "title": "R&D 1979: Vehicle Application Engineer",
+     "location": "Bengaluru Urban, KA, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-28 23:07:41",
+     "url": "https://jobs.smartrecruiters.com/Aumovio/744000165684399",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Aumovio",
+     "title": "R&D 1979: Vehicle Application Engineer",
+     "location": "Bengaluru Urban, KA, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-28 23:04:47",
+     "url": "https://jobs.smartrecruiters.com/Aumovio/744000165684399",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "LinkedIn",
      "title": "Software Engineer- Full stack (MSFT)",
@@ -8390,36 +8418,6 @@
       "Cover Letter"
      ],
      "company_later_succeeded": false
-    },
-    {
-     "company": "Sutherland",
-     "title": "Platform Engineer & Cloud Ops Engineer",
-     "location": "Hyderabad, //TS, India (Remote)",
-     "status": "ERROR",
-     "applied_at": "2026-12-01 04:20:37",
-     "url": "https://jobs.smartrecruiters.com/Sutherland/744000152885943",
-     "source": "smartrecruiters",
-     "score": 55.0,
-     "category": "error",
-     "why": "The page crashed or timed out: form filled but no submit button found",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Endava",
-     "title": "Full Stack Java Developer",
-     "location": "Pune, MH, India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-12-01 04:20:14",
-     "url": "https://jobs.smartrecruiters.com/Endava/744000162668429",
-     "source": "smartrecruiters",
-     "score": 55.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Do you currently have the legal right to work in the country where the job is based? (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
@@ -9964,10 +9962,10 @@
   "divya": {
    "submitted": 204,
    "submitted_companies": 191,
-   "failed": 1150,
+   "failed": 1152,
    "reasons": {
     "needs_answer": 535,
-    "form_rejected": 258,
+    "form_rejected": 260,
     "captcha": 208,
     "error": 81,
     "unconfirmed": 44,
@@ -12067,6 +12065,34 @@
     }
    ],
    "failures": [
+    {
+     "company": "Aumovio",
+     "title": "R&D 1979: Vehicle Application Engineer",
+     "location": "Bengaluru Urban, KA, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-28 23:03:53",
+     "url": "https://jobs.smartrecruiters.com/Aumovio/744000165684399",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Aumovio",
+     "title": "R&D 1979: Vehicle Application Engineer",
+     "location": "Bengaluru Urban, KA, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-28 23:00:40",
+     "url": "https://jobs.smartrecruiters.com/Aumovio/744000165684399",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "LinkedIn",
      "title": "Software Engineer- Full stack (MSFT)",
@@ -17998,34 +18024,6 @@
      "why": "The form refused the submission because a required field was still empty.",
      "blocking": [],
      "company_later_succeeded": true
-    },
-    {
-     "company": "Virta Health",
-     "title": "Software Engineer",
-     "location": "Remote",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-27 13:28:01",
-     "url": "https://jobs.ashbyhq.com/virtahealth/0cd02f05-28be-4d24-abb6-46fddc487971",
-     "source": "ashby",
-     "score": 56.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "HavocAI",
-     "title": "Field Software Engineer ",
-     "location": "Remote ",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-27 13:27:49",
-     "url": "https://jobs.ashbyhq.com/havocai/f7e2a1b3-8999-40ae-93d7-fc3ed79750f5",
-     "source": "ashby",
-     "score": 57.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
