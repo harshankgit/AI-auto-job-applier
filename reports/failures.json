@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-28 06:03:40",
+ "generated_at": "2026-12-28 06:33:46",
  "candidates": {
   "harshank": {
    "submitted": 219,
    "submitted_companies": 200,
-   "failed": 1377,
+   "failed": 1378,
    "reasons": {
     "needs_answer": 686,
-    "form_rejected": 311,
+    "form_rejected": 312,
     "captcha": 191,
     "error": 115,
     "unconfirmed": 49,
@@ -2267,6 +2267,20 @@
     }
    ],
    "failures": [
+    {
+     "company": "NielsenIQ",
+     "title": "Software Engineer (Core Python, PLSQL)",
+     "location": "Chennai, TN, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-28 06:14:55",
+     "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000164863204",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Sutherland",
      "title": "Quality Assurance Engineer (Forward Deployed / Agentic AI) - L3",
@@ -8410,20 +8424,6 @@
      "why": "The site showed a captcha (robot check) that only a human can solve.",
      "blocking": [],
      "company_later_succeeded": false
-    },
-    {
-     "company": "Atlan",
-     "title": "AI Native Builder - Frontend",
-     "location": "India",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-29 08:15:25",
-     "url": "https://jobs.ashbyhq.com/atlan/dbb8cec5-f9b8-46af-bbbe-9638c5646638",
-     "source": "ashby",
-     "score": 78.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
@@ -9968,10 +9968,10 @@
   "divya": {
    "submitted": 204,
    "submitted_companies": 191,
-   "failed": 1140,
+   "failed": 1141,
    "reasons": {
     "needs_answer": 533,
-    "form_rejected": 250,
+    "form_rejected": 251,
     "captcha": 208,
     "error": 81,
     "unconfirmed": 44,
@@ -12071,6 +12071,20 @@
     }
    ],
    "failures": [
+    {
+     "company": "NielsenIQ",
+     "title": "Software Engineer (Core Python, PLSQL)",
+     "location": "Chennai, TN, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-28 06:26:20",
+     "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000164863204",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Sutherland",
      "title": "Quality Assurance Engineer (Forward Deployed / Agentic AI) - L3",
@@ -18006,20 +18020,6 @@
      "score": 60.0,
      "category": "form_rejected",
      "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "Constructor",
-     "title": "BackEnd Engineer: Experiments",
-     "location": "Remote",
-     "status": "ERROR",
-     "applied_at": "2026-11-27 13:21:19",
-     "url": "https://jobs.ashbyhq.com/constructor/4e7cfde4-c2ba-4251-b95f-7bcf9793984a",
-     "source": "ashby",
-     "score": 61.0,
-     "category": "error",
-     "why": "The page crashed or timed out: no form fields found on the apply page (form on main page)",
      "blocking": [],
      "company_later_succeeded": true
     }
