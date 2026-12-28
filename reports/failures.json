@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-28 08:55:52",
+ "generated_at": "2026-12-28 09:26:06",
  "candidates": {
   "harshank": {
    "submitted": 219,
    "submitted_companies": 200,
-   "failed": 1382,
+   "failed": 1383,
    "reasons": {
     "needs_answer": 686,
-    "form_rejected": 316,
+    "form_rejected": 317,
     "captcha": 191,
     "error": 115,
     "unconfirmed": 49,
@@ -2267,6 +2267,20 @@
     }
    ],
    "failures": [
+    {
+     "company": "Sopra Steria",
+     "title": "Full Stack Developer (Python, AWS & React)",
+     "location": "Bengaluru, Karnataka, , India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-28 09:03:43",
+     "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000167367239",
+     "source": "smartrecruiters",
+     "score": 60.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Sopra Steria",
      "title": "Full Stack Developer (Python, AWS & React)",
@@ -8405,25 +8419,6 @@
       "Do you currently have the legal right to work in the country where the job is based? (bot could not click/type it)"
      ],
      "company_later_succeeded": false
-    },
-    {
-     "company": "Bjak",
-     "title": "Android Software Engineer - AI Finance Agent ",
-     "location": "India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-12-01 04:15:04",
-     "url": "https://jobs.ashbyhq.com/bjakcareer/8ae8267f-b14a-4762-af95-0a933eea9fcf",
-     "source": "ashby",
-     "score": 73.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Have you shipped at least one production mobile app used by real users? (bot could not click/type it)",
-      "For iOS: Swift / iOS (bot could not click/type it)",
-      "Have you personally owned a mobile feature from development to production release? (bot could not click/type it)",
-      "Have you worked on improving mobile UX, app speed, crash rate, loading states, reliability or user journey after launch? (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
@@ -9968,10 +9963,10 @@
   "divya": {
    "submitted": 204,
    "submitted_companies": 191,
-   "failed": 1144,
+   "failed": 1146,
    "reasons": {
     "needs_answer": 533,
-    "form_rejected": 254,
+    "form_rejected": 256,
     "captcha": 208,
     "error": 81,
     "unconfirmed": 44,
@@ -12071,6 +12066,34 @@
     }
    ],
    "failures": [
+    {
+     "company": "Sopra Steria",
+     "title": "Full Stack Developer (Python, AWS & React)",
+     "location": "Bengaluru, Karnataka, , India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-28 09:04:42",
+     "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000167367239",
+     "source": "smartrecruiters",
+     "score": 60.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Sopra Steria",
+     "title": "Full Stack Developer (Python, AWS & React)",
+     "location": "Bengaluru, Karnataka, , India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-28 09:00:42",
+     "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000167367239",
+     "source": "smartrecruiters",
+     "score": 60.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "NielsenIQ",
      "title": "Software Engineer (Core Python, PLSQL)",
@@ -17994,34 +18017,6 @@
      "why": "The form refused the submission because a required field was still empty.",
      "blocking": [],
      "company_later_succeeded": true
-    },
-    {
-     "company": "Reteam",
-     "title": "Backend Engineer",
-     "location": "EU - Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 13:23:38",
-     "url": "https://jobs.ashbyhq.com/reteam/8123c705-74fe-42e9-b190-23375928f64b",
-     "source": "ashby",
-     "score": 57.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "SignalFire",
-     "title": "Forward Deployed Engineer (FDE) - VC Backed Startups",
-     "location": "Remote - No Preference",
-     "status": "ERROR",
-     "applied_at": "2026-11-27 13:22:59",
-     "url": "https://jobs.ashbyhq.com/SignalFire/ecfd70ab-44a8-4e78-a7ae-5a4efe187e4d",
-     "source": "ashby",
-     "score": 62.0,
-     "category": "error",
-     "why": "The page crashed or timed out: no form fields found on the apply page (form on main page)",
-     "blocking": [],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
