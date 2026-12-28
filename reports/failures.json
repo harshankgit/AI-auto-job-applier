@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-28 07:03:52",
+ "generated_at": "2026-12-28 08:25:37",
  "candidates": {
   "harshank": {
    "submitted": 219,
    "submitted_companies": 200,
-   "failed": 1379,
+   "failed": 1382,
    "reasons": {
     "needs_answer": 686,
-    "form_rejected": 313,
+    "form_rejected": 316,
     "captcha": 191,
     "error": 115,
     "unconfirmed": 49,
@@ -2267,6 +2267,48 @@
     }
    ],
    "failures": [
+    {
+     "company": "Sopra Steria",
+     "title": "Full Stack Developer (Python, AWS & React)",
+     "location": "Bengaluru, Karnataka, , India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-28 08:10:22",
+     "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000167367239",
+     "source": "smartrecruiters",
+     "score": 60.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Informa Group Plc.",
+     "title": "Full Stack Engineer",
+     "location": "Bengaluru, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-28 07:11:55",
+     "url": "https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "NielsenIQ",
+     "title": "Software Engineer (Core Python, PLSQL)",
+     "location": "Chennai, TN, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-28 07:11:11",
+     "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000164863204",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Informa Group Plc.",
      "title": "Full Stack Engineer",
@@ -8382,48 +8424,6 @@
       "Have you worked on improving mobile UX, app speed, crash rate, loading states, reliability or user journey after launch? (bot could not click/type it)"
      ],
      "company_later_succeeded": false
-    },
-    {
-     "company": "Poncho Hospitality Pvt. Ltd.",
-     "title": "Front-end Engineer/Web Developer (SDE 1 & 2)",
-     "location": "Bangalore, Karnātaka, India",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-29 12:46:49",
-     "url": "https://box8.recruitee.com/o/frontend-engineerweb-developer-sde-1-2",
-     "source": "recruitee",
-     "score": 80.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Poncho Hospitality Pvt. Ltd.",
-     "title": "Front-end Engineer/Web Developer (SDE 1 & 2)",
-     "location": "Bangalore, Karnātaka, India",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-30 04:20:37",
-     "url": "https://box8.recruitee.com/o/frontend-engineerweb-developer-sde-1-2",
-     "source": "recruitee",
-     "score": 80.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Poncho Hospitality Pvt. Ltd.",
-     "title": "Front-end Engineer/Web Developer (SDE 1 & 2)",
-     "location": "Bangalore, Karnātaka, India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-30 04:19:12",
-     "url": "https://box8.recruitee.com/o/frontend-engineerweb-developer-sde-1-2",
-     "source": "recruitee",
-     "score": 80.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
@@ -9968,10 +9968,10 @@
   "divya": {
    "submitted": 204,
    "submitted_companies": 191,
-   "failed": 1141,
+   "failed": 1144,
    "reasons": {
     "needs_answer": 533,
-    "form_rejected": 251,
+    "form_rejected": 254,
     "captcha": 208,
     "error": 81,
     "unconfirmed": 44,
@@ -12071,6 +12071,48 @@
     }
    ],
    "failures": [
+    {
+     "company": "NielsenIQ",
+     "title": "Software Engineer (Core Python, PLSQL)",
+     "location": "Chennai, TN, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-28 07:19:43",
+     "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000164863204",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Informa Group Plc.",
+     "title": "Full Stack Engineer",
+     "location": "Bengaluru, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-28 07:12:08",
+     "url": "https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Informa Group Plc.",
+     "title": "Full Stack Engineer",
+     "location": "Bengaluru, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-28 07:09:49",
+     "url": "https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "NielsenIQ",
      "title": "Software Engineer (Core Python, PLSQL)",
@@ -17980,48 +18022,6 @@
      "why": "The page crashed or timed out: no form fields found on the apply page (form on main page)",
      "blocking": [],
      "company_later_succeeded": false
-    },
-    {
-     "company": "Reliable Robotics Corporation",
-     "title": "Build Software Engineer",
-     "location": "Remote",
-     "status": "ERROR",
-     "applied_at": "2026-11-27 13:22:56",
-     "url": "https://jobs.ashbyhq.com/reliable-robotics/2d5a10d4-0644-41fa-91ed-4abde2e13bf9",
-     "source": "ashby",
-     "score": 62.0,
-     "category": "error",
-     "why": "The page crashed or timed out: no form fields found on the apply page (form on main page)",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Thumbtack",
-     "title": "(2027 Talent Pool) Software Engineer, AI/ML Infrastructure",
-     "location": "Remote, Ontario",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-27 13:22:53",
-     "url": "https://jobs.ashbyhq.com/thumbtack/fc9f96bc-bd4e-4883-95a8-91d25833fa35",
-     "source": "ashby",
-     "score": 65.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "Mudflap",
-     "title": "Software Engineer, Ruby on Rails",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 13:22:30",
-     "url": "https://jobs.ashbyhq.com/mudflap/6d599ccc-4566-4cd3-9721-2273601acba6",
-     "source": "ashby",
-     "score": 60.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": true
     }
    ],
    "questions": [
