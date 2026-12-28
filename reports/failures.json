@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-28 05:33:35",
+ "generated_at": "2026-12-28 06:03:40",
  "candidates": {
   "harshank": {
    "submitted": 219,
    "submitted_companies": 200,
-   "failed": 1375,
+   "failed": 1377,
    "reasons": {
     "needs_answer": 686,
-    "form_rejected": 309,
+    "form_rejected": 311,
     "captcha": 191,
     "error": 115,
     "unconfirmed": 49,
@@ -2267,6 +2267,34 @@
     }
    ],
    "failures": [
+    {
+     "company": "Sutherland",
+     "title": "Quality Assurance Engineer (Forward Deployed / Agentic AI) - L3",
+     "location": "Bengaluru, KA, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-28 05:40:58",
+     "url": "https://jobs.smartrecruiters.com/Sutherland/744000168854519",
+     "source": "smartrecruiters",
+     "score": 44.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Sutherland",
+     "title": "Platform Engineer & Cloud Ops Engineer",
+     "location": "Hyderabad, //TS, India (Remote)",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-28 05:38:23",
+     "url": "https://jobs.smartrecruiters.com/Sutherland/744000152885943",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "CLANX",
      "title": "Backend Engineer (NodeJS/TypeScript/Python) - Bengaluru",
@@ -8396,34 +8424,6 @@
      "why": "The site showed a captcha (robot check) that only a human can solve.",
      "blocking": [],
      "company_later_succeeded": false
-    },
-    {
-     "company": "Snowflake",
-     "title": "Forward Deployed Engineer, Frontier Engineering",
-     "location": "IN-Bangalore-MSO",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-28 12:51:04",
-     "url": "https://jobs.ashbyhq.com/snowflake/a276eb40-644b-4384-9d9a-bae1c263baa6",
-     "source": "ashby",
-     "score": 40.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Array Behavioral Care",
-     "title": "Automation Software Engineer",
-     "location": "Nationwide Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-28 04:29:01",
-     "url": "https://jobs.ashbyhq.com/array-behavioral-care/25961085-3e73-4dad-87b8-18bde439eb6a",
-     "source": "ashby",
-     "score": 67.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
@@ -9968,10 +9968,10 @@
   "divya": {
    "submitted": 204,
    "submitted_companies": 191,
-   "failed": 1138,
+   "failed": 1140,
    "reasons": {
     "needs_answer": 533,
-    "form_rejected": 248,
+    "form_rejected": 250,
     "captcha": 208,
     "error": 81,
     "unconfirmed": 44,
@@ -12071,6 +12071,34 @@
     }
    ],
    "failures": [
+    {
+     "company": "Sutherland",
+     "title": "Quality Assurance Engineer (Forward Deployed / Agentic AI) - L3",
+     "location": "Bengaluru, KA, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-28 06:02:30",
+     "url": "https://jobs.smartrecruiters.com/Sutherland/744000168854519",
+     "source": "smartrecruiters",
+     "score": 44.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Sutherland",
+     "title": "Platform Engineer & Cloud Ops Engineer",
+     "location": "Hyderabad, //TS, India (Remote)",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-28 05:59:24",
+     "url": "https://jobs.smartrecruiters.com/Sutherland/744000152885943",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Medfar",
      "title": "Software Engineer",
@@ -17992,34 +18020,6 @@
      "score": 61.0,
      "category": "error",
      "why": "The page crashed or timed out: no form fields found on the apply page (form on main page)",
-     "blocking": [],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "Quora",
-     "title": "Full Stack Software Engineer, New Grad - Quora (Remote)",
-     "location": "Remote - Multiple Locations",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 13:20:58",
-     "url": "https://jobs.ashbyhq.com/quora/5494e6a1-a973-46af-b9f3-57208eb91b52",
-     "source": "ashby",
-     "score": 66.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Unstructured",
-     "title": "Software Engineer - Public Sector",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 13:20:30",
-     "url": "https://jobs.ashbyhq.com/unstructured/8db76ba9-7c3a-451c-8e6d-c3447e6cbe75",
-     "source": "ashby",
-     "score": 66.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
      "blocking": [],
      "company_later_succeeded": true
     }
