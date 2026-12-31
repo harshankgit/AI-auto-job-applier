@@ -1,10 +1,10 @@
 # AI Job Application Report
 
-**Report updated (UTC):** 2026-12-31 14:31:15
-**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-31 14:31:06
-**Companies applied to (all candidates):** 459
-**Applications submitted (page-confirmed):** 478
-**Total attempts logged:** 3229
+**Report updated (UTC):** 2026-12-31 15:01:30
+**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-31 15:01:18
+**Companies applied to (all candidates):** 476
+**Applications submitted (page-confirmed):** 495
+**Total attempts logged:** 3305
 
 > Only applications the job site itself confirmed are counted as done.
 > Every form value came from the candidate's own resume or their
@@ -14,8 +14,8 @@
 
 | Candidate | Companies done | Applications submitted | Total attempts | Not gone through | Dry runs |
 | --- | --- | --- | --- | --- | --- |
-| **Harshank Kanungo** | **231** | 243 | 1732 | 1472 | 10 |
-| **Divya Kanungo** | **228** | 235 | 1497 | 1246 | 10 |
+| **Harshank Kanungo** | **241** | 253 | 1773 | 1503 | 10 |
+| **Divya Kanungo** | **235** | 242 | 1532 | 1274 | 10 |
 
 ## Every company applied to - full details
 
@@ -480,15 +480,32 @@
 | 457 | Harshank Kanungo | **neon-health** | Software Engineer | SF Office | Tech | 2026-12-31 14:27:15 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `harshank-neon-health-eb5b50a9-5cb6-4d1b-828e-189286f63320.pdf` (attached) | 8 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/neon-health/eb5b50a9-5cb6-4d1b-828e-189286f63320/application) |
 | 458 | Divya Kanungo | **Fieldguide** | AI Engineer (Korea) | Seoul, South Korea | Tech | 2026-12-31 14:28:04 | divyakanungo008@gmail.com | +91 9109625701 | Gurugram, Haryana, India | https://linkedin.com/in/divya-kanungo-29b407339 | - | `divya-fieldguide-e4449697-06e3-4864-b077-c1ed4130e3cf.pdf` (attached) | 26 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/fieldguide/e4449697-06e3-4864-b077-c1ed4130e3cf/application) |
 | 459 | Divya Kanungo | **rebar** | Software Engineer, Product | New York City | Tech | 2026-12-31 14:30:59 | divyakanungo008@gmail.com | +91 9109625701 | Gurugram, Haryana, India | https://linkedin.com/in/divya-kanungo-29b407339 | - | `divya-rebar-5ab49c2d-9a70-4723-9217-7704a455155c.pdf` (attached) | 9 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/rebar/5ab49c2d-9a70-4723-9217-7704a455155c/application) |
+| 460 | Harshank Kanungo | **Kraken** | Full Stack Engineer - Growth & Experimentation – Krak | Brazil | Tech | 2026-12-31 14:31:43 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `harshank-kraken-88890cf1-24c5-40a1-9d5d-b6b99b208c1f.pdf` (attached) | 8 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/kraken.com/88890cf1-24c5-40a1-9d5d-b6b99b208c1f/application) |
+| 461 | Divya Kanungo | **Jobber** | Intermediate Software Engineer | Toronto | Tech | 2026-12-31 14:32:11 | divyakanungo008@gmail.com | +91 9109625701 | Gurugram, Haryana, India | https://linkedin.com/in/divya-kanungo-29b407339 | - | `divya-jobber-cf26b34b-33b0-487c-bdfa-4dd4c59d53e9.pdf` (attached) | 15 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/jobber/cf26b34b-33b0-487c-bdfa-4dd4c59d53e9/application) |
+| 462 | Divya Kanungo | **Teton.ai** | Software Engineer (Mobile) | Copenhagen | Tech | 2026-12-31 14:33:41 | divyakanungo008@gmail.com | +91 9109625701 | Gurugram, Haryana, India | https://linkedin.com/in/divya-kanungo-29b407339 | - | `divya-teton-ai-2b5a7bd6-3232-4626-b24c-1c62002c8cb5.pdf` (attached) | 6 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/teton/2b5a7bd6-3232-4626-b24c-1c62002c8cb5/application) |
+| 463 | Divya Kanungo | **Elicit** | AI Engineer | Oakland, CA (or remote within US timezones) | Tech | 2026-12-31 14:34:13 | divyakanungo008@gmail.com | +91 9109625701 | Gurugram, Haryana, India | https://linkedin.com/in/divya-kanungo-29b407339 | - | `divya-elicit-d27d51d7-b318-4cb0-9b88-c37de18905f3.pdf` (attached) | 9 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/elicit/d27d51d7-b318-4cb0-9b88-c37de18905f3/application) |
+| 464 | Divya Kanungo | **Hightouch** | Backend Engineer, Platform | San Francisco | Tech | 2026-12-31 14:34:22 | divyakanungo008@gmail.com | +91 9109625701 | Gurugram, Haryana, India | https://linkedin.com/in/divya-kanungo-29b407339 | - | `divya-hightouch-7f302222-2e06-4e37-8766-87b3bf6068e6.pdf` (attached) | 3 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/hightouch/7f302222-2e06-4e37-8766-87b3bf6068e6/application) |
+| 465 | Harshank Kanungo | **Kin** | Software Engineer, Back-End Focus | Remote (United States) | Tech | 2026-12-31 14:35:39 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `harshank-kin-56db2161-84b4-42ab-b1c6-adae6c1f325c.pdf` (attached) | 20 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/kin/56db2161-84b4-42ab-b1c6-adae6c1f325c/application) |
+| 466 | Harshank Kanungo | **Bland** | Internal Platform Engineer | San Francisco | Tech | 2026-12-31 14:38:01 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `harshank-bland-1dccae4d-33aa-48d4-af15-eb29829c11b9.pdf` (attached) | 9 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/bland/1dccae4d-33aa-48d4-af15-eb29829c11b9/application) |
+| 467 | Divya Kanungo | **Level** | Applied AI Engineer | Austin, TX | Tech | 2026-12-31 14:40:13 | divyakanungo008@gmail.com | +91 9109625701 | Gurugram, Haryana, India | https://linkedin.com/in/divya-kanungo-29b407339 | - | `divya-level-473dba32-2fe2-43ca-8bd4-9aa41c249760.pdf` (attached) | 10 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/level/473dba32-2fe2-43ca-8bd4-9aa41c249760/application) |
+| 468 | Harshank Kanungo | **Cogent Security** | Product Engineer (Specular) | San Francisco, CA | Tech | 2026-12-31 14:45:19 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `harshank-cogent-security-48394f3c-2cb6-4dd8-9b80-e0e645825702.pdf` (attached) | 15 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/cogent-security/48394f3c-2cb6-4dd8-9b80-e0e645825702/application) |
+| 469 | Harshank Kanungo | **backmarket** | Experienced Software Engineer - Seller Experience | Barcelona | Tech | 2026-12-31 14:51:19 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `harshank-backmarket-73ed2b60-8a63-4a62-904a-36f175806f6a.pdf` (attached) | 12 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/backmarket/73ed2b60-8a63-4a62-904a-36f175806f6a/application) |
+| 470 | Divya Kanungo | **Brain Co.** | AI Product Engineer | New York City, NY | Tech | 2026-12-31 14:52:19 | divyakanungo008@gmail.com | +91 9109625701 | Gurugram, Haryana, India | https://linkedin.com/in/divya-kanungo-29b407339 | - | `divya-brain-co-f7cdb12f-9224-4e02-bbbd-ca77e054e7d9.pdf` (attached) | 18 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/brainco/f7cdb12f-9224-4e02-bbbd-ca77e054e7d9/application) |
+| 471 | Harshank Kanungo | **middesk** | Software Engineer | San Francisco | Tech | 2026-12-31 14:53:52 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `harshank-middesk-e1c6af86-dce1-495f-a710-ad369fd1308c.pdf` (attached) | 8 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/middesk/e1c6af86-dce1-495f-a710-ad369fd1308c/application) |
+| 472 | Divya Kanungo | **Render** | Software Engineer, Platform Security (All Levels) | Remote: United States | Tech | 2026-12-31 14:55:18 | divyakanungo008@gmail.com | +91 9109625701 | Gurugram, Haryana, India | https://linkedin.com/in/divya-kanungo-29b407339 | - | `divya-render-566c3a20-bfc3-4ba0-a6f4-d378e05a5525.pdf` (attached) | 10 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/render/566c3a20-bfc3-4ba0-a6f4-d378e05a5525/application) |
+| 473 | Harshank Kanungo | **Exa** | Software Engineer, Web Crawling | Zurich | Tech | 2026-12-31 14:55:52 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `harshank-exa-a755737f-2181-45aa-8f33-f828dd0b0592.pdf` (attached) | 10 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/exa/a755737f-2181-45aa-8f33-f828dd0b0592/application) |
+| 474 | Harshank Kanungo | **smarkets** | Software Engineer | London | Tech | 2026-12-31 14:55:52 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `harshank-smarkets-aaaf901f-77c0-4b35-9240-ed4cfa668ba9.pdf` (attached) | 19 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/smarkets/aaaf901f-77c0-4b35-9240-ed4cfa668ba9/application) |
+| 475 | Harshank Kanungo | **Physicalintelligence** | Software Engineer, Robot Interfaces | San Francisco | Tech | 2026-12-31 14:57:56 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `harshank-physicalintelligence-86237337-963a-4e0e-bcf7-82d366e5f0fc.pdf` (attached) | 5 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/physicalintelligence/86237337-963a-4e0e-bcf7-82d366e5f0fc/application) |
+| 476 | Harshank Kanungo | **withdaydream** | Applied AI Engineer | San Francisco | Tech | 2026-12-31 14:58:21 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `harshank-withdaydream-a698651a-3d01-43ec-9f96-6c4a02908ff9.pdf` (attached) | 9 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/withdaydream/a698651a-3d01-43ec-9f96-6c4a02908ff9/application) |
 
 ## Outcome summary (all runs)
 
 | Outcome | Count | Meaning |
 | --- | --- | --- |
-| [INCOMPLETE] FAILED_VALIDATION | 1924 | Form asked something we had no resume fact for - not submitted |
-| [APPLIED] SUBMITTED | 478 | Application sent and confirmed by the company's site |
-| [CAPTCHA] CAPTCHA_BLOCKED | 422 | Form was filled but a captcha needs a human to clear it |
-| [ERROR] ERROR | 322 | Technical failure - not submitted |
+| [INCOMPLETE] FAILED_VALIDATION | 1943 | Form asked something we had no resume fact for - not submitted |
+| [APPLIED] SUBMITTED | 495 | Application sent and confirmed by the company's site |
+| [CAPTCHA] CAPTCHA_BLOCKED | 459 | Form was filled but a captcha needs a human to clear it |
+| [ERROR] ERROR | 325 | Technical failure - not submitted |
 | [CLOSED] CLOSED | 48 | Posting was closed by the time we opened it |
 | [DRY RUN] SKIPPED | 20 | Dry run - filled but deliberately not submitted |
 | [DUPLICATE] ALREADY_APPLIED | 13 | Company site says this candidate already applied |
@@ -496,7 +513,7 @@
 
 ---
 
-## Harshank Kanungo - 231 companies done
+## Harshank Kanungo - 241 companies done
 
 ### Contact details used on every form
 
@@ -514,7 +531,7 @@
 | Experience | 3 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2024) |
 
-### Companies done: 231 (250 applications out of 1732 attempts)
+### Companies done: 241 (260 applications out of 1773 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -768,6 +785,16 @@
 | 248 | 2026-12-31 14:24:37 | **Restream** | Software Engineer - Frontend - Studio Team | Tallinn | ashby | Tech | 71 | attached | 11 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.ashbyhq.com/restream/39b6f092-1d83-4db3-bd95-c1618078f934/application) |
 | 249 | 2026-12-31 14:25:53 | **Amplitude** | Software Engineer I, Session Replay - Product Engineering | Vancouver | ashby | Tech | 70 | attached | 7 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.ashbyhq.com/amplitude/7b701a7d-c084-4688-9952-ae69981ab9bc/application) |
 | 250 | 2026-12-31 14:27:15 | **neon-health** | Software Engineer | SF Office | ashby | Tech | 60 | attached | 8 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.ashbyhq.com/neon-health/eb5b50a9-5cb6-4d1b-828e-189286f63320/application) |
+| 251 | 2026-12-31 14:31:43 | **Kraken** | Full Stack Engineer - Growth & Experimentation – Krak | Brazil | ashby | Tech | 66 | attached | 8 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.ashbyhq.com/kraken.com/88890cf1-24c5-40a1-9d5d-b6b99b208c1f/application) |
+| 252 | 2026-12-31 14:35:39 | **Kin** | Software Engineer, Back-End Focus | Remote (United States) | ashby | Tech | 57 | attached | 20 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.ashbyhq.com/kin/56db2161-84b4-42ab-b1c6-adae6c1f325c/application) |
+| 253 | 2026-12-31 14:38:01 | **Bland** | Internal Platform Engineer | San Francisco | ashby | Tech | 56 | attached | 9 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.ashbyhq.com/bland/1dccae4d-33aa-48d4-af15-eb29829c11b9/application) |
+| 254 | 2026-12-31 14:45:19 | **Cogent Security** | Product Engineer (Specular) | San Francisco, CA | ashby | Tech | 61 | attached | 15 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.ashbyhq.com/cogent-security/48394f3c-2cb6-4dd8-9b80-e0e645825702/application) |
+| 255 | 2026-12-31 14:51:19 | **backmarket** | Experienced Software Engineer - Seller Experience | Barcelona | ashby | Tech | 61 | attached | 12 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.ashbyhq.com/backmarket/73ed2b60-8a63-4a62-904a-36f175806f6a/application) |
+| 256 | 2026-12-31 14:53:52 | **middesk** | Software Engineer | San Francisco | ashby | Tech | 56 | attached | 8 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.ashbyhq.com/middesk/e1c6af86-dce1-495f-a710-ad369fd1308c/application) |
+| 257 | 2026-12-31 14:55:52 | **Exa** | Software Engineer, Web Crawling | Zurich | ashby | Tech | 61 | attached | 10 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.ashbyhq.com/exa/a755737f-2181-45aa-8f33-f828dd0b0592/application) |
+| 258 | 2026-12-31 14:55:52 | **smarkets** | Software Engineer | London | ashby | Tech | 56 | attached | 19 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.ashbyhq.com/smarkets/aaaf901f-77c0-4b35-9240-ed4cfa668ba9/application) |
+| 259 | 2026-12-31 14:57:56 | **Physicalintelligence** | Software Engineer, Robot Interfaces | San Francisco | ashby | Tech | 61 | attached | 5 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.ashbyhq.com/physicalintelligence/86237337-963a-4e0e-bcf7-82d366e5f0fc/application) |
+| 260 | 2026-12-31 14:58:21 | **withdaydream** | Applied AI Engineer | San Francisco | ashby | Tech | 50 | attached | 9 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.ashbyhq.com/withdaydream/a698651a-3d01-43ec-9f96-6c4a02908ff9/application) |
 
 #### Why each of those jobs was chosen
 
@@ -1021,6 +1048,16 @@
 248. **Restream - Software Engineer - Frontend - Studio Team** (score 71): core role match 'software engineer'; 6 resume skills in posting (css, javascript, node, react, rest api); onsite abroad - would need relocation/visa (Tallinn)
 249. **Amplitude - Software Engineer I, Session Replay - Product Engineering** (score 70): core role match 'software engineer'; seniority suits candidate ('i'); 4 resume skills in posting (express, git, react, typescript); AI mentioned in description; onsite abroad - would need relocation/visa (Vancouver)
 250. **neon-health - Software Engineer** (score 60): core role match 'software engineer'; 2 resume skills in posting (git, typescript); AI mentioned in description; onsite abroad - would need relocation/visa (SF Office)
+251. **Kraken - Full Stack Engineer - Growth & Experimentation – Krak** (score 66): core role match 'full stack'; 4 resume skills in posting (git, javascript, react, typescript); onsite abroad - would need relocation/visa (Brazil)
+252. **Kin - Software Engineer, Back-End Focus** (score 57): core role match 'software engineer'; 2 resume skills in posting (javascript, typescript); remote but tied to 'united states' (Remote (United States))
+253. **Bland - Internal Platform Engineer** (score 56): core role match 'platform engineer'; 2 resume skills in posting (authentication, typescript); onsite abroad - would need relocation/visa (San Francisco)
+254. **Cogent Security - Product Engineer (Specular)** (score 61): core role match 'product engineer'; 3 resume skills in posting (authentication, react, typescript); onsite abroad - would need relocation/visa (San Francisco, CA)
+255. **backmarket - Experienced Software Engineer - Seller Experience** (score 61): core role match 'software engineer'; 3 resume skills in posting (git, javascript, typescript); onsite abroad - would need relocation/visa (Barcelona)
+256. **middesk - Software Engineer** (score 56): core role match 'software engineer'; 2 resume skills in posting (react, redux); onsite abroad - would need relocation/visa (San Francisco)
+257. **Exa - Software Engineer, Web Crawling** (score 61): core role match 'software engineer'; 3 resume skills in posting (express, javascript, typescript); onsite abroad - would need relocation/visa (Zurich)
+258. **smarkets - Software Engineer** (score 56): core role match 'software engineer'; 2 resume skills in posting (git, react); onsite abroad - would need relocation/visa (London)
+259. **Physicalintelligence - Software Engineer, Robot Interfaces** (score 61): core role match 'software engineer'; 3 resume skills in posting (react, rest api, typescript); onsite abroad - would need relocation/visa (San Francisco)
+260. **withdaydream - Applied AI Engineer** (score 50): adjacent role 'ai engineer'; 3 resume skills in posting (git, react, typescript); AI role keyword 'ai'; onsite abroad - would need relocation/visa (San Francisco)
 
 #### Confirmation text shown by the company site
 
@@ -1265,8 +1302,18 @@
 - **Restream**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
 - **Amplitude**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Cookie Preferences Powered by Privacy PolicySecurityVulnerability Disclosure
 - **neon-health**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
+- **Kraken**: working at Kraken. Your application was successfully submitted and you will receive a confirmation email (please check your spam filter if you do not see it.) We'll be in contact with you if you are s
+- **Kin**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
+- **Bland**: rs Equity Overview Application Success Thanks for applying! Our team will get back to you soon with next steps if there is a fit. Powered by Privacy PolicySecurityVulnerability Disclosure
+- **Cogent Security**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
+- **backmarket**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
+- **middesk**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
+- **Exa**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
+- **smarkets**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
+- **Physicalintelligence**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
+- **withdaydream**: plication Success Your application was successfully submitted. We'll contact you if there is a mutual fit. Powered by Privacy PolicySecurityVulnerability Disclosure
 
-### Attempts that did not go through (1482)
+### Attempts that did not go through (1513)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2752,6 +2799,37 @@
 | 2026-12-31 14:28:35 | Traversal | AI Engineer - Product Engineer | New York | [ERROR] ERROR | clicked submit but the page never confirmed - treating as NOT submitted | 8 | Cover Letter (Optional) (optional cover-letter upload - the resume belongs in the resume slot) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/traversal/757bf638-db5d-47b6-b9e9-0727f2ec113e/application) | after-traversal-757bf638-db5d-47b6-b9e9-0727f2ec113e.png |
 | 2026-12-31 14:29:01 | Midjourney | Software Engineer (Generalist) | San Francisco | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (recaptcha challenge visible (400x580)) - a human must clear it | 5 | - | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/midjourney/3b47cf49-1d9a-4b2c-a82e-3e9d656632c4/application) | after-midjourney-3b47cf49-1d9a-4b2c-a82e-3e9d656632c4.png |
 | 2026-12-31 14:31:06 | IRIS | Software Engineer - US | IRIS United States | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (recaptcha challenge visible (400x580)) - a human must clear it | 12 | If applicable, please provide details of your current work authorisation status and, if relevant, its expiry date. (conditional follow-up field - not applicable to our answers), Gender (EEO/demographic field - intentionally not answered), Race (EEO/demographic field - intentionally not answered), Veteran Status (EEO/demographic field - intentionally not answered) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/irissoftwaregroup/4fbef905-fdda-4cf1-b5b9-55d5f63bb892/application) | after-irissoftwaregroup-4fbef905-fdda-4cf1-b5b9-55d5f63bb892.png |
+| 2026-12-31 14:31:25 | Infisical | Full Stack Engineer | United States | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: Select all the programming languages, frameworks, and technologies that you are proficient in | 14 | Select all the programming languages, frameworks, and technologies that you are proficient in. - TypeScript (brain: no resume fact or job fact grounds this question), Select all the programming languages, frameworks, and technologies that you are proficient in. - Go (brain: no resume fact or job fact grounds this question), Select all the programming languages, frameworks, and technologies that you are proficient in. - Python (brain: no resume fact or job fact grounds this question), Select all the programming languages, frameworks, and technologies that you are proficient in. - Rust (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/infisical/a7c8a660-ae2a-467c-91dd-db34cfce29e7/application) | missing-infisical.png |
+| 2026-12-31 14:32:25 | MeridianLink | Software Engineer (L2)- Tazworks OBS | US Remote | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (recaptcha challenge visible (400x580)) - a human must clear it | 15 | If above question is "Other" please add the source below. (optional free-text question with no grounded answer - left blank), What is your current age? (brain: no resume fact or job fact grounds this question), Which ethnicity(ies) do you identify with? Please select all that apply. - Asian (EEO/demographic field - intentionally not answered), Which ethnicity(ies) do you identify with? Please select all that apply. - Black or African American (EEO/demographic field - intentionally not answered) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/meridianlink/1deaeb67-7eba-4e1f-80be-0ecffd7e6f5e/application) | after-meridianlink-1deaeb67-7eba-4e1f-80be-0ecffd7e6f5e.png |
+| 2026-12-31 14:33:55 | ScribdInc | Software Engineer II (Fullstack), Growth Platform | San Francisco | [ERROR] ERROR | clicked submit but the page never confirmed - treating as NOT submitted | 16 | Gender Pronouns (EEO/demographic field - intentionally not answered), I most closely identify with the following racial and/or ethnic group(s) - White or Caucasian (EEO/demographic field - intentionally not answered), I most closely identify with the following racial and/or ethnic group(s) - Hispanic (EEO/demographic field - intentionally not answered), I most closely identify with the following racial and/or ethnic group(s) - Black or African-American (EEO/demographic field - intentionally not answered) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/ScribdInc/15d3b241-e147-4d20-a1a2-ed28f2c75fae/application) | after-ScribdInc-15d3b241-e147-4d20-a1a2-ed28f2c75fae.png |
+| 2026-12-31 14:34:31 | Temporal | Software Engineer II, SDK (Language Runtime) | United States (Remote) | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission ('required field') | 14 | Preferred Pronouns (EEO/demographic field - intentionally not answered), What made you decide to apply? (optional free-text question with no grounded answer - left blank), We know resumes only tell part of the story. Choose one to share with us (150 words max) (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/temporal/91660191-6142-4910-82f0-3ec16dc40519/application) | after-temporal-91660191-6142-4910-82f0-3ec16dc40519.png |
+| 2026-12-31 14:35:32 | Scribe | Full-Stack Engineer, Enterprise Scale | Serbia | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (recaptcha challenge visible (400x580)) - a human must clear it | 6 | If you answered yes to the question above, please provide more details. (optional free-text question with no grounded answer - left blank), What is your favorite Scribe feature? Why? (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/scribe/009d35e0-6ccb-4e18-b0bc-ade900523ce4/application) | after-scribe-009d35e0-6ccb-4e18-b0bc-ade900523ce4.png |
+| 2026-12-31 14:37:21 | Higharc | Software Engineer, Home Design Experience | Remote (New York City, NY) | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (recaptcha challenge visible (400x580)) - a human must clear it | 8 | - | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/Higharc/b962dd6e-2abf-43a6-b16c-e4a1c2268cc0/application) | after-higharc-b962dd6e-2abf-43a6-b16c-e4a1c2268cc0.png |
+| 2026-12-31 14:37:35 | Netspend | Software Engineer IV | Austin, TX | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (recaptcha challenge visible (400x580)) - a human must clear it | 16 | Cover Letter (optional cover-letter upload - the resume belongs in the resume slot), If you answered Referral above, who referred you? (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/Netspend-Careers-Page/0c606173-32e6-4c7e-80da-6f61de1efb90/application) | after-netspend-careers-page-0c606173-32e6-4c7e-80da-6f61de1efb90.png |
+| 2026-12-31 14:38:52 | Baba | Software Engineer | New York | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (recaptcha challenge visible (400x580)) - a human must clear it | 7 | - | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/baba/a9fb1a9c-88c6-4c39-903f-37dc19696018/application) | after-baba-a9fb1a9c-88c6-4c39-903f-37dc19696018.png |
+| 2026-12-31 14:40:09 | Joko | Software Engineer, Full-Stack | Paris | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (recaptcha challenge visible (400x580)) - a human must clear it | 10 | - | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/joko/2f122a74-c0a5-4836-b851-d296f20626cc/application) | after-joko-2f122a74-c0a5-4836-b851-d296f20626cc.png |
+| 2026-12-31 14:40:38 | Teton.ai | Software Engineer (Product) | Copenhagen | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (recaptcha challenge visible (400x580)) - a human must clear it | 7 | - | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/teton/f1570952-a236-4e15-9bf3-8145d3eba805/application) | after-teton-f1570952-a236-4e15-9bf3-8145d3eba805.png |
+| 2026-12-31 14:41:46 | Monte Carlo | Software Engineer, Enterprise & Agent Platform | Remote, US | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (recaptcha challenge visible (400x580)) - a human must clear it | 7 | Gender (EEO/demographic field - intentionally not answered), Race (EEO/demographic field - intentionally not answered), Veteran Status (EEO/demographic field - intentionally not answered) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/montecarlo.ai/ea86bb66-c471-4e7e-b0f1-42d1c78dc2d1/application) | after-montecarlodata-ea86bb66-c471-4e7e-b0f1-42d1c78dc2d1.png |
+| 2026-12-31 14:42:27 | reframesystems | Full Stack Software Engineer - Platform Software | Billerica, MA | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (recaptcha challenge visible (400x580)) - a human must clear it | 9 | No (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/reframesystems/e0b4beb6-35ba-4480-9f74-7401af65764f/application) | after-reframesystems-e0b4beb6-35ba-4480-9f74-7401af65764f.png |
+| 2026-12-31 14:43:35 | thatgamecompany | Full-stack Engineer (AI application focused) - China | China - Shanghai | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (recaptcha challenge visible (400x580)) - a human must clear it | 15 | Cover Letter (optional cover-letter upload - the resume belongs in the resume slot) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/thatgamecompany/d047829e-50aa-4b39-8b9a-f099b6215431/application) | after-thatgamecompany-d047829e-50aa-4b39-8b9a-f099b6215431.png |
+| 2026-12-31 14:44:05 | Masabi | Software Engineer (Remote - Contractor) | Romania | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (recaptcha challenge visible (400x580)) - a human must clear it | 8 | What is your current age? (brain: no resume fact or job fact grounds this question), What is your gender identity? (EEO/demographic field - intentionally not answered), How do you identify your sexual orientation? Please select all that apply. - Bisexual (EEO/demographic field - intentionally not answered), How do you identify your sexual orientation? Please select all that apply. - Lesbian (EEO/demographic field - intentionally not answered) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/masabi/5eac3d32-da49-4a93-bcd8-1fd673924732/application) | after-masabi-5eac3d32-da49-4a93-bcd8-1fd673924732.png |
+| 2026-12-31 14:44:28 | Universe | Product Engineer (Backend first) | Remote | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: Які маєш фінансові очікування, на яку суму орієнтуєшся? ($ в gross, тобто до сплати податків) | 6 | Який формат роботи розглядаєш для себе? - Гібрид або full-office в Києві (brain: no resume fact or job fact grounds this question), Який формат роботи розглядаєш для себе? - Гібрид або full-office у Варшаві (brain: no resume fact or job fact grounds this question), Які маєш фінансові очікування, на яку суму орієнтуєшся? ($ в gross, тобто до сплати податків) (could not set), Якими досягненнями поза основною роботою ти пишаєшся? Це може бути спорт, навчання, хакатони, pet projects, підприємництво або інше. (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/universe/1315c0e8-bafe-4f4e-8eb6-8aeec21532c5/application) | missing-universe.png |
+| 2026-12-31 14:45:48 | Pulley | Software Engineer, Platform | San Francisco | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (recaptcha challenge visible (400x580)) - a human must clear it | 6 | - | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/withpulley/c29ef6f0-20bb-4eaa-88a8-2fa925525593/application) | after-withpulley-c29ef6f0-20bb-4eaa-88a8-2fa925525593.png |
+| 2026-12-31 14:46:57 | Omni | Product Engineer | United States | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (recaptcha challenge visible (400x580)) - a human must clear it | 11 | Cover Letter (optional cover-letter upload - the resume belongs in the resume slot), Do you identify as a protected veteran under one or more of the classifications listed above? (EEO/demographic field - intentionally not answered) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/omni/f2e510bf-82dd-4a86-94cf-d0a3b29b5889/application) | after-omni-f2e510bf-82dd-4a86-94cf-d0a3b29b5889.png |
+| 2026-12-31 14:47:57 | Kombo | Backend Engineer (Platform) | Berlin Office | [ERROR] ERROR | clicked submit but the page never confirmed - treating as NOT submitted | 9 | What is most important to you in your next role? (brain: no resume fact or job fact grounds this question), Is there anything else we should know about you? (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/Kombo/f70af8c8-049a-46ad-a82b-e3490b492b89/application) | after-Kombo-f70af8c8-049a-46ad-a82b-e3490b492b89.png |
+| 2026-12-31 14:48:33 | Hire Hangar | Full Stack Engineer | South Africa | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (recaptcha challenge visible (400x580)) - a human must clear it | 15 | - | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/hirehangar/5cab9b8f-c9d0-4e97-9f29-1ce42565b896/application) | after-hirehangar-5cab9b8f-c9d0-4e97-9f29-1ce42565b896.png |
+| 2026-12-31 14:49:42 | Inngest | Product Engineer | US/San Francisco | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (recaptcha challenge visible (400x580)) - a human must clear it | 6 | - | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/inngest/3c701202-a772-434b-99d5-1cdcb3bd1132/application) | after-inngest-3c701202-a772-434b-99d5-1cdcb3bd1132.png |
+| 2026-12-31 14:50:30 | ZURU | Junior AI Integration Engineer | Auckland \| New Zealand | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (recaptcha challenge visible (400x580)) - a human must clear it | 11 | Where are you located? (could not set), How did you find out about ZURU as an employer? (could not set), What perks or benefits are most important to you in a new role? (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/zuru/d768326e-29ef-4d78-86aa-0b1bbbc484f3/application) | after-zuru-d768326e-29ef-4d78-86aa-0b1bbbc484f3.png |
+| 2026-12-31 14:52:06 | Honey%20Homes | Software Engineer, Full Stack | Oakland HQ | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (recaptcha challenge visible (400x580)) - a human must clear it | 4 | - | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/Honey%20Homes/b3cdd2cd-ffde-41f6-b820-465ce44b3942/application) | after-Honey_20Homes-b3cdd2cd-ffde-41f6-b820-465ce44b3942.png |
+| 2026-12-31 14:53:21 | Thoughtworks | Fullstack Developer (Vue.js, Node.js/TypeScript, Nuxtjs) | Singapore | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (recaptcha challenge visible (400x580)) - a human must clear it | 12 | - | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/thoughtworks/c20d5ffc-b6fc-4498-8fb2-eb1e0acb4f15/application) | after-thoughtworks-c20d5ffc-b6fc-4498-8fb2-eb1e0acb4f15.png |
+| 2026-12-31 14:53:41 | Chestnut | Software Engineer (Mid-Level) | San Francisco | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (recaptcha challenge visible (400x580)) - a human must clear it | 4 | - | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/Chestnut/2844b807-d2cc-43f1-aee8-58c2dd1c6899/application) | after-Chestnut-2844b807-d2cc-43f1-aee8-58c2dd1c6899.png |
+| 2026-12-31 14:55:28 | layerfi | Frontend Engineer | San Francisco | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (recaptcha challenge visible (400x580)) - a human must clear it | 3 | - | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/layerfi/a34fcd0d-6d73-44e9-8821-5bcb9fc10474/application) | after-layerfi-a34fcd0d-6d73-44e9-8821-5bcb9fc10474.png |
+| 2026-12-31 14:55:29 | Sentry | Software Engineer, Size Analysis & Snapshots | Vienna, Austria | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (recaptcha challenge visible (400x580)) - a human must clear it | 16 | Cover Letter (optional) (optional cover-letter upload - the resume belongs in the resume slot) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/sentry/29de413e-afbb-437f-9e69-e18ae5c4dd26/application) | after-sentry-29de413e-afbb-437f-9e69-e18ae5c4dd26.png |
+| 2026-12-31 14:56:55 | arcadeai | Forward Deployed Engineer | Austin, TX | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission ('required field') | 7 | - | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/arcadeai/2bdc3f0b-b768-4444-be03-ac59e21a4fdc/application) | after-arcadeai-2bdc3f0b-b768-4444-be03-ac59e21a4fdc.png |
+| 2026-12-31 14:57:46 | spruceid | Full-Stack Software Engineer (New Grad) – Remote | United States | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (recaptcha challenge visible (400x580)) - a human must clear it | 11 | If yes, please describe (conditional follow-up field - not applicable to our answers) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/spruceid/3d182b7f-482e-45b2-8668-f04f0b5fda8e/application) | after-spruceid-3d182b7f-482e-45b2-8668-f04f0b5fda8e.png |
+| 2026-12-31 14:58:05 | Blacksmith Agency | AI Engineer | Argentina | [ERROR] ERROR | clicked submit but the page never confirmed - treating as NOT submitted | 7 | - | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/Blacksmith%20Agency/5dfccfc8-a527-44b9-b3ec-eaee25fc3f0f/application) | after-blacksmith_20agency-5dfccfc8-a527-44b9-b3ec-eaee25fc3f0f.png |
+| 2026-12-31 14:59:44 | Numeric | Software Engineer, Developer Infrastructure | San Francisco | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (recaptcha challenge visible (400x580)) - a human must clear it | 18 | - | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/numeric/f91cebcf-749e-4bc1-8ab4-fbe5e6fa9da1/application) | after-numeric-f91cebcf-749e-4bc1-8ab4-fbe5e6fa9da1.png |
+| 2026-12-31 15:00:02 | Workos | Applied AI Engineer | United States & Canada | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (recaptcha challenge visible (400x580)) - a human must clear it | 10 | Other (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/workos/5e650527-d8dd-413a-9cfb-d7d68143274b/application) | after-workos-5e650527-d8dd-413a-9cfb-d7d68143274b.png |
 
 ### Companies touched for this candidate
 
@@ -2801,6 +2879,7 @@
 | Phantom | ashby | no | 7 | 1 | DONE |
 | Ncontracts | ashby | no | 7 | 2 | DONE |
 | Crux | ashby | no | 7 | 0 | not yet |
+| Universe | ashby | no | 7 | 0 | not yet |
 | Neural Concept | ashby | no | 7 | 2 | DONE |
 | Applied | ashby | no | 7 | 0 | not yet |
 | KODO | smartrecruiters | no | 7 | 0 | not yet |
@@ -2815,7 +2894,6 @@
 | MultiplyMii | ashby | no | 6 | 0 | not yet |
 | Second Front Systems | ashby | no | 6 | 2 | DONE |
 | webAI | ashby | no | 6 | 2 | DONE |
-| Universe | ashby | no | 6 | 0 | not yet |
 | Syngenta Group | smartrecruiters | no | 6 | 0 | not yet |
 | Stripe | greenhouse | no | 5 | 0 | not yet |
 | Sophos | ashby | no | 5 | 1 | DONE |
@@ -2839,6 +2917,7 @@
 | Smallest AI | ashby | yes | 4 | 0 | not yet |
 | IMC Trading | greenhouse | no | 4 | 0 | not yet |
 | Notion | ashby | no | 4 | 0 | not yet |
+| Thoughtworks | ashby | no | 4 | 0 | not yet |
 | Provenir | ashby | no | 4 | 0 | not yet |
 | Merge Money Ltd. | ashby | no | 4 | 0 | not yet |
 | Anyone AI | ashby | no | 4 | 0 | not yet |
@@ -2876,7 +2955,6 @@
 | Tekion | ashby | no | 3 | 1 | DONE |
 | Paxos | ashby | no | 3 | 1 | DONE |
 | Rubrik | greenhouse | no | 3 | 0 | not yet |
-| Thoughtworks | ashby | no | 3 | 0 | not yet |
 | Pear VC | ashby | no | 3 | 1 | DONE |
 | 3Y Health | ashby | no | 3 | 1 | DONE |
 | Plane Software, Inc. | ashby | no | 3 | 1 | DONE |
@@ -2894,6 +2972,7 @@
 | SKELAR | ashby | no | 3 | 1 | DONE |
 | fal | ashby | no | 3 | 1 | DONE |
 | Swarm Aero | ashby | no | 3 | 1 | DONE |
+| Exa | ashby | no | 3 | 1 | DONE |
 | Mento | ashby | no | 3 | 1 | DONE |
 | Rwazi, Inc. | ashby | no | 3 | 1 | DONE |
 | pod network | ashby | no | 3 | 1 | DONE |
@@ -3025,7 +3104,6 @@
 | PointClickCare | lever | no | 2 | 0 | not yet |
 | Tenna | lever | no | 2 | 0 | not yet |
 | Zencore | lever | no | 2 | 0 | not yet |
-| Exa | ashby | no | 2 | 0 | not yet |
 | Jeeves | lever | no | 2 | 0 | not yet |
 | Payabli | ashby | no | 2 | 1 | DONE |
 | HRS | ashby | no | 2 | 0 | DONE |
@@ -3264,10 +3342,48 @@
 | onecrew | ashby | no | 1 | 0 | not yet |
 | Midjourney | ashby | yes | 1 | 0 | not yet |
 | IRIS | ashby | no | 1 | 0 | not yet |
+| Infisical | ashby | no | 1 | 0 | not yet |
+| Kraken | ashby | no | 1 | 1 | DONE |
+| MeridianLink | ashby | no | 1 | 0 | not yet |
+| ScribdInc | ashby | no | 1 | 0 | not yet |
+| Temporal | ashby | no | 1 | 0 | not yet |
+| Scribe | ashby | no | 1 | 0 | not yet |
+| Kin | ashby | no | 1 | 1 | DONE |
+| Higharc | ashby | no | 1 | 0 | not yet |
+| Netspend | ashby | no | 1 | 0 | not yet |
+| Bland | ashby | no | 1 | 1 | DONE |
+| Baba | ashby | no | 1 | 0 | not yet |
+| Joko | ashby | no | 1 | 0 | not yet |
+| Teton.ai | ashby | no | 1 | 0 | not yet |
+| Monte Carlo | ashby | no | 1 | 0 | not yet |
+| reframesystems | ashby | no | 1 | 0 | not yet |
+| thatgamecompany | ashby | no | 1 | 0 | not yet |
+| Masabi | ashby | no | 1 | 0 | not yet |
+| Cogent Security | ashby | no | 1 | 1 | DONE |
+| Pulley | ashby | no | 1 | 0 | not yet |
+| Omni | ashby | no | 1 | 0 | not yet |
+| Kombo | ashby | no | 1 | 0 | not yet |
+| Hire Hangar | ashby | no | 1 | 0 | not yet |
+| Inngest | ashby | no | 1 | 0 | not yet |
+| ZURU | ashby | no | 1 | 0 | not yet |
+| backmarket | ashby | no | 1 | 1 | DONE |
+| Honey%20Homes | ashby | no | 1 | 0 | not yet |
+| Chestnut | ashby | no | 1 | 0 | not yet |
+| middesk | ashby | no | 1 | 1 | DONE |
+| layerfi | ashby | no | 1 | 0 | not yet |
+| Sentry | ashby | no | 1 | 0 | not yet |
+| smarkets | ashby | no | 1 | 1 | DONE |
+| arcadeai | ashby | no | 1 | 0 | not yet |
+| spruceid | ashby | no | 1 | 0 | not yet |
+| Physicalintelligence | ashby | no | 1 | 1 | DONE |
+| Blacksmith Agency | ashby | no | 1 | 0 | not yet |
+| withdaydream | ashby | no | 1 | 1 | DONE |
+| Numeric | ashby | no | 1 | 0 | not yet |
+| Workos | ashby | no | 1 | 0 | not yet |
 
 ---
 
-## Divya Kanungo - 228 companies done
+## Divya Kanungo - 235 companies done
 
 ### Contact details used on every form
 
@@ -3285,7 +3401,7 @@
 | Experience | 1 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2026) |
 
-### Companies done: 228 (241 applications out of 1497 attempts)
+### Companies done: 235 (248 applications out of 1532 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3530,6 +3646,13 @@
 | 239 | 2026-12-31 14:17:40 | **Honey%20Homes** | Software Engineer, Full Stack | Oakland HQ | ashby | Tech | 56 | attached | 4 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.ashbyhq.com/Honey%20Homes/b3cdd2cd-ffde-41f6-b820-465ce44b3942/application) |
 | 240 | 2026-12-31 14:28:04 | **Fieldguide** | AI Engineer (Korea) | Seoul, South Korea | ashby | Tech | 46 | attached | 26 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.ashbyhq.com/fieldguide/e4449697-06e3-4864-b077-c1ed4130e3cf/application) |
 | 241 | 2026-12-31 14:30:59 | **rebar** | Software Engineer, Product | New York City | ashby | Tech | 56 | attached | 9 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.ashbyhq.com/rebar/5ab49c2d-9a70-4723-9217-7704a455155c/application) |
+| 242 | 2026-12-31 14:32:11 | **Jobber** | Intermediate Software Engineer | Toronto | ashby | Tech | 56 | attached | 15 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.ashbyhq.com/jobber/cf26b34b-33b0-487c-bdfa-4dd4c59d53e9/application) |
+| 243 | 2026-12-31 14:33:41 | **Teton.ai** | Software Engineer (Mobile) | Copenhagen | ashby | Tech | 56 | attached | 6 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.ashbyhq.com/teton/2b5a7bd6-3232-4626-b24c-1c62002c8cb5/application) |
+| 244 | 2026-12-31 14:34:13 | **Elicit** | AI Engineer | Oakland, CA (or remote within US timezones) | ashby | Tech | 56 | attached | 9 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.ashbyhq.com/elicit/d27d51d7-b318-4cb0-9b88-c37de18905f3/application) |
+| 245 | 2026-12-31 14:34:22 | **Hightouch** | Backend Engineer, Platform | San Francisco | ashby | Tech | 56 | attached | 3 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.ashbyhq.com/hightouch/7f302222-2e06-4e37-8766-87b3bf6068e6/application) |
+| 246 | 2026-12-31 14:40:13 | **Level** | Applied AI Engineer | Austin, TX | ashby | Tech | 45 | attached | 10 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.ashbyhq.com/level/473dba32-2fe2-43ca-8bd4-9aa41c249760/application) |
+| 247 | 2026-12-31 14:52:19 | **Brain Co.** | AI Product Engineer | New York City, NY | ashby | Tech | 64 | attached | 18 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.ashbyhq.com/brainco/f7cdb12f-9224-4e02-bbbd-ca77e054e7d9/application) |
+| 248 | 2026-12-31 14:55:18 | **Render** | Software Engineer, Platform Security (All Levels) | Remote: United States | ashby | Tech | 61 | attached | 10 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.ashbyhq.com/render/566c3a20-bfc3-4ba0-a6f4-d378e05a5525/application) |
 
 #### Why each of those jobs was chosen
 
@@ -3774,6 +3897,13 @@
 239. **Honey%20Homes - Software Engineer, Full Stack** (score 56): core role match 'software engineer'; 2 resume skills in posting (react, typescript); onsite abroad - would need relocation/visa (Oakland HQ)
 240. **Fieldguide - AI Engineer (Korea)** (score 46): adjacent role 'ai engineer'; 2 resume skills in posting (react, typescript); AI role keyword 'ai'; title ties the role to 'korea' (AI Engineer (Korea))
 241. **rebar - Software Engineer, Product** (score 56): core role match 'software engineer'; 2 resume skills in posting (react, typescript); onsite abroad - would need relocation/visa (New York City)
+242. **Jobber - Intermediate Software Engineer** (score 56): core role match 'software engineer'; 2 resume skills in posting (react, typescript); onsite abroad - would need relocation/visa (Toronto)
+243. **Teton.ai - Software Engineer (Mobile)** (score 56): core role match 'software engineer'; 2 resume skills in posting (react, typescript); onsite abroad - would need relocation/visa (Copenhagen)
+244. **Elicit - AI Engineer** (score 56): adjacent role 'ai engineer'; 4 resume skills in posting (javascript, next.js, node, typescript); AI role keyword 'ai'; remote but tied to 'us' (Oakland, CA (or remote within US timezones))
+245. **Hightouch - Backend Engineer, Platform** (score 56): core role match 'backend'; 2 resume skills in posting (javascript, typescript); onsite abroad - would need relocation/visa (San Francisco)
+246. **Level - Applied AI Engineer** (score 45): adjacent role 'ai engineer'; 2 resume skills in posting (react, typescript); AI role keyword 'ai'; onsite abroad - would need relocation/visa (Austin, TX)
+247. **Brain Co. - AI Product Engineer** (score 64): core role match 'product engineer'; 2 resume skills in posting (react, typescript); AI role keyword 'ai'; onsite abroad - would need relocation/visa (New York City, NY)
+248. **Render - Software Engineer, Platform Security (All Levels)** (score 61): core role match 'software engineer'; 2 resume skills in posting (express, typescript); AI mentioned in description; remote but tied to 'united states' (Remote: United States)
 
 #### Confirmation text shown by the company site
 
@@ -4012,8 +4142,15 @@
 - **Honey%20Homes**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
 - **Fieldguide**: cations. Overview Application Success Thank you for applying! Our team will review your information and get back to you with next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
 - **rebar**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
+- **Jobber**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
+- **Teton.ai**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
+- **Elicit**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
+- **Hightouch**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
+- **Level**: plication Success Your application was successfully submitted. Thank you for your interest in Level. Powered by Privacy PolicySecurityVulnerability Disclosure
+- **Brain Co.**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
+- **Render**: plication Success Your application was successfully submitted. We appreciate your interest in our team and mission! Powered by Privacy PolicySecurityVulnerability Disclosure
 
-### Attempts that did not go through (1256)
+### Attempts that did not go through (1284)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5273,6 +5410,34 @@
 | 2026-12-31 14:30:39 | Clickhouse | Full Stack Software Engineer - SQL Console | Europe or US | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission ('required field') | 8 | Cover Letter (optional cover-letter upload - the resume belongs in the resume slot), Website or GitHub (not present in resume (github) - skipped, never faked) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/clickhouse/1176ec78-e10d-4acd-8af8-47406af929ee/application) | after-clickhouse-1176ec78-e10d-4acd-8af8-47406af929ee.png |
 | 2026-12-31 14:30:42 | spruceid | Full-Stack Software Engineer (New Grad) – Remote | United States | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission ('required field') | 10 | Github URL (not present in resume (github) - skipped, never faked), If yes, please describe (conditional follow-up field - not applicable to our answers) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/spruceid/3d182b7f-482e-45b2-8668-f04f0b5fda8e/application) | after-spruceid-3d182b7f-482e-45b2-8668-f04f0b5fda8e.png |
 | 2026-12-31 14:31:01 | Jobs | Software Engineer | United States | [CLOSED] CLOSED | posting closed ('page not found') | 0 | - | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/skyflow/5caff613-773d-466d-9876-cd803811d30b/application) | closed-skyflow.png |
+| 2026-12-31 14:32:23 | Hex | Software Engineer, Developer Velocity | Remote - US | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (recaptcha challenge visible (400x580)) - a human must clear it | 12 | Cover Letter (optional cover-letter upload - the resume belongs in the resume slot), Gender (EEO/demographic field - intentionally not answered), Race (EEO/demographic field - intentionally not answered), Veteran Status (EEO/demographic field - intentionally not answered) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/hex/3477e108-195c-414a-a16b-23a6356d1b09/application) | after-hex-3477e108-195c-414a-a16b-23a6356d1b09.png |
+| 2026-12-31 14:33:20 | Ramp | Software Engineer, Forward Deployed, AI Solutions | New York, NY (HQ) | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission ('required field') | 17 | Pronouns - He/His (EEO/demographic field - intentionally not answered), Pronouns - She/Her (EEO/demographic field - intentionally not answered), Pronouns - They/Them (EEO/demographic field - intentionally not answered), Pronouns - Other (EEO/demographic field - intentionally not answered) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/ramp/b614563f-3ce6-4dca-b5ba-0e5a6c8bda27/application) | after-ramp-b614563f-3ce6-4dca-b5ba-0e5a6c8bda27.png |
+| 2026-12-31 14:33:41 | Velocity | Product Engineer | Warsaw | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission ('required field') | 11 | - | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/velocity/88ec9174-eb73-4dff-9bb1-33b970ae31b8/application) | after-velocity-88ec9174-eb73-4dff-9bb1-33b970ae31b8.png |
+| 2026-12-31 14:35:18 | Bjak | Frontend Engineer (UK) | United Kingdom | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (recaptcha challenge visible (400x580)) - a human must clear it | 8 | Message to the Hiring Team (optional free-text question with no grounded answer - left blank), Do you need a work visa? (brain: no resume fact or job fact grounds this question) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/bjakcareer/78d7e682-4bb4-455d-83f9-4a208966bbfb/application) | after-bjakcareer-78d7e682-4bb4-455d-83f9-4a208966bbfb.png |
+| 2026-12-31 14:36:22 | confido | Forward Deployed Engineer | NYC Office | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (recaptcha challenge visible (400x580)) - a human must clear it | 9 | What are you looking for in your next role? What would you like to avoid? (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/confido/e3d42ff2-4ab4-4469-9091-d249b2c7519d/application) | after-confido-e3d42ff2-4ab4-4469-9091-d249b2c7519d.png |
+| 2026-12-31 14:36:55 | Bjak | Applied AI Engineer | United States | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (recaptcha challenge visible (400x580)) - a human must clear it | 22 | Do you need a work visa? (brain: no resume fact or job fact grounds this question), Please provide links to your GitHub, portfolio, demo, or AI projects. (not present in resume (github) - skipped, never faked) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/bjakcareer/a88550fb-d5ce-4ecf-ba8a-9583629a02d7/application) | after-bjakcareer-a88550fb-d5ce-4ecf-ba8a-9583629a02d7.png |
+| 2026-12-31 14:38:09 | vCluster Labs | People Engineer (AI Engineer for HR) | United States | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (recaptcha challenge visible (400x580)) - a human must clear it | 7 | - | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/vClusterLabs/3e372ebf-b7d7-4bec-bf9c-3e77f049bbb0/application) | after-vclusterlabs-3e372ebf-b7d7-4bec-bf9c-3e77f049bbb0.png |
+| 2026-12-31 14:40:01 | Code Metal | Forward Deployed Engineer, Modeling & Simulation | Virginia | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (recaptcha challenge visible (400x580)) - a human must clear it | 17 | Pronouns (EEO/demographic field - intentionally not answered), If you selected Other, please share your pronouns (conditional follow-up field - not applicable to our answers), Portfolio/Website password if applicable (conditional follow-up field - not applicable to our answers), Gender (EEO/demographic field - intentionally not answered) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/code-metal/e859f56c-6033-4568-8a39-1a09b0fe3503/application) | after-code-metal-e859f56c-6033-4568-8a39-1a09b0fe3503.png |
+| 2026-12-31 14:40:31 | DeepJudge | Applied AI Engineer | Zurich HQ | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: Cover Letter | 12 | Cover Letter (optional cover-letter upload - the resume belongs in the resume slot) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/deepjudge/2b8806be-d6d7-4929-9b0f-b2c09e197669/application) | missing-deepjudge.png |
+| 2026-12-31 14:42:34 | Sopra Steria | Full Stack Developer (Python, AWS & React) | Bengaluru, Karnataka, , India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 39 | Upload profile image (photo/image upload - the resume PDF does not belong here), City (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/SopraSteria1/744000167367239) | after-SopraSteria1-744000167367239.png |
+| 2026-12-31 14:44:20 | SF Compute | Forward Deployed Engineer - Full Stack | San Francisco, CA | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (recaptcha challenge visible (400x580)) - a human must clear it | 10 | - | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/sfcompute/ec833e79-0593-4109-91f6-5ac29378d7fe/application) | after-sfcompute-ec833e79-0593-4109-91f6-5ac29378d7fe.png |
+| 2026-12-31 14:44:37 | Gray Swan AI | Software Engineer | Remote (U.S. Only) | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: Which of these technologies have you used in production? - Other NoSQL databases, Which of th | 11 | Which of these technologies have you used in production? - Other NoSQL databases (brain: no resume fact or job fact grounds this question), Which of these technologies have you used in production? - SQL databases (Postgres, MySQL, Oracle, etc) (brain: no resume fact or job fact grounds this question), Which of these technologies have you used in production? - Svelte or SvelteKit (brain: no resume fact or job fact grounds this question), Which of these technologies have you used in production? - React (brain: no resume fact or job fact grounds this question) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/Gray%20Swan%20AI/2edf0f4c-d356-41da-a7b8-9b54e95f140c/application) | missing-gray_20swan_20ai.png |
+| 2026-12-31 14:46:31 | Legion Health | Product Engineer, Care Loop (backed by Y Combinator, $5M+ ARR, $23M+ raised) | San Francisco | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: 🤖 Which AI assistants, agents, or AI-powered tools have you personally used to complete real  | 18 | 🤖 Which AI assistants, agents, or AI-powered tools have you personally used to complete real work in the last 30 days? - ChatGPT Work (brain: no resume fact or job fact grounds this question), 🤖 Which AI assistants, agents, or AI-powered tools have you personally used to complete real work in the last 30 days? - Claude (brain: no resume fact or job fact grounds this question), 🤖 Which AI assistants, agents, or AI-powered tools have you personally used to complete real work in the last 30 days? - Claude Cowork (brain: no resume fact or job fact grounds this question), 🤖 Which AI assistants, agents, or AI-powered tools have you personally used to complete real work in the last 30 days? - DeepSeek (brain: no resume fact or job fact grounds this question) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/legionhealth/ffdd2b52-eb21-489e-b124-3c0804231424/application) | missing-legionhealth.png |
+| 2026-12-31 14:47:13 | Pinecone | Full-Stack Software Engineer, Experience | New York City | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: Yes | 11 | Preferred Pronouns (could not set), Yes (brain: no resume fact or job fact grounds this question), Are you a veteran or active member of the United States Armed Forces? (EEO/demographic field - intentionally not answered), Do you have a disability or chronic condition (physical, visual, auditory, cognitive, mental, emotional, or other) that substantially limits one or more of your major life activities, including mobility, communication (seeing, hearing, speaking), and learning? (EEO/demographic field - intentionally not answered) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/pinecone/08760530-e6c3-4167-9272-923d85a2388d/application) | missing-pinecone.png |
+| 2026-12-31 14:48:17 | Avaloq | Software Developer- PLSQL | Pune, Maharashtra, India | [INCOMPLETE] FAILED_VALIDATION | step 3: required questions we have no resume fact or confirmed answer for: In Avaloq we are proud to have colleagues from over 70 different nationalities workin | 29 | Upload profile image (photo/image upload - the resume PDF does not belong here), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Avaloq1/744000165910729) | missing-Avaloq1.png |
+| 2026-12-31 14:50:24 | Applied | Software Engineer- Maps Rendering | Sunnyvale | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: Education History | 13 | GitHub (not present in resume (github) - skipped, never faked), Education History (could not set), Education History (could not set), Education History (could not set) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/applied/88cd29c0-a142-4f7a-b9ea-be557bac9624/application) | missing-applied.png |
+| 2026-12-31 14:52:06 | Higgsfield | Frontend Engineer | Almaty, Kazakhstan | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (recaptcha challenge visible (400x580)) - a human must clear it | 7 | GitHub URL (not present in resume (github) - skipped, never faked) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/higgsfieldai/e7fc9d48-56ac-4715-ad2a-bbec11812394/application) | after-higgsfieldai-e7fc9d48-56ac-4715-ad2a-bbec11812394.png |
+| 2026-12-31 14:52:52 | Tieto | Software Developer- 5G RAN L2- Tieto Tech Consulting ( m/f/d) | Bangalore, , India | [INCOMPLETE] FAILED_VALIDATION | step 2: required questions we have no resume fact or confirmed answer for: What specific technologies or tools are you proficient in?, Years of experience?, The | 11 | Upload profile image (photo/image upload - the resume PDF does not belong here), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), What specific technologies or tools are you proficient in? (could not set), Years of experience? (could not set) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Tieto2/744000164547744) | missing-Tieto2.png |
+| 2026-12-31 14:54:02 | Fluidstack | Software & AI Engineer, Full Stack | Austin, TX | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (recaptcha challenge visible (400x580)) - a human must clear it | 28 | Gender (EEO/demographic field - intentionally not answered), Race (EEO/demographic field - intentionally not answered), Veteran Status (EEO/demographic field - intentionally not answered) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/fluidstack/f5444f2e-60a0-48ed-a38b-6c500743a6ff/application) | after-fluidstack-f5444f2e-60a0-48ed-a38b-6c500743a6ff.png |
+| 2026-12-31 14:54:29 | Sierra AI | Software Engineer, Agent (Dutch speaking) | Amsterdam | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (recaptcha challenge visible (400x580)) - a human must clear it | 14 | What's your favorite junk food? (brain: no resume fact or job fact grounds this question), Anything else? (Optional) (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/Sierra/8c3f4128-2618-4b92-a148-b9669efd8a48/application) | after-sierra-8c3f4128-2618-4b92-a148-b9669efd8a48.png |
+| 2026-12-31 14:55:33 | Nango | Product Engineer (New Products) | San Francisco | [INCOMPLETE] FAILED_VALIDATION | could not attach the resume file - refusing to submit without it | 7 | If applicable, which dev-tool company have you worked at before? (conditional follow-up field - not applicable to our answers) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/Nango/7355bb8c-4868-4eef-8f4a-6f3f18425a8c/application) | noresume-Nango.png |
+| 2026-12-31 14:56:01 | solace | Associate Software Engineer (College Grad 2027) | Redwood City, CA | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: Education History | 10 | Education History (could not set), Education History (could not set), Education History (could not set), Education History (could not set) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/Solace/db008474-d93e-41a7-939e-8d5825eb0d0f/application) | missing-solace.png |
+| 2026-12-31 14:57:42 | Halter | Intermediate Software Engineer - Product & Engineering | Auckland | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: Cover letter | 15 | Cover letter (optional cover-letter upload - the resume belongs in the resume slot), To help us ensure a respectful and inclusive environment, please let us know which pronouns you use (optional) (EEO/demographic field - intentionally not answered), GitHub URL (not present in resume (github) - skipped, never faked), What is your current age? (brain: no resume fact or job fact grounds this question) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/halter/fcfe6077-bd7d-4e2f-b202-febfb703476c/application) | missing-halter.png |
+| 2026-12-31 14:58:11 | Pragmatike | Full-Stack Engineer (LATAM Remote) - FR speakers | Argentina | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (recaptcha challenge visible (400x580)) - a human must clear it | 11 | - | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/pragmatike/67adb7fa-f7b9-4909-9a49-baae68e3cf83/application) | after-Pragmatike-67adb7fa-f7b9-4909-9a49-baae68e3cf83.png |
+| 2026-12-31 14:58:53 | TENEX.AI | Software Engineer Intern | San Jose, CA | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: What development languages are you most experienced with? - Python, What development language | 17 | Upload your cover letter (optional cover-letter upload - the resume belongs in the resume slot), What development languages are you most experienced with? - Python (brain: no resume fact or job fact grounds this question), What development languages are you most experienced with? - C++ (brain: no resume fact or job fact grounds this question), What development languages are you most experienced with? - Ruby (brain: no resume fact or job fact grounds this question) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/tenex/fbfefd5c-ae95-4a71-8a75-e2b61facb304/application) | missing-tenex.png |
+| 2026-12-31 14:59:31 | Sensor Tower | Full Stack Engineer | Istanbul, Turkey | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (recaptcha challenge visible (400x580)) - a human must clear it | 13 | - | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/sensor-tower/b29bfd9f-ac11-40e1-a78e-405e490c6797/application) | after-sensor-tower-b29bfd9f-ac11-40e1-a78e-405e490c6797.png |
+| 2026-12-31 14:59:33 | Cohere | Forward Deployed Engineer, Agentic Platform (Korea) | Korea | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission ('required field') | 7 | I am eligble for Security Clearance? (brain: no resume fact or job fact grounds this question) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/cohere/031c2335-db85-4265-8a88-a54b911be36a/application) | after-cohere-031c2335-db85-4265-8a88-a54b911be36a.png |
+| 2026-12-31 15:01:18 | Midjourney | Software Engineer (Generalist) | San Francisco | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (recaptcha challenge visible (400x580)) - a human must clear it | 5 | - | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/midjourney/3b47cf49-1d9a-4b2c-a82e-3e9d656632c4/application) | after-midjourney-3b47cf49-1d9a-4b2c-a82e-3e9d656632c4.png |
 
 ### Companies touched for this candidate
 
@@ -5285,22 +5450,22 @@
 | NielsenIQ | smartrecruiters | no | 26 | 0 | not yet |
 | Informa Group Plc. | smartrecruiters | no | 26 | 0 | not yet |
 | SAP IT Business Systeme | smartrecruiters | no | 25 | 0 | not yet |
-| Avaloq | smartrecruiters | no | 23 | 0 | not yet |
+| Avaloq | smartrecruiters | no | 24 | 0 | not yet |
+| Bjak | ashby | no | 22 | 0 | not yet |
 | Supabase | ashby | no | 21 | 1 | DONE |
 | LinkedIn | smartrecruiters | no | 21 | 0 | not yet |
-| Bjak | ashby | no | 20 | 0 | not yet |
 | Medfar | smartrecruiters | no | 20 | 0 | not yet |
 | ElevenLabs | ashby | no | 19 | 1 | DONE |
 | Cursor (Anysphere) | ashby | no | 19 | 0 | not yet |
 | Coface | smartrecruiters | no | 18 | 0 | not yet |
 | Aumovio | smartrecruiters | no | 16 | 0 | not yet |
+| Tieto | smartrecruiters | no | 16 | 0 | not yet |
 | Kobie | lever | no | 15 | 0 | not yet |
-| Tieto | smartrecruiters | no | 15 | 0 | not yet |
 | ION Group | lever | no | 14 | 0 | not yet |
 | Perforce | lever | no | 13 | 0 | not yet |
 | Rox Data Corp | ashby | no | 12 | 1 | DONE |
+| Sopra Steria | smartrecruiters | no | 12 | 0 | not yet |
 | Endava | smartrecruiters | no | 11 | 0 | not yet |
-| Sopra Steria | smartrecruiters | no | 11 | 0 | not yet |
 | Mercor | ashby | yes | 10 | 2 | DONE |
 | Albert-Learning | smartrecruiters | no | 10 | 0 | not yet |
 | Alan | ashby | no | 9 | 1 | DONE |
@@ -5340,6 +5505,7 @@
 | OpenAI | ashby | yes | 5 | 2 | DONE |
 | Rubrik | greenhouse | no | 5 | 0 | not yet |
 | Sophos | ashby | no | 5 | 1 | DONE |
+| Ramp | ashby | no | 5 | 0 | not yet |
 | Glomopay | ashby | no | 5 | 2 | DONE |
 | Thumbtack | ashby | no | 5 | 2 | DONE |
 | Rain | ashby | no | 5 | 1 | DONE |
@@ -5352,7 +5518,6 @@
 | Unstructured | ashby | no | 4 | 1 | DONE |
 | IMC Trading | greenhouse | no | 4 | 0 | not yet |
 | Phantom | ashby | no | 4 | 1 | DONE |
-| Ramp | ashby | no | 4 | 0 | not yet |
 | Provenir | ashby | no | 4 | 0 | not yet |
 | Plane Software, Inc. | ashby | no | 4 | 1 | DONE |
 | 3Y Health | ashby | no | 4 | 1 | DONE |
@@ -5542,6 +5707,25 @@
 | Rodeo FX | smartrecruiters | no | 2 | 0 | not yet |
 | LILT | ashby | no | 2 | 0 | not yet |
 | Legora | ashby | no | 2 | 0 | not yet |
+| SF Compute | ashby | yes | 2 | 0 | not yet |
+| Gray Swan AI | ashby | no | 2 | 0 | not yet |
+| Legion Health | ashby | no | 2 | 0 | not yet |
+| Pinecone | ashby | yes | 2 | 0 | not yet |
+| Hex | ashby | no | 2 | 0 | not yet |
+| Sierra AI | ashby | yes | 2 | 0 | not yet |
+| Pragmatike | ashby | no | 2 | 0 | not yet |
+| Applied | ashby | no | 2 | 0 | not yet |
+| Higgsfield | ashby | no | 2 | 0 | not yet |
+| Brain Co. | ashby | no | 2 | 1 | DONE |
+| Fluidstack | ashby | no | 2 | 0 | not yet |
+| TENEX.AI | ashby | no | 2 | 0 | not yet |
+| Render | ashby | no | 2 | 1 | DONE |
+| Nango | ashby | no | 2 | 0 | not yet |
+| Halter | ashby | no | 2 | 0 | not yet |
+| Cohere | ashby | yes | 2 | 0 | not yet |
+| Sensor Tower | ashby | no | 2 | 0 | not yet |
+| Midjourney | ashby | yes | 2 | 0 | not yet |
+| Teton.ai | ashby | no | 2 | 1 | DONE |
 | Baseten | ashby | yes | 1 | 1 | DONE |
 | Planetscale | greenhouse | no | 1 | 0 | not yet |
 | Adyen | greenhouse | no | 1 | 1 | DONE |
@@ -5687,64 +5871,46 @@
 | fanvue.com | ashby | no | 1 | 0 | not yet |
 | Counsel Health | ashby | no | 1 | 1 | DONE |
 | Ande | ashby | no | 1 | 1 | DONE |
-| SF Compute | ashby | yes | 1 | 0 | not yet |
-| Gray Swan AI | ashby | no | 1 | 0 | not yet |
 | Kindred | ashby | no | 1 | 0 | not yet |
-| Legion Health | ashby | no | 1 | 0 | not yet |
-| Pinecone | ashby | yes | 1 | 0 | not yet |
 | Dust | ashby | yes | 1 | 0 | not yet |
-| Hex | ashby | no | 1 | 0 | not yet |
-| Sierra AI | ashby | yes | 1 | 0 | not yet |
 | Substack | ashby | no | 1 | 1 | DONE |
 | Faculty | ashby | no | 1 | 1 | DONE |
 | GovSignals | ashby | no | 1 | 1 | DONE |
 | Air Space Intelligence | ashby | no | 1 | 0 | not yet |
 | Maxima | ashby | no | 1 | 1 | DONE |
 | Wayve | ashby | no | 1 | 1 | DONE |
-| Pragmatike | ashby | no | 1 | 0 | not yet |
 | Kognitos | ashby | no | 1 | 0 | not yet |
 | Lovable | ashby | yes | 1 | 0 | not yet |
 | Finni Health | ashby | no | 1 | 0 | not yet |
 | Nous Research | ashby | yes | 1 | 1 | DONE |
 | Saronic | ashby | no | 1 | 0 | not yet |
 | Plaid | ashby | no | 1 | 0 | DONE |
-| Applied | ashby | no | 1 | 0 | not yet |
-| Higgsfield | ashby | no | 1 | 0 | not yet |
-| Brain Co. | ashby | no | 1 | 0 | not yet |
 | Solace | ashby | no | 1 | 0 | not yet |
-| Fluidstack | ashby | no | 1 | 0 | not yet |
 | Meter | ashby | no | 1 | 1 | DONE |
 | Restream | ashby | no | 1 | 1 | DONE |
 | Superhuman | ashby | no | 1 | 1 | DONE |
 | Sailor Health | ashby | no | 1 | 1 | DONE |
 | lightdash | ashby | no | 1 | 1 | DONE |
 | Linear | ashby | no | 1 | 0 | not yet |
-| TENEX.AI | ashby | no | 1 | 0 | not yet |
-| Render | ashby | no | 1 | 0 | not yet |
 | SoSafe | ashby | no | 1 | 1 | DONE |
 | Etched | ashby | no | 1 | 1 | DONE |
 | Fundamental | ashby | no | 1 | 1 | DONE |
 | Infisical | ashby | no | 1 | 0 | not yet |
 | Ambrook | ashby | no | 1 | 0 | not yet |
 | Leland | ashby | no | 1 | 0 | not yet |
-| Nango | ashby | no | 1 | 0 | not yet |
 | Netspend | ashby | no | 1 | 1 | DONE |
 | Curri | ashby | no | 1 | 1 | DONE |
 | Joko | ashby | no | 1 | 0 | not yet |
 | Amplitude | ashby | no | 1 | 0 | not yet |
 | Skydio | ashby | no | 1 | 1 | DONE |
-| Halter | ashby | no | 1 | 0 | not yet |
 | Paralucent | recruitee | no | 1 | 0 | not yet |
-| Cohere | ashby | yes | 1 | 0 | not yet |
 | N1 | ashby | no | 1 | 0 | not yet |
 | Chestnut | ashby | no | 1 | 1 | DONE |
 | Blockstream | ashby | no | 1 | 1 | DONE |
 | monday.com | ashby | no | 1 | 1 | DONE |
 | IRIS | ashby | no | 1 | 0 | not yet |
-| Sensor Tower | ashby | no | 1 | 0 | not yet |
 | FullStory | ashby | no | 1 | 1 | DONE |
 | Wispr Flow | ashby | no | 1 | 1 | DONE |
-| Midjourney | ashby | yes | 1 | 0 | not yet |
 | Rescale | ashby | no | 1 | 0 | not yet |
 | Keycard Labs | ashby | no | 1 | 0 | not yet |
 | backmarket | ashby | no | 1 | 0 | not yet |
@@ -5753,7 +5919,6 @@
 | Semgrep | ashby | no | 1 | 1 | DONE |
 | MaintainX | ashby | no | 1 | 0 | not yet |
 | Physicalintelligence | ashby | no | 1 | 1 | DONE |
-| Teton.ai | ashby | no | 1 | 0 | not yet |
 | Verse Medical | ashby | no | 1 | 0 | not yet |
 | Hire Hangar | ashby | no | 1 | 0 | not yet |
 | Honey%20Homes | ashby | no | 1 | 1 | DONE |
@@ -5777,6 +5942,16 @@
 | spruceid | ashby | no | 1 | 0 | not yet |
 | rebar | ashby | no | 1 | 1 | DONE |
 | Jobs | ashby | no | 1 | 0 | not yet |
+| Jobber | ashby | no | 1 | 1 | DONE |
+| Velocity | ashby | no | 1 | 0 | not yet |
+| Elicit | ashby | no | 1 | 1 | DONE |
+| Hightouch | ashby | no | 1 | 1 | DONE |
+| confido | ashby | no | 1 | 0 | not yet |
+| vCluster Labs | ashby | no | 1 | 0 | not yet |
+| Code Metal | ashby | no | 1 | 0 | not yet |
+| Level | ashby | no | 1 | 1 | DONE |
+| DeepJudge | ashby | no | 1 | 0 | not yet |
+| solace | ashby | no | 1 | 0 | not yet |
 
 ---
 

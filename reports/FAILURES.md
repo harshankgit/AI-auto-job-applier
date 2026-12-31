@@ -1,18 +1,18 @@
 # Why applications failed
 
-_Generated 2026-12-31 14:31:16_
+_Generated 2026-12-31 15:01:30_
 
 ## Harshank
 
-Submitted: **243** (224 companies) | Failed: **1472**
+Submitted: **253** (234 companies) | Failed: **1503**
 
 | Reason | Count |
 |---|---|
-| Needs an answer from you | 709 |
-| Form rejected | 358 |
-| Captcha | 202 |
+| Needs an answer from you | 711 |
+| Form rejected | 360 |
+| Captcha | 226 |
 | Page error | 123 |
-| No confirmation / OTP | 54 |
+| No confirmation / OTP | 57 |
 | Job closed | 24 |
 | Other | 2 |
 
@@ -61,23 +61,23 @@ Submitted: **243** (224 companies) | Failed: **1472**
 
 ## Divya
 
-Submitted: **235** (222 companies) | Failed: **1246**
+Submitted: **242** (229 companies) | Failed: **1274**
 
 | Reason | Count |
 |---|---|
-| Needs an answer from you | 556 |
-| Form rejected | 298 |
-| Captcha | 220 |
+| Needs an answer from you | 566 |
+| Form rejected | 302 |
+| Captcha | 233 |
 | Page error | 95 |
 | No confirmation / OTP | 50 |
 | Job closed | 24 |
-| Other | 3 |
+| Other | 4 |
 
 ### Questions waiting for your answer
 
-- (43x) question - Avaloq, LinkedIn, Syngenta Group, Rodeo FX
+- (44x) question - Avaloq, LinkedIn, Syngenta Group, Rodeo FX
+- (23x) Yes - Pinecone, Onit, Inc., Cin7, Entrata
 - (22x) GitHub Profile - PAR Technology, Constructor, Supabase
-- (22x) Yes - Pinecone, Onit, Inc., Cin7, Entrata
 - (20x) Phone - Horizon3 AI, Talkiatry, Ramp, Quora -> answered (saved privately)
 - (15x) Phone number - Handshake, PAR Technology, Virta Health, The Job Sauce -> answered (saved privately)
 - (12x) Contact Phone Number - NETGEAR -> answered (saved privately)
@@ -85,8 +85,8 @@ Submitted: **235** (222 companies) | Failed: **1246**
 - (11x) University Name ✱ - ION Group -> answered (saved privately)
 - (10x) Title* - AiDASH, Inc., Razorpay Software Private Limited, Coinbase, IMC Trading -> answered (saved privately)
 - (10x) What is your current notice period? - ElevenLabs -> answered (saved privately)
+- (9x) Cover letter - Halter, DeepJudge, Reteam
 - (8x) Leetcode/Github Link* - Bitgo
-- (7x) Cover letter - Halter, Reteam
 - (7x) Link to your Github profile - ElevenLabs
 - (6x) Are you currently able to legally work for any employer in either France, Belgium or Spain? - Alan -> answered (saved privately)
 - (6x) GitHub - Diagrid, TensorWave, Cardboard
