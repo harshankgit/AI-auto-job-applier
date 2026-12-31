@@ -1,31 +1,31 @@
 # Why applications failed
 
-_Generated 2026-12-31 15:31:45_
+_Generated 2026-12-31 16:01:46_
 
 ## Harshank
 
-Submitted: **274** (255 companies) | Failed: **1532**
+Submitted: **288** (269 companies) | Failed: **1563**
 
 | Reason | Count |
 |---|---|
-| Needs an answer from you | 715 |
-| Form rejected | 365 |
-| Captcha | 243 |
-| Page error | 124 |
+| Needs an answer from you | 724 |
+| Form rejected | 371 |
+| Captcha | 254 |
+| Page error | 128 |
 | No confirmation / OTP | 59 |
 | Job closed | 24 |
-| Other | 2 |
+| Other | 3 |
 
 ### Questions waiting for your answer
 
-- (41x) question - Avaloq, LinkedIn, Syngenta Group, Rodeo FX
+- (42x) question - Avaloq, LinkedIn, Syngenta Group, Rodeo FX
 - (26x) Which industries are you interested in? - Consumer - SignalFire
 - (26x) Which industries are you interested in? - Cyber - SignalFire
 - (26x) Which industries are you interested in? - Enterprise SaaS - SignalFire
 - (24x) Phone Number - PAR Technology, Handshake, The Job Sauce, SimSpace Corporation -> answered (saved privately)
 - (24x) Which industries are you interested in? - FinTech - SignalFire
 - (24x) Which industries are you interested in? - Health and PharmaTech - SignalFire
-- (23x) Yes - Pinecone, Cin7, Entrata, ValGenesis
+- (24x) Yes - Pinecone, Cin7, Entrata, ValGenesis
 - (20x) What is your current notice period? - ElevenLabs -> answered (saved privately)
 - (15x) Phone - Horizon3 AI, Talkiatry, Ramp, Quora -> answered (saved privately)
 - (14x) What is your notice period? - SurveyMonkey -> answered (saved privately)
@@ -61,16 +61,16 @@ Submitted: **274** (255 companies) | Failed: **1532**
 
 ## Divya
 
-Submitted: **252** (239 companies) | Failed: **1303**
+Submitted: **252** (239 companies) | Failed: **1307**
 
 | Reason | Count |
 |---|---|
 | Needs an answer from you | 572 |
-| Form rejected | 313 |
+| Form rejected | 316 |
 | Captcha | 240 |
 | Page error | 97 |
 | No confirmation / OTP | 51 |
-| Job closed | 26 |
+| Job closed | 27 |
 | Other | 4 |
 
 ### Questions waiting for your answer
