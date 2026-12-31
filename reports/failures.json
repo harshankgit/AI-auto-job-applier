@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-31 21:11:48",
+ "generated_at": "2026-12-31 21:41:49",
  "candidates": {
   "harshank": {
    "submitted": 297,
    "submitted_companies": 278,
-   "failed": 1587,
+   "failed": 1588,
    "reasons": {
     "needs_answer": 735,
-    "form_rejected": 378,
+    "form_rejected": 379,
     "captcha": 257,
     "error": 129,
     "unconfirmed": 61,
@@ -3057,6 +3057,20 @@
     }
    ],
    "failures": [
+    {
+     "company": "Coface",
+     "title": "Software Engineer",
+     "location": "Bengaluru, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-31 21:38:50",
+     "url": "https://jobs.smartrecruiters.com/Coface/744000156467709",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Thoughtworks",
      "title": "Developer Consultant (Typescript, React, NextJS, NestJS)",
@@ -9144,26 +9158,6 @@
       "Postal code / zip code* (bot could not click/type it)"
      ],
      "company_later_succeeded": false
-    },
-    {
-     "company": "SignalFire",
-     "title": "Forward Deployed Engineer (FDE) - VC Backed Startups",
-     "location": "Remote - No Preference",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-12-12 14:46:24",
-     "url": "https://jobs.ashbyhq.com/SignalFire/ecfd70ab-44a8-4e78-a7ae-5a4efe187e4d",
-     "source": "ashby",
-     "score": 62.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Which industries are you interested in? - Consumer",
-      "Which industries are you interested in? - Cyber",
-      "Which industries are you interested in? - Enterprise SaaS",
-      "Which industries are you interested in? - FinTech",
-      "Which industries are you interested in? - Health and PharmaTech"
-     ],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
@@ -10710,9 +10704,9 @@
   "divya": {
    "submitted": 252,
    "submitted_companies": 239,
-   "failed": 1307,
+   "failed": 1308,
    "reasons": {
-    "needs_answer": 572,
+    "needs_answer": 573,
     "form_rejected": 316,
     "captcha": 240,
     "error": 97,
@@ -13303,6 +13297,24 @@
     }
    ],
    "failures": [
+    {
+     "company": "LinkedIn",
+     "title": "Software Engineer- Full stack (MSFT)",
+     "location": "Bengaluru, KA, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-31 21:41:19",
+     "url": "https://jobs.smartrecruiters.com/LinkedIn3/744000167366988",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "question",
+      "Do you currently or have you previously worked at LinkedIn or Microsoft in any capacity? (Select all that apply) (bot could not click/type it)",
+      "If you currently or previously worked at LinkedIn or Microsoft, please select the company and employment type. (Select all that apply) (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
     {
      "company": "Techtorch",
      "title": "Forward Deployed Engineer ",
@@ -19293,29 +19305,15 @@
      "why": "The form refused the submission because a required field was still empty.",
      "blocking": [],
      "company_later_succeeded": false
-    },
-    {
-     "company": "HackerRank",
-     "title": "Software Engineer",
-     "location": "Kurnool, AP, India (Remote)",
-     "status": "LOGIN_REQUIRED",
-     "applied_at": "2026-12-03 14:44:07",
-     "url": "https://jobs.smartrecruiters.com/HackerRank/743999791095679",
-     "source": "smartrecruiters",
-     "score": 55.0,
-     "category": "other",
-     "why": "needs an online assessment on a partner site (e.g. a HackerRank test) before the application can be submitted - the candidate must do it",
-     "blocking": [],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
     {
      "question": "question",
-     "count": 44,
+     "count": 45,
      "companies": [
-      "Avaloq",
       "LinkedIn",
+      "Avaloq",
       "Syngenta Group",
       "Rodeo FX",
       "Dr Reddy's Laboratories Limited",
@@ -20701,6 +20699,14 @@
      "count": 20
     },
     {
+     "question": "Do you currently or have you previously worked at LinkedIn or Microsoft in any capacity? (Select all that apply)",
+     "count": 17
+    },
+    {
+     "question": "If you currently or previously worked at LinkedIn or Microsoft, please select the company and employment type. (Select all that apply)",
+     "count": 17
+    },
+    {
      "question": "Is your current Employer a Partner of Avaloq? Here is the list of our partners: https://www.avaloq.com/en/implementation#implementation-partners",
      "count": 17
     },
@@ -20714,14 +20720,6 @@
     },
     {
      "question": "The following question helps us gain statistical insight of the diversity of our applicants. Your answer is fully anonymous and not visible to the hiring team.",
-     "count": 16
-    },
-    {
-     "question": "Do you currently or have you previously worked at LinkedIn or Microsoft in any capacity? (Select all that apply)",
-     "count": 16
-    },
-    {
-     "question": "If you currently or previously worked at LinkedIn or Microsoft, please select the company and employment type. (Select all that apply)",
      "count": 16
     },
     {
