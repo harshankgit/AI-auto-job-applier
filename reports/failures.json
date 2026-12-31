@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-31 18:02:27",
+ "generated_at": "2026-12-31 21:11:48",
  "candidates": {
   "harshank": {
    "submitted": 297,
    "submitted_companies": 278,
-   "failed": 1585,
+   "failed": 1587,
    "reasons": {
     "needs_answer": 735,
-    "form_rejected": 376,
+    "form_rejected": 378,
     "captcha": 257,
     "error": 129,
     "unconfirmed": 61,
@@ -3057,6 +3057,34 @@
     }
    ],
    "failures": [
+    {
+     "company": "Thoughtworks",
+     "title": "Developer Consultant (Typescript, React, NextJS, NestJS)",
+     "location": "Singapore",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-31 20:44:32",
+     "url": "https://jobs.ashbyhq.com/thoughtworks/a17fcf43-f65d-4a2f-acf2-48ba2992e3aa",
+     "source": "ashby",
+     "score": 56.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Thoughtworks",
+     "title": "Consultant Developer(Full Stack)",
+     "location": "TW Xi'an",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-31 20:43:37",
+     "url": "https://jobs.ashbyhq.com/thoughtworks/a02e4076-809c-4333-8912-e022ec3aa990",
+     "source": "ashby",
+     "score": 56.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "OpenClaw Foundation",
      "title": "Forward Deployed Engineer",
@@ -9123,42 +9151,6 @@
      "location": "Remote - No Preference",
      "status": "FAILED_VALIDATION",
      "applied_at": "2026-12-12 14:46:24",
-     "url": "https://jobs.ashbyhq.com/SignalFire/ecfd70ab-44a8-4e78-a7ae-5a4efe187e4d",
-     "source": "ashby",
-     "score": 62.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Which industries are you interested in? - Consumer",
-      "Which industries are you interested in? - Cyber",
-      "Which industries are you interested in? - Enterprise SaaS",
-      "Which industries are you interested in? - FinTech",
-      "Which industries are you interested in? - Health and PharmaTech"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Secfix",
-     "title": "Backend Engineer – GTM Engineering (Fresh grad, India)",
-     "location": "Remote - India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-12-12 14:15:38",
-     "url": "https://jobs.ashbyhq.com/secfix/583140f4-b26c-47b4-a9be-c7a88dc3c0f5",
-     "source": "ashby",
-     "score": 69.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "What is your final bachelor CGPA? Please convert it to the 10-point scale (e.g. 9.2 / 10). If you haven't graduated yet, state your current CGPA. (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "SignalFire",
-     "title": "Forward Deployed Engineer (FDE) - VC Backed Startups",
-     "location": "Remote - No Preference",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-12-12 13:44:29",
      "url": "https://jobs.ashbyhq.com/SignalFire/ecfd70ab-44a8-4e78-a7ae-5a4efe187e4d",
      "source": "ashby",
      "score": 62.0,

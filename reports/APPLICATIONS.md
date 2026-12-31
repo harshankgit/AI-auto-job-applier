@@ -1,10 +1,10 @@
 # AI Job Application Report
 
-**Report updated (UTC):** 2026-12-31 18:02:27
-**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-31 16:18:32
+**Report updated (UTC):** 2026-12-31 21:11:48
+**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-31 20:44:32
 **Companies applied to (all candidates):** 530
 **Applications submitted (page-confirmed):** 549
-**Total attempts logged:** 3474
+**Total attempts logged:** 3476
 
 > Only applications the job site itself confirmed are counted as done.
 > Every form value came from the candidate's own resume or their
@@ -14,7 +14,7 @@
 
 | Candidate | Companies done | Applications submitted | Total attempts | Not gone through | Dry runs |
 | --- | --- | --- | --- | --- | --- |
-| **Harshank Kanungo** | **285** | 297 | 1899 | 1585 | 10 |
+| **Harshank Kanungo** | **285** | 297 | 1901 | 1587 | 10 |
 | **Divya Kanungo** | **245** | 252 | 1575 | 1307 | 10 |
 
 ## Every company applied to - full details
@@ -556,7 +556,7 @@
 
 | Outcome | Count | Meaning |
 | --- | --- | --- |
-| [INCOMPLETE] FAILED_VALIDATION | 2004 | Form asked something we had no resume fact for - not submitted |
+| [INCOMPLETE] FAILED_VALIDATION | 2006 | Form asked something we had no resume fact for - not submitted |
 | [APPLIED] SUBMITTED | 549 | Application sent and confirmed by the company's site |
 | [CAPTCHA] CAPTCHA_BLOCKED | 497 | Form was filled but a captcha needs a human to clear it |
 | [ERROR] ERROR | 338 | Technical failure - not submitted |
@@ -585,7 +585,7 @@
 | Experience | 3 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2024) |
 
-### Companies done: 285 (304 applications out of 1899 attempts)
+### Companies done: 285 (304 applications out of 1901 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1499,7 +1499,7 @@
 - **RepRally**: erest in RepRally! Your application was successfully submitted. We'll be reaching out soon. Powered by Privacy PolicySecurityVulnerability Disclosure
 - **Fieldguide**: cations. Overview Application Success Thank you for applying! Our team will review your information and get back to you with next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
 
-### Attempts that did not go through (1595)
+### Attempts that did not go through (1597)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3098,6 +3098,8 @@
 | 2026-12-31 16:17:22 | Workos | Solutions Engineer | San Francisco | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (recaptcha challenge visible (400x580)) - a human must clear it | 13 | Other (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/workos/dc23fd7b-ee4c-4e6a-959a-209b2eab8b17/application) | after-workos-dc23fd7b-ee4c-4e6a-959a-209b2eab8b17.png |
 | 2026-12-31 16:18:04 | Delinea | Technical Support Engineer II | Home Office (Philippines) | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: Our Technical Support team provides a lengthy training program. We do not require experience  | 17 | Our Technical Support team provides a lengthy training program. We do not require experience in each of these areas, but want to understand if you have any exposure or experience to any of the following: - Active Directory management (brain: no resume fact or job fact grounds this question), Our Technical Support team provides a lengthy training program. We do not require experience in each of these areas, but want to understand if you have any exposure or experience to any of the following: - Scripting (Powershell, Bash, Python) (brain: no resume fact or job fact grounds this question), Our Technical Support team provides a lengthy training program. We do not require experience in each of these areas, but want to understand if you have any exposure or experience to any of the following: - Linux server (brain: no resume fact or job fact grounds this question), Our Technical Support team provides a lengthy training program. We do not require experience in each of these areas, but want to understand if you have any exposure or experience to any of the following: - Webservers (Apache, IIS) (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/delinea/9bd346ab-7673-4dbd-8999-ec63009b1f8a/application) | missing-delinea.png |
 | 2026-12-31 16:18:32 | OpenClaw Foundation | Forward Deployed Engineer | Onsite (Donors & Sponsors) | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: We support donors & sponsors that come from all industries. If you had a preference, what typ | 8 | We support donors & sponsors that come from all industries. If you had a preference, what types of industries would you prefer to support? - Consumer applications (brain: no resume fact or job fact grounds this question), We support donors & sponsors that come from all industries. If you had a preference, what types of industries would you prefer to support? - Enterprise SaaS (brain: no resume fact or job fact grounds this question), We support donors & sponsors that come from all industries. If you had a preference, what types of industries would you prefer to support? - I'm open to any option (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/openclaw-foundation-inc/3ee7c315-c602-4d03-aaaf-ae88c88eba32/application) | missing-openclaw-foundation-inc.png |
+| 2026-12-31 20:43:37 | Thoughtworks | Consultant Developer(Full Stack) | TW Xi'an | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission ('required field') | 12 | - | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/thoughtworks/a02e4076-809c-4333-8912-e022ec3aa990/application) | after-thoughtworks-a02e4076-809c-4333-8912-e022ec3aa990.png |
+| 2026-12-31 20:44:32 | Thoughtworks | Developer Consultant (Typescript, React, NextJS, NestJS) | Singapore | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission ('required field') | 12 | - | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/thoughtworks/a17fcf43-f65d-4a2f-acf2-48ba2992e3aa/application) | after-thoughtworks-a17fcf43-f65d-4a2f-acf2-48ba2992e3aa.png |
 
 ### Companies touched for this candidate
 
@@ -3148,6 +3150,7 @@
 | Brainwonders | smartrecruiters | no | 8 | 0 | not yet |
 | KODO | smartrecruiters | no | 8 | 0 | not yet |
 | Phantom | ashby | no | 7 | 1 | DONE |
+| Thoughtworks | ashby | no | 7 | 0 | not yet |
 | Ncontracts | ashby | no | 7 | 2 | DONE |
 | Crux | ashby | no | 7 | 0 | not yet |
 | Neural Concept | ashby | no | 7 | 2 | DONE |
@@ -3167,7 +3170,6 @@
 | Stripe | greenhouse | no | 5 | 0 | not yet |
 | Notion | ashby | no | 5 | 0 | not yet |
 | Sophos | ashby | no | 5 | 1 | DONE |
-| Thoughtworks | ashby | no | 5 | 0 | not yet |
 | Ramp | ashby | no | 5 | 1 | DONE |
 | Plotline | ashby | no | 5 | 0 | not yet |
 | Gen Digital Inc. | ashby | no | 5 | 1 | DONE |
