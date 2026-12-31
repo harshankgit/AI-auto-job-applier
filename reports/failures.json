@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31 22:41:51",
+ "generated_at": "2026-12-31 23:12:05",
  "candidates": {
   "harshank": {
    "submitted": 297,
@@ -10702,10 +10702,10 @@
   "divya": {
    "submitted": 252,
    "submitted_companies": 239,
-   "failed": 1311,
+   "failed": 1312,
    "reasons": {
     "needs_answer": 574,
-    "form_rejected": 318,
+    "form_rejected": 319,
     "captcha": 240,
     "error": 97,
     "unconfirmed": 51,
@@ -13295,6 +13295,20 @@
     }
    ],
    "failures": [
+    {
+     "company": "Aumovio",
+     "title": "R&D 1979: Vehicle Application Engineer",
+     "location": "Bengaluru Urban, KA, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-31 23:11:23",
+     "url": "https://jobs.smartrecruiters.com/Aumovio/744000165684399",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "LinkedIn",
      "title": "Software Engineer- Full stack (MSFT)",
@@ -19289,20 +19303,6 @@
      "score": 55.0,
      "category": "form_rejected",
      "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Bjak",
-     "title": "Applied AI Engineer",
-     "location": "India",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-12-04 04:24:31",
-     "url": "https://jobs.ashbyhq.com/bjakcareer/416c3505-bc04-4b6e-8c60-fae0ea8b947e",
-     "source": "ashby",
-     "score": 54.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
      "blocking": [],
      "company_later_succeeded": false
     }
