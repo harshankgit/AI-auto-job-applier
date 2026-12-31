@@ -1,10 +1,10 @@
 # AI Job Application Report
 
-**Report updated (UTC):** 2026-12-31 23:12:05
-**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-31 23:11:23
+**Report updated (UTC):** 2026-12-31 23:42:19
+**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-31 23:16:26
 **Companies applied to (all candidates):** 530
 **Applications submitted (page-confirmed):** 549
-**Total attempts logged:** 3485
+**Total attempts logged:** 3488
 
 > Only applications the job site itself confirmed are counted as done.
 > Every form value came from the candidate's own resume or their
@@ -14,8 +14,8 @@
 
 | Candidate | Companies done | Applications submitted | Total attempts | Not gone through | Dry runs |
 | --- | --- | --- | --- | --- | --- |
-| **Harshank Kanungo** | **285** | 297 | 1905 | 1591 | 10 |
-| **Divya Kanungo** | **245** | 252 | 1580 | 1312 | 10 |
+| **Harshank Kanungo** | **285** | 297 | 1907 | 1593 | 10 |
+| **Divya Kanungo** | **245** | 252 | 1581 | 1313 | 10 |
 
 ## Every company applied to - full details
 
@@ -556,7 +556,7 @@
 
 | Outcome | Count | Meaning |
 | --- | --- | --- |
-| [INCOMPLETE] FAILED_VALIDATION | 2015 | Form asked something we had no resume fact for - not submitted |
+| [INCOMPLETE] FAILED_VALIDATION | 2018 | Form asked something we had no resume fact for - not submitted |
 | [APPLIED] SUBMITTED | 549 | Application sent and confirmed by the company's site |
 | [CAPTCHA] CAPTCHA_BLOCKED | 497 | Form was filled but a captcha needs a human to clear it |
 | [ERROR] ERROR | 338 | Technical failure - not submitted |
@@ -585,7 +585,7 @@
 | Experience | 3 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2024) |
 
-### Companies done: 285 (304 applications out of 1905 attempts)
+### Companies done: 285 (304 applications out of 1907 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1499,7 +1499,7 @@
 - **RepRally**: erest in RepRally! Your application was successfully submitted. We'll be reaching out soon. Powered by Privacy PolicySecurityVulnerability Disclosure
 - **Fieldguide**: cations. Overview Application Success Thank you for applying! Our team will review your information and get back to you with next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
 
-### Attempts that did not go through (1601)
+### Attempts that did not go through (1603)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3104,6 +3104,8 @@
 | 2026-12-31 21:42:55 | LinkedIn | Software Engineer- Full stack (MSFT) | Bengaluru, KA, India | [INCOMPLETE] FAILED_VALIDATION | step 3: required questions we have no resume fact or confirmed answer for: Do you currently or have you previously worked at LinkedIn or Microsoft in any capaci | 29 | Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Description (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/LinkedIn3/744000167366988) | missing-LinkedIn3.png |
 | 2026-12-31 21:43:49 | Coface | Software Engineer | Bengaluru, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 31 | Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Description (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/Coface/744000156467709) | after-Coface-744000156467709.png |
 | 2026-12-31 21:50:26 | LinkedIn | Software Engineer- Full stack (MSFT) | Bengaluru, KA, India | [INCOMPLETE] FAILED_VALIDATION | step 3: required questions we have no resume fact or confirmed answer for: Do you currently or have you previously worked at LinkedIn or Microsoft in any capaci | 29 | Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Description (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/LinkedIn3/744000167366988) | missing-LinkedIn3.png |
+| 2026-12-31 23:13:38 | Aumovio | R&D 1979: Vehicle Application Engineer | Bengaluru Urban, KA, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (Fields marked with * are required. I currently attend Cancel Save; Institution*) | 11 | Upload profile image (photo/image upload - the resume PDF does not belong here), City (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/Aumovio/744000165684399) | after-Aumovio-744000165684399.png |
+| 2026-12-31 23:16:26 | Aumovio | R&D 1979: Vehicle Application Engineer | Bengaluru Urban, KA, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (Fields marked with * are required. I currently attend Cancel Save; Institution*) | 11 | Upload profile image (photo/image upload - the resume PDF does not belong here), City (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/Aumovio/744000165684399) | after-Aumovio-744000165684399.png |
 
 ### Companies touched for this candidate
 
@@ -3127,8 +3129,8 @@
 | LinkedIn | smartrecruiters | no | 21 | 0 | not yet |
 | Medfar | smartrecruiters | no | 20 | 0 | not yet |
 | Coface | smartrecruiters | no | 20 | 0 | not yet |
+| Aumovio | smartrecruiters | no | 18 | 0 | not yet |
 | Secfix | ashby | no | 17 | 0 | not yet |
-| Aumovio | smartrecruiters | no | 16 | 0 | not yet |
 | Tieto | smartrecruiters | no | 16 | 0 | not yet |
 | MongoDB | greenhouse | no | 15 | 0 | not yet |
 | Cursor (Anysphere) | ashby | no | 14 | 0 | not yet |
@@ -3715,7 +3717,7 @@
 | Experience | 1 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2026) |
 
-### Companies done: 245 (258 applications out of 1580 attempts)
+### Companies done: 245 (258 applications out of 1581 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4494,7 +4496,7 @@
 - **Sentry**: plication Success Your application was successfully submitted! We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
 - **workwhilejobs**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
 
-### Attempts that did not go through (1322)
+### Attempts that did not go through (1323)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5820,6 +5822,7 @@
 | 2026-12-31 21:47:12 | Coface | Software Engineer | Bengaluru, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 30 | City* (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Coface/744000156467709) | after-Coface-744000156467709.png |
 | 2026-12-31 21:48:48 | LinkedIn | Software Engineer- Full stack (MSFT) | Bengaluru, KA, India | [INCOMPLETE] FAILED_VALIDATION | step 3: required questions we have no resume fact or confirmed answer for: Do you currently or have you previously worked at LinkedIn or Microsoft in any capaci | 29 | Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Description (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/LinkedIn3/744000167366988) | missing-LinkedIn3.png |
 | 2026-12-31 23:11:23 | Aumovio | R&D 1979: Vehicle Application Engineer | Bengaluru Urban, KA, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (Fields marked with * are required. I currently attend Cancel Save; Institution*) | 12 | Upload profile image (photo/image upload - the resume PDF does not belong here), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Aumovio/744000165684399) | after-Aumovio-744000165684399.png |
+| 2026-12-31 23:14:14 | Aumovio | R&D 1979: Vehicle Application Engineer | Bengaluru Urban, KA, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (Fields marked with * are required. I currently attend Cancel Save; Institution*) | 11 | Upload profile image (photo/image upload - the resume PDF does not belong here), City (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Aumovio/744000165684399) | after-Aumovio-744000165684399.png |
 
 ### Companies touched for this candidate
 
@@ -5840,7 +5843,7 @@
 | Coface | smartrecruiters | no | 20 | 0 | not yet |
 | ElevenLabs | ashby | no | 19 | 1 | DONE |
 | Cursor (Anysphere) | ashby | no | 19 | 0 | not yet |
-| Aumovio | smartrecruiters | no | 17 | 0 | not yet |
+| Aumovio | smartrecruiters | no | 18 | 0 | not yet |
 | Tieto | smartrecruiters | no | 16 | 0 | not yet |
 | Kobie | lever | no | 15 | 0 | not yet |
 | ION Group | lever | no | 14 | 0 | not yet |
