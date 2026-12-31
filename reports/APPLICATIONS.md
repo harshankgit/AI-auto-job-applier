@@ -1,10 +1,10 @@
 # AI Job Application Report
 
-**Report updated (UTC):** 2026-12-31 07:17:10
-**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-28 23:07:41
-**Companies applied to (all candidates):** 402
-**Applications submitted (page-confirmed):** 423
-**Total attempts logged:** 2996
+**Report updated (UTC):** 2026-12-31 14:01:13
+**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-31 14:00:53
+**Companies applied to (all candidates):** 425
+**Applications submitted (page-confirmed):** 445
+**Total attempts logged:** 3098
 
 > Only applications the job site itself confirmed are counted as done.
 > Every form value came from the candidate's own resume or their
@@ -14,8 +14,8 @@
 
 | Candidate | Companies done | Applications submitted | Total attempts | Not gone through | Dry runs |
 | --- | --- | --- | --- | --- | --- |
-| **Harshank Kanungo** | **206** | 219 | 1625 | 1390 | 10 |
-| **Divya Kanungo** | **196** | 204 | 1371 | 1152 | 10 |
+| **Harshank Kanungo** | **214** | 227 | 1667 | 1424 | 10 |
+| **Divya Kanungo** | **211** | 218 | 1431 | 1197 | 10 |
 
 ## Every company applied to - full details
 
@@ -423,23 +423,46 @@
 | 400 | Harshank Kanungo | **Lovable** | Technical Support Engineer (APAC) | Remote | AI company | 2026-12-21 14:45:14 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `harshank-lovable-38ca4208-27ff-487e-b98e-6c8f7ed71cf6.pdf` (attached) | 16 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/lovable/38ca4208-27ff-487e-b98e-6c8f7ed71cf6/application) |
 | 401 | Harshank Kanungo | **ixigo** | Growth Engineer (Full stack) | Gurgaon, , India | Tech | 2026-12-24 04:40:01 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `harshank-ixigo-744000168853789.pdf` (attached) | 24 | [APPLIED] SUBMITTED | [open](https://jobs.smartrecruiters.com/Ixigo/744000168853789) |
 | 402 | Divya Kanungo | **ixigo** | Growth Engineer (Full stack) | Gurgaon, , India | Tech | 2026-12-24 04:49:09 | divyakanungo008@gmail.com | +91 9109625701 | Gurugram, Haryana, India | https://linkedin.com/in/divya-kanungo-29b407339 | - | `divya-ixigo-744000168853789.pdf` (attached) | 24 | [APPLIED] SUBMITTED | [open](https://jobs.smartrecruiters.com/Ixigo/744000168853789) |
+| 403 | Divya Kanungo | **Counsel Health** | Software Engineer (Fullstack) | New York Office (Flatiron) | Tech | 2026-12-31 13:41:28 | divyakanungo008@gmail.com | +91 9109625701 | Gurugram, Haryana, India | https://linkedin.com/in/divya-kanungo-29b407339 | - | `divya-counsel-health-03060ca5-2775-40ed-b673-3c083e74e005.pdf` (attached) | 11 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/counsel/03060ca5-2775-40ed-b673-3c083e74e005/application) |
+| 404 | Divya Kanungo | **Clipbook** | Founding Full-Stack Software Engineer | United States | Tech | 2026-12-31 13:42:02 | divyakanungo008@gmail.com | +91 9109625701 | Gurugram, Haryana, India | https://linkedin.com/in/divya-kanungo-29b407339 | - | `divya-clipbook-e141ca3d-2502-478a-8f35-3a2e0a9b6a12.pdf` (attached) | 9 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/Clipbook/e141ca3d-2502-478a-8f35-3a2e0a9b6a12/application) |
+| 405 | Harshank Kanungo | **Speechmatics** | Software Engineer | Belgrade | AI company | 2026-12-31 13:42:16 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `harshank-speechmatics-a5051da8-8367-4579-aa3f-4db8ee3dea87.pdf` (attached) | 9 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/speechmatics/a5051da8-8367-4579-aa3f-4db8ee3dea87/application) |
+| 406 | Harshank Kanungo | **Payscale** | Software Engineer II | Remote-United States | Tech | 2026-12-31 13:42:47 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `harshank-payscale-be974743-d293-4f64-a6fb-e5804c0201e0.pdf` (attached) | 16 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/Payscale/be974743-d293-4f64-a6fb-e5804c0201e0/application) |
+| 407 | Divya Kanungo | **Ande** | Software Engineer, AI (Early Career) | New York City | Tech | 2026-12-31 13:42:57 | divyakanungo008@gmail.com | +91 9109625701 | Gurugram, Haryana, India | https://linkedin.com/in/divya-kanungo-29b407339 | - | `divya-ande-8ff8145e-8040-4a7a-a90c-cc1fdc36deb1.pdf` (attached) | 10 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/ande/8ff8145e-8040-4a7a-a90c-cc1fdc36deb1/application) |
+| 408 | Harshank Kanungo | **LILT** | Fullstack Software Engineer | Indianapolis, IN | Tech | 2026-12-31 13:43:25 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `harshank-lilt-d552028e-a952-4293-a3fe-583a221863e9.pdf` (attached) | 11 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/lilt-corporate/d552028e-a952-4293-a3fe-583a221863e9/application) |
+| 409 | Harshank Kanungo | **Clipbook** | Founding Full-Stack Software Engineer | United States | Tech | 2026-12-31 13:45:22 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `harshank-clipbook-e141ca3d-2502-478a-8f35-3a2e0a9b6a12.pdf` (attached) | 9 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/Clipbook/e141ca3d-2502-478a-8f35-3a2e0a9b6a12/application) |
+| 410 | Harshank Kanungo | **Legora** | AI Software Engineer | Stockholm HQ | Tech | 2026-12-31 13:47:17 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `harshank-legora-f81a4b5e-7ef3-4946-a147-f6c0645e98ca.pdf` (attached) | 11 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/legora/f81a4b5e-7ef3-4946-a147-f6c0645e98ca/application) |
+| 411 | Harshank Kanungo | **Hex** | Software Engineer, AI Agent | San Francisco | Tech | 2026-12-31 13:47:29 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `harshank-hex-f5e3e677-5fdb-4012-badb-1b709ed37e11.pdf` (attached) | 10 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/hex/f5e3e677-5fdb-4012-badb-1b709ed37e11/application) |
+| 412 | Divya Kanungo | **Substack** | Full Stack Software Engineer - Video | San Francisco (HQ) | Tech | 2026-12-31 13:51:43 | divyakanungo008@gmail.com | +91 9109625701 | Gurugram, Haryana, India | https://linkedin.com/in/divya-kanungo-29b407339 | - | `divya-substack-c9b64abb-ff7d-441b-834d-8d17285bce32.pdf` (attached) | 8 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/substack/c9b64abb-ff7d-441b-834d-8d17285bce32/application) |
+| 413 | Divya Kanungo | **Faculty** | Frontend Engineer | London | Tech | 2026-12-31 13:51:49 | divyakanungo008@gmail.com | +91 9109625701 | Gurugram, Haryana, India | https://linkedin.com/in/divya-kanungo-29b407339 | - | `divya-faculty-22fcbe11-0e26-420e-a8c6-9b35b2e867b0.pdf` (attached) | 12 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/faculty/22fcbe11-0e26-420e-a8c6-9b35b2e867b0/application) |
+| 414 | Harshank Kanungo | **Yotta** | GPU Cloud Platform Engineer | United States | AI company | 2026-12-31 13:51:57 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `harshank-yotta-62d8f4db-a749-46f5-858a-a2e0ff168682.pdf` (attached) | 3 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/yotta/62d8f4db-a749-46f5-858a-a2e0ff168682/application) |
+| 415 | Divya Kanungo | **GovSignals** | Product Engineer | Remote - U.S. | Tech | 2026-12-31 13:52:01 | divyakanungo008@gmail.com | +91 9109625701 | Gurugram, Haryana, India | https://linkedin.com/in/divya-kanungo-29b407339 | - | `divya-govsignals-d2aca3ee-f722-4809-8b3b-441c64e1d5cc.pdf` (attached) | 7 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/GovSignals/d2aca3ee-f722-4809-8b3b-441c64e1d5cc/application) |
+| 416 | Divya Kanungo | **Maxima** | Software Engineer - Toronto | Toronto | Tech | 2026-12-31 13:53:44 | divyakanungo008@gmail.com | +91 9109625701 | Gurugram, Haryana, India | https://linkedin.com/in/divya-kanungo-29b407339 | - | `divya-maxima-c513fc8d-9f63-4e5d-a011-45238bf7d903.pdf` (attached) | 8 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/Maxima/c513fc8d-9f63-4e5d-a011-45238bf7d903/application) |
+| 417 | Harshank Kanungo | **GovSignals** | Product Engineer | Remote - U.S. | Tech | 2026-12-31 13:53:53 | harshankkanungo259@gmail.com | +91 8109774968 | Gurugram, Haryana, India | https://linkedin.com/in/harshank-kanungo-a4b178251 | https://github.com/harshankgit | `harshank-govsignals-d2aca3ee-f722-4809-8b3b-441c64e1d5cc.pdf` (attached) | 7 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/GovSignals/d2aca3ee-f722-4809-8b3b-441c64e1d5cc/application) |
+| 418 | Divya Kanungo | **Wayve** | Full Stack Software Engineer, Evaluation Tools | Sunnyvale, California USA | Tech | 2026-12-31 13:54:27 | divyakanungo008@gmail.com | +91 9109625701 | Gurugram, Haryana, India | https://linkedin.com/in/divya-kanungo-29b407339 | - | `divya-wayve-6e64fd52-6f14-4d73-8d8a-0a31d7ad1f31.pdf` (attached) | 12 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/wayve/6e64fd52-6f14-4d73-8d8a-0a31d7ad1f31/application) |
+| 419 | Divya Kanungo | **Nous Research** | Product Engineer (all levels) | Nous HQ | AI company | 2026-12-31 13:57:29 | divyakanungo008@gmail.com | +91 9109625701 | Gurugram, Haryana, India | https://linkedin.com/in/divya-kanungo-29b407339 | - | `divya-nous-research-c4e7fba2-b3bf-460f-8389-cddb7e8182f9.pdf` (attached) | 8 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/nous/c4e7fba2-b3bf-460f-8389-cddb7e8182f9/application) |
+| 420 | Divya Kanungo | **Plaid** | Software Engineer, Full Stack | Seattle Office | Tech | 2026-12-31 13:57:35 | divyakanungo008@gmail.com | +91 9109625701 | Gurugram, Haryana, India | https://linkedin.com/in/divya-kanungo-29b407339 | - | `divya-plaid-8de90516-8070-42c5-8b04-267bf6785bea.pdf` (not confirmed) | 0 | [DUPLICATE] ALREADY_APPLIED | [open](https://jobs.ashbyhq.com/plaid/8de90516-8070-42c5-8b04-267bf6785bea/application) |
+| 421 | Divya Kanungo | **Meter** | Software Engineer, Models | San Francisco | Tech | 2026-12-31 13:59:45 | divyakanungo008@gmail.com | +91 9109625701 | Gurugram, Haryana, India | https://linkedin.com/in/divya-kanungo-29b407339 | - | `divya-meter-3023c80f-a600-408c-8a1b-a72fee912724.pdf` (attached) | 9 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/meter/3023c80f-a600-408c-8a1b-a72fee912724/application) |
+| 422 | Divya Kanungo | **Restream** | Software Engineer - Frontend - Studio Team | Tallinn | Tech | 2026-12-31 13:59:59 | divyakanungo008@gmail.com | +91 9109625701 | Gurugram, Haryana, India | https://linkedin.com/in/divya-kanungo-29b407339 | - | `divya-restream-39b6f092-1d83-4db3-bd95-c1618078f934.pdf` (attached) | 10 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/restream/39b6f092-1d83-4db3-bd95-c1618078f934/application) |
+| 423 | Divya Kanungo | **Superhuman** | Product Engineer, Fullstack | Hub - Toronto | Tech | 2026-12-31 14:00:16 | divyakanungo008@gmail.com | +91 9109625701 | Gurugram, Haryana, India | https://linkedin.com/in/divya-kanungo-29b407339 | - | `divya-superhuman-2d8ec59e-d1aa-4841-8eb4-98a5a9dab1af.pdf` (attached) | 10 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/2d8ec59e-d1aa-4841-8eb4-98a5a9dab1af/application) |
+| 424 | Divya Kanungo | **Sailor Health** | Software Engineer (NYC) | New York City (Soho) | Tech | 2026-12-31 14:00:18 | divyakanungo008@gmail.com | +91 9109625701 | Gurugram, Haryana, India | https://linkedin.com/in/divya-kanungo-29b407339 | - | `divya-sailor-health-71a50c43-c986-4e66-9a38-c4072750abe8.pdf` (attached) | 11 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/sailorhealth/71a50c43-c986-4e66-9a38-c4072750abe8/application) |
+| 425 | Divya Kanungo | **lightdash** | Full Stack Engineer (Product Engineering) | London | Tech | 2026-12-31 14:00:50 | divyakanungo008@gmail.com | +91 9109625701 | Gurugram, Haryana, India | https://linkedin.com/in/divya-kanungo-29b407339 | - | `divya-lightdash-9efa292a-cc34-4388-90a2-2bed5126ace4.pdf` (attached) | 7 | [APPLIED] SUBMITTED | [open](https://jobs.ashbyhq.com/Lightdash/9efa292a-cc34-4388-90a2-2bed5126ace4/application) |
 
 ## Outcome summary (all runs)
 
 | Outcome | Count | Meaning |
 | --- | --- | --- |
-| [INCOMPLETE] FAILED_VALIDATION | 1805 | Form asked something we had no resume fact for - not submitted |
-| [APPLIED] SUBMITTED | 423 | Application sent and confirmed by the company's site |
-| [CAPTCHA] CAPTCHA_BLOCKED | 400 | Form was filled but a captcha needs a human to clear it |
-| [ERROR] ERROR | 289 | Technical failure - not submitted |
-| [CLOSED] CLOSED | 46 | Posting was closed by the time we opened it |
+| [INCOMPLETE] FAILED_VALIDATION | 1866 | Form asked something we had no resume fact for - not submitted |
+| [APPLIED] SUBMITTED | 445 | Application sent and confirmed by the company's site |
+| [CAPTCHA] CAPTCHA_BLOCKED | 406 | Form was filled but a captcha needs a human to clear it |
+| [ERROR] ERROR | 300 | Technical failure - not submitted |
+| [CLOSED] CLOSED | 47 | Posting was closed by the time we opened it |
 | [DRY RUN] SKIPPED | 20 | Dry run - filled but deliberately not submitted |
-| [DUPLICATE] ALREADY_APPLIED | 11 | Company site says this candidate already applied |
+| [DUPLICATE] ALREADY_APPLIED | 12 | Company site says this candidate already applied |
 | [LOGIN] LOGIN_REQUIRED | 2 | Site demanded an account login |
 
 ---
 
-## Harshank Kanungo - 206 companies done
+## Harshank Kanungo - 214 companies done
 
 ### Contact details used on every form
 
@@ -457,7 +480,7 @@
 | Experience | 3 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2024) |
 
-### Companies done: 206 (225 applications out of 1625 attempts)
+### Companies done: 214 (233 applications out of 1667 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -686,6 +709,14 @@
 | 223 | 2026-12-17 06:55:00 | **top.legal** | AI - enabled Fullstack Engineer - SDE I/II/III | Pune, MH, India | smartrecruiters | Tech | 63 | attached | 23 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.smartrecruiters.com/toplegal/744000167420659) |
 | 224 | 2026-12-21 14:45:14 | **Lovable** | Technical Support Engineer (APAC) | Remote | ashby | AI company | 55 | attached | 16 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.ashbyhq.com/lovable/38ca4208-27ff-487e-b98e-6c8f7ed71cf6/application) |
 | 225 | 2026-12-24 04:40:01 | **ixigo** | Growth Engineer (Full stack) | Gurgaon, , India | smartrecruiters | Tech | 55 | attached | 24 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.smartrecruiters.com/Ixigo/744000168853789) |
+| 226 | 2026-12-31 13:42:16 | **Speechmatics** | Software Engineer | Belgrade | ashby | AI company | 77 | attached | 9 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.ashbyhq.com/speechmatics/a5051da8-8367-4579-aa3f-4db8ee3dea87/application) |
+| 227 | 2026-12-31 13:42:47 | **Payscale** | Software Engineer II | Remote-United States | ashby | Tech | 76 | attached | 16 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.ashbyhq.com/Payscale/be974743-d293-4f64-a6fb-e5804c0201e0/application) |
+| 228 | 2026-12-31 13:43:25 | **LILT** | Fullstack Software Engineer | Indianapolis, IN | ashby | Tech | 75 | attached | 11 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.ashbyhq.com/lilt-corporate/d552028e-a952-4293-a3fe-583a221863e9/application) |
+| 229 | 2026-12-31 13:45:22 | **Clipbook** | Founding Full-Stack Software Engineer | United States | ashby | Tech | 75 | attached | 9 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.ashbyhq.com/Clipbook/e141ca3d-2502-478a-8f35-3a2e0a9b6a12/application) |
+| 230 | 2026-12-31 13:47:17 | **Legora** | AI Software Engineer | Stockholm HQ | ashby | Tech | 74 | attached | 11 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.ashbyhq.com/legora/f81a4b5e-7ef3-4946-a147-f6c0645e98ca/application) |
+| 231 | 2026-12-31 13:47:29 | **Hex** | Software Engineer, AI Agent | San Francisco | ashby | Tech | 74 | attached | 10 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.ashbyhq.com/hex/f5e3e677-5fdb-4012-badb-1b709ed37e11/application) |
+| 232 | 2026-12-31 13:51:57 | **Yotta** | GPU Cloud Platform Engineer | United States | ashby | AI company | 72 | attached | 3 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.ashbyhq.com/yotta/62d8f4db-a749-46f5-858a-a2e0ff168682/application) |
+| 233 | 2026-12-31 13:53:53 | **GovSignals** | Product Engineer | Remote - U.S. | ashby | Tech | 71 | attached | 7 | harshankkanungo259@gmail.com | +91 8109774968 | SUBMITTED | [open](https://jobs.ashbyhq.com/GovSignals/d2aca3ee-f722-4809-8b3b-441c64e1d5cc/application) |
 
 #### Why each of those jobs was chosen
 
@@ -914,6 +945,14 @@
 223. **top.legal - AI - enabled Fullstack Engineer - SDE I/II/III** (score 63): core role match 'fullstack'; seniority suits candidate ('ii'); AI role keyword 'ai'; India location (Pune, MH, India)
 224. **Lovable - Technical Support Engineer (APAC)** (score 55): adjacent role 'technical support engineer'; 2 resume skills in posting (authentication, supabase); AI company; remote, no country restriction stated (Remote)
 225. **ixigo - Growth Engineer (Full stack)** (score 55): core role match 'full stack'; India location (Gurgaon, , India)
+226. **Speechmatics - Software Engineer** (score 77): core role match 'software engineer'; 3 resume skills in posting (express, javascript, typescript); AI company; AI mentioned in description; onsite abroad - would need relocation/visa (Belgrade)
+227. **Payscale - Software Engineer II** (score 76): core role match 'software engineer'; seniority suits candidate ('ii'); 9 resume skills in posting (authentication, css, express, git, html); AI mentioned in description; remote but tied to 'united states' (Remote-United States)
+228. **LILT - Fullstack Software Engineer** (score 75): core role match 'software engineer'; 9 resume skills in posting (css, express, git, javascript, node); AI mentioned in description; onsite abroad - would need relocation/visa (Indianapolis, IN)
+229. **Clipbook - Founding Full-Stack Software Engineer** (score 75): core role match 'software engineer'; 5 resume skills in posting (javascript, next.js, node, react, typescript); AI mentioned in description; onsite abroad - would need relocation/visa (United States)
+230. **Legora - AI Software Engineer** (score 74): core role match 'software engineer'; 4 resume skills in posting (express, node, react, typescript); AI role keyword 'ai'; onsite abroad - would need relocation/visa (Stockholm HQ)
+231. **Hex - Software Engineer, AI Agent** (score 74): core role match 'software engineer'; 4 resume skills in posting (express, react, redux, typescript); AI role keyword 'ai'; onsite abroad - would need relocation/visa (San Francisco)
+232. **Yotta - GPU Cloud Platform Engineer** (score 72): core role match 'platform engineer'; 2 resume skills in posting (git, node); AI company; AI mentioned in description; onsite abroad - would need relocation/visa (United States)
+233. **GovSignals - Product Engineer** (score 71): core role match 'product engineer'; 4 resume skills in posting (next.js, react, supabase, typescript); AI mentioned in description; remote but tied to 'u.s.' (Remote - U.S.)
 
 #### Confirmation text shown by the company site
 
@@ -1134,8 +1173,16 @@
 - **top.legal**: abled Fullstack Engineer - SDE I/II/III Application submitted! Your application for AI - enabled Fullstack Engineer - SDE I/II/III at top.legal has been submitted successfully. You’ll receive a confi
 - **Lovable**: perience Overview Application Success Thank you for your interest in joining Lovable! Your application was received and we'll contact you if there are next steps. Powered by Privacy PolicySecurit
 - **ixigo**: on, India Growth Engineer (Full stack) Application submitted! Your application for Growth Engineer (Full stack) at ixigo has been submitted successfully. You’ll receive a confirmation email shortly.
+- **Speechmatics**: arketing Overview Application Success Thank you for applying. We've received your application and our team will review it carefully. If your experience matches what we're looking for, we'll be in to
+- **Payscale**: plication Success Your application was successfully submitted. Thank you for your interest in Payscale! Powered by Privacy PolicySecurityVulnerability Disclosure
+- **LILT**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
+- **Clipbook**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
+- **Legora**: ineering Overview Application Success Thank you for applying to Legora! We’re looking forward to review your background as we build the future of law. Cookie Preferences Powered by Privacy Policy
+- **Hex**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Cookie Preferences Powered by Privacy PolicySecurityVulnerability Disclosure
+- **Yotta**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
+- **GovSignals**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
 
-### Attempts that did not go through (1400)
+### Attempts that did not go through (1434)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2539,6 +2586,40 @@
 | 2026-12-28 19:09:30 | LinkedIn | Software Engineer- Full stack (MSFT) | Bengaluru, KA, India | [INCOMPLETE] FAILED_VALIDATION | step 3: required questions we have no resume fact or confirmed answer for: Do you currently or have you previously worked at LinkedIn or Microsoft in any capaci | 28 | City* (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/LinkedIn3/744000167366988) | missing-LinkedIn3.png |
 | 2026-12-28 23:04:47 | Aumovio | R&D 1979: Vehicle Application Engineer | Bengaluru Urban, KA, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (Fields marked with * are required. I currently attend Cancel Save; Institution*) | 11 | Upload profile image (photo/image upload - the resume PDF does not belong here), City (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/Aumovio/744000165684399) | after-Aumovio-744000165684399.png |
 | 2026-12-28 23:07:41 | Aumovio | R&D 1979: Vehicle Application Engineer | Bengaluru Urban, KA, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (Fields marked with * are required. I currently attend Cancel Save; Institution*) | 11 | Upload profile image (photo/image upload - the resume PDF does not belong here), City (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/Aumovio/744000165684399) | after-Aumovio-744000165684399.png |
+| 2026-12-31 07:19:47 | CLANX | Backend Engineer (NodeJS/TypeScript/Python) - Bengaluru | Bengaluru, Karnātaka, India | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: What is your notice period? (We are looking for candidates who can join within 30 days) *, Is | 14 | Select country calling code: India (could not set), What is your notice period? (We are looking for candidates who can join within 30 days) * (could not set), Is your notice period negotiable? * (could not set), Are you a citizen of India and currently based in India? * (could not set) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.clanx.ai/o/backend-engineer-nodejstypescriptpython-bengaluru/c/new) | missing-clanx.png |
+| 2026-12-31 07:24:02 | Informa Group Plc. | Full Stack Engineer | Bengaluru, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 31 | Upload profile image (photo/image upload - the resume PDF does not belong here), City* (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259) | after-InformaGroupPlc-744000163624259.png |
+| 2026-12-31 07:25:05 | SAP IT Business Systeme | AI Platform Engineering Expert- 12+ years | Bangalore, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 33 | Upload profile image (photo/image upload - the resume PDF does not belong here), City* (could not set), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Description (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165226128) | after-SAPITBusinessSysteme-744000165226128.png |
+| 2026-12-31 07:27:02 | CRUX | Full Stack Developer | Chennai, Tamil Nadu, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (Fields marked with * are required. I currently attend Cancel Save; Institution*) | 10 | Upload profile image (photo/image upload - the resume PDF does not belong here), City (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/CRUX1/744000163388419) | after-CRUX1-744000163388419.png |
+| 2026-12-31 07:31:12 | Medfar | Software Engineer | Visakhapatnam, Andhra Pradesh, India (Remote) | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: Postal code / zip code* | 7 | Upload profile image (photo/image upload - the resume PDF does not belong here), Postal code / zip code* (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/MEDFAR/744000157988585) | missing-MEDFAR.png |
+| 2026-12-31 07:31:29 | Albert-Learning | Full stack web developer | Mumbai, MH, India (Remote) | [ERROR] ERROR | form filled but no submit button found | 9 | Upload profile image (photo/image upload - the resume PDF does not belong here), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/Albert-Learning/743999822920145) | filled-Albert-Learning-743999822920145.png |
+| 2026-12-31 07:31:40 | SignalFire | Forward Deployed Engineer (FDE) - VC Backed Startups | Remote - No Preference | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: Which industries are you interested in? - Consumer, Which industries are you interested in? - | 14 | Which industries are you interested in? - Consumer (brain: no resume fact or job fact grounds this question), Which industries are you interested in? - Cyber (brain: no resume fact or job fact grounds this question), Which industries are you interested in? - Enterprise SaaS (brain: no resume fact or job fact grounds this question), Which industries are you interested in? - FinTech (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/SignalFire/ecfd70ab-44a8-4e78-a7ae-5a4efe187e4d/application) | missing-signalfire.png |
+| 2026-12-31 07:31:41 | Avaloq | Software Engineer - ACP/Avaloq/PLSQL Developer | Pune, Maharashtra, India | [INCOMPLETE] FAILED_VALIDATION | step 3: required questions we have no resume fact or confirmed answer for: In Avaloq we are proud to have colleagues from over 70 different nationalities workin | 30 | Upload profile image (photo/image upload - the resume PDF does not belong here), City* (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/Avaloq1/744000168684439) | missing-Avaloq1.png |
+| 2026-12-31 07:32:01 | Albert-Learning | Web Developer | Mumbai, MH, India | [ERROR] ERROR | form filled but no submit button found | 9 | Upload profile image (photo/image upload - the resume PDF does not belong here), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/Albert-Learning/112642870) | filled-Albert-Learning-112642870.png |
+| 2026-12-31 07:36:19 | Tieto | Junior Software Engineer- 5G RAN- Tieto Tech Consulting ( m/f/d) | Bangalore, , India | [INCOMPLETE] FAILED_VALIDATION | step 2: required questions we have no resume fact or confirmed answer for: What specific technologies or tools are you proficient in?, Years of experience?, The | 11 | Upload profile image (photo/image upload - the resume PDF does not belong here), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), What specific technologies or tools are you proficient in? (could not set), Years of experience? (could not set) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/Tieto2/744000166913671) | missing-Tieto2.png |
+| 2026-12-31 07:37:43 | Informa Group Plc. | Full Stack Engineer | Bengaluru, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 31 | Upload profile image (photo/image upload - the resume PDF does not belong here), City* (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259) | after-InformaGroupPlc-744000163624259.png |
+| 2026-12-31 07:40:42 | CRUX | Full Stack Developer | Chennai, Tamil Nadu, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (Fields marked with * are required. I currently attend Cancel Save; Institution*) | 10 | Upload profile image (photo/image upload - the resume PDF does not belong here), City (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/CRUX1/744000163388419) | after-CRUX1-744000163388419.png |
+| 2026-12-31 07:41:19 | Sutherland | Platform Engineer & Cloud Ops Engineer | Hyderabad, //TS, India (Remote) | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 23 | Upload profile image (photo/image upload - the resume PDF does not belong here), City* (could not set), Description (optional free-text question with no grounded answer - left blank), From (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/Sutherland/744000152885943) | after-Sutherland-744000152885943.png |
+| 2026-12-31 13:33:54 | CLANX | Backend Engineer (NodeJS/TypeScript/Python) - Bengaluru | Bengaluru, Karnātaka, India | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: How many years of experience do you have as a Backend Engineer? *, Are you willing to relocat | 13 | Select country calling code: India (could not set), How many years of experience do you have as a Backend Engineer? * (could not set), Are you willing to relocate to Bengaluru * (could not set), What is your notice period? (We are looking for candidates who can join within 30 days) * (could not set) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.clanx.ai/o/backend-engineer-nodejstypescriptpython-bengaluru/c/new) | missing-clanx.png |
+| 2026-12-31 13:37:01 | Sopra Steria | Full Stack Developer (Python, AWS & React) | Bengaluru, Karnataka, , India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 39 | Upload profile image (photo/image upload - the resume PDF does not belong here), City (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/SopraSteria1/744000167367239) | after-SopraSteria1-744000167367239.png |
+| 2026-12-31 13:39:16 | SAP IT Business Systeme | AI Platform Engineering Expert- 12+ years | Bangalore, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 35 | Upload profile image (photo/image upload - the resume PDF does not belong here), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Description (optional free-text question with no grounded answer - left blank), question (brain: no question text to reason about) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165226128) | after-SAPITBusinessSysteme-744000165226128.png |
+| 2026-12-31 13:41:05 | Medfar | Software Engineer | Visakhapatnam, Andhra Pradesh, India (Remote) | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: Postal code / zip code* | 7 | Upload profile image (photo/image upload - the resume PDF does not belong here), Postal code / zip code* (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/MEDFAR/744000157988585) | missing-MEDFAR.png |
+| 2026-12-31 13:42:03 | Baseten | Web Engineer | San Francisco | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (recaptcha challenge visible (400x580)) - a human must clear it | 9 | Gender (EEO/demographic field - intentionally not answered), Race (EEO/demographic field - intentionally not answered), Veteran Status (EEO/demographic field - intentionally not answered) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/baseten/8a989ccd-57d6-4015-bf79-2b28444e1e85/application) | after-baseten-8a989ccd-57d6-4015-bf79-2b28444e1e85.png |
+| 2026-12-31 13:43:28 | Notion | Software Engineer, Trust & Safety | San Francisco, California | [ERROR] ERROR | no form fields found on the apply page (form on main page) | 0 | - | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/notion/17338911-9313-4146-90f5-abd9fa5a17b0/application) | noform-notion.png |
+| 2026-12-31 13:44:05 | Clickhouse | Full Stack Software Engineer, Support Operations | United States | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: List the tools that you have experience utilziing when shipping and owning production systems | 9 | If yes, give a brief explanation of what you built and shipped. What was your role in the technical work, and what was the outcome from the solution? (conditional follow-up field - not applicable to our answers), List the tools that you have experience utilziing when shipping and owning production systems - JavaScript (brain: no resume fact or job fact grounds this question), List the tools that you have experience utilziing when shipping and owning production systems - Node.js (brain: no resume fact or job fact grounds this question), List the tools that you have experience utilziing when shipping and owning production systems - React (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/clickhouse/40a07d4e-3b7e-49c0-afd4-2f4dff005d1a/application) | missing-clickhouse.png |
+| 2026-12-31 13:44:46 | Counsel Health | Software Engineer (Fullstack) | New York Office (Flatiron) | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission ('required field') | 11 | - | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/counsel/03060ca5-2775-40ed-b673-3c083e74e005/application) | after-counsel-03060ca5-2775-40ed-b673-3c083e74e005.png |
+| 2026-12-31 13:45:39 | Avaloq | Software Engineer - ACP/Avaloq/PLSQL Developer | Pune, Maharashtra, India | [INCOMPLETE] FAILED_VALIDATION | step 3: required questions we have no resume fact or confirmed answer for: In Avaloq we are proud to have colleagues from over 70 different nationalities workin | 31 | Upload profile image (photo/image upload - the resume PDF does not belong here), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/Avaloq1/744000168684439) | missing-Avaloq1.png |
+| 2026-12-31 13:46:35 | Ande | Software Engineer, AI (Early Career) | New York City | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission ('required field') | 10 | - | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/ande/8ff8145e-8040-4a7a-a90c-cc1fdc36deb1/application) | after-ande-8ff8145e-8040-4a7a-a90c-cc1fdc36deb1.png |
+| 2026-12-31 13:48:50 | Legion Health | Product Engineer, Care Loop (backed by Y Combinator, $5M+ ARR, $23M+ raised) | San Francisco | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: 🤖 Which AI assistants, agents, or AI-powered tools have you personally used to complete real  | 19 | 🤖 Which AI assistants, agents, or AI-powered tools have you personally used to complete real work in the last 30 days? - ChatGPT Work (brain: no resume fact or job fact grounds this question), 🤖 Which AI assistants, agents, or AI-powered tools have you personally used to complete real work in the last 30 days? - Claude (brain: no resume fact or job fact grounds this question), 🤖 Which AI assistants, agents, or AI-powered tools have you personally used to complete real work in the last 30 days? - Claude Cowork (brain: no resume fact or job fact grounds this question), 🤖 Which AI assistants, agents, or AI-powered tools have you personally used to complete real work in the last 30 days? - DeepSeek (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/legionhealth/ffdd2b52-eb21-489e-b124-3c0804231424/application) | missing-legionhealth.png |
+| 2026-12-31 13:49:38 | SF Compute | Forward Deployed Engineer - Full Stack | San Francisco, CA | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission ('required field') | 10 | - | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/sfcompute/ec833e79-0593-4109-91f6-5ac29378d7fe/application) | after-sfcompute-ec833e79-0593-4109-91f6-5ac29378d7fe.png |
+| 2026-12-31 13:50:26 | Pinecone | Full-Stack Software Engineer, Experience | New York City | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: Yes | 11 | Preferred Pronouns (could not set), Yes (brain: no resume fact or job fact grounds this question), Are you a veteran or active member of the United States Armed Forces? (EEO/demographic field - intentionally not answered), Do you have a disability or chronic condition (physical, visual, auditory, cognitive, mental, emotional, or other) that substantially limits one or more of your major life activities, including mobility, communication (seeing, hearing, speaking), and learning? (EEO/demographic field - intentionally not answered) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/pinecone/08760530-e6c3-4167-9272-923d85a2388d/application) | missing-pinecone.png |
+| 2026-12-31 13:50:38 | Gray Swan AI | Software Engineer | Remote (U.S. Only) | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: Which of these technologies have you used in production? - Other NoSQL databases, Which of th | 11 | Which of these technologies have you used in production? - Other NoSQL databases (brain: no resume fact or job fact grounds this question), Which of these technologies have you used in production? - SQL databases (Postgres, MySQL, Oracle, etc) (brain: no resume fact or job fact grounds this question), Which of these technologies have you used in production? - Svelte or SvelteKit (brain: no resume fact or job fact grounds this question), Which of these technologies have you used in production? - React (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/Gray%20Swan%20AI/2edf0f4c-d356-41da-a7b8-9b54e95f140c/application) | missing-gray_20swan_20ai.png |
+| 2026-12-31 13:51:46 | Kindred | Full-Stack Engineer | Remote - US or Canada | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission ('required field') | 12 | What are the pronouns that you would like our team to use when addressing you? (EEO/demographic field - intentionally not answered), Twitter URL (brain: no resume fact or job fact grounds this question), What is your current age? (brain: no resume fact or job fact grounds this question), What is your gender identity? (EEO/demographic field - intentionally not answered) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/kindred/6070b239-54da-4e17-8f46-880a70629586/application) | after-kindred-6070b239-54da-4e17-8f46-880a70629586.png |
+| 2026-12-31 13:53:36 | Snowflake | Senio Software Engineer | US-CA-Menlo Park | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (recaptcha challenge visible (400x580)) - a human must clear it | 15 | Gender (EEO/demographic field - intentionally not answered), Race (EEO/demographic field - intentionally not answered), Veteran Status (EEO/demographic field - intentionally not answered) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/snowflake/0feab5e1-6c73-4fe6-818f-22abfc064c14/application) | after-snowflake-0feab5e1-6c73-4fe6-818f-22abfc064c14.png |
+| 2026-12-31 13:54:35 | NetBird | Software Engineer (Frontend) | Berlin | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission ('required field') | 11 | - | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/netbird/e21bee56-f91c-49c4-b2af-80a162491223/application) | after-netbird-e21bee56-f91c-49c4-b2af-80a162491223.png |
+| 2026-12-31 13:56:09 | Dispatch | Fullstack Engineer | New York | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (recaptcha challenge visible (400x580)) - a human must clear it | 5 | - | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/Dispatch/d47d8655-49de-41cd-95ea-8a7b9381ba05/application) | after-dispatch-d47d8655-49de-41cd-95ea-8a7b9381ba05.png |
+| 2026-12-31 13:57:13 | salesjack | Software Engineer | Toronto | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission ('required field') | 7 | Where did you hear about us? (brain: cannot describe the referral source with the form's options) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/salesjack/703ef2d5-8594-447d-877b-eb8bd8c9447f/application) | after-salesjack-703ef2d5-8594-447d-877b-eb8bd8c9447f.png |
+| 2026-12-31 13:58:08 | Polygon Labs | AI Platform Engineer | EMEA - Remote | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission ('required field') | 9 | Twitter (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/polygon-labs/ec7277f7-4757-4863-967c-eecaee0d0740/application) | after-polygon-labs-ec7277f7-4757-4863-967c-eecaee0d0740.png |
+| 2026-12-31 13:59:08 | Tieto | Junior Software Engineer- 5G RAN- Tieto Tech Consulting ( m/f/d) | Bangalore, , India | [INCOMPLETE] FAILED_VALIDATION | step 2: required questions we have no resume fact or confirmed answer for: What specific technologies or tools are you proficient in?, Years of experience?, The | 10 | Upload profile image (photo/image upload - the resume PDF does not belong here), City* (could not set), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), What specific technologies or tools are you proficient in? (could not set) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/Tieto2/744000166913671) | missing-Tieto2.png |
 
 ### Companies touched for this candidate
 
@@ -2547,36 +2628,37 @@
 | ElevenLabs | ashby | no | 83 | 0 | DONE |
 | PAR Technology | ashby | no | 51 | 1 | DONE |
 | SurveyMonkey | ashby | no | 37 | 1 | DONE |
+| SAP IT Business Systeme | smartrecruiters | no | 29 | 0 | not yet |
 | Warner Music Group | lever | no | 27 | 0 | not yet |
-| SAP IT Business Systeme | smartrecruiters | no | 27 | 0 | not yet |
 | NielsenIQ | smartrecruiters | no | 26 | 0 | not yet |
-| Sutherland | smartrecruiters | no | 25 | 0 | not yet |
-| SignalFire | ashby | no | 24 | 0 | not yet |
-| Informa Group Plc. | smartrecruiters | no | 24 | 0 | not yet |
+| Sutherland | smartrecruiters | no | 26 | 0 | not yet |
+| Informa Group Plc. | smartrecruiters | no | 26 | 0 | not yet |
+| SignalFire | ashby | no | 25 | 0 | not yet |
 | NETGEAR | ashby | no | 23 | 1 | DONE |
+| Avaloq | smartrecruiters | no | 23 | 0 | not yet |
 | ShyftLabs | lever | no | 22 | 0 | not yet |
+| CRUX | smartrecruiters | no | 22 | 0 | not yet |
+| CLANX | recruitee | no | 22 | 0 | not yet |
 | Bjak | ashby | no | 21 | 0 | not yet |
-| Avaloq | smartrecruiters | no | 21 | 0 | not yet |
-| CRUX | smartrecruiters | no | 20 | 0 | not yet |
-| CLANX | recruitee | no | 20 | 0 | not yet |
+| Medfar | smartrecruiters | no | 20 | 0 | not yet |
 | LinkedIn | smartrecruiters | no | 19 | 0 | not yet |
-| Medfar | smartrecruiters | no | 18 | 0 | not yet |
 | Coface | smartrecruiters | no | 18 | 0 | not yet |
 | Secfix | ashby | no | 17 | 0 | not yet |
 | Aumovio | smartrecruiters | no | 16 | 0 | not yet |
 | MongoDB | greenhouse | no | 15 | 0 | not yet |
+| Tieto | smartrecruiters | no | 15 | 0 | not yet |
 | Cursor (Anysphere) | ashby | no | 14 | 0 | not yet |
 | Smart Working Solutions | lever | no | 14 | 0 | not yet |
 | OpenGov | ashby | no | 13 | 1 | DONE |
-| Tieto | smartrecruiters | no | 13 | 0 | not yet |
 | Mactores | lever | no | 12 | 0 | not yet |
 | Mercor | ashby | no | 11 | 1 | DONE |
 | ION Group | lever | no | 11 | 0 | not yet |
+| Sopra Steria | smartrecruiters | no | 11 | 0 | not yet |
 | Alan | ashby | no | 10 | 1 | DONE |
 | Turnkey | ashby | no | 10 | 0 | not yet |
 | Array Behavioral Care | ashby | no | 10 | 0 | not yet |
 | Endava | smartrecruiters | no | 10 | 0 | not yet |
-| Sopra Steria | smartrecruiters | no | 10 | 0 | not yet |
+| Albert-Learning | smartrecruiters | no | 10 | 0 | not yet |
 | Bitgo | greenhouse | no | 9 | 0 | not yet |
 | Rox Data Corp | ashby | no | 9 | 1 | DONE |
 | Talkiatry | ashby | no | 9 | 0 | not yet |
@@ -2584,7 +2666,6 @@
 | Supabase | ashby | no | 8 | 4 | DONE |
 | Reteam | ashby | no | 8 | 0 | not yet |
 | Brainwonders | smartrecruiters | no | 8 | 0 | not yet |
-| Albert-Learning | smartrecruiters | no | 8 | 0 | not yet |
 | Phantom | ashby | no | 7 | 1 | DONE |
 | Ncontracts | ashby | no | 7 | 2 | DONE |
 | Crux | ashby | no | 7 | 0 | not yet |
@@ -2624,6 +2705,7 @@
 | Sarvam AI | ashby | yes | 4 | 2 | DONE |
 | Smallest AI | ashby | yes | 4 | 0 | not yet |
 | IMC Trading | greenhouse | no | 4 | 0 | not yet |
+| Notion | ashby | no | 4 | 0 | not yet |
 | Provenir | ashby | no | 4 | 0 | not yet |
 | Merge Money Ltd. | ashby | no | 4 | 0 | not yet |
 | Anyone AI | ashby | no | 4 | 0 | not yet |
@@ -2648,6 +2730,7 @@
 | Virta Health | ashby | no | 4 | 0 | not yet |
 | Vesta Innovations Inc. | ashby | no | 4 | 0 | not yet |
 | Breakmark | ashby | no | 4 | 1 | DONE |
+| Snowflake | ashby | no | 4 | 0 | not yet |
 | Fastjobs.io | smartrecruiters | no | 4 | 1 | DONE |
 | NECSWS | smartrecruiters | no | 4 | 0 | not yet |
 | H&M Group | smartrecruiters | no | 4 | 0 | not yet |
@@ -2659,7 +2742,6 @@
 | Tekion | ashby | no | 3 | 1 | DONE |
 | Paxos | ashby | no | 3 | 1 | DONE |
 | Rubrik | greenhouse | no | 3 | 0 | not yet |
-| Notion | ashby | no | 3 | 0 | not yet |
 | Thoughtworks | ashby | no | 3 | 0 | not yet |
 | Pear VC | ashby | no | 3 | 1 | DONE |
 | 3Y Health | ashby | no | 3 | 1 | DONE |
@@ -2683,7 +2765,6 @@
 | pod network | ashby | no | 3 | 1 | DONE |
 | Clipboard | ashby | no | 3 | 0 | not yet |
 | Protege | ashby | no | 3 | 1 | DONE |
-| Snowflake | ashby | no | 3 | 0 | not yet |
 | Vendavo | lever | no | 3 | 0 | not yet |
 | Atlan | ashby | no | 3 | 0 | not yet |
 | Wonderful | ashby | no | 3 | 0 | not yet |
@@ -2700,6 +2781,7 @@
 | Databricks | greenhouse | no | 2 | 0 | not yet |
 | Suno | ashby | no | 2 | 0 | not yet |
 | Floqast | lever | no | 2 | 0 | not yet |
+| Baseten | ashby | no | 2 | 0 | not yet |
 | CloudSEK | greenhouse | yes | 2 | 0 | not yet |
 | TrueFoundry | greenhouse | yes | 2 | 1 | DONE |
 | Sumo Logic | greenhouse | no | 2 | 0 | not yet |
@@ -2830,7 +2912,6 @@
 | Dr Reddy's Laboratories Limited | smartrecruiters | no | 2 | 0 | not yet |
 | Rodeo FX | smartrecruiters | no | 2 | 0 | not yet |
 | LangChain | ashby | no | 1 | 1 | DONE |
-| Baseten | ashby | no | 1 | 0 | not yet |
 | Mercury | greenhouse | no | 1 | 0 | not yet |
 | Tanium | greenhouse | no | 1 | 0 | not yet |
 | Character.AI | ashby | no | 1 | 0 | not yet |
@@ -2974,10 +3055,30 @@
 | Lovable | ashby | yes | 1 | 1 | DONE |
 | ixigo | smartrecruiters | no | 1 | 1 | DONE |
 | Oscilar | ashby | no | 1 | 0 | not yet |
+| Speechmatics | ashby | yes | 1 | 1 | DONE |
+| Payscale | ashby | no | 1 | 1 | DONE |
+| LILT | ashby | no | 1 | 1 | DONE |
+| Clickhouse | ashby | no | 1 | 0 | not yet |
+| Counsel Health | ashby | no | 1 | 0 | not yet |
+| Clipbook | ashby | no | 1 | 1 | DONE |
+| Ande | ashby | no | 1 | 0 | not yet |
+| Legora | ashby | no | 1 | 1 | DONE |
+| Hex | ashby | no | 1 | 1 | DONE |
+| Legion Health | ashby | no | 1 | 0 | not yet |
+| SF Compute | ashby | yes | 1 | 0 | not yet |
+| Pinecone | ashby | yes | 1 | 0 | not yet |
+| Gray Swan AI | ashby | no | 1 | 0 | not yet |
+| Kindred | ashby | no | 1 | 0 | not yet |
+| Yotta | ashby | yes | 1 | 1 | DONE |
+| GovSignals | ashby | no | 1 | 1 | DONE |
+| NetBird | ashby | no | 1 | 0 | not yet |
+| Dispatch | ashby | no | 1 | 0 | not yet |
+| salesjack | ashby | no | 1 | 0 | not yet |
+| Polygon Labs | ashby | no | 1 | 0 | not yet |
 
 ---
 
-## Divya Kanungo - 196 companies done
+## Divya Kanungo - 211 companies done
 
 ### Contact details used on every form
 
@@ -2995,7 +3096,7 @@
 | Experience | 1 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2026) |
 
-### Companies done: 196 (209 applications out of 1371 attempts)
+### Companies done: 211 (224 applications out of 1431 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3208,6 +3309,21 @@
 | 207 | 2026-12-15 06:11:48 | **Eneba** | Software Engineer (paid internship) | Kaunas | ashby | Tech | 79 | attached | 8 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.ashbyhq.com/eneba/7165fca1-a4a9-4dde-a4fd-2d2e2a7ada60/application) |
 | 208 | 2026-12-15 06:12:01 | **Speechmatics** | Software Engineer | Belgrade | ashby | AI company | 77 | attached | 9 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.ashbyhq.com/speechmatics/a5051da8-8367-4579-aa3f-4db8ee3dea87/application) |
 | 209 | 2026-12-24 04:49:09 | **ixigo** | Growth Engineer (Full stack) | Gurgaon, , India | smartrecruiters | Tech | 55 | attached | 24 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.smartrecruiters.com/Ixigo/744000168853789) |
+| 210 | 2026-12-31 13:41:28 | **Counsel Health** | Software Engineer (Fullstack) | New York Office (Flatiron) | ashby | Tech | 75 | attached | 11 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.ashbyhq.com/counsel/03060ca5-2775-40ed-b673-3c083e74e005/application) |
+| 211 | 2026-12-31 13:42:02 | **Clipbook** | Founding Full-Stack Software Engineer | United States | ashby | Tech | 75 | attached | 9 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.ashbyhq.com/Clipbook/e141ca3d-2502-478a-8f35-3a2e0a9b6a12/application) |
+| 212 | 2026-12-31 13:42:57 | **Ande** | Software Engineer, AI (Early Career) | New York City | ashby | Tech | 74 | attached | 10 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.ashbyhq.com/ande/8ff8145e-8040-4a7a-a90c-cc1fdc36deb1/application) |
+| 213 | 2026-12-31 13:51:43 | **Substack** | Full Stack Software Engineer - Video | San Francisco (HQ) | ashby | Tech | 66 | attached | 8 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.ashbyhq.com/substack/c9b64abb-ff7d-441b-834d-8d17285bce32/application) |
+| 214 | 2026-12-31 13:51:49 | **Faculty** | Frontend Engineer | London | ashby | Tech | 75 | attached | 12 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.ashbyhq.com/faculty/22fcbe11-0e26-420e-a8c6-9b35b2e867b0/application) |
+| 215 | 2026-12-31 13:52:01 | **GovSignals** | Product Engineer | Remote - U.S. | ashby | Tech | 66 | attached | 7 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.ashbyhq.com/GovSignals/d2aca3ee-f722-4809-8b3b-441c64e1d5cc/application) |
+| 216 | 2026-12-31 13:53:44 | **Maxima** | Software Engineer - Toronto | Toronto | ashby | Tech | 66 | attached | 8 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.ashbyhq.com/Maxima/c513fc8d-9f63-4e5d-a011-45238bf7d903/application) |
+| 217 | 2026-12-31 13:54:27 | **Wayve** | Full Stack Software Engineer, Evaluation Tools | Sunnyvale, California USA | ashby | Tech | 65 | attached | 12 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.ashbyhq.com/wayve/6e64fd52-6f14-4d73-8d8a-0a31d7ad1f31/application) |
+| 218 | 2026-12-31 13:57:29 | **Nous Research** | Product Engineer (all levels) | Nous HQ | ashby | AI company | 72 | attached | 8 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.ashbyhq.com/nous/c4e7fba2-b3bf-460f-8389-cddb7e8182f9/application) |
+| 219 | 2026-12-31 13:57:35 | **Plaid** | Software Engineer, Full Stack | Seattle Office | ashby | Tech | 71 | not confirmed | 0 | divyakanungo008@gmail.com | +91 9109625701 | ALREADY_APPLIED | [open](https://jobs.ashbyhq.com/plaid/8de90516-8070-42c5-8b04-267bf6785bea/application) |
+| 220 | 2026-12-31 13:59:45 | **Meter** | Software Engineer, Models | San Francisco | ashby | Tech | 64 | attached | 9 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.ashbyhq.com/meter/3023c80f-a600-408c-8a1b-a72fee912724/application) |
+| 221 | 2026-12-31 13:59:59 | **Restream** | Software Engineer - Frontend - Studio Team | Tallinn | ashby | Tech | 71 | attached | 10 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.ashbyhq.com/restream/39b6f092-1d83-4db3-bd95-c1618078f934/application) |
+| 222 | 2026-12-31 14:00:16 | **Superhuman** | Product Engineer, Fullstack | Hub - Toronto | ashby | Tech | 70 | attached | 10 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/2d8ec59e-d1aa-4841-8eb4-98a5a9dab1af/application) |
+| 223 | 2026-12-31 14:00:18 | **Sailor Health** | Software Engineer (NYC) | New York City (Soho) | ashby | Tech | 61 | attached | 11 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.ashbyhq.com/sailorhealth/71a50c43-c986-4e66-9a38-c4072750abe8/application) |
+| 224 | 2026-12-31 14:00:50 | **lightdash** | Full Stack Engineer (Product Engineering) | London | ashby | Tech | 70 | attached | 7 | divyakanungo008@gmail.com | +91 9109625701 | SUBMITTED | [open](https://jobs.ashbyhq.com/Lightdash/9efa292a-cc34-4388-90a2-2bed5126ace4/application) |
 
 #### Why each of those jobs was chosen
 
@@ -3420,6 +3536,21 @@
 207. **Eneba - Software Engineer (paid internship)** (score 79): core role match 'software engineer'; 6 resume skills in posting (css, html, javascript, node, react); AI role keyword 'ai'; onsite abroad - would need relocation/visa (Kaunas)
 208. **Speechmatics - Software Engineer** (score 77): core role match 'software engineer'; 3 resume skills in posting (express, javascript, typescript); AI company; AI mentioned in description; onsite abroad - would need relocation/visa (Belgrade)
 209. **ixigo - Growth Engineer (Full stack)** (score 55): core role match 'full stack'; India location (Gurgaon, , India)
+210. **Counsel Health - Software Engineer (Fullstack)** (score 75): core role match 'software engineer'; 6 resume skills in posting (css, html, next.js, react, tailwind); AI mentioned in description; onsite abroad - would need relocation/visa (New York Office (Flatiron))
+211. **Clipbook - Founding Full-Stack Software Engineer** (score 75): core role match 'software engineer'; 5 resume skills in posting (javascript, next.js, node, react, typescript); AI mentioned in description; onsite abroad - would need relocation/visa (United States)
+212. **Ande - Software Engineer, AI (Early Career)** (score 74): core role match 'software engineer'; 4 resume skills in posting (express, node, react, typescript); AI role keyword 'ai'; onsite abroad - would need relocation/visa (New York City)
+213. **Substack - Full Stack Software Engineer - Video** (score 66): core role match 'software engineer'; 4 resume skills in posting (express, node, react, typescript); onsite abroad - would need relocation/visa (San Francisco (HQ))
+214. **Faculty - Frontend Engineer** (score 75): core role match 'frontend'; 5 resume skills in posting (css, html, javascript, react, typescript); AI mentioned in description; onsite abroad - would need relocation/visa (London)
+215. **GovSignals - Product Engineer** (score 66): core role match 'product engineer'; 3 resume skills in posting (next.js, react, typescript); AI mentioned in description; remote but tied to 'u.s.' (Remote - U.S.)
+216. **Maxima - Software Engineer - Toronto** (score 66): core role match 'software engineer'; 4 resume skills in posting (express, react, redux, typescript); onsite abroad - would need relocation/visa (Toronto)
+217. **Wayve - Full Stack Software Engineer, Evaluation Tools** (score 65): core role match 'software engineer'; 3 resume skills in posting (javascript, react, typescript); AI mentioned in description; onsite abroad - would need relocation/visa (Sunnyvale, California USA)
+218. **Nous Research - Product Engineer (all levels)** (score 72): core role match 'product engineer'; 2 resume skills in posting (react, typescript); AI company; AI mentioned in description; onsite abroad - would need relocation/visa (Nous HQ)
+219. **Plaid - Software Engineer, Full Stack** (score 71): core role match 'software engineer'; 5 resume skills in posting (css, express, html, javascript, node); onsite abroad - would need relocation/visa (Seattle Office)
+220. **Meter - Software Engineer, Models** (score 64): core role match 'software engineer'; 2 resume skills in posting (react, typescript); AI role keyword 'model'; onsite abroad - would need relocation/visa (San Francisco)
+221. **Restream - Software Engineer - Frontend - Studio Team** (score 71): core role match 'software engineer'; 6 resume skills in posting (css, javascript, node, react, rest api); onsite abroad - would need relocation/visa (Tallinn)
+222. **Superhuman - Product Engineer, Fullstack** (score 70): core role match 'fullstack'; 4 resume skills in posting (express, next.js, react, typescript); AI mentioned in description; onsite abroad - would need relocation/visa (Hub - Toronto)
+223. **Sailor Health - Software Engineer (NYC)** (score 61): core role match 'software engineer'; 3 resume skills in posting (node, react, typescript); onsite abroad - would need relocation/visa (New York City (Soho))
+224. **lightdash - Full Stack Engineer (Product Engineering)** (score 70): core role match 'full stack'; 4 resume skills in posting (express, node, react, typescript); AI mentioned in description; onsite abroad - would need relocation/visa (London)
 
 #### Confirmation text shown by the company site
 
@@ -3627,8 +3758,22 @@
 - **Eneba**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
 - **Speechmatics**: arketing Overview Application Success Thank you for applying. We've received your application and our team will review it carefully. If your experience matches what we're looking for, we'll be in to
 - **ixigo**: on, India Growth Engineer (Full stack) Application submitted! Your application for Growth Engineer (Full stack) at ixigo has been submitted successfully. You’ll receive a confirmation email shortly.
+- **Counsel Health**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
+- **Clipbook**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
+- **Ande**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
+- **Substack**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
+- **Faculty**: plication Success Your application was successfully submitted. We will always aim to contact you within 10 working days, but sometimes this may take longer. If you applied to one of our fellowships,
+- **GovSignals**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
+- **Maxima**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
+- **Wayve**: your religion or belief? Data Consent Thank you for your interest in Wayve! Your details are now held in our recruitment system for the purposes of current and future recruitment opportunities at W
+- **Nous Research**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
+- **Meter**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
+- **Restream**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
+- **Superhuman**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
+- **Sailor Health**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
+- **lightdash**: plication Success Your application was successfully submitted. We'll contact you if there are next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
 
-### Attempts that did not go through (1162)
+### Attempts that did not go through (1207)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4794,47 +4939,94 @@
 | 2026-12-28 19:05:44 | LinkedIn | Software Engineer- Full stack (MSFT) | Bengaluru, KA, India | [INCOMPLETE] FAILED_VALIDATION | step 3: required questions we have no resume fact or confirmed answer for: Do you currently or have you previously worked at LinkedIn or Microsoft in any capaci | 28 | City* (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/LinkedIn3/744000167366988) | missing-LinkedIn3.png |
 | 2026-12-28 23:00:40 | Aumovio | R&D 1979: Vehicle Application Engineer | Bengaluru Urban, KA, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (Fields marked with * are required. I currently attend Cancel Save; Institution*) | 11 | Upload profile image (photo/image upload - the resume PDF does not belong here), City (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Aumovio/744000165684399) | after-Aumovio-744000165684399.png |
 | 2026-12-28 23:03:53 | Aumovio | R&D 1979: Vehicle Application Engineer | Bengaluru Urban, KA, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (Fields marked with * are required. I currently attend Cancel Save; Institution*) | 11 | Upload profile image (photo/image upload - the resume PDF does not belong here), City (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Aumovio/744000165684399) | after-Aumovio-744000165684399.png |
+| 2026-12-31 07:20:50 | SAP IT Business Systeme | AI Platform Engineering Expert- 12+ years | Bangalore, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 34 | Upload profile image (photo/image upload - the resume PDF does not belong here), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Description (optional free-text question with no grounded answer - left blank), question (brain: no question text to reason about) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165226128) | after-SAPITBusinessSysteme-744000165226128.png |
+| 2026-12-31 07:21:07 | Informa Group Plc. | Full Stack Engineer | Bengaluru, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 32 | Upload profile image (photo/image upload - the resume PDF does not belong here), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259) | after-InformaGroupPlc-744000163624259.png |
+| 2026-12-31 07:23:20 | Medfar | Software Engineer | Visakhapatnam, Andhra Pradesh, India (Remote) | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 16 | Upload profile image (photo/image upload - the resume PDF does not belong here), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/MEDFAR/744000157988585) | after-MEDFAR-744000157988585.png |
+| 2026-12-31 07:23:38 | Albert-Learning | Full stack web developer | Mumbai, MH, India (Remote) | [ERROR] ERROR | form filled but no submit button found | 9 | Upload profile image (photo/image upload - the resume PDF does not belong here), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Albert-Learning/743999822920145) | filled-Albert-Learning-743999822920145.png |
+| 2026-12-31 07:23:54 | Albert-Learning | Web Developer | Mumbai, MH, India | [ERROR] ERROR | form filled but no submit button found | 9 | Upload profile image (photo/image upload - the resume PDF does not belong here), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Albert-Learning/112642870) | filled-Albert-Learning-112642870.png |
+| 2026-12-31 07:27:33 | Avaloq | Software Engineer - ACP/Avaloq/PLSQL Developer | Pune, Maharashtra, India | [INCOMPLETE] FAILED_VALIDATION | step 3: required questions we have no resume fact or confirmed answer for: In Avaloq we are proud to have colleagues from over 70 different nationalities workin | 28 | Upload profile image (photo/image upload - the resume PDF does not belong here), City* (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Avaloq1/744000168684439) | missing-Avaloq1.png |
+| 2026-12-31 07:29:42 | Informa Group Plc. | Full Stack Engineer | Bengaluru, Karnataka, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 31 | Upload profile image (photo/image upload - the resume PDF does not belong here), City* (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259) | after-InformaGroupPlc-744000163624259.png |
+| 2026-12-31 07:31:48 | Medfar | Software Engineer | Visakhapatnam, Andhra Pradesh, India (Remote) | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 16 | Upload profile image (photo/image upload - the resume PDF does not belong here), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/MEDFAR/744000157988585) | after-MEDFAR-744000157988585.png |
+| 2026-12-31 07:32:17 | Tieto | Junior Software Engineer- 5G RAN- Tieto Tech Consulting ( m/f/d) | Bangalore, , India | [INCOMPLETE] FAILED_VALIDATION | step 2: required questions we have no resume fact or confirmed answer for: What specific technologies or tools are you proficient in?, Years of experience?, The | 11 | Upload profile image (photo/image upload - the resume PDF does not belong here), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), What specific technologies or tools are you proficient in? (could not set), Years of experience? (could not set) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Tieto2/744000166913671) | missing-Tieto2.png |
+| 2026-12-31 07:37:15 | Sutherland | Platform Engineer & Cloud Ops Engineer | Hyderabad, //TS, India (Remote) | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 23 | Upload profile image (photo/image upload - the resume PDF does not belong here), City* (could not set), Description (optional free-text question with no grounded answer - left blank), From (brain: no resume fact or job fact grounds this question) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Sutherland/744000152885943) | after-Sutherland-744000152885943.png |
+| 2026-12-31 07:37:32 | KODO | web developer | Hyderabad, Telangana, India | [ERROR] ERROR | form filled but no submit button found | 9 | Upload profile image (photo/image upload - the resume PDF does not belong here), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Kodo/743999677117049) | filled-Kodo-743999677117049.png |
+| 2026-12-31 07:38:03 | Universe | Product Engineer (Backend first) | Remote | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: Які маєш фінансові очікування, на яку суму орієнтуєшся? ($ в gross, тобто до сплати податків) | 6 | Який формат роботи розглядаєш для себе? - Гібрид або full-office в Києві (brain: no resume fact or job fact grounds this question), Який формат роботи розглядаєш для себе? - Гібрид або full-office у Варшаві (brain: no resume fact or job fact grounds this question), Які маєш фінансові очікування, на яку суму орієнтуєшся? ($ в gross, тобто до сплати податків) (could not set), Якими досягненнями поза основною роботою ти пишаєшся? Це може бути спорт, навчання, хакатони, pet projects, підприємництво або інше. (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/universe/1315c0e8-bafe-4f4e-8eb6-8aeec21532c5/application) | missing-universe.png |
+| 2026-12-31 07:43:05 | SAP IT Business Systeme | Associate Platform Engineering | Bangalore, , India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 34 | Upload profile image (photo/image upload - the resume PDF does not belong here), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Description (optional free-text question with no grounded answer - left blank), question (brain: no question text to reason about) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000169358379) | after-SAPITBusinessSysteme-744000169358379.png |
+| 2026-12-31 13:37:07 | Sopra Steria | Full Stack Developer (Python, AWS & React) | Bengaluru, Karnataka, , India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 39 | Upload profile image (photo/image upload - the resume PDF does not belong here), City (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/SopraSteria1/744000167367239) | after-SopraSteria1-744000167367239.png |
+| 2026-12-31 13:39:01 | Avaloq | Software Engineer - ACP/Avaloq/PLSQL Developer | Pune, Maharashtra, India | [INCOMPLETE] FAILED_VALIDATION | step 3: required questions we have no resume fact or confirmed answer for: In Avaloq we are proud to have colleagues from over 70 different nationalities workin | 31 | Upload profile image (photo/image upload - the resume PDF does not belong here), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Avaloq1/744000168684439) | missing-Avaloq1.png |
+| 2026-12-31 13:39:10 | LILT | Fullstack Software Engineer | Indianapolis, IN | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (recaptcha challenge visible (400x580)) - a human must clear it | 11 | - | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/lilt-corporate/d552028e-a952-4293-a3fe-583a221863e9/application) | after-lilt-corporate-d552028e-a952-4293-a3fe-583a221863e9.png |
+| 2026-12-31 13:39:47 | Clickhouse | Full Stack Software Engineer, Support Operations | United States | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: List the tools that you have experience utilziing when shipping and owning production systems | 9 | If yes, give a brief explanation of what you built and shipped. What was your role in the technical work, and what was the outcome from the solution? (conditional follow-up field - not applicable to our answers), List the tools that you have experience utilziing when shipping and owning production systems - JavaScript (brain: no resume fact or job fact grounds this question), List the tools that you have experience utilziing when shipping and owning production systems - Node.js (brain: no resume fact or job fact grounds this question), List the tools that you have experience utilziing when shipping and owning production systems - React (brain: no resume fact or job fact grounds this question) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/clickhouse/40a07d4e-3b7e-49c0-afd4-2f4dff005d1a/application) | missing-clickhouse.png |
+| 2026-12-31 13:41:05 | fanvue.com | Software Engineer (Intern) | Hybrid (London) | [ERROR] ERROR | clicked submit but the page never confirmed - treating as NOT submitted | 6 | Were you referred by someone via a LinkedIn post or reshare? If yes, please share the full name and LinkedIn profile of the person who referred you. (conditional follow-up field - not applicable to our answers) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/fanvue.com/9ba53c5b-dcc7-4e6c-8ecc-0647a62761ce/application) | after-fanvue.com-9ba53c5b-dcc7-4e6c-8ecc-0647a62761ce.png |
+| 2026-12-31 13:43:37 | Tieto | Junior Software Engineer- 5G RAN- Tieto Tech Consulting ( m/f/d) | Bangalore, , India | [INCOMPLETE] FAILED_VALIDATION | step 2: required questions we have no resume fact or confirmed answer for: What specific technologies or tools are you proficient in?, Years of experience?, The | 11 | Upload profile image (photo/image upload - the resume PDF does not belong here), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), What specific technologies or tools are you proficient in? (could not set), Years of experience? (could not set) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Tieto2/744000166913671) | missing-Tieto2.png |
+| 2026-12-31 13:44:03 | Legora | AI Software Engineer | Stockholm HQ | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission ('required field') | 11 | Optional Note to Hiring Team (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/legora/f81a4b5e-7ef3-4946-a147-f6c0645e98ca/application) | after-legora-f81a4b5e-7ef3-4946-a147-f6c0645e98ca.png |
+| 2026-12-31 13:44:50 | SF Compute | Forward Deployed Engineer - Full Stack | San Francisco, CA | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission ('required field') | 10 | - | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/sfcompute/ec833e79-0593-4109-91f6-5ac29378d7fe/application) | after-sfcompute-ec833e79-0593-4109-91f6-5ac29378d7fe.png |
+| 2026-12-31 13:45:02 | Gray Swan AI | Software Engineer | Remote (U.S. Only) | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: Which of these technologies have you used in production? - Other NoSQL databases, Which of th | 11 | Which of these technologies have you used in production? - Other NoSQL databases (brain: no resume fact or job fact grounds this question), Which of these technologies have you used in production? - SQL databases (Postgres, MySQL, Oracle, etc) (brain: no resume fact or job fact grounds this question), Which of these technologies have you used in production? - Svelte or SvelteKit (brain: no resume fact or job fact grounds this question), Which of these technologies have you used in production? - React (brain: no resume fact or job fact grounds this question) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/Gray%20Swan%20AI/2edf0f4c-d356-41da-a7b8-9b54e95f140c/application) | missing-gray_20swan_20ai.png |
+| 2026-12-31 13:47:27 | Kindred | Full-Stack Engineer | Remote - US or Canada | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (recaptcha challenge visible (400x580)) - a human must clear it | 11 | What are the pronouns that you would like our team to use when addressing you? (EEO/demographic field - intentionally not answered), Twitter URL (brain: no resume fact or job fact grounds this question), GitHub URL (not present in resume (github) - skipped, never faked), What is your current age? (brain: no resume fact or job fact grounds this question) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/kindred/6070b239-54da-4e17-8f46-880a70629586/application) | after-kindred-6070b239-54da-4e17-8f46-880a70629586.png |
+| 2026-12-31 13:48:00 | Snowflake | Senio Software Engineer | US-CA-Menlo Park | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission ('required field') | 15 | Gender (EEO/demographic field - intentionally not answered), Race (EEO/demographic field - intentionally not answered), Veteran Status (EEO/demographic field - intentionally not answered) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/snowflake/0feab5e1-6c73-4fe6-818f-22abfc064c14/application) | after-snowflake-0feab5e1-6c73-4fe6-818f-22abfc064c14.png |
+| 2026-12-31 13:48:43 | Sutherland | Platform Engineer & Cloud Ops Engineer | Hyderabad, //TS, India (Remote) | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (This field is required.) | 24 | Upload profile image (photo/image upload - the resume PDF does not belong here), Description (optional free-text question with no grounded answer - left blank), From (brain: no resume fact or job fact grounds this question), To (brain: no resume fact or job fact grounds this question) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Sutherland/744000152885943) | after-Sutherland-744000152885943.png |
+| 2026-12-31 13:49:00 | Notion | Software Engineer, New Grad (Dec 2026) | San Francisco, California | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: What type of engineering role are you interested in? - Growth, What type of engineering role  | 29 | What type of engineering role are you interested in? - Growth (brain: no resume fact or job fact grounds this question), What type of engineering role are you interested in? - Infra (brain: no resume fact or job fact grounds this question), What type of engineering role are you interested in? - Security (brain: no resume fact or job fact grounds this question), What type of engineering role are you interested in? - Data (brain: no resume fact or job fact grounds this question) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/notion/e32799d2-8ef8-4803-8189-c72514afa816/application) | missing-notion.png |
+| 2026-12-31 13:49:03 | Legion Health | Product Engineer, Care Loop (backed by Y Combinator, $5M+ ARR, $23M+ raised) | San Francisco | [ERROR] ERROR | no form fields found on the apply page (form on main page) | 0 | - | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/legionhealth/ffdd2b52-eb21-489e-b124-3c0804231424/application) | noform-legionhealth.png |
+| 2026-12-31 13:49:41 | Pinecone | Full-Stack Software Engineer, Experience | New York City | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: Yes | 11 | Preferred Pronouns (could not set), Yes (brain: no resume fact or job fact grounds this question), Are you a veteran or active member of the United States Armed Forces? (EEO/demographic field - intentionally not answered), Do you have a disability or chronic condition (physical, visual, auditory, cognitive, mental, emotional, or other) that substantially limits one or more of your major life activities, including mobility, communication (seeing, hearing, speaking), and learning? (EEO/demographic field - intentionally not answered) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/pinecone/08760530-e6c3-4167-9272-923d85a2388d/application) | missing-pinecone.png |
+| 2026-12-31 13:49:59 | KODO | web developer | Hyderabad, Telangana, India | [ERROR] ERROR | form filled but no submit button found | 8 | Upload profile image (photo/image upload - the resume PDF does not belong here), City (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.smartrecruiters.com/Kodo/743999677117049) | filled-Kodo-743999677117049.png |
+| 2026-12-31 13:50:36 | Dust | Software Engineer | Paris | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission ('required field') | 10 | Share links that showcase your craft (GitHub, portfolio, writing samples, projects, etc.) (not present in resume (github) - skipped, never faked) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/dust/ec0ae613-e480-4d93-b89f-1d6a89db9766/application) | after-dust-ec0ae613-e480-4d93-b89f-1d6a89db9766.png |
+| 2026-12-31 13:51:26 | Hex | Software Engineer, Backend (Product) | Remote - US | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (recaptcha challenge visible (400x580)) - a human must clear it | 11 | Cover Letter (optional cover-letter upload - the resume belongs in the resume slot), Gender (EEO/demographic field - intentionally not answered), Race (EEO/demographic field - intentionally not answered), Veteran Status (EEO/demographic field - intentionally not answered) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/hex/9fdd996d-b844-4844-9958-eb2482de2c4c/application) | after-hex-9fdd996d-b844-4844-9958-eb2482de2c4c.png |
+| 2026-12-31 13:51:35 | Sierra AI | Software Engineer, Agent (Swedish speaking) | Stockholm | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission ('required field') | 14 | What's your favorite junk food? (brain: no resume fact or job fact grounds this question), Anything else? (Optional) (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/Sierra/64219d65-4f2e-495c-9109-71e6cdacb91a/application) | after-sierra-64219d65-4f2e-495c-9109-71e6cdacb91a.png |
+| 2026-12-31 13:53:22 | Air Space Intelligence | Frontend Engineer | Boston, US | [ERROR] ERROR | clicked submit but the page never confirmed - treating as NOT submitted | 15 | Twitter (brain: no resume fact or job fact grounds this question), GitHub (not present in resume (github) - skipped, never faked), What state do you live in? (brain: no resume fact or job fact grounds this question) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/airspace-intelligence.com/137579af-c726-4f28-9055-9d2f508e0bd2/application) | after-airspace-intelligence.com-137579af-c726-4f28-9055-9d2f508e0bd2.png |
+| 2026-12-31 13:53:28 | Ramp | Software Engineering Intern, Frontend | New York, NY (HQ) | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: Education History | 11 | Pronouns (EEO/demographic field - intentionally not answered), Education History (could not set), Education History (could not set), Education History (could not set) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/ramp/a13ae586-f4cb-4385-8822-c42b9b54ed74/application) | missing-ramp.png |
+| 2026-12-31 13:54:46 | Pragmatike | Ingénieur(e) Full-Stack \| Télétravail LATAM | Argentina | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission ('required field') | 11 | - | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/pragmatike/6f314df9-3c97-4461-8c94-b8d5cc6c8120/application) | after-Pragmatike-6f314df9-3c97-4461-8c94-b8d5cc6c8120.png |
+| 2026-12-31 13:54:51 | Kognitos | Software Engineer Intern (AI-Native) — Fall 2026 | San Jose - HQ | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: In the interview process, we will be asking candidates about their knowledge of Kognitos. Lin | 7 | In the interview process, we will be asking candidates about their knowledge of Kognitos. LinkedIn is a great way to stay up-to-date! Give us a follow for the most recent news. (could not set), Tell me what you know about Kognitos. A quick 3-4 sentences on your understanding of our product. (optional free-text question with no grounded answer - left blank) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/Kognitos/a3c5bd4c-f6fb-4eb0-b943-e0e1a1d878c5/application) | missing-kognitos.png |
+| 2026-12-31 13:56:08 | Lovable | Fullstack Engineer, Cloud & App Hosting | Stockholm | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission ('required field') | 14 | Have you built anything in Lovable you'd like to share? We'd love to see it! (optional free-text question with no grounded answer - left blank), What is your gender identity? (EEO/demographic field - intentionally not answered) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/lovable/4a2535cc-9b62-42d4-9401-941c465ee56b/application) | after-lovable-4a2535cc-9b62-42d4-9401-941c465ee56b.png |
+| 2026-12-31 13:57:06 | Finni Health | Full-Stack Software Developer 2 | US Remote | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission ('required field') | 12 | Gender (EEO/demographic field - intentionally not answered), Race (EEO/demographic field - intentionally not answered), Veteran Status (EEO/demographic field - intentionally not answered) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/finni-health/0718d2d7-b3f6-4057-a053-459962ddf523/application) | after-finni-health-0718d2d7-b3f6-4057-a053-459962ddf523.png |
+| 2026-12-31 13:57:31 | Saronic | Full Stack Engineer | Austin, TX | [CLOSED] CLOSED | posting closed ('page not found') | 0 | - | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/saronic/5c8201ff-6da7-47a1-a6d4-d698372ded00/application) | closed-saronic.png |
+| 2026-12-31 13:57:38 | Applied | Software Engineer- Maps Rendering | Sunnyvale | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: Education History | 13 | GitHub (not present in resume (github) - skipped, never faked), Education History (could not set), Education History (could not set), Education History (could not set) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/applied/88cd29c0-a142-4f7a-b9ea-be557bac9624/application) | missing-applied.png |
+| 2026-12-31 13:58:13 | Higgsfield | Frontend Engineer | Almaty, Kazakhstan | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission ('required field') | 7 | GitHub URL (not present in resume (github) - skipped, never faked) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/higgsfieldai/e7fc9d48-56ac-4715-ad2a-bbec11812394/application) | after-higgsfieldai-e7fc9d48-56ac-4715-ad2a-bbec11812394.png |
+| 2026-12-31 13:58:45 | Brain Co. | AI Product Engineer | New York City, NY | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission ('required field') | 18 | - | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/brainco/f7cdb12f-9224-4e02-bbbd-ca77e054e7d9/application) | after-brainco-f7cdb12f-9224-4e02-bbbd-ca77e054e7d9.png |
+| 2026-12-31 13:59:09 | Solace | Associate Software Engineer (College Grad 2027) | Redwood City, CA | [INCOMPLETE] FAILED_VALIDATION | required questions we have no resume fact or confirmed answer for: Education History | 10 | Education History (could not set), Education History (could not set), Education History (could not set), Education History (could not set) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/Solace/db008474-d93e-41a7-939e-8d5825eb0d0f/application) | missing-Solace.png |
+| 2026-12-31 13:59:22 | Fluidstack | Software & AI Engineer, Full Stack | Austin, TX | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission ('required field') | 28 | Gender (EEO/demographic field - intentionally not answered), Race (EEO/demographic field - intentionally not answered), Veteran Status (EEO/demographic field - intentionally not answered) | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/fluidstack/f5444f2e-60a0-48ed-a38b-6c500743a6ff/application) | after-fluidstack-f5444f2e-60a0-48ed-a38b-6c500743a6ff.png |
+| 2026-12-31 14:00:53 | Linear | Product Engineer | North America | [ERROR] ERROR | no form fields found on the apply page (form on main page) | 0 | - | divyakanungo008@gmail.com | +91 9109625701 | [open](https://jobs.ashbyhq.com/linear/0c7c2e26-0a98-42cf-a47c-9a3999fb513b/application) | noform-linear.png |
 
 ### Companies touched for this candidate
 
 | Company | Source | AI company | Attempts | Submitted | Result |
 | --- | --- | --- | --- | --- | --- |
 | Warner Music Group | lever | no | 41 | 0 | not yet |
+| Sutherland | smartrecruiters | no | 29 | 0 | not yet |
 | ShyftLabs | lever | no | 28 | 0 | not yet |
 | NETGEAR | ashby | no | 27 | 1 | DONE |
-| Sutherland | smartrecruiters | no | 27 | 0 | not yet |
 | NielsenIQ | smartrecruiters | no | 26 | 0 | not yet |
-| Informa Group Plc. | smartrecruiters | no | 24 | 0 | not yet |
-| SAP IT Business Systeme | smartrecruiters | no | 23 | 0 | not yet |
+| Informa Group Plc. | smartrecruiters | no | 26 | 0 | not yet |
+| SAP IT Business Systeme | smartrecruiters | no | 25 | 0 | not yet |
+| Avaloq | smartrecruiters | no | 23 | 0 | not yet |
 | Supabase | ashby | no | 21 | 1 | DONE |
 | LinkedIn | smartrecruiters | no | 21 | 0 | not yet |
-| Avaloq | smartrecruiters | no | 21 | 0 | not yet |
 | Bjak | ashby | no | 20 | 0 | not yet |
+| Medfar | smartrecruiters | no | 20 | 0 | not yet |
 | ElevenLabs | ashby | no | 19 | 1 | DONE |
 | Cursor (Anysphere) | ashby | no | 19 | 0 | not yet |
-| Medfar | smartrecruiters | no | 18 | 0 | not yet |
 | Coface | smartrecruiters | no | 18 | 0 | not yet |
 | Aumovio | smartrecruiters | no | 16 | 0 | not yet |
 | Kobie | lever | no | 15 | 0 | not yet |
+| Tieto | smartrecruiters | no | 15 | 0 | not yet |
 | ION Group | lever | no | 14 | 0 | not yet |
 | Perforce | lever | no | 13 | 0 | not yet |
-| Tieto | smartrecruiters | no | 13 | 0 | not yet |
 | Rox Data Corp | ashby | no | 12 | 1 | DONE |
 | Endava | smartrecruiters | no | 11 | 0 | not yet |
+| Sopra Steria | smartrecruiters | no | 11 | 0 | not yet |
 | Mercor | ashby | yes | 10 | 2 | DONE |
-| Sopra Steria | smartrecruiters | no | 10 | 0 | not yet |
+| Albert-Learning | smartrecruiters | no | 10 | 0 | not yet |
 | Alan | ashby | no | 9 | 1 | DONE |
 | Talkiatry | ashby | no | 9 | 0 | not yet |
 | Bitgo | greenhouse | no | 8 | 0 | not yet |
 | Cardboard | ashby | no | 8 | 0 | not yet |
 | Brainwonders | smartrecruiters | no | 8 | 0 | not yet |
-| Albert-Learning | smartrecruiters | no | 8 | 0 | not yet |
+| KODO | smartrecruiters | no | 8 | 0 | not yet |
 | Secfix | ashby | no | 7 | 0 | not yet |
 | SPAN | ashby | no | 7 | 1 | DONE |
 | Handshake | ashby | no | 7 | 1 | DONE |
 | Horizon3 AI | ashby | no | 7 | 1 | DONE |
 | Reteam | ashby | no | 7 | 1 | DONE |
 | webAI | ashby | no | 7 | 1 | DONE |
+| Universe | ashby | no | 7 | 0 | not yet |
 | Stripe | greenhouse | no | 6 | 0 | not yet |
 | Atlys | ashby | no | 6 | 0 | not yet |
 | Plotline | ashby | no | 6 | 0 | not yet |
@@ -4848,20 +5040,20 @@
 | Constructor | ashby | no | 6 | 2 | DONE |
 | Mudflap | ashby | no | 6 | 1 | DONE |
 | Vesta Innovations Inc. | ashby | no | 6 | 0 | not yet |
-| Universe | ashby | no | 6 | 0 | not yet |
 | fal | ashby | no | 6 | 2 | DONE |
 | Payabli | ashby | no | 6 | 1 | DONE |
 | Array Behavioral Care | ashby | no | 6 | 0 | not yet |
 | HackerRank | smartrecruiters | no | 6 | 0 | not yet |
 | Syngenta Group | smartrecruiters | no | 6 | 0 | not yet |
-| KODO | smartrecruiters | no | 6 | 0 | not yet |
 | Turing | greenhouse | no | 5 | 1 | DONE |
 | OpenAI | ashby | yes | 5 | 2 | DONE |
 | Rubrik | greenhouse | no | 5 | 0 | not yet |
 | Sophos | ashby | no | 5 | 1 | DONE |
+| Notion | ashby | no | 5 | 0 | not yet |
 | Glomopay | ashby | no | 5 | 2 | DONE |
 | Thumbtack | ashby | no | 5 | 2 | DONE |
 | Rain | ashby | no | 5 | 1 | DONE |
+| Snowflake | ashby | no | 5 | 0 | not yet |
 | LangChain | ashby | yes | 4 | 0 | not yet |
 | Writer | ashby | yes | 4 | 0 | not yet |
 | TrueFoundry | greenhouse | yes | 4 | 2 | DONE |
@@ -4871,7 +5063,7 @@
 | Unstructured | ashby | no | 4 | 1 | DONE |
 | IMC Trading | greenhouse | no | 4 | 0 | not yet |
 | Phantom | ashby | no | 4 | 1 | DONE |
-| Notion | ashby | no | 4 | 0 | not yet |
+| Ramp | ashby | no | 4 | 0 | not yet |
 | Provenir | ashby | no | 4 | 0 | not yet |
 | Plane Software, Inc. | ashby | no | 4 | 1 | DONE |
 | 3Y Health | ashby | no | 4 | 1 | DONE |
@@ -4893,7 +5085,6 @@
 | BIO | ashby | no | 4 | 0 | not yet |
 | PAR Technology | ashby | no | 4 | 0 | not yet |
 | Neural Concept | ashby | no | 4 | 1 | DONE |
-| Snowflake | ashby | no | 4 | 0 | not yet |
 | Fastjobs.io | smartrecruiters | no | 4 | 1 | DONE |
 | NECSWS | smartrecruiters | no | 4 | 0 | not yet |
 | H&M Group | smartrecruiters | no | 4 | 0 | not yet |
@@ -4903,7 +5094,6 @@
 | MongoDB | greenhouse | no | 3 | 0 | not yet |
 | GitLab | greenhouse | no | 3 | 0 | not yet |
 | Paxos | ashby | no | 3 | 1 | DONE |
-| Ramp | ashby | no | 3 | 0 | not yet |
 | Pear VC | ashby | no | 3 | 1 | DONE |
 | Certa | ashby | no | 3 | 1 | DONE |
 | Cin7 | lever | no | 3 | 0 | not yet |
@@ -4932,6 +5122,7 @@
 | Diagrid | ashby | no | 3 | 1 | DONE |
 | Hopper | ashby | no | 3 | 1 | DONE |
 | Augrade Inc | ashby | no | 3 | 1 | DONE |
+| Clipbook | ashby | no | 3 | 1 | DONE |
 | Clipboard | ashby | no | 3 | 1 | DONE |
 | Protege | ashby | no | 3 | 1 | DONE |
 | Vendavo | lever | no | 3 | 0 | not yet |
@@ -5050,7 +5241,6 @@
 | Alt Platform Inc | ashby | no | 2 | 0 | not yet |
 | Cognition | ashby | no | 2 | 1 | DONE |
 | 100ms | lever | no | 2 | 0 | not yet |
-| Clipbook | ashby | no | 2 | 0 | not yet |
 | Dozee | lever | no | 2 | 0 | not yet |
 | Aera Technology | lever | no | 2 | 0 | not yet |
 | FamPay | lever | no | 2 | 0 | not yet |
@@ -5060,6 +5250,7 @@
 | Chabez Tech | smartrecruiters | no | 2 | 0 | not yet |
 | Dr Reddy's Laboratories Limited | smartrecruiters | no | 2 | 0 | not yet |
 | Rodeo FX | smartrecruiters | no | 2 | 0 | not yet |
+| Clickhouse | ashby | no | 2 | 0 | not yet |
 | Baseten | ashby | yes | 1 | 1 | DONE |
 | Planetscale | greenhouse | no | 1 | 0 | not yet |
 | Adyen | greenhouse | no | 1 | 1 | DONE |
@@ -5200,9 +5391,45 @@
 | Alma | ashby | no | 1 | 0 | not yet |
 | Eneba | ashby | no | 1 | 1 | DONE |
 | Speechmatics | ashby | yes | 1 | 1 | DONE |
-| Clickhouse | ashby | no | 1 | 0 | not yet |
 | Inovalon | ashby | no | 1 | 0 | not yet |
 | ixigo | smartrecruiters | no | 1 | 1 | DONE |
+| LILT | ashby | no | 1 | 0 | not yet |
+| fanvue.com | ashby | no | 1 | 0 | not yet |
+| Counsel Health | ashby | no | 1 | 1 | DONE |
+| Ande | ashby | no | 1 | 1 | DONE |
+| Legora | ashby | no | 1 | 0 | not yet |
+| SF Compute | ashby | yes | 1 | 0 | not yet |
+| Gray Swan AI | ashby | no | 1 | 0 | not yet |
+| Kindred | ashby | no | 1 | 0 | not yet |
+| Legion Health | ashby | no | 1 | 0 | not yet |
+| Pinecone | ashby | yes | 1 | 0 | not yet |
+| Dust | ashby | yes | 1 | 0 | not yet |
+| Hex | ashby | no | 1 | 0 | not yet |
+| Sierra AI | ashby | yes | 1 | 0 | not yet |
+| Substack | ashby | no | 1 | 1 | DONE |
+| Faculty | ashby | no | 1 | 1 | DONE |
+| GovSignals | ashby | no | 1 | 1 | DONE |
+| Air Space Intelligence | ashby | no | 1 | 0 | not yet |
+| Maxima | ashby | no | 1 | 1 | DONE |
+| Wayve | ashby | no | 1 | 1 | DONE |
+| Pragmatike | ashby | no | 1 | 0 | not yet |
+| Kognitos | ashby | no | 1 | 0 | not yet |
+| Lovable | ashby | yes | 1 | 0 | not yet |
+| Finni Health | ashby | no | 1 | 0 | not yet |
+| Nous Research | ashby | yes | 1 | 1 | DONE |
+| Saronic | ashby | no | 1 | 0 | not yet |
+| Plaid | ashby | no | 1 | 0 | DONE |
+| Applied | ashby | no | 1 | 0 | not yet |
+| Higgsfield | ashby | no | 1 | 0 | not yet |
+| Brain Co. | ashby | no | 1 | 0 | not yet |
+| Solace | ashby | no | 1 | 0 | not yet |
+| Fluidstack | ashby | no | 1 | 0 | not yet |
+| Meter | ashby | no | 1 | 1 | DONE |
+| Restream | ashby | no | 1 | 1 | DONE |
+| Superhuman | ashby | no | 1 | 1 | DONE |
+| Sailor Health | ashby | no | 1 | 1 | DONE |
+| lightdash | ashby | no | 1 | 1 | DONE |
+| Linear | ashby | no | 1 | 0 | not yet |
 
 ---
 

@@ -1,20 +1,100 @@
 {
- "generated_at": "2026-12-31 07:17:10",
+ "generated_at": "2026-12-31 14:01:13",
  "candidates": {
   "harshank": {
-   "submitted": 219,
-   "submitted_companies": 200,
-   "failed": 1390,
+   "submitted": 227,
+   "submitted_companies": 208,
+   "failed": 1424,
    "reasons": {
-    "needs_answer": 688,
-    "form_rejected": 321,
-    "captcha": 192,
-    "error": 115,
+    "needs_answer": 701,
+    "form_rejected": 336,
+    "captcha": 195,
+    "error": 118,
     "unconfirmed": 49,
     "closed": 24,
     "other": 1
    },
    "successes": [
+    {
+     "company": "GovSignals",
+     "title": "Product Engineer",
+     "location": "Remote - U.S.",
+     "status": "SUBMITTED",
+     "applied_at": "2026-12-31 13:53:53",
+     "url": "https://jobs.ashbyhq.com/GovSignals/d2aca3ee-f722-4809-8b3b-441c64e1d5cc",
+     "source": "ashby",
+     "score": 71.0
+    },
+    {
+     "company": "Yotta",
+     "title": "GPU Cloud Platform Engineer",
+     "location": "United States",
+     "status": "SUBMITTED",
+     "applied_at": "2026-12-31 13:51:57",
+     "url": "https://jobs.ashbyhq.com/yotta/62d8f4db-a749-46f5-858a-a2e0ff168682",
+     "source": "ashby",
+     "score": 72.0
+    },
+    {
+     "company": "Hex",
+     "title": "Software Engineer, AI Agent",
+     "location": "San Francisco",
+     "status": "SUBMITTED",
+     "applied_at": "2026-12-31 13:47:29",
+     "url": "https://jobs.ashbyhq.com/hex/f5e3e677-5fdb-4012-badb-1b709ed37e11",
+     "source": "ashby",
+     "score": 74.0
+    },
+    {
+     "company": "Legora",
+     "title": "AI Software Engineer ",
+     "location": "Stockholm HQ",
+     "status": "SUBMITTED",
+     "applied_at": "2026-12-31 13:47:17",
+     "url": "https://jobs.ashbyhq.com/legora/f81a4b5e-7ef3-4946-a147-f6c0645e98ca",
+     "source": "ashby",
+     "score": 74.0
+    },
+    {
+     "company": "Clipbook",
+     "title": "Founding Full-Stack Software Engineer",
+     "location": "United States",
+     "status": "SUBMITTED",
+     "applied_at": "2026-12-31 13:45:22",
+     "url": "https://jobs.ashbyhq.com/Clipbook/e141ca3d-2502-478a-8f35-3a2e0a9b6a12",
+     "source": "ashby",
+     "score": 75.0
+    },
+    {
+     "company": "LILT",
+     "title": "Fullstack Software Engineer",
+     "location": "Indianapolis, IN",
+     "status": "SUBMITTED",
+     "applied_at": "2026-12-31 13:43:25",
+     "url": "https://jobs.ashbyhq.com/lilt-corporate/d552028e-a952-4293-a3fe-583a221863e9",
+     "source": "ashby",
+     "score": 75.0
+    },
+    {
+     "company": "Payscale",
+     "title": "Software Engineer II",
+     "location": "Remote-United States",
+     "status": "SUBMITTED",
+     "applied_at": "2026-12-31 13:42:47",
+     "url": "https://jobs.ashbyhq.com/Payscale/be974743-d293-4f64-a6fb-e5804c0201e0",
+     "source": "ashby",
+     "score": 76.0
+    },
+    {
+     "company": "Speechmatics",
+     "title": "Software Engineer ",
+     "location": "Belgrade",
+     "status": "SUBMITTED",
+     "applied_at": "2026-12-31 13:42:16",
+     "url": "https://jobs.ashbyhq.com/speechmatics/a5051da8-8367-4579-aa3f-4db8ee3dea87",
+     "source": "ashby",
+     "score": 77.0
+    },
     {
      "company": "ixigo",
      "title": "Growth Engineer (Full stack)",
@@ -2267,6 +2347,540 @@
     }
    ],
    "failures": [
+    {
+     "company": "Tieto",
+     "title": "Junior Software Engineer- 5G RAN- Tieto Tech Consulting ( m/f/d)",
+     "location": "Bangalore, , India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-31 13:59:08",
+     "url": "https://jobs.smartrecruiters.com/Tieto2/744000166913671",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "What specific technologies or tools are you proficient in? (bot could not click/type it)",
+      "Years of experience? (bot could not click/type it)",
+      "The following question helps us gain statistical insight of the diversity of our applicants. Your answer is fully anonymous and not visible to the hiring team. (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Polygon Labs",
+     "title": "AI Platform Engineer",
+     "location": "EMEA - Remote",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-31 13:58:08",
+     "url": "https://jobs.ashbyhq.com/polygon-labs/ec7277f7-4757-4863-967c-eecaee0d0740",
+     "source": "ashby",
+     "score": 70.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "salesjack",
+     "title": "Software Engineer",
+     "location": "Toronto",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-31 13:57:13",
+     "url": "https://jobs.ashbyhq.com/salesjack/703ef2d5-8594-447d-877b-eb8bd8c9447f",
+     "source": "ashby",
+     "score": 70.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Dispatch",
+     "title": "Fullstack Engineer",
+     "location": "New York",
+     "status": "CAPTCHA_BLOCKED",
+     "applied_at": "2026-12-31 13:56:09",
+     "url": "https://jobs.ashbyhq.com/Dispatch/d47d8655-49de-41cd-95ea-8a7b9381ba05",
+     "source": "ashby",
+     "score": 71.0,
+     "category": "captcha",
+     "why": "The site showed a captcha (robot check) that only a human can solve.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "NetBird",
+     "title": "Software Engineer (Frontend)",
+     "location": "Berlin",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-31 13:54:35",
+     "url": "https://jobs.ashbyhq.com/netbird/e21bee56-f91c-49c4-b2af-80a162491223",
+     "source": "ashby",
+     "score": 71.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Snowflake",
+     "title": "Senio Software Engineer",
+     "location": "US-CA-Menlo Park",
+     "status": "CAPTCHA_BLOCKED",
+     "applied_at": "2026-12-31 13:53:36",
+     "url": "https://jobs.ashbyhq.com/snowflake/0feab5e1-6c73-4fe6-818f-22abfc064c14",
+     "source": "ashby",
+     "score": 71.0,
+     "category": "captcha",
+     "why": "The site showed a captcha (robot check) that only a human can solve.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Kindred",
+     "title": "Full-Stack Engineer",
+     "location": "Remote - US or Canada",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-31 13:51:46",
+     "url": "https://jobs.ashbyhq.com/kindred/6070b239-54da-4e17-8f46-880a70629586",
+     "source": "ashby",
+     "score": 72.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Gray Swan AI",
+     "title": "Software Engineer ",
+     "location": "Remote (U.S. Only)",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-31 13:50:38",
+     "url": "https://jobs.ashbyhq.com/Gray%20Swan%20AI/2edf0f4c-d356-41da-a7b8-9b54e95f140c",
+     "source": "ashby",
+     "score": 72.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "Which of these technologies have you used in production? - Other NoSQL databases",
+      "Which of these technologies have you used in production? - SQL databases (Postgres, MySQL, Oracle, etc)",
+      "Which of these technologies have you used in production? - Svelte or SvelteKit",
+      "Which of these technologies have you used in production? - React",
+      "Which of these technologies have you used in production? - Vue",
+      "Which of these technologies have you used in production? - Other"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Pinecone",
+     "title": "Full-Stack Software Engineer, Experience",
+     "location": "New York City",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-31 13:50:26",
+     "url": "https://jobs.ashbyhq.com/pinecone/08760530-e6c3-4167-9272-923d85a2388d",
+     "source": "ashby",
+     "score": 73.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "Yes"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "SF Compute",
+     "title": "Forward Deployed Engineer - Full Stack",
+     "location": "San Francisco, CA",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-31 13:49:38",
+     "url": "https://jobs.ashbyhq.com/sfcompute/ec833e79-0593-4109-91f6-5ac29378d7fe",
+     "source": "ashby",
+     "score": 73.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Legion Health",
+     "title": "Product Engineer, Care Loop (backed by Y Combinator, $5M+ ARR, $23M+ raised)",
+     "location": "San Francisco",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-31 13:48:50",
+     "url": "https://jobs.ashbyhq.com/legionhealth/ffdd2b52-eb21-489e-b124-3c0804231424",
+     "source": "ashby",
+     "score": 74.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "🤖 Which AI assistants, agents, or AI-powered tools have you personally used to complete real work in the last 30 days? - ChatGPT Work",
+      "🤖 Which AI assistants, agents, or AI-powered tools have you personally used to complete real work in the last 30 days? - Claude",
+      "🤖 Which AI assistants, agents, or AI-powered tools have you personally used to complete real work in the last 30 days? - Claude Cowork",
+      "🤖 Which AI assistants, agents, or AI-powered tools have you personally used to complete real work in the last 30 days? - DeepSeek",
+      "🤖 Which AI assistants, agents, or AI-powered tools have you personally used to complete real work in the last 30 days? - Gemini"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Ande",
+     "title": "Software Engineer, AI (Early Career)",
+     "location": "New York City",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-31 13:46:35",
+     "url": "https://jobs.ashbyhq.com/ande/8ff8145e-8040-4a7a-a90c-cc1fdc36deb1",
+     "source": "ashby",
+     "score": 74.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Avaloq",
+     "title": "Software Engineer - ACP/Avaloq/PLSQL Developer",
+     "location": "Pune, Maharashtra, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-31 13:45:39",
+     "url": "https://jobs.smartrecruiters.com/Avaloq1/744000168684439",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "question",
+      "In Avaloq we are proud to have colleagues from over 70 different nationalities working with us as Avaloqers. We would love if you would let us know what nationality/nationalities you are by selecting from the list below: (bot could not click/type it)",
+      "Is your current Employer a Partner of Avaloq? Here is the list of our partners: https://www.avaloq.com/en/implementation#implementation-partners (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Counsel Health",
+     "title": "Software Engineer (Fullstack)",
+     "location": "New York Office (Flatiron)",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-31 13:44:46",
+     "url": "https://jobs.ashbyhq.com/counsel/03060ca5-2775-40ed-b673-3c083e74e005",
+     "source": "ashby",
+     "score": 75.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Clickhouse",
+     "title": "Full Stack Software Engineer, Support Operations",
+     "location": "United States",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-31 13:44:05",
+     "url": "https://jobs.ashbyhq.com/clickhouse/40a07d4e-3b7e-49c0-afd4-2f4dff005d1a",
+     "source": "ashby",
+     "score": 75.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "List the tools that you have experience utilziing when shipping and owning production systems - JavaScript",
+      "List the tools that you have experience utilziing when shipping and owning production systems - Node.js",
+      "List the tools that you have experience utilziing when shipping and owning production systems - React",
+      "List the tools that you have experience utilziing when shipping and owning production systems - Other"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Notion",
+     "title": "Software Engineer, Trust & Safety",
+     "location": "San Francisco, California",
+     "status": "ERROR",
+     "applied_at": "2026-12-31 13:43:28",
+     "url": "https://jobs.ashbyhq.com/notion/17338911-9313-4146-90f5-abd9fa5a17b0",
+     "source": "ashby",
+     "score": 75.0,
+     "category": "error",
+     "why": "The page crashed or timed out: no form fields found on the apply page (form on main page)",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Baseten",
+     "title": "Web Engineer",
+     "location": "San Francisco",
+     "status": "CAPTCHA_BLOCKED",
+     "applied_at": "2026-12-31 13:42:03",
+     "url": "https://jobs.ashbyhq.com/baseten/8a989ccd-57d6-4015-bf79-2b28444e1e85",
+     "source": "ashby",
+     "score": 77.0,
+     "category": "captcha",
+     "why": "The site showed a captcha (robot check) that only a human can solve.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Medfar",
+     "title": "Software Engineer",
+     "location": "Visakhapatnam, Andhra Pradesh, India (Remote)",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-31 13:41:05",
+     "url": "https://jobs.smartrecruiters.com/MEDFAR/744000157988585",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "Postal code / zip code* (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "SAP IT Business Systeme",
+     "title": "AI Platform Engineering Expert- 12+ years",
+     "location": "Bangalore, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-31 13:39:16",
+     "url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165226128",
+     "source": "smartrecruiters",
+     "score": 63.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Sopra Steria",
+     "title": "Full Stack Developer (Python, AWS & React)",
+     "location": "Bengaluru, Karnataka, , India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-31 13:37:01",
+     "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000167367239",
+     "source": "smartrecruiters",
+     "score": 60.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "CLANX",
+     "title": "Backend Engineer (NodeJS/TypeScript/Python) - Bengaluru",
+     "location": "Bengaluru, Karnātaka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-31 13:33:54",
+     "url": "https://jobs.clanx.ai/o/backend-engineer-nodejstypescriptpython-bengaluru",
+     "source": "recruitee",
+     "score": 75.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "How many years of experience do you have as a Backend Engineer? * (bot could not click/type it)",
+      "Are you willing to relocate to Bengaluru * (bot could not click/type it)",
+      "What is your notice period? (We are looking for candidates who can join within 30 days) * (bot could not click/type it)",
+      "Are you a citizen of India and currently based in India? * (bot could not click/type it)",
+      "What is your current annual CTC range? (INR) * (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Sutherland",
+     "title": "Platform Engineer & Cloud Ops Engineer",
+     "location": "Hyderabad, //TS, India (Remote)",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-31 07:41:19",
+     "url": "https://jobs.smartrecruiters.com/Sutherland/744000152885943",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "CRUX",
+     "title": "Full Stack Developer",
+     "location": "Chennai, Tamil Nadu, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-31 07:40:42",
+     "url": "https://jobs.smartrecruiters.com/CRUX1/744000163388419",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Informa Group Plc.",
+     "title": "Full Stack Engineer",
+     "location": "Bengaluru, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-31 07:37:43",
+     "url": "https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Tieto",
+     "title": "Junior Software Engineer- 5G RAN- Tieto Tech Consulting ( m/f/d)",
+     "location": "Bangalore, , India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-31 07:36:19",
+     "url": "https://jobs.smartrecruiters.com/Tieto2/744000166913671",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "What specific technologies or tools are you proficient in? (bot could not click/type it)",
+      "Years of experience? (bot could not click/type it)",
+      "The following question helps us gain statistical insight of the diversity of our applicants. Your answer is fully anonymous and not visible to the hiring team. (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Albert-Learning",
+     "title": "Web Developer",
+     "location": "Mumbai, MH, India",
+     "status": "ERROR",
+     "applied_at": "2026-12-31 07:32:01",
+     "url": "https://jobs.smartrecruiters.com/Albert-Learning/112642870",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "error",
+     "why": "The page crashed or timed out: form filled but no submit button found",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Avaloq",
+     "title": "Software Engineer - ACP/Avaloq/PLSQL Developer",
+     "location": "Pune, Maharashtra, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-31 07:31:41",
+     "url": "https://jobs.smartrecruiters.com/Avaloq1/744000168684439",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "question",
+      "In Avaloq we are proud to have colleagues from over 70 different nationalities working with us as Avaloqers. We would love if you would let us know what nationality/nationalities you are by selecting from the list below: (bot could not click/type it)",
+      "Is your current Employer a Partner of Avaloq? Here is the list of our partners: https://www.avaloq.com/en/implementation#implementation-partners (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "SignalFire",
+     "title": "Forward Deployed Engineer (FDE) - VC Backed Startups",
+     "location": "Remote - No Preference",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-31 07:31:40",
+     "url": "https://jobs.ashbyhq.com/SignalFire/ecfd70ab-44a8-4e78-a7ae-5a4efe187e4d",
+     "source": "ashby",
+     "score": 62.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "Which industries are you interested in? - Consumer",
+      "Which industries are you interested in? - Cyber",
+      "Which industries are you interested in? - Enterprise SaaS",
+      "Which industries are you interested in? - FinTech",
+      "Which industries are you interested in? - Health and PharmaTech"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Albert-Learning",
+     "title": "Full stack web developer",
+     "location": "Mumbai, MH, India (Remote)",
+     "status": "ERROR",
+     "applied_at": "2026-12-31 07:31:29",
+     "url": "https://jobs.smartrecruiters.com/Albert-Learning/743999822920145",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "error",
+     "why": "The page crashed or timed out: form filled but no submit button found",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Medfar",
+     "title": "Software Engineer",
+     "location": "Visakhapatnam, Andhra Pradesh, India (Remote)",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-31 07:31:12",
+     "url": "https://jobs.smartrecruiters.com/MEDFAR/744000157988585",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "Postal code / zip code* (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "CRUX",
+     "title": "Full Stack Developer",
+     "location": "Chennai, Tamil Nadu, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-31 07:27:02",
+     "url": "https://jobs.smartrecruiters.com/CRUX1/744000163388419",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "SAP IT Business Systeme",
+     "title": "AI Platform Engineering Expert- 12+ years",
+     "location": "Bangalore, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-31 07:25:05",
+     "url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165226128",
+     "source": "smartrecruiters",
+     "score": 63.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Informa Group Plc.",
+     "title": "Full Stack Engineer",
+     "location": "Bengaluru, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-31 07:24:02",
+     "url": "https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "CLANX",
+     "title": "Backend Engineer (NodeJS/TypeScript/Python) - Bengaluru",
+     "location": "Bengaluru, Karnātaka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-31 07:19:47",
+     "url": "https://jobs.clanx.ai/o/backend-engineer-nodejstypescriptpython-bengaluru",
+     "source": "recruitee",
+     "score": 75.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "What is your notice period? (We are looking for candidates who can join within 30 days) * (bot could not click/type it)",
+      "Is your notice period negotiable? * (bot could not click/type it)",
+      "Are you a citizen of India and currently based in India? * (bot could not click/type it)",
+      "What is your current annual CTC range? (INR) * (bot could not click/type it)",
+      "Do you have experience architecting a backend system end to end? * (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
     {
      "company": "Aumovio",
      "title": "R&D 1979: Vehicle Application Engineer",
@@ -7884,553 +8498,46 @@
      "why": "The page crashed or timed out: no form fields found on the apply page (form found in embedded frame: https://geo.captcha-delivery.com/captcha/?initialCid=AHrlqAAAAAMATwzVn",
      "blocking": [],
      "company_later_succeeded": true
-    },
-    {
-     "company": "Shipsy",
-     "title": "Software Engineer (Fullstack/NodeJs/ReactJs)",
-     "location": "Gurugram, HR, India",
-     "status": "ERROR",
-     "applied_at": "2026-11-30 14:25:18",
-     "url": "https://jobs.smartrecruiters.com/Shipsy/744000002694405",
-     "source": "smartrecruiters",
-     "score": 65.0,
-     "category": "error",
-     "why": "The page crashed or timed out: no form fields found on the apply page (form found in embedded frame: https://geo.captcha-delivery.com/captcha/?initialCid=AHrlqAAAAAMATwzVn",
-     "blocking": [],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "HackerRank",
-     "title": "Software Engineer",
-     "location": "Kurnool, AP, India (Remote)",
-     "status": "ERROR",
-     "applied_at": "2026-11-30 14:14:54",
-     "url": "https://jobs.smartrecruiters.com/HackerRank/743999791095679",
-     "source": "smartrecruiters",
-     "score": 55.0,
-     "category": "error",
-     "why": "The page crashed or timed out: form filled but no submit button found",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Applied",
-     "title": "Electrical Integration Engineer",
-     "location": "Bangalore",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-30 14:05:07",
-     "url": "https://jobs.ashbyhq.com/applied/2ffcb384-3729-450c-8363-25818c76f2c7",
-     "source": "ashby",
-     "score": 41.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Education History (bot could not click/type it)",
-      "Education History (bot could not click/type it)",
-      "Education History (bot could not click/type it)",
-      "Education History (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Sutherland",
-     "title": "Platform Engineer & Cloud Ops Engineer",
-     "location": "Hyderabad, //TS, India (Remote)",
-     "status": "ERROR",
-     "applied_at": "2026-11-30 14:04:28",
-     "url": "https://jobs.smartrecruiters.com/Sutherland/744000152885943",
-     "source": "smartrecruiters",
-     "score": 55.0,
-     "category": "error",
-     "why": "The page crashed or timed out: form filled but no submit button found",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Sutherland",
-     "title": "Software Full stack Developer",
-     "location": "Bengaluru, KA, India",
-     "status": "ERROR",
-     "applied_at": "2026-11-30 14:04:05",
-     "url": "https://jobs.smartrecruiters.com/Sutherland/744000161998729",
-     "source": "smartrecruiters",
-     "score": 55.0,
-     "category": "error",
-     "why": "The page crashed or timed out: form filled but no submit button found",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "HackerRank",
-     "title": "Software Engineer",
-     "location": "Kurnool, AP, India (Remote)",
-     "status": "ERROR",
-     "applied_at": "2026-11-30 14:03:43",
-     "url": "https://jobs.smartrecruiters.com/HackerRank/743999791095679",
-     "source": "smartrecruiters",
-     "score": 55.0,
-     "category": "error",
-     "why": "The page crashed or timed out: form filled but no submit button found",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Applied",
-     "title": "Electrical Integration Engineer",
-     "location": "Bangalore",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-30 14:03:18",
-     "url": "https://jobs.ashbyhq.com/applied/2ffcb384-3729-450c-8363-25818c76f2c7",
-     "source": "ashby",
-     "score": 41.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Education History (bot could not click/type it)",
-      "Education History (bot could not click/type it)",
-      "Education History (bot could not click/type it)",
-      "Education History (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Universe",
-     "title": "Data Platform Engineer ",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-30 13:53:15",
-     "url": "https://jobs.ashbyhq.com/universe/720f76e0-2cf0-4d58-833a-9e8a167ae5bf",
-     "source": "ashby",
-     "score": 52.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Які маєш фінансові очікування, на яку суму орієнтуєшся? ($ в gross, тобто до сплати податків) (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Crux",
-     "title": "AI Product Engineer",
-     "location": "Remote (US)",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-30 13:51:28",
-     "url": "https://jobs.ashbyhq.com/cruxclimate/de7fb381-026b-420a-8366-f04dffd64f61",
-     "source": "ashby",
-     "score": 70.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Please check any of the boxes that describe your skill set: - Experience building AI agents",
-      "Please check any of the boxes that describe your skill set: - Experience building engineering teams from 0 to 1",
-      "Please check any of the boxes that describe your skill set: - Familiarity with modern AI tooling & frameworks (LangChain, LlamaIndex, etc.)"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Talkiatry",
-     "title": "Software Engineer DOLCE",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-30 13:51:01",
-     "url": "https://jobs.ashbyhq.com/talkiatry/4343b2d6-b89f-4534-b208-515963523015",
-     "source": "ashby",
-     "score": 72.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Protegrity",
-     "title": "Software Engineer, Big Data (829)",
-     "location": "Navi Mumbai",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-30 13:50:27",
-     "url": "https://jobs.ashbyhq.com/protegrity/132ede34-6b5d-422d-a45b-df400294aacb",
-     "source": "ashby",
-     "score": 55.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "What color is the sky - Orange",
-      "What color is the sky - Blue",
-      "What color is the sky - White",
-      "What color is the sky - Green",
-      "What color is the sky - Other"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Secfix",
-     "title": "Backend Engineer – GTM Engineering (Fresh grad, India)",
-     "location": "Remote - India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-30 13:49:53",
-     "url": "https://jobs.ashbyhq.com/secfix/583140f4-b26c-47b4-a9be-c7a88dc3c0f5",
-     "source": "ashby",
-     "score": 69.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "What is your final bachelor CGPA? Please convert it to the 10-point scale (e.g. 9.2 / 10). If you haven't graduated yet, state your current CGPA. (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Quora",
-     "title": "Full Stack Software Engineer, New Grad - Quora (Remote)",
-     "location": "Remote - Multiple Locations",
-     "status": "ERROR",
-     "applied_at": "2026-11-30 13:42:43",
-     "url": "https://jobs.ashbyhq.com/quora/5494e6a1-a973-46af-b9f3-57208eb91b52",
-     "source": "ashby",
-     "score": 66.0,
-     "category": "unconfirmed",
-     "why": "Submit was clicked but the site never showed a confirmation (often an email security code / OTP step).",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "MultiplyMii",
-     "title": "Full Stack Developer",
-     "location": "Remote Philippines",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-30 13:41:06",
-     "url": "https://jobs.ashbyhq.com/multiplymii/c2034ab4-c455-4d22-bc49-a8cb403071e7",
-     "source": "ashby",
-     "score": 77.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Atlys",
-     "title": "Backend Engineer",
-     "location": "Delhi HQ",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-30 13:38:08",
-     "url": "https://jobs.ashbyhq.com/atlys/a2158e46-0991-4235-aeec-758b1832c5fb",
-     "source": "ashby",
-     "score": 59.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Universe",
-     "title": "Data Platform Engineer ",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-30 13:30:00",
-     "url": "https://jobs.ashbyhq.com/universe/720f76e0-2cf0-4d58-833a-9e8a167ae5bf",
-     "source": "ashby",
-     "score": 52.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Які маєш фінансові очікування, на яку суму орієнтуєшся? ($ в gross, тобто до сплати податків) (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Reteam",
-     "title": "Backend Engineer (Remote)",
-     "location": "EU - Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-30 13:29:30",
-     "url": "https://jobs.ashbyhq.com/reteam/714121ad-59e8-49b1-ad56-244a89de574c",
-     "source": "ashby",
-     "score": 52.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Cover Letter",
-      "Cover Letter"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Reteam",
-     "title": "Backend Engineer",
-     "location": "EU - Remote",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-30 13:29:03",
-     "url": "https://jobs.ashbyhq.com/reteam/8123c705-74fe-42e9-b190-23375928f64b",
-     "source": "ashby",
-     "score": 57.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Quora",
-     "title": "Full Stack Software Engineer, New Grad - Quora (Remote)",
-     "location": "Remote - Multiple Locations",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-30 13:26:34",
-     "url": "https://jobs.ashbyhq.com/quora/5494e6a1-a973-46af-b9f3-57208eb91b52",
-     "source": "ashby",
-     "score": 66.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Phantom",
-     "title": "AI Engineer",
-     "location": "Remote-US",
-     "status": "ERROR",
-     "applied_at": "2026-11-30 13:25:47",
-     "url": "https://jobs.ashbyhq.com/phantom/f4fcc35e-bdc0-498b-a5f0-ac553d146531",
-     "source": "ashby",
-     "score": 46.0,
-     "category": "error",
-     "why": "The page crashed or timed out: no form fields found on the apply page (form on main page)",
-     "blocking": [],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "Phantom",
-     "title": "Software Engineer, Backend (Trading)",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-30 13:25:44",
-     "url": "https://jobs.ashbyhq.com/phantom/d8ee7f59-0f80-437f-908e-bfe603cb078a",
-     "source": "ashby",
-     "score": 61.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "MultiplyMii",
-     "title": "Full Stack Developer",
-     "location": "Remote Philippines",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-30 13:25:08",
-     "url": "https://jobs.ashbyhq.com/multiplymii/c2034ab4-c455-4d22-bc49-a8cb403071e7",
-     "source": "ashby",
-     "score": 77.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "SignalFire",
-     "title": "Forward Deployed Engineer (FDE) - VC Backed Startups",
-     "location": "Remote - No Preference",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-30 13:24:23",
-     "url": "https://jobs.ashbyhq.com/SignalFire/ecfd70ab-44a8-4e78-a7ae-5a4efe187e4d",
-     "source": "ashby",
-     "score": 62.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Which industries are you interested in? - Consumer",
-      "Which industries are you interested in? - Cyber",
-      "Which industries are you interested in? - Enterprise SaaS",
-      "Which industries are you interested in? - FinTech",
-      "Which industries are you interested in? - Health and PharmaTech"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Talkiatry",
-     "title": "Software Engineer DOLCE",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-30 13:23:07",
-     "url": "https://jobs.ashbyhq.com/talkiatry/4343b2d6-b89f-4534-b208-515963523015",
-     "source": "ashby",
-     "score": 72.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Protegrity",
-     "title": "Software Engineer, Big Data (829)",
-     "location": "Navi Mumbai",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-30 13:21:56",
-     "url": "https://jobs.ashbyhq.com/protegrity/132ede34-6b5d-422d-a45b-df400294aacb",
-     "source": "ashby",
-     "score": 55.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "What color is the sky - Orange",
-      "What color is the sky - Blue",
-      "What color is the sky - White",
-      "What color is the sky - Green",
-      "What color is the sky - Other"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Neural Concept",
-     "title": "Platform Engineer - Security & Reliability",
-     "location": "Pune",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-30 13:12:06",
-     "url": "https://jobs.ashbyhq.com/neuralconcept/c93995c1-84a7-4a73-a12c-e167090c36b2",
-     "source": "ashby",
-     "score": 65.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "Bjak",
-     "title": "Android Software Engineer",
-     "location": "India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-30 13:10:20",
-     "url": "https://jobs.ashbyhq.com/bjakcareer/763c619d-c688-41e0-bf11-155220e86c03",
-     "source": "ashby",
-     "score": 65.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Have you shipped at least one production mobile app used by real users? (bot could not click/type it)",
-      "For iOS: Swift / iOS (bot could not click/type it)",
-      "Have you personally owned a mobile feature from development to production release? (bot could not click/type it)",
-      "Have you worked on improving mobile UX, app speed, crash rate, loading states, reliability or user journey after launch? (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Bjak",
-     "title": "Android Software Engineer - AI Finance Agent ",
-     "location": "India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-30 13:10:11",
-     "url": "https://jobs.ashbyhq.com/bjakcareer/8ae8267f-b14a-4762-af95-0a933eea9fcf",
-     "source": "ashby",
-     "score": 73.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Have you shipped at least one production mobile app used by real users? (bot could not click/type it)",
-      "For iOS: Swift / iOS (bot could not click/type it)",
-      "Have you personally owned a mobile feature from development to production release? (bot could not click/type it)",
-      "Have you worked on improving mobile UX, app speed, crash rate, loading states, reliability or user journey after launch? (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "NielsenIQ",
-     "title": "Software Engineer (python,Django,Pandas/ Polars)",
-     "location": "Chennai, TN, India",
-     "status": "ERROR",
-     "applied_at": "2026-11-30 10:42:24",
-     "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000157850657",
-     "source": "smartrecruiters",
-     "score": 55.0,
-     "category": "unconfirmed",
-     "why": "Submit was clicked but the site never showed a confirmation (often an email security code / OTP step).",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "NielsenIQ",
-     "title": "Software Engineer (Java, Springboot, RestAPI)",
-     "location": "Chennai, TN, India",
-     "status": "ERROR",
-     "applied_at": "2026-11-30 10:28:57",
-     "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000164228108",
-     "source": "smartrecruiters",
-     "score": 55.0,
-     "category": "unconfirmed",
-     "why": "Submit was clicked but the site never showed a confirmation (often an email security code / OTP step).",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Endava",
-     "title": "Full Stack Java Developer",
-     "location": "Pune, MH, India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-30 10:26:02",
-     "url": "https://jobs.smartrecruiters.com/Endava/744000162668429",
-     "source": "smartrecruiters",
-     "score": 55.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Do you currently have the legal right to work in the country where the job is based? (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Endava",
-     "title": "Full Stack Developer",
-     "location": "Bengaluru, Karnataka, India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-30 10:25:13",
-     "url": "https://jobs.smartrecruiters.com/Endava/744000163812389",
-     "source": "smartrecruiters",
-     "score": 55.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Do you currently have the legal right to work in the country where the job is based? (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "NielsenIQ",
-     "title": "Software Engineer (Java, Springboot, RestAPI)",
-     "location": "Chennai, TN, India",
-     "status": "ERROR",
-     "applied_at": "2026-12-01 04:23:49",
-     "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000164228108",
-     "source": "smartrecruiters",
-     "score": 55.0,
-     "category": "unconfirmed",
-     "why": "Submit was clicked but the site never showed a confirmation (often an email security code / OTP step).",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Reteam",
-     "title": "Backend Engineer (Remote)",
-     "location": "EU - Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-12-01 04:20:50",
-     "url": "https://jobs.ashbyhq.com/reteam/714121ad-59e8-49b1-ad56-244a89de574c",
-     "source": "ashby",
-     "score": 52.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Cover Letter",
-      "Cover Letter"
-     ],
-     "company_later_succeeded": false
     }
    ],
    "questions": [
     {
      "question": "question",
-     "count": 39,
+     "count": 41,
      "companies": [
-      "LinkedIn",
       "Avaloq",
+      "LinkedIn",
       "Syngenta Group",
       "Rodeo FX",
       "Dr Reddy's Laboratories Limited",
       "Endava"
+     ],
+     "learned": false,
+     "maybe_not_eligible": false
+    },
+    {
+     "question": "Which industries are you interested in? - Consumer",
+     "count": 25,
+     "companies": [
+      "SignalFire"
+     ],
+     "learned": false,
+     "maybe_not_eligible": false
+    },
+    {
+     "question": "Which industries are you interested in? - Cyber",
+     "count": 25,
+     "companies": [
+      "SignalFire"
+     ],
+     "learned": false,
+     "maybe_not_eligible": false
+    },
+    {
+     "question": "Which industries are you interested in? - Enterprise SaaS",
+     "count": 25,
+     "companies": [
+      "SignalFire"
      ],
      "learned": false,
      "maybe_not_eligible": false
@@ -8451,35 +8558,8 @@
      "maybe_not_eligible": false
     },
     {
-     "question": "Which industries are you interested in? - Consumer",
-     "count": 24,
-     "companies": [
-      "SignalFire"
-     ],
-     "learned": false,
-     "maybe_not_eligible": false
-    },
-    {
-     "question": "Which industries are you interested in? - Cyber",
-     "count": 24,
-     "companies": [
-      "SignalFire"
-     ],
-     "learned": false,
-     "maybe_not_eligible": false
-    },
-    {
-     "question": "Which industries are you interested in? - Enterprise SaaS",
-     "count": 24,
-     "companies": [
-      "SignalFire"
-     ],
-     "learned": false,
-     "maybe_not_eligible": false
-    },
-    {
      "question": "Which industries are you interested in? - FinTech",
-     "count": 22,
+     "count": 23,
      "companies": [
       "SignalFire"
      ],
@@ -8488,7 +8568,7 @@
     },
     {
      "question": "Which industries are you interested in? - Health and PharmaTech",
-     "count": 22,
+     "count": 23,
      "companies": [
       "SignalFire"
      ],
@@ -8497,8 +8577,9 @@
     },
     {
      "question": "Yes",
-     "count": 22,
+     "count": 23,
      "companies": [
+      "Pinecone",
       "Cin7",
       "Entrata",
       "ValGenesis",
@@ -9802,20 +9883,28 @@
      "count": 50
     },
     {
-     "question": "What is your current annual CTC range? (INR) *",
-     "count": 18
+     "question": "Postal code / zip code*",
+     "count": 20
     },
     {
-     "question": "Postal code / zip code*",
-     "count": 18
+     "question": "What is your current annual CTC range? (INR) *",
+     "count": 20
     },
     {
      "question": "In Avaloq we are proud to have colleagues from over 70 different nationalities working with us as Avaloqers. We would love if you would let us know what nationality/nationalities you are by selecting from the list below:",
-     "count": 17
+     "count": 19
+    },
+    {
+     "question": "What is your notice period? (We are looking for candidates who can join within 30 days) *",
+     "count": 18
     },
     {
      "question": "What are your fixed salary expectations?",
      "count": 17
+    },
+    {
+     "question": "Are you a citizen of India and currently based in India? *",
+     "count": 16
     },
     {
      "question": "Do you currently or have you previously worked at LinkedIn or Microsoft in any capacity? (Select all that apply)",
@@ -9826,32 +9915,24 @@
      "count": 16
     },
     {
-     "question": "What is your notice period? (We are looking for candidates who can join within 30 days) *",
-     "count": 16
-    },
-    {
      "question": "Education History",
      "count": 16
     },
     {
-     "question": "Are you a citizen of India and currently based in India? *",
-     "count": 14
+     "question": "What specific technologies or tools are you proficient in?",
+     "count": 15
+    },
+    {
+     "question": "Years of experience?",
+     "count": 15
+    },
+    {
+     "question": "The following question helps us gain statistical insight of the diversity of our applicants. Your answer is fully anonymous and not visible to the hiring team.",
+     "count": 15
     },
     {
      "question": "Please respond truthfully. How much hands-on experience do you have with MCP servers (such as GitHub MCP Server) and agent-based workflow automation? ✱",
      "count": 14
-    },
-    {
-     "question": "What specific technologies or tools are you proficient in?",
-     "count": 13
-    },
-    {
-     "question": "Years of experience?",
-     "count": 13
-    },
-    {
-     "question": "The following question helps us gain statistical insight of the diversity of our applicants. Your answer is fully anonymous and not visible to the hiring team.",
-     "count": 13
     },
     {
      "question": "Have you shipped at least one production mobile app used by real users?",
@@ -9860,6 +9941,10 @@
     {
      "question": "What is your final bachelor CGPA? Please convert it to the 10-point scale (e.g. 9.2 / 10). If you haven't graduated yet, state your current CGPA.",
      "count": 11
+    },
+    {
+     "question": "Is your notice period negotiable? *",
+     "count": 10
     },
     {
      "question": "Do you currently have the legal right to work in the country where the job is based?",
@@ -9878,20 +9963,24 @@
      "count": 10
     },
     {
-     "question": "Is your notice period negotiable? *",
-     "count": 9
+     "question": "Is your current Employer a Partner of Avaloq? Here is the list of our partners: https://www.avaloq.com/en/implementation#implementation-partners",
+     "count": 8
     },
     {
      "question": "Location (City)*",
      "count": 8
     },
     {
-     "question": "Is your current Employer a Partner of Avaloq? Here is the list of our partners: https://www.avaloq.com/en/implementation#implementation-partners",
+     "question": "What is your desired compensation?",
      "count": 6
     },
     {
-     "question": "What is your desired compensation?",
-     "count": 6
+     "question": "How many years of experience do you have as a Backend Engineer? *",
+     "count": 5
+    },
+    {
+     "question": "Do you have experience architecting a backend system end to end? *",
+     "count": 5
     },
     {
      "question": "Do you have experience working at a product-based company? *",
@@ -9900,14 +9989,6 @@
     {
      "question": "City*",
      "count": 5
-    },
-    {
-     "question": "How many years of experience do you have as a Backend Engineer? *",
-     "count": 4
-    },
-    {
-     "question": "Do you have experience architecting a backend system end to end? *",
-     "count": 4
     },
     {
      "question": "Are you willing to relocate to Mumbai and work from office? *",
@@ -9954,25 +10035,175 @@
      "count": 4
     },
     {
-     "question": "I acknowledge that I have read Rubrik’s Candidate Privacy Notice and understand that the information I submit as part of this application will be used in accordance with this policy.*",
+     "question": "Are you willing to relocate to Bengaluru *",
      "count": 3
     }
    ]
   },
   "divya": {
-   "submitted": 204,
-   "submitted_companies": 191,
-   "failed": 1152,
+   "submitted": 218,
+   "submitted_companies": 205,
+   "failed": 1197,
    "reasons": {
-    "needs_answer": 535,
-    "form_rejected": 260,
-    "captcha": 208,
-    "error": 81,
-    "unconfirmed": 44,
-    "closed": 22,
+    "needs_answer": 548,
+    "form_rejected": 280,
+    "captcha": 211,
+    "error": 87,
+    "unconfirmed": 46,
+    "closed": 23,
     "other": 2
    },
    "successes": [
+    {
+     "company": "lightdash",
+     "title": "Full Stack Engineer (Product Engineering)",
+     "location": "London",
+     "status": "SUBMITTED",
+     "applied_at": "2026-12-31 14:00:50",
+     "url": "https://jobs.ashbyhq.com/Lightdash/9efa292a-cc34-4388-90a2-2bed5126ace4",
+     "source": "ashby",
+     "score": 70.0
+    },
+    {
+     "company": "Sailor Health",
+     "title": "Software Engineer (NYC)",
+     "location": "New York City (Soho)",
+     "status": "SUBMITTED",
+     "applied_at": "2026-12-31 14:00:18",
+     "url": "https://jobs.ashbyhq.com/sailorhealth/71a50c43-c986-4e66-9a38-c4072750abe8",
+     "source": "ashby",
+     "score": 61.0
+    },
+    {
+     "company": "Superhuman",
+     "title": "Product Engineer, Fullstack",
+     "location": "Hub - Toronto",
+     "status": "SUBMITTED",
+     "applied_at": "2026-12-31 14:00:16",
+     "url": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/2d8ec59e-d1aa-4841-8eb4-98a5a9dab1af",
+     "source": "ashby",
+     "score": 70.0
+    },
+    {
+     "company": "Restream",
+     "title": "Software Engineer - Frontend - Studio Team",
+     "location": "Tallinn",
+     "status": "SUBMITTED",
+     "applied_at": "2026-12-31 13:59:59",
+     "url": "https://jobs.ashbyhq.com/restream/39b6f092-1d83-4db3-bd95-c1618078f934",
+     "source": "ashby",
+     "score": 71.0
+    },
+    {
+     "company": "Meter",
+     "title": "Software Engineer, Models",
+     "location": "San Francisco",
+     "status": "SUBMITTED",
+     "applied_at": "2026-12-31 13:59:45",
+     "url": "https://jobs.ashbyhq.com/meter/3023c80f-a600-408c-8a1b-a72fee912724",
+     "source": "ashby",
+     "score": 64.0
+    },
+    {
+     "company": "Plaid",
+     "title": "Software Engineer, Full Stack ",
+     "location": "Seattle Office",
+     "status": "ALREADY_APPLIED",
+     "applied_at": "2026-12-31 13:57:35",
+     "url": "https://jobs.ashbyhq.com/plaid/8de90516-8070-42c5-8b04-267bf6785bea",
+     "source": "ashby",
+     "score": 71.0
+    },
+    {
+     "company": "Nous Research",
+     "title": "Product Engineer (all levels)",
+     "location": "Nous HQ",
+     "status": "SUBMITTED",
+     "applied_at": "2026-12-31 13:57:29",
+     "url": "https://jobs.ashbyhq.com/nous/c4e7fba2-b3bf-460f-8389-cddb7e8182f9",
+     "source": "ashby",
+     "score": 72.0
+    },
+    {
+     "company": "Wayve",
+     "title": "Full Stack Software Engineer, Evaluation Tools ",
+     "location": "Sunnyvale, California USA",
+     "status": "SUBMITTED",
+     "applied_at": "2026-12-31 13:54:27",
+     "url": "https://jobs.ashbyhq.com/wayve/6e64fd52-6f14-4d73-8d8a-0a31d7ad1f31",
+     "source": "ashby",
+     "score": 65.0
+    },
+    {
+     "company": "Maxima",
+     "title": "Software Engineer - Toronto",
+     "location": "Toronto",
+     "status": "SUBMITTED",
+     "applied_at": "2026-12-31 13:53:44",
+     "url": "https://jobs.ashbyhq.com/Maxima/c513fc8d-9f63-4e5d-a011-45238bf7d903",
+     "source": "ashby",
+     "score": 66.0
+    },
+    {
+     "company": "GovSignals",
+     "title": "Product Engineer",
+     "location": "Remote - U.S.",
+     "status": "SUBMITTED",
+     "applied_at": "2026-12-31 13:52:01",
+     "url": "https://jobs.ashbyhq.com/GovSignals/d2aca3ee-f722-4809-8b3b-441c64e1d5cc",
+     "source": "ashby",
+     "score": 66.0
+    },
+    {
+     "company": "Faculty",
+     "title": "Frontend Engineer",
+     "location": "London",
+     "status": "SUBMITTED",
+     "applied_at": "2026-12-31 13:51:49",
+     "url": "https://jobs.ashbyhq.com/faculty/22fcbe11-0e26-420e-a8c6-9b35b2e867b0",
+     "source": "ashby",
+     "score": 75.0
+    },
+    {
+     "company": "Substack",
+     "title": "Full Stack Software Engineer - Video ",
+     "location": "San Francisco (HQ)",
+     "status": "SUBMITTED",
+     "applied_at": "2026-12-31 13:51:43",
+     "url": "https://jobs.ashbyhq.com/substack/c9b64abb-ff7d-441b-834d-8d17285bce32",
+     "source": "ashby",
+     "score": 66.0
+    },
+    {
+     "company": "Ande",
+     "title": "Software Engineer, AI (Early Career)",
+     "location": "New York City",
+     "status": "SUBMITTED",
+     "applied_at": "2026-12-31 13:42:57",
+     "url": "https://jobs.ashbyhq.com/ande/8ff8145e-8040-4a7a-a90c-cc1fdc36deb1",
+     "source": "ashby",
+     "score": 74.0
+    },
+    {
+     "company": "Clipbook",
+     "title": "Founding Full-Stack Software Engineer",
+     "location": "United States",
+     "status": "SUBMITTED",
+     "applied_at": "2026-12-31 13:42:02",
+     "url": "https://jobs.ashbyhq.com/Clipbook/e141ca3d-2502-478a-8f35-3a2e0a9b6a12",
+     "source": "ashby",
+     "score": 75.0
+    },
+    {
+     "company": "Counsel Health",
+     "title": "Software Engineer (Fullstack)",
+     "location": "New York Office (Flatiron)",
+     "status": "SUBMITTED",
+     "applied_at": "2026-12-31 13:41:28",
+     "url": "https://jobs.ashbyhq.com/counsel/03060ca5-2775-40ed-b673-3c083e74e005",
+     "source": "ashby",
+     "score": 75.0
+    },
     {
      "company": "ixigo",
      "title": "Growth Engineer (Full stack)",
@@ -12065,6 +12296,692 @@
     }
    ],
    "failures": [
+    {
+     "company": "Linear",
+     "title": "Product Engineer",
+     "location": "North America",
+     "status": "ERROR",
+     "applied_at": "2026-12-31 14:00:53",
+     "url": "https://jobs.ashbyhq.com/linear/0c7c2e26-0a98-42cf-a47c-9a3999fb513b",
+     "source": "ashby",
+     "score": 70.0,
+     "category": "error",
+     "why": "The page crashed or timed out: no form fields found on the apply page (form on main page)",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Fluidstack",
+     "title": "Software & AI Engineer, Full Stack",
+     "location": "Austin, TX",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-31 13:59:22",
+     "url": "https://jobs.ashbyhq.com/fluidstack/f5444f2e-60a0-48ed-a38b-6c500743a6ff",
+     "source": "ashby",
+     "score": 64.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Solace",
+     "title": "Associate Software Engineer (College Grad 2027)",
+     "location": "Redwood City, CA",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-31 13:59:09",
+     "url": "https://jobs.ashbyhq.com/Solace/db008474-d93e-41a7-939e-8d5825eb0d0f",
+     "source": "ashby",
+     "score": 71.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "Education History (bot could not click/type it)",
+      "Education History (bot could not click/type it)",
+      "Education History (bot could not click/type it)",
+      "Education History (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Brain Co.",
+     "title": "AI Product Engineer",
+     "location": "New York City, NY",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-31 13:58:45",
+     "url": "https://jobs.ashbyhq.com/brainco/f7cdb12f-9224-4e02-bbbd-ca77e054e7d9",
+     "source": "ashby",
+     "score": 64.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Higgsfield",
+     "title": "Frontend Engineer",
+     "location": "Almaty, Kazakhstan",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-31 13:58:13",
+     "url": "https://jobs.ashbyhq.com/higgsfieldai/e7fc9d48-56ac-4715-ad2a-bbec11812394",
+     "source": "ashby",
+     "score": 65.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Applied",
+     "title": "Software Engineer- Maps Rendering",
+     "location": "Sunnyvale",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-31 13:57:38",
+     "url": "https://jobs.ashbyhq.com/applied/88cd29c0-a142-4f7a-b9ea-be557bac9624",
+     "source": "ashby",
+     "score": 65.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "Education History (bot could not click/type it)",
+      "Education History (bot could not click/type it)",
+      "Education History (bot could not click/type it)",
+      "Education History (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Saronic",
+     "title": "Full Stack Engineer",
+     "location": "Austin, TX",
+     "status": "CLOSED",
+     "applied_at": "2026-12-31 13:57:31",
+     "url": "https://jobs.ashbyhq.com/saronic/5c8201ff-6da7-47a1-a6d4-d698372ded00",
+     "source": "ashby",
+     "score": 71.0,
+     "category": "closed",
+     "why": "The job was already closed when the bot opened it.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Finni Health",
+     "title": "Full-Stack Software Developer 2",
+     "location": "US Remote",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-31 13:57:06",
+     "url": "https://jobs.ashbyhq.com/finni-health/0718d2d7-b3f6-4057-a053-459962ddf523",
+     "source": "ashby",
+     "score": 72.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Lovable",
+     "title": "Fullstack Engineer, Cloud & App Hosting",
+     "location": "Stockholm",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-31 13:56:08",
+     "url": "https://jobs.ashbyhq.com/lovable/4a2535cc-9b62-42d4-9401-941c465ee56b",
+     "source": "ashby",
+     "score": 73.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Kognitos",
+     "title": "Software Engineer Intern (AI-Native) — Fall 2026",
+     "location": "San Jose - HQ",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-31 13:54:51",
+     "url": "https://jobs.ashbyhq.com/Kognitos/a3c5bd4c-f6fb-4eb0-b943-e0e1a1d878c5",
+     "source": "ashby",
+     "score": 74.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "In the interview process, we will be asking candidates about their knowledge of Kognitos. LinkedIn is a great way to stay up-to-date! Give us a follow for the most recent news. (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Pragmatike",
+     "title": "Ingénieur(e) Full-Stack | Télétravail LATAM",
+     "location": "Argentina",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-31 13:54:46",
+     "url": "https://jobs.ashbyhq.com/pragmatike/6f314df9-3c97-4461-8c94-b8d5cc6c8120",
+     "source": "ashby",
+     "score": 75.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Ramp",
+     "title": "Software Engineering Intern, Frontend",
+     "location": "New York, NY (HQ)",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-31 13:53:28",
+     "url": "https://jobs.ashbyhq.com/ramp/a13ae586-f4cb-4385-8822-c42b9b54ed74",
+     "source": "ashby",
+     "score": 66.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "Education History (bot could not click/type it)",
+      "Education History (bot could not click/type it)",
+      "Education History (bot could not click/type it)",
+      "Education History (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Air Space Intelligence",
+     "title": "Frontend Engineer",
+     "location": "Boston, US",
+     "status": "ERROR",
+     "applied_at": "2026-12-31 13:53:22",
+     "url": "https://jobs.ashbyhq.com/airspace-intelligence.com/137579af-c726-4f28-9055-9d2f508e0bd2",
+     "source": "ashby",
+     "score": 75.0,
+     "category": "unconfirmed",
+     "why": "Submit was clicked but the site never showed a confirmation (often an email security code / OTP step).",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Sierra AI",
+     "title": "Software Engineer, Agent (Swedish speaking)",
+     "location": "Stockholm",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-31 13:51:35",
+     "url": "https://jobs.ashbyhq.com/Sierra/64219d65-4f2e-495c-9109-71e6cdacb91a",
+     "source": "ashby",
+     "score": 76.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Hex",
+     "title": "Software Engineer, Backend (Product)",
+     "location": "Remote - US",
+     "status": "CAPTCHA_BLOCKED",
+     "applied_at": "2026-12-31 13:51:26",
+     "url": "https://jobs.ashbyhq.com/hex/9fdd996d-b844-4844-9958-eb2482de2c4c",
+     "source": "ashby",
+     "score": 67.0,
+     "category": "captcha",
+     "why": "The site showed a captcha (robot check) that only a human can solve.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Dust",
+     "title": "Software Engineer",
+     "location": "Paris",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-31 13:50:36",
+     "url": "https://jobs.ashbyhq.com/dust/ec0ae613-e480-4d93-b89f-1d6a89db9766",
+     "source": "ashby",
+     "score": 77.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "KODO",
+     "title": "web developer",
+     "location": "Hyderabad, Telangana, India",
+     "status": "ERROR",
+     "applied_at": "2026-12-31 13:49:59",
+     "url": "https://jobs.smartrecruiters.com/Kodo/743999677117049",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "error",
+     "why": "The page crashed or timed out: form filled but no submit button found",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Pinecone",
+     "title": "Full-Stack Software Engineer, Experience",
+     "location": "New York City",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-31 13:49:41",
+     "url": "https://jobs.ashbyhq.com/pinecone/08760530-e6c3-4167-9272-923d85a2388d",
+     "source": "ashby",
+     "score": 68.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "Yes"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Legion Health",
+     "title": "Product Engineer, Care Loop (backed by Y Combinator, $5M+ ARR, $23M+ raised)",
+     "location": "San Francisco",
+     "status": "ERROR",
+     "applied_at": "2026-12-31 13:49:03",
+     "url": "https://jobs.ashbyhq.com/legionhealth/ffdd2b52-eb21-489e-b124-3c0804231424",
+     "source": "ashby",
+     "score": 69.0,
+     "category": "error",
+     "why": "The page crashed or timed out: no form fields found on the apply page (form on main page)",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Notion",
+     "title": "Software Engineer, New Grad (Dec 2026)",
+     "location": "San Francisco, California",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-31 13:49:00",
+     "url": "https://jobs.ashbyhq.com/notion/e32799d2-8ef8-4803-8189-c72514afa816",
+     "source": "ashby",
+     "score": 71.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "What type of engineering role are you interested in? - Growth",
+      "What type of engineering role are you interested in? - Infra",
+      "What type of engineering role are you interested in? - Security",
+      "What type of engineering role are you interested in? - Data",
+      "What type of engineering role are you interested in? - AI"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Sutherland",
+     "title": "Platform Engineer & Cloud Ops Engineer",
+     "location": "Hyderabad, //TS, India (Remote)",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-31 13:48:43",
+     "url": "https://jobs.smartrecruiters.com/Sutherland/744000152885943",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Snowflake",
+     "title": "Senio Software Engineer",
+     "location": "US-CA-Menlo Park",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-31 13:48:00",
+     "url": "https://jobs.ashbyhq.com/snowflake/0feab5e1-6c73-4fe6-818f-22abfc064c14",
+     "source": "ashby",
+     "score": 71.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Kindred",
+     "title": "Full-Stack Engineer",
+     "location": "Remote - US or Canada",
+     "status": "CAPTCHA_BLOCKED",
+     "applied_at": "2026-12-31 13:47:27",
+     "url": "https://jobs.ashbyhq.com/kindred/6070b239-54da-4e17-8f46-880a70629586",
+     "source": "ashby",
+     "score": 72.0,
+     "category": "captcha",
+     "why": "The site showed a captcha (robot check) that only a human can solve.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Gray Swan AI",
+     "title": "Software Engineer ",
+     "location": "Remote (U.S. Only)",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-31 13:45:02",
+     "url": "https://jobs.ashbyhq.com/Gray%20Swan%20AI/2edf0f4c-d356-41da-a7b8-9b54e95f140c",
+     "source": "ashby",
+     "score": 72.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "Which of these technologies have you used in production? - Other NoSQL databases",
+      "Which of these technologies have you used in production? - SQL databases (Postgres, MySQL, Oracle, etc)",
+      "Which of these technologies have you used in production? - Svelte or SvelteKit",
+      "Which of these technologies have you used in production? - React",
+      "Which of these technologies have you used in production? - Vue",
+      "Which of these technologies have you used in production? - Other"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "SF Compute",
+     "title": "Forward Deployed Engineer - Full Stack",
+     "location": "San Francisco, CA",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-31 13:44:50",
+     "url": "https://jobs.ashbyhq.com/sfcompute/ec833e79-0593-4109-91f6-5ac29378d7fe",
+     "source": "ashby",
+     "score": 73.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Legora",
+     "title": "AI Software Engineer ",
+     "location": "Stockholm HQ",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-31 13:44:03",
+     "url": "https://jobs.ashbyhq.com/legora/f81a4b5e-7ef3-4946-a147-f6c0645e98ca",
+     "source": "ashby",
+     "score": 74.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Tieto",
+     "title": "Junior Software Engineer- 5G RAN- Tieto Tech Consulting ( m/f/d)",
+     "location": "Bangalore, , India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-31 13:43:37",
+     "url": "https://jobs.smartrecruiters.com/Tieto2/744000166913671",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "What specific technologies or tools are you proficient in? (bot could not click/type it)",
+      "Years of experience? (bot could not click/type it)",
+      "The following question helps us gain statistical insight of the diversity of our applicants. Your answer is fully anonymous and not visible to the hiring team. (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "fanvue.com",
+     "title": "Software Engineer (Intern)",
+     "location": "Hybrid (London)",
+     "status": "ERROR",
+     "applied_at": "2026-12-31 13:41:05",
+     "url": "https://jobs.ashbyhq.com/fanvue.com/9ba53c5b-dcc7-4e6c-8ecc-0647a62761ce",
+     "source": "ashby",
+     "score": 75.0,
+     "category": "unconfirmed",
+     "why": "Submit was clicked but the site never showed a confirmation (often an email security code / OTP step).",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Clickhouse",
+     "title": "Full Stack Software Engineer, Support Operations",
+     "location": "United States",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-31 13:39:47",
+     "url": "https://jobs.ashbyhq.com/clickhouse/40a07d4e-3b7e-49c0-afd4-2f4dff005d1a",
+     "source": "ashby",
+     "score": 75.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "List the tools that you have experience utilziing when shipping and owning production systems - JavaScript",
+      "List the tools that you have experience utilziing when shipping and owning production systems - Node.js",
+      "List the tools that you have experience utilziing when shipping and owning production systems - React",
+      "List the tools that you have experience utilziing when shipping and owning production systems - Other"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "LILT",
+     "title": "Fullstack Software Engineer",
+     "location": "Indianapolis, IN",
+     "status": "CAPTCHA_BLOCKED",
+     "applied_at": "2026-12-31 13:39:10",
+     "url": "https://jobs.ashbyhq.com/lilt-corporate/d552028e-a952-4293-a3fe-583a221863e9",
+     "source": "ashby",
+     "score": 75.0,
+     "category": "captcha",
+     "why": "The site showed a captcha (robot check) that only a human can solve.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Avaloq",
+     "title": "Software Engineer - ACP/Avaloq/PLSQL Developer",
+     "location": "Pune, Maharashtra, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-31 13:39:01",
+     "url": "https://jobs.smartrecruiters.com/Avaloq1/744000168684439",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "question",
+      "In Avaloq we are proud to have colleagues from over 70 different nationalities working with us as Avaloqers. We would love if you would let us know what nationality/nationalities you are by selecting from the list below: (bot could not click/type it)",
+      "Is your current Employer a Partner of Avaloq? Here is the list of our partners: https://www.avaloq.com/en/implementation#implementation-partners (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Sopra Steria",
+     "title": "Full Stack Developer (Python, AWS & React)",
+     "location": "Bengaluru, Karnataka, , India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-31 13:37:07",
+     "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000167367239",
+     "source": "smartrecruiters",
+     "score": 60.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "SAP IT Business Systeme",
+     "title": "Associate Platform Engineering",
+     "location": "Bangalore, , India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-31 07:43:05",
+     "url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000169358379",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Universe",
+     "title": "Product Engineer (Backend first) ",
+     "location": "Remote",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-31 07:38:03",
+     "url": "https://jobs.ashbyhq.com/universe/1315c0e8-bafe-4f4e-8eb6-8aeec21532c5",
+     "source": "ashby",
+     "score": 62.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "Які маєш фінансові очікування, на яку суму орієнтуєшся? ($ в gross, тобто до сплати податків) (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "KODO",
+     "title": "web developer",
+     "location": "Hyderabad, Telangana, India",
+     "status": "ERROR",
+     "applied_at": "2026-12-31 07:37:32",
+     "url": "https://jobs.smartrecruiters.com/Kodo/743999677117049",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "error",
+     "why": "The page crashed or timed out: form filled but no submit button found",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Sutherland",
+     "title": "Platform Engineer & Cloud Ops Engineer",
+     "location": "Hyderabad, //TS, India (Remote)",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-31 07:37:15",
+     "url": "https://jobs.smartrecruiters.com/Sutherland/744000152885943",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Tieto",
+     "title": "Junior Software Engineer- 5G RAN- Tieto Tech Consulting ( m/f/d)",
+     "location": "Bangalore, , India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-31 07:32:17",
+     "url": "https://jobs.smartrecruiters.com/Tieto2/744000166913671",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "What specific technologies or tools are you proficient in? (bot could not click/type it)",
+      "Years of experience? (bot could not click/type it)",
+      "The following question helps us gain statistical insight of the diversity of our applicants. Your answer is fully anonymous and not visible to the hiring team. (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Medfar",
+     "title": "Software Engineer",
+     "location": "Visakhapatnam, Andhra Pradesh, India (Remote)",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-31 07:31:48",
+     "url": "https://jobs.smartrecruiters.com/MEDFAR/744000157988585",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Informa Group Plc.",
+     "title": "Full Stack Engineer",
+     "location": "Bengaluru, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-31 07:29:42",
+     "url": "https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Avaloq",
+     "title": "Software Engineer - ACP/Avaloq/PLSQL Developer",
+     "location": "Pune, Maharashtra, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-31 07:27:33",
+     "url": "https://jobs.smartrecruiters.com/Avaloq1/744000168684439",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "needs_answer",
+     "why": "Required questions that are not in the resume - answer them below once.",
+     "blocking": [
+      "question",
+      "In Avaloq we are proud to have colleagues from over 70 different nationalities working with us as Avaloqers. We would love if you would let us know what nationality/nationalities you are by selecting from the list below: (bot could not click/type it)",
+      "Are you currently serving your notice? (bot could not click/type it)",
+      "Is your current Employer a Partner of Avaloq? Here is the list of our partners: https://www.avaloq.com/en/implementation#implementation-partners (bot could not click/type it)"
+     ],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Albert-Learning",
+     "title": "Web Developer",
+     "location": "Mumbai, MH, India",
+     "status": "ERROR",
+     "applied_at": "2026-12-31 07:23:54",
+     "url": "https://jobs.smartrecruiters.com/Albert-Learning/112642870",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "error",
+     "why": "The page crashed or timed out: form filled but no submit button found",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Albert-Learning",
+     "title": "Full stack web developer",
+     "location": "Mumbai, MH, India (Remote)",
+     "status": "ERROR",
+     "applied_at": "2026-12-31 07:23:38",
+     "url": "https://jobs.smartrecruiters.com/Albert-Learning/743999822920145",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "error",
+     "why": "The page crashed or timed out: form filled but no submit button found",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Medfar",
+     "title": "Software Engineer",
+     "location": "Visakhapatnam, Andhra Pradesh, India (Remote)",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-31 07:23:20",
+     "url": "https://jobs.smartrecruiters.com/MEDFAR/744000157988585",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Informa Group Plc.",
+     "title": "Full Stack Engineer",
+     "location": "Bengaluru, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-31 07:21:07",
+     "url": "https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259",
+     "source": "smartrecruiters",
+     "score": 55.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "SAP IT Business Systeme",
+     "title": "AI Platform Engineering Expert- 12+ years",
+     "location": "Bangalore, Karnataka, India",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2026-12-31 07:20:50",
+     "url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165226128",
+     "source": "smartrecruiters",
+     "score": 63.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Aumovio",
      "title": "R&D 1979: Vehicle Application Engineer",
@@ -17368,671 +18285,15 @@
      "why": "The page crashed or timed out: form filled but no submit button found",
      "blocking": [],
      "company_later_succeeded": false
-    },
-    {
-     "company": "Universe",
-     "title": "Data Platform Engineer ",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 14:04:55",
-     "url": "https://jobs.ashbyhq.com/universe/720f76e0-2cf0-4d58-833a-9e8a167ae5bf",
-     "source": "ashby",
-     "score": 52.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Які маєш фінансові очікування, на яку суму орієнтуєшся? ($ в gross, тобто до сплати податків) (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Sutherland",
-     "title": "Software Full stack Developer",
-     "location": "Bengaluru, KA, India",
-     "status": "ERROR",
-     "applied_at": "2026-11-27 14:04:05",
-     "url": "https://jobs.smartrecruiters.com/Sutherland/744000161998729",
-     "source": "smartrecruiters",
-     "score": 55.0,
-     "category": "error",
-     "why": "The page crashed or timed out: form filled but no submit button found",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "HackerRank",
-     "title": "Software Engineer",
-     "location": "Kurnool, AP, India (Remote)",
-     "status": "ERROR",
-     "applied_at": "2026-11-27 14:03:40",
-     "url": "https://jobs.smartrecruiters.com/HackerRank/743999791095679",
-     "source": "smartrecruiters",
-     "score": 55.0,
-     "category": "error",
-     "why": "The page crashed or timed out: form filled but no submit button found",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Plotline",
-     "title": "Technical Support Engineer",
-     "location": "Bengaluru Office",
-     "status": "ERROR",
-     "applied_at": "2026-11-27 13:59:05",
-     "url": "https://jobs.ashbyhq.com/plotlineso/f20b5b6c-0792-43ed-adc2-b750fa94f2b2",
-     "source": "ashby",
-     "score": 50.0,
-     "category": "unconfirmed",
-     "why": "Submit was clicked but the site never showed a confirmation (often an email security code / OTP step).",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "PAR Technology",
-     "title": "Software Developer",
-     "location": "Remote - Illinois",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-27 13:57:59",
-     "url": "https://jobs.ashbyhq.com/PAR%20Technology/cec2db23-b91d-42a6-9b8f-043c773faf56",
-     "source": "ashby",
-     "score": 52.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Crux",
-     "title": "AI Product Engineer",
-     "location": "Remote (US)",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 13:54:29",
-     "url": "https://jobs.ashbyhq.com/cruxclimate/de7fb381-026b-420a-8366-f04dffd64f61",
-     "source": "ashby",
-     "score": 70.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Please check any of the boxes that describe your skill set: - Experience building AI agents",
-      "Please check any of the boxes that describe your skill set: - Experience building engineering teams from 0 to 1",
-      "Please check any of the boxes that describe your skill set: - Familiarity with modern AI tooling & frameworks (LangChain, LlamaIndex, etc.)"
-     ],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "Talkiatry",
-     "title": "Software Engineer DOLCE",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 13:53:50",
-     "url": "https://jobs.ashbyhq.com/talkiatry/4343b2d6-b89f-4534-b208-515963523015",
-     "source": "ashby",
-     "score": 72.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Notion",
-     "title": "Forward Deployed Engineer, India",
-     "location": "Hyderabad, India",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-27 13:53:01",
-     "url": "https://jobs.ashbyhq.com/notion/79c18580-c927-456c-9d5f-72efbc6c43cb",
-     "source": "ashby",
-     "score": 51.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Rain",
-     "title": "Software Engineer - Wallets  ",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 13:51:50",
-     "url": "https://jobs.ashbyhq.com/rain/6393bceb-88cf-4806-a51c-401be580c59e",
-     "source": "ashby",
-     "score": 52.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "Sophos",
-     "title": "Software Engineer 1 (Java Developer)",
-     "location": "India",
-     "status": "ERROR",
-     "applied_at": "2026-11-27 13:51:20",
-     "url": "https://jobs.ashbyhq.com/sophos/6b42a0ac-2500-4559-a813-2bfa43eb2ea6",
-     "source": "ashby",
-     "score": 55.0,
-     "category": "error",
-     "why": "The page crashed or timed out: no form fields found on the apply page (form on main page)",
-     "blocking": [],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "Protegrity",
-     "title": "Software Engineer, Big Data (829)",
-     "location": "Navi Mumbai",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 13:51:16",
-     "url": "https://jobs.ashbyhq.com/protegrity/132ede34-6b5d-422d-a45b-df400294aacb",
-     "source": "ashby",
-     "score": 55.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "What's APP Number (bot could not click/type it)",
-      "What color is the sky - Green",
-      "What color is the sky - Other"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Payabli",
-     "title": "Integration Engineer",
-     "location": "Remote",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-27 13:50:50",
-     "url": "https://jobs.ashbyhq.com/payabli/6d4498a8-51bb-45c3-be57-528006b34591",
-     "source": "ashby",
-     "score": 53.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "CUBE",
-     "title": "QA Engineer",
-     "location": "Bangalore",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 13:50:36",
-     "url": "https://jobs.ashbyhq.com/CUBE/d047c79a-f461-4702-a54d-1437ba9b992f",
-     "source": "ashby",
-     "score": 55.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Notice period (bot could not click/type it)"
-     ],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "Secfix",
-     "title": "Backend Engineer – GTM Engineering (Fresh grad, India)",
-     "location": "Remote - India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 13:50:22",
-     "url": "https://jobs.ashbyhq.com/secfix/583140f4-b26c-47b4-a9be-c7a88dc3c0f5",
-     "source": "ashby",
-     "score": 64.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "What is your final bachelor CGPA? Please convert it to the 10-point scale (e.g. 9.2 / 10). If you haven't graduated yet, state your current CGPA. (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Merge Money Ltd.",
-     "title": "Frontend Developer - Payments Fintech",
-     "location": "Bengaluru",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 13:49:48",
-     "url": "https://jobs.ashbyhq.com/mergemoney/763a7a53-07c6-401f-8a48-61f429a5de78",
-     "source": "ashby",
-     "score": 75.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Are you willing to work from our Bangalore office (at Church Street, near MG Road & St. Marks) five days a week? (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Provenir",
-     "title": "Full-Stack Software Engineer",
-     "location": "Bengaluru",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-27 13:49:28",
-     "url": "https://jobs.ashbyhq.com/ProvenirInc/d5773a1e-c403-4413-ac2b-c61c35823cf8",
-     "source": "ashby",
-     "score": 84.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Mudflap",
-     "title": "Software Engineer, Ruby on Rails",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 13:49:09",
-     "url": "https://jobs.ashbyhq.com/mudflap/6d599ccc-4566-4cd3-9721-2273601acba6",
-     "source": "ashby",
-     "score": 60.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "Quora",
-     "title": "Full Stack Software Engineer, New Grad - Quora (Remote)",
-     "location": "Remote - Multiple Locations",
-     "status": "ERROR",
-     "applied_at": "2026-11-27 13:48:21",
-     "url": "https://jobs.ashbyhq.com/quora/5494e6a1-a973-46af-b9f3-57208eb91b52",
-     "source": "ashby",
-     "score": 66.0,
-     "category": "unconfirmed",
-     "why": "Submit was clicked but the site never showed a confirmation (often an email security code / OTP step).",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Bjak",
-     "title": "Android Software Engineer",
-     "location": "India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 13:47:28",
-     "url": "https://jobs.ashbyhq.com/bjakcareer/763c619d-c688-41e0-bf11-155220e86c03",
-     "source": "ashby",
-     "score": 60.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Have you shipped at least one production mobile app used by real users? (bot could not click/type it)",
-      "For iOS: Swift / iOS (bot could not click/type it)",
-      "Have you personally owned a mobile feature from development to production release? (bot could not click/type it)",
-      "Have you worked on improving mobile UX, app speed, crash rate, loading states, reliability or user journey after launch? (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Vesta Innovations Inc.",
-     "title": "Software Engineer - Infrastructure",
-     "location": "Remote",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-27 13:47:20",
-     "url": "https://jobs.ashbyhq.com/vesta/87400dd3-50a1-4ed8-ba06-98751707a3e9",
-     "source": "ashby",
-     "score": 52.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Techtorch",
-     "title": "Forward Deployed Engineer ",
-     "location": "India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 13:46:19",
-     "url": "https://jobs.ashbyhq.com/techtorch/db625e79-1dc4-495e-8a16-aa0f4a962a2d",
-     "source": "ashby",
-     "score": 50.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Gen Digital Inc.",
-     "title": "Princ Software Engineer - Mobile",
-     "location": "IND - Chennai",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-27 13:45:31",
-     "url": "https://jobs.ashbyhq.com/gen-digital/17ade73e-17cd-4d21-a8ba-91368fefef13",
-     "source": "ashby",
-     "score": 55.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Vesta Innovations Inc.",
-     "title": "Software Engineer - Platform",
-     "location": "Remote",
-     "status": "ERROR",
-     "applied_at": "2026-11-27 13:45:23",
-     "url": "https://jobs.ashbyhq.com/vesta/deee60e6-d180-41aa-8d0e-f7e9e4baf0ba",
-     "source": "ashby",
-     "score": 52.0,
-     "category": "error",
-     "why": "The page crashed or timed out: no form fields found on the apply page (form on main page)",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Ncontracts",
-     "title": "Software Developer - L4",
-     "location": "Remote",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-27 13:44:48",
-     "url": "https://jobs.ashbyhq.com/ncontracts/26450edb-10ca-4286-81f6-7203f177c122",
-     "source": "ashby",
-     "score": 62.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Commure",
-     "title": "Software Engineer (India)",
-     "location": "Bengaluru, India",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-27 13:44:24",
-     "url": "https://jobs.ashbyhq.com/Commure/b7f99d0b-e511-41ba-a585-ce636f454e99",
-     "source": "ashby",
-     "score": 65.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "fal",
-     "title": "Software Engineer, Distributed Systems ",
-     "location": "Remote - Global",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 13:42:44",
-     "url": "https://jobs.ashbyhq.com/fal-ai/0acf2909-a4c4-4ad5-a0fb-61fba66eb89e",
-     "source": "ashby",
-     "score": 52.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "ElevenLabs",
-     "title": "Full-Stack Engineer - Ads Engine",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 13:42:40",
-     "url": "https://jobs.ashbyhq.com/ElevenLabs/3abf96ca-2937-4290-9d23-5208aece08b2",
-     "source": "ashby",
-     "score": 68.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "BIO",
-     "title": "Full-stack Engineer",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 13:42:00",
-     "url": "https://jobs.ashbyhq.com/bio/515cd00c-c691-4082-8036-606ec1a47a2c",
-     "source": "ashby",
-     "score": 52.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Anyone AI",
-     "title": "Software Engineering AI Trainer (Ecuador)",
-     "location": "Ecuador - Fully Remote",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-27 13:41:13",
-     "url": "https://jobs.ashbyhq.com/anyone-ai/4fceea7e-64b2-4696-a30e-92d6923232ff",
-     "source": "ashby",
-     "score": 70.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "Reteam",
-     "title": "Backend Engineer (Remote)",
-     "location": "EU - Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 13:40:28",
-     "url": "https://jobs.ashbyhq.com/reteam/714121ad-59e8-49b1-ad56-244a89de574c",
-     "source": "ashby",
-     "score": 52.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Cover Letter",
-      "Cover Letter"
-     ],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "webAI",
-     "title": "CRDT Software Engineer - Product",
-     "location": "Remote Office",
-     "status": "ERROR",
-     "applied_at": "2026-11-27 13:40:13",
-     "url": "https://jobs.ashbyhq.com/webAI/ac849bd2-1fd6-4fef-bbbb-a903d3813214",
-     "source": "ashby",
-     "score": 57.0,
-     "category": "error",
-     "why": "The page crashed or timed out: no form fields found on the apply page (form on main page)",
-     "blocking": [],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "Constructor",
-     "title": "Platform Engineer: Platform Enablement",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 13:40:10",
-     "url": "https://jobs.ashbyhq.com/constructor/fe2b4f29-b0d8-4944-bf3a-89596746a9c9",
-     "source": "ashby",
-     "score": 57.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "Cardboard",
-     "title": "Product Engineer (Mobile)",
-     "location": "Bengaluru",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 13:38:46",
-     "url": "https://jobs.ashbyhq.com/cardboard/a18a5b6c-8b4a-4418-be14-55235744313f",
-     "source": "ashby",
-     "score": 60.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "TensorWave",
-     "title": "Software Engineer (Front-End)",
-     "location": "Remote",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-27 13:38:19",
-     "url": "https://jobs.ashbyhq.com/TensorWave/31e9b0a4-d5fe-4227-9714-1d0885cbe2b7",
-     "source": "ashby",
-     "score": 72.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "Atlys",
-     "title": "Backend Engineer",
-     "location": "Delhi HQ",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 13:37:16",
-     "url": "https://jobs.ashbyhq.com/atlys/a2158e46-0991-4235-aeec-758b1832c5fb",
-     "source": "ashby",
-     "score": 59.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Swarm Aero",
-     "title": "Software Engineer, Autonomy ",
-     "location": "Remote",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-27 13:36:01",
-     "url": "https://jobs.ashbyhq.com/swarmaero/b9081408-93dc-40c0-b0b5-37aa5522f0fa",
-     "source": "ashby",
-     "score": 52.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Ramp",
-     "title": "Software Engineer, Backend, Comms Platform",
-     "location": "Remote (US)",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-27 13:34:18",
-     "url": "https://jobs.ashbyhq.com/ramp/939892e5-5273-4bfc-8c41-a6c51cabb228",
-     "source": "ashby",
-     "score": 52.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Universe",
-     "title": "Data Platform Engineer ",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 13:34:17",
-     "url": "https://jobs.ashbyhq.com/universe/720f76e0-2cf0-4d58-833a-9e8a167ae5bf",
-     "source": "ashby",
-     "score": 52.0,
-     "category": "needs_answer",
-     "why": "Required questions that are not in the resume - answer them below once.",
-     "blocking": [
-      "Які маєш фінансові очікування, на яку суму орієнтуєшся? ($ в gross, тобто до сплати податків) (bot could not click/type it)"
-     ],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "SKELAR",
-     "title": "Full-stack Marketing Designer",
-     "location": "Ukraine, Remote",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-27 13:33:47",
-     "url": "https://jobs.ashbyhq.com/SKELAR/097f08ad-4d39-4f63-8308-7c73b9b45a5e",
-     "source": "ashby",
-     "score": 52.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "PAR Technology",
-     "title": "Software Developer",
-     "location": "Remote - Illinois",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 13:32:18",
-     "url": "https://jobs.ashbyhq.com/PAR%20Technology/cec2db23-b91d-42a6-9b8f-043c773faf56",
-     "source": "ashby",
-     "score": 52.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Rain",
-     "title": "Software Engineer - Wallets  ",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 13:32:11",
-     "url": "https://jobs.ashbyhq.com/rain/6393bceb-88cf-4806-a51c-401be580c59e",
-     "source": "ashby",
-     "score": 52.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "Camunda",
-     "title": "Software Engineer - Engineering Operations",
-     "location": "Remote",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-27 13:31:16",
-     "url": "https://jobs.ashbyhq.com/camunda/327f13d9-6054-46e5-96cd-bd757554f478",
-     "source": "ashby",
-     "score": 52.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "BIO",
-     "title": "Product Engineer",
-     "location": "Remote",
-     "status": "CAPTCHA_BLOCKED",
-     "applied_at": "2026-11-27 13:30:46",
-     "url": "https://jobs.ashbyhq.com/bio/a40c8d4d-c2e2-45eb-97a3-4d95f9846794",
-     "source": "ashby",
-     "score": 52.0,
-     "category": "captcha",
-     "why": "The site showed a captcha (robot check) that only a human can solve.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Phantom",
-     "title": "Software Engineer, Backend (Trading)",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 13:29:28",
-     "url": "https://jobs.ashbyhq.com/phantom/d8ee7f59-0f80-437f-908e-bfe603cb078a",
-     "source": "ashby",
-     "score": 56.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": true
-    },
-    {
-     "company": "Payabli",
-     "title": "Integration Engineer",
-     "location": "Remote",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-11-27 13:28:49",
-     "url": "https://jobs.ashbyhq.com/payabli/6d4498a8-51bb-45c3-be57-528006b34591",
-     "source": "ashby",
-     "score": 53.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": true
     }
    ],
    "questions": [
     {
      "question": "question",
-     "count": 41,
+     "count": 43,
      "companies": [
-      "LinkedIn",
       "Avaloq",
+      "LinkedIn",
       "Syngenta Group",
       "Rodeo FX",
       "Dr Reddy's Laboratories Limited",
@@ -18054,8 +18315,9 @@
     },
     {
      "question": "Yes",
-     "count": 21,
+     "count": 22,
      "companies": [
+      "Pinecone",
       "Onit, Inc.",
       "Cin7",
       "Entrata",
@@ -19408,7 +19670,11 @@
    "form_control_issues": [
     {
      "question": "In Avaloq we are proud to have colleagues from over 70 different nationalities working with us as Avaloqers. We would love if you would let us know what nationality/nationalities you are by selecting from the list below:",
-     "count": 18
+     "count": 20
+    },
+    {
+     "question": "Is your current Employer a Partner of Avaloq? Here is the list of our partners: https://www.avaloq.com/en/implementation#implementation-partners",
+     "count": 16
     },
     {
      "question": "Do you currently or have you previously worked at LinkedIn or Microsoft in any capacity? (Select all that apply)",
@@ -19419,24 +19685,24 @@
      "count": 16
     },
     {
-     "question": "Is your current Employer a Partner of Avaloq? Here is the list of our partners: https://www.avaloq.com/en/implementation#implementation-partners",
-     "count": 14
-    },
-    {
      "question": "What specific technologies or tools are you proficient in?",
-     "count": 13
+     "count": 15
     },
     {
      "question": "Years of experience?",
-     "count": 13
+     "count": 15
     },
     {
      "question": "The following question helps us gain statistical insight of the diversity of our applicants. Your answer is fully anonymous and not visible to the hiring team.",
-     "count": 13
+     "count": 15
     },
     {
      "question": "Have you shipped at least one production mobile app used by real users?",
      "count": 13
+    },
+    {
+     "question": "Education History",
+     "count": 12
     },
     {
      "question": "What is your annual salary expectation for a new opportunity? ✱",
@@ -19472,11 +19738,15 @@
     },
     {
      "question": "Are you currently serving your notice?",
-     "count": 6
+     "count": 7
     },
     {
      "question": "Location",
      "count": 6
+    },
+    {
+     "question": "Які маєш фінансові очікування, на яку суму орієнтуєшся? ($ в gross, тобто до сплати податків)",
+     "count": 5
     },
     {
      "question": "What is your final bachelor CGPA? Please convert it to the 10-point scale (e.g. 9.2 / 10). If you haven't graduated yet, state your current CGPA.",
@@ -19485,10 +19755,6 @@
     {
      "question": "I acknowledge that I have read Rubrik’s Candidate Privacy Notice and understand that the information I submit as part of this application will be used in accordance with this policy.*",
      "count": 5
-    },
-    {
-     "question": "Які маєш фінансові очікування, на яку суму орієнтуєшся? ($ в gross, тобто до сплати податків)",
-     "count": 4
     },
     {
      "question": "What's APP Number",
@@ -19560,10 +19826,6 @@
     },
     {
      "question": "What type of contract or work arrangement are you looking for? Select all that apply.",
-     "count": 2
-    },
-    {
-     "question": "What is your current work authorization status for the country or region of this opportunity?",
      "count": 2
     }
    ]

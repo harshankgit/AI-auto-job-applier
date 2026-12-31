@@ -1,31 +1,31 @@
 # Why applications failed
 
-_Generated 2026-12-31 07:17:10_
+_Generated 2026-12-31 14:01:13_
 
 ## Harshank
 
-Submitted: **219** (200 companies) | Failed: **1390**
+Submitted: **227** (208 companies) | Failed: **1424**
 
 | Reason | Count |
 |---|---|
-| Needs an answer from you | 688 |
-| Form rejected | 321 |
-| Captcha | 192 |
-| Page error | 115 |
+| Needs an answer from you | 701 |
+| Form rejected | 336 |
+| Captcha | 195 |
+| Page error | 118 |
 | No confirmation / OTP | 49 |
 | Job closed | 24 |
 | Other | 1 |
 
 ### Questions waiting for your answer
 
-- (39x) question - LinkedIn, Avaloq, Syngenta Group, Rodeo FX
+- (41x) question - Avaloq, LinkedIn, Syngenta Group, Rodeo FX
+- (25x) Which industries are you interested in? - Consumer - SignalFire
+- (25x) Which industries are you interested in? - Cyber - SignalFire
+- (25x) Which industries are you interested in? - Enterprise SaaS - SignalFire
 - (24x) Phone Number - PAR Technology, Handshake, The Job Sauce, SimSpace Corporation -> answered (saved privately)
-- (24x) Which industries are you interested in? - Consumer - SignalFire
-- (24x) Which industries are you interested in? - Cyber - SignalFire
-- (24x) Which industries are you interested in? - Enterprise SaaS - SignalFire
-- (22x) Which industries are you interested in? - FinTech - SignalFire
-- (22x) Which industries are you interested in? - Health and PharmaTech - SignalFire
-- (22x) Yes - Cin7, Entrata, ValGenesis, Onit, Inc.
+- (23x) Which industries are you interested in? - FinTech - SignalFire
+- (23x) Which industries are you interested in? - Health and PharmaTech - SignalFire
+- (23x) Yes - Pinecone, Cin7, Entrata, ValGenesis
 - (20x) What is your current notice period? - ElevenLabs -> answered (saved privately)
 - (15x) Phone - Horizon3 AI, Talkiatry, Ramp, Quora -> answered (saved privately)
 - (14x) What is your notice period? - SurveyMonkey -> answered (saved privately)
@@ -61,23 +61,23 @@ Submitted: **219** (200 companies) | Failed: **1390**
 
 ## Divya
 
-Submitted: **204** (191 companies) | Failed: **1152**
+Submitted: **218** (205 companies) | Failed: **1197**
 
 | Reason | Count |
 |---|---|
-| Needs an answer from you | 535 |
-| Form rejected | 260 |
-| Captcha | 208 |
-| Page error | 81 |
-| No confirmation / OTP | 44 |
-| Job closed | 22 |
+| Needs an answer from you | 548 |
+| Form rejected | 280 |
+| Captcha | 211 |
+| Page error | 87 |
+| No confirmation / OTP | 46 |
+| Job closed | 23 |
 | Other | 2 |
 
 ### Questions waiting for your answer
 
-- (41x) question - LinkedIn, Avaloq, Syngenta Group, Rodeo FX
+- (43x) question - Avaloq, LinkedIn, Syngenta Group, Rodeo FX
 - (22x) GitHub Profile - PAR Technology, Constructor, Supabase
-- (21x) Yes - Onit, Inc., Cin7, Entrata, Portcast
+- (22x) Yes - Pinecone, Onit, Inc., Cin7, Entrata
 - (20x) Phone - Horizon3 AI, Talkiatry, Ramp, Quora -> answered (saved privately)
 - (15x) Phone number - Handshake, PAR Technology, Virta Health, The Job Sauce -> answered (saved privately)
 - (12x) Contact Phone Number - NETGEAR -> answered (saved privately)
