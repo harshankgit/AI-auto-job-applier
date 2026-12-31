@@ -91,8 +91,9 @@ jobs:
       # paused: a paused run just idles and resumes within a minute of Start.
       - name: Chain next run
         if: always() && steps.gate.outputs.go == '1'
+        continue-on-error: true  # a bad chain token must not email a failed run; cron still fires
         env:
           GH_TOKEN: ${{ secrets.JOBBOT_GH_PAT }}
         run: |
           if [ -z "$GH_TOKEN" ]; then echo "no JOBBOT_GH_PAT secret -> rely on cron"; exit 0; fi
-          gh workflow run apply.yml -R "$JOBBOT_REPO" -f minutes=300 && echo "next run queued"
+          gh workflow run apply.yml -R "$JOBBOT_REPO" -f minutes=300 && echo "next run queued" || echo "chain skipped: token rejected -> rely on cron"
