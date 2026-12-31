@@ -2121,6 +2121,14 @@ def apply_plan(page: Page, plans: list[FieldPlan]) -> dict[str, Any]:
         except Exception:
             pass
 
+    # A required dropdown answered with the 'Other' fallback reveals a second
+    # required box ('Please specify:') that was not in the plan. Left blank the
+    # ATS rejects the whole submit ('This field is required.').
+    try:
+        _fill_other_specify(page, plans)
+    except Exception:
+        pass
+
     return {
         "filled": filled,
         "skipped": skipped,
@@ -2131,6 +2139,73 @@ def apply_plan(page: Page, plans: list[FieldPlan]) -> dict[str, Any]:
                            if p.required and p.action == "fill"
                            and (p.label or p.semantic) in unverified],
     }
+
+
+def _fill_other_specify(page: Page, plans: list[FieldPlan]) -> int:
+    """Fill a required 'Please specify' box that appeared after we chose 'Other'.
+
+    SmartRecruiters showed 'Please select your visa status' -> we picked the
+    only fallback ('Other') -> the form then revealed a required 'Please
+    specify:*' text box that did not exist when the plan was built, so the
+    submit died with 'This field is required.'. Answer it from the parent
+    question using resume facts (never a made-up detail)."""
+    filled = 0
+    try:
+        fields = page.locator(
+            "input:not([type=hidden]):not([type=checkbox]):not([type=radio])"
+            ":not([type=file]):not([type=submit]):not([type=button])"
+            ":not([type=email]):not([type=tel]), textarea")
+        count = min(fields.count(), 120)
+    except Exception:
+        return 0
+    for i in range(count):
+        try:
+            el = fields.nth(i)
+            if not el.is_visible():
+                continue
+            if str(el.input_value(timeout=500) or "").strip():
+                continue
+            info = el.evaluate("""el => {
+                const lab = el.labels && el.labels.length
+                    ? [...el.labels].map(l => l.innerText).join(' ') : '';
+                let p = el.parentElement, block = '';
+                for (let k = 0; k < 6 && p; k++, p = p.parentElement) {
+                    const t = (p.innerText || '');
+                    if (t.length > 20) { block = t; break; }
+                }
+                return {lab, aria: el.getAttribute('aria-label') || '',
+                        ph: el.getAttribute('placeholder') || '', block};
+            }""")
+            own = " ".join(str(info.get(k) or "") for k in ("lab", "aria", "ph"))
+            low = own.lower()
+            block_low = (info.get("block") or "").lower()
+            if not re.search(r"please\s*(specify|explain|provide|describe)|if\s*other|other\s*\(please", low):
+                continue
+            if "other" not in block_low:
+                continue
+            blob = low + " " + block_low
+            if "visa" in blob or "immigrat" in blob or "work status" in blob:
+                val = "Indian citizen residing in India - no visa required to work in India"
+            elif "nationalit" in blob or "country of citizenship" in blob:
+                val = "Indian"
+            else:
+                val = ""
+                for p in plans or []:
+                    plab = _lower(p.label)
+                    if plab and p.value and len(plab) > 8 and plab in block_low:
+                        val = str(p.value)
+                        break
+            if not val:
+                continue
+            if _fill_text(el, val):
+                try:
+                    el.press("Tab", timeout=2000)
+                except Exception:
+                    pass
+                filled += 1
+        except Exception:
+            continue
+    return filled
 
 
 _HEAR_FALLBACKS = ("Company Website", "Website", "Careers Page", "Career Site",

@@ -63,6 +63,7 @@ jobs:
 
       - name: Apply
         if: steps.gate.outputs.go == '1'
+        continue-on-error: true  # a failed bot must stop itself, not email every 5 min
         run: uv run python scripts/cloud.py run
 
       - name: Reports

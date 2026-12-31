@@ -45,7 +45,7 @@ REPORT_S = 1800
 PAUSE_POLL_S = 10
 RUN_MINUTES = int(os.environ.get("JOBBOT_RUN_MINUTES", "300"))
 BOT_CMD = [sys.executable, "-u", "-m", "jobbot.cli", "apply", "--candidate", "both", "--continuous",
-           "--workers", "2", "--india-remote-only", "--min-score", "50", "--min-score-floor", "40",
+           "--workers", "2", "--min-score", "45", "--min-score-floor", "40",
            "--skip-ats", "greenhouse,lever", "--no-sheet"]
 PROFILE_FIELDS = ("github", "linkedin", "portfolio", "current_ctc", "expected_ctc", "notice_period",
                   "work_authorized_countries")
@@ -405,6 +405,7 @@ def run() -> int:
     print(f"run: up to {RUN_MINUTES} min (bot output -> {log_path.name}, kept private)")
     last_push = last_report = time.time()
     reason = "time limit"
+    fail_streak = 0  # consecutive non-zero bot exits - circuit breaker
     while time.time() < deadline:
         # --- paused: wait for Start on the website ---
         if paused():
@@ -457,6 +458,18 @@ def run() -> int:
                 last_report = now
                 publish_reports()
         print(f"run: bot exited with code {bot.returncode}; submitted companies {_counts()}")
+        if bot.returncode != 0:
+            fail_streak += 1
+        else:
+            fail_streak = 0
+        if fail_streak >= 3:
+            # Failing again and again: stop automatically instead of restarting
+            # the bot and sending notifications every few minutes forever.
+            print("run: bot failed 3 times in a row -> stopping (Stop published on the site)")
+            publish_control("stop")
+            heartbeat(False, started, log_path, "stopped after repeated failures", "failed")
+            reason = "stopped after repeated failures"
+            break
         if time.time() < deadline and not paused():
             heartbeat(True, started, log_path, "bot restarting")
             time.sleep(60)
