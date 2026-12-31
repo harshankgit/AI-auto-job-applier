@@ -1,18 +1,18 @@
 # Why applications failed
 
-_Generated 2026-12-31 16:01:46_
+_Generated 2026-12-31 16:31:48_
 
 ## Harshank
 
-Submitted: **288** (269 companies) | Failed: **1563**
+Submitted: **297** (278 companies) | Failed: **1585**
 
 | Reason | Count |
 |---|---|
-| Needs an answer from you | 724 |
-| Form rejected | 371 |
-| Captcha | 254 |
-| Page error | 128 |
-| No confirmation / OTP | 59 |
+| Needs an answer from you | 735 |
+| Form rejected | 376 |
+| Captcha | 257 |
+| Page error | 129 |
+| No confirmation / OTP | 61 |
 | Job closed | 24 |
 | Other | 3 |
 
@@ -30,7 +30,7 @@ Submitted: **288** (269 companies) | Failed: **1563**
 - (15x) Phone - Horizon3 AI, Talkiatry, Ramp, Quora -> answered (saved privately)
 - (14x) What is your notice period? - SurveyMonkey -> answered (saved privately)
 - (12x) Contact Phone Number - NETGEAR -> answered (saved privately)
-- (11x) Cover Letter - Reteam, Halter
+- (12x) Cover letter - Halter, Reteam
 - (11x) Current Location: - OpenGov -> answered (saved privately)
 - (10x) Education History - Applied
 - (9x) Title* - Razorpay Software Private Limited, AiDASH, Inc., IMC Trading, Coinbase -> answered (saved privately)
