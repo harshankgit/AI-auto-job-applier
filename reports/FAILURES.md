@@ -1,18 +1,18 @@
 # Why applications failed
 
-_Generated 2026-12-31 15:01:30_
+_Generated 2026-12-31 15:31:45_
 
 ## Harshank
 
-Submitted: **253** (234 companies) | Failed: **1503**
+Submitted: **274** (255 companies) | Failed: **1532**
 
 | Reason | Count |
 |---|---|
-| Needs an answer from you | 711 |
-| Form rejected | 360 |
-| Captcha | 226 |
-| Page error | 123 |
-| No confirmation / OTP | 57 |
+| Needs an answer from you | 715 |
+| Form rejected | 365 |
+| Captcha | 243 |
+| Page error | 124 |
+| No confirmation / OTP | 59 |
 | Job closed | 24 |
 | Other | 2 |
 
@@ -30,9 +30,9 @@ Submitted: **253** (234 companies) | Failed: **1503**
 - (15x) Phone - Horizon3 AI, Talkiatry, Ramp, Quora -> answered (saved privately)
 - (14x) What is your notice period? - SurveyMonkey -> answered (saved privately)
 - (12x) Contact Phone Number - NETGEAR -> answered (saved privately)
+- (11x) Cover Letter - Reteam, Halter
 - (11x) Current Location: - OpenGov -> answered (saved privately)
 - (10x) Education History - Applied
-- (9x) Cover letter - Halter, Reteam
 - (9x) Title* - Razorpay Software Private Limited, AiDASH, Inc., IMC Trading, Coinbase -> answered (saved privately)
 - (9x) University Name ✱ - ION Group -> answered (saved privately)
 - (6x) Are you on location (BLR) or willing to move? - Rox Data Corp -> answered (saved privately)
@@ -46,13 +46,13 @@ Submitted: **253** (234 companies) | Failed: **1503**
 - (4x) Do you opt-in to receive WhatsApp messages from Stripe Recruiting?* - Stripe -> answered (saved privately)
 - (4x) What is your most recent bonus pay/unvested stock option? (in INR)* - IMC Trading
 - (4x) What is your non - compete period? (in months)* - IMC Trading -> answered (saved privately)
+- (4x) Which programming languages do you use regularly in a professional setting? - JavaScript / TypeScript - Brigit
 - (4x) Чи знав/-ла про Universe до подачі на цю роль? - Universe
 - (3x) If so, what type of visa are you currently on and when does it expire? - Kong
 - (3x) Total & Relevant Experience in Software Engineering? ✱ - Allata -> answered (saved privately)
 - (3x) What color is the sky - Green - Protegrity
 - (3x) What color is the sky - Other - Protegrity
 - (3x) What color is the sky - White - Protegrity
-- (3x) Which programming languages do you use regularly in a professional setting? - JavaScript / TypeScript - Brigit
 - (2x) A “U.S. person” is a citizen, legal permanent resident, or legal temporary resident (i.e., a refugee or asylee) of the United States. Which of the following best describes your “U.S. person” status? - Snowflake
 - (2x) AI/ML - ValGenesis
 - (2x) Address - Ncontracts
@@ -61,16 +61,16 @@ Submitted: **253** (234 companies) | Failed: **1503**
 
 ## Divya
 
-Submitted: **242** (229 companies) | Failed: **1274**
+Submitted: **252** (239 companies) | Failed: **1303**
 
 | Reason | Count |
 |---|---|
-| Needs an answer from you | 566 |
-| Form rejected | 302 |
-| Captcha | 233 |
-| Page error | 95 |
-| No confirmation / OTP | 50 |
-| Job closed | 24 |
+| Needs an answer from you | 572 |
+| Form rejected | 313 |
+| Captcha | 240 |
+| Page error | 97 |
+| No confirmation / OTP | 51 |
+| Job closed | 26 |
 | Other | 4 |
 
 ### Questions waiting for your answer
@@ -83,9 +83,9 @@ Submitted: **242** (229 companies) | Failed: **1274**
 - (12x) Contact Phone Number - NETGEAR -> answered (saved privately)
 - (11x) Are you on location (BLR) or willing to move? - Rox Data Corp -> answered (saved privately)
 - (11x) University Name ✱ - ION Group -> answered (saved privately)
+- (10x) Cover Letter - DeepJudge, Halter, Reteam
 - (10x) Title* - AiDASH, Inc., Razorpay Software Private Limited, Coinbase, IMC Trading -> answered (saved privately)
 - (10x) What is your current notice period? - ElevenLabs -> answered (saved privately)
-- (9x) Cover letter - Halter, DeepJudge, Reteam
 - (8x) Leetcode/Github Link* - Bitgo
 - (7x) Link to your Github profile - ElevenLabs
 - (6x) Are you currently able to legally work for any employer in either France, Belgium or Spain? - Alan -> answered (saved privately)
