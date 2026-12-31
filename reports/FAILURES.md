@@ -1,30 +1,30 @@
 # Why applications failed
 
-_Generated 2026-12-31 14:01:13_
+_Generated 2026-12-31 14:31:16_
 
 ## Harshank
 
-Submitted: **227** (208 companies) | Failed: **1424**
+Submitted: **243** (224 companies) | Failed: **1472**
 
 | Reason | Count |
 |---|---|
-| Needs an answer from you | 701 |
-| Form rejected | 336 |
-| Captcha | 195 |
-| Page error | 118 |
-| No confirmation / OTP | 49 |
+| Needs an answer from you | 709 |
+| Form rejected | 358 |
+| Captcha | 202 |
+| Page error | 123 |
+| No confirmation / OTP | 54 |
 | Job closed | 24 |
-| Other | 1 |
+| Other | 2 |
 
 ### Questions waiting for your answer
 
 - (41x) question - Avaloq, LinkedIn, Syngenta Group, Rodeo FX
-- (25x) Which industries are you interested in? - Consumer - SignalFire
-- (25x) Which industries are you interested in? - Cyber - SignalFire
-- (25x) Which industries are you interested in? - Enterprise SaaS - SignalFire
+- (26x) Which industries are you interested in? - Consumer - SignalFire
+- (26x) Which industries are you interested in? - Cyber - SignalFire
+- (26x) Which industries are you interested in? - Enterprise SaaS - SignalFire
 - (24x) Phone Number - PAR Technology, Handshake, The Job Sauce, SimSpace Corporation -> answered (saved privately)
-- (23x) Which industries are you interested in? - FinTech - SignalFire
-- (23x) Which industries are you interested in? - Health and PharmaTech - SignalFire
+- (24x) Which industries are you interested in? - FinTech - SignalFire
+- (24x) Which industries are you interested in? - Health and PharmaTech - SignalFire
 - (23x) Yes - Pinecone, Cin7, Entrata, ValGenesis
 - (20x) What is your current notice period? - ElevenLabs -> answered (saved privately)
 - (15x) Phone - Horizon3 AI, Talkiatry, Ramp, Quora -> answered (saved privately)
@@ -32,9 +32,9 @@ Submitted: **227** (208 companies) | Failed: **1424**
 - (12x) Contact Phone Number - NETGEAR -> answered (saved privately)
 - (11x) Current Location: - OpenGov -> answered (saved privately)
 - (10x) Education History - Applied
+- (9x) Cover letter - Halter, Reteam
 - (9x) Title* - Razorpay Software Private Limited, AiDASH, Inc., IMC Trading, Coinbase -> answered (saved privately)
 - (9x) University Name ✱ - ION Group -> answered (saved privately)
-- (8x) Cover Letter - Reteam
 - (6x) Are you on location (BLR) or willing to move? - Rox Data Corp -> answered (saved privately)
 - (6x) Please check any of the boxes that describe your skill set: - Experience building AI agents - Crux
 - (6x) Please check any of the boxes that describe your skill set: - Experience building engineering teams from 0 to 1 - Crux
@@ -52,26 +52,26 @@ Submitted: **227** (208 companies) | Failed: **1424**
 - (3x) What color is the sky - Green - Protegrity
 - (3x) What color is the sky - Other - Protegrity
 - (3x) What color is the sky - White - Protegrity
+- (3x) Which programming languages do you use regularly in a professional setting? - JavaScript / TypeScript - Brigit
 - (2x) A “U.S. person” is a citizen, legal permanent resident, or legal temporary resident (i.e., a refugee or asylee) of the United States. Which of the following best describes your “U.S. person” status? - Snowflake
 - (2x) AI/ML - ValGenesis
 - (2x) Address - Ncontracts
 - (2x) Address Line 1* - Anaplan -> answered (saved privately)
 - (2x) Are you Physically located in Argentina? - Silver.dev
-- (2x) Are you a U.S. Citizen? - Second Front Systems
 
 ## Divya
 
-Submitted: **218** (205 companies) | Failed: **1197**
+Submitted: **235** (222 companies) | Failed: **1246**
 
 | Reason | Count |
 |---|---|
-| Needs an answer from you | 548 |
-| Form rejected | 280 |
-| Captcha | 211 |
-| Page error | 87 |
-| No confirmation / OTP | 46 |
-| Job closed | 23 |
-| Other | 2 |
+| Needs an answer from you | 556 |
+| Form rejected | 298 |
+| Captcha | 220 |
+| Page error | 95 |
+| No confirmation / OTP | 50 |
+| Job closed | 24 |
+| Other | 3 |
 
 ### Questions waiting for your answer
 
@@ -86,9 +86,9 @@ Submitted: **218** (205 companies) | Failed: **1197**
 - (10x) Title* - AiDASH, Inc., Razorpay Software Private Limited, Coinbase, IMC Trading -> answered (saved privately)
 - (10x) What is your current notice period? - ElevenLabs -> answered (saved privately)
 - (8x) Leetcode/Github Link* - Bitgo
+- (7x) Cover letter - Halter, Reteam
 - (7x) Link to your Github profile - ElevenLabs
 - (6x) Are you currently able to legally work for any employer in either France, Belgium or Spain? - Alan -> answered (saved privately)
-- (6x) Cover Letter - Reteam
 - (6x) GitHub - Diagrid, TensorWave, Cardboard
 - (5x) Do you opt-in to receive WhatsApp messages from Stripe Recruiting?* - Stripe -> answered (saved privately)
 - (4x) Are you currently living in Bengaluru? If not, are you planning on moving to Bengaluru? - SPAN -> answered (saved privately)
