@@ -1,14 +1,14 @@
 {
- "generated_at": "2027-01-01 01:12:24",
+ "generated_at": "2027-01-01 02:13:31",
  "candidates": {
   "harshank": {
    "submitted": 297,
    "submitted_companies": 278,
-   "failed": 1593,
+   "failed": 1595,
    "reasons": {
     "needs_answer": 737,
-    "form_rejected": 382,
-    "captcha": 257,
+    "form_rejected": 383,
+    "captcha": 258,
     "error": 129,
     "unconfirmed": 61,
     "closed": 24,
@@ -3057,6 +3057,34 @@
     }
    ],
    "failures": [
+    {
+     "company": "Thoughtworks",
+     "title": "Developer Consultant (Typescript, React, NextJS, NestJS)",
+     "location": "Singapore",
+     "status": "FAILED_VALIDATION",
+     "applied_at": "2027-01-01 01:47:06",
+     "url": "https://jobs.ashbyhq.com/thoughtworks/a17fcf43-f65d-4a2f-acf2-48ba2992e3aa",
+     "source": "ashby",
+     "score": 56.0,
+     "category": "form_rejected",
+     "why": "The form refused the submission because a required field was still empty.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
+    {
+     "company": "Thoughtworks",
+     "title": "Consultant Developer(Full Stack)",
+     "location": "TW Xi'an",
+     "status": "CAPTCHA_BLOCKED",
+     "applied_at": "2027-01-01 01:46:32",
+     "url": "https://jobs.ashbyhq.com/thoughtworks/a02e4076-809c-4333-8912-e022ec3aa990",
+     "source": "ashby",
+     "score": 56.0,
+     "category": "captcha",
+     "why": "The site showed a captcha (robot check) that only a human can solve.",
+     "blocking": [],
+     "company_later_succeeded": false
+    },
     {
      "company": "Aumovio",
      "title": "R&D 1979: Vehicle Application Engineer",
@@ -9116,34 +9144,6 @@
      "status": "FAILED_VALIDATION",
      "applied_at": "2026-12-13 05:01:27",
      "url": "https://jobs.smartrecruiters.com/Sutherland/744000152885943",
-     "source": "smartrecruiters",
-     "score": 55.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Sutherland",
-     "title": "Platform Engineer & Cloud Ops Engineer",
-     "location": "Hyderabad, //TS, India (Remote)",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-12-13 04:56:17",
-     "url": "https://jobs.smartrecruiters.com/Sutherland/744000152885943",
-     "source": "smartrecruiters",
-     "score": 55.0,
-     "category": "form_rejected",
-     "why": "The form refused the submission because a required field was still empty.",
-     "blocking": [],
-     "company_later_succeeded": false
-    },
-    {
-     "company": "Informa Group Plc.",
-     "title": "Full Stack Engineer",
-     "location": "Bengaluru, Karnataka, India",
-     "status": "FAILED_VALIDATION",
-     "applied_at": "2026-12-13 04:50:47",
-     "url": "https://jobs.smartrecruiters.com/InformaGroupPlc/744000163624259",
      "source": "smartrecruiters",
      "score": 55.0,
      "category": "form_rejected",

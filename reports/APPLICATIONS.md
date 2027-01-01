@@ -1,10 +1,10 @@
 # AI Job Application Report
 
-**Report updated (UTC):** 2027-01-01 01:12:24
-**History covered (UTC):** 2026-11-19 11:01:21 -> 2026-12-31 23:16:26
+**Report updated (UTC):** 2027-01-01 02:13:31
+**History covered (UTC):** 2026-11-19 11:01:21 -> 2027-01-01 01:47:06
 **Companies applied to (all candidates):** 530
 **Applications submitted (page-confirmed):** 549
-**Total attempts logged:** 3488
+**Total attempts logged:** 3490
 
 > Only applications the job site itself confirmed are counted as done.
 > Every form value came from the candidate's own resume or their
@@ -14,7 +14,7 @@
 
 | Candidate | Companies done | Applications submitted | Total attempts | Not gone through | Dry runs |
 | --- | --- | --- | --- | --- | --- |
-| **Harshank Kanungo** | **285** | 297 | 1907 | 1593 | 10 |
+| **Harshank Kanungo** | **285** | 297 | 1909 | 1595 | 10 |
 | **Divya Kanungo** | **245** | 252 | 1581 | 1313 | 10 |
 
 ## Every company applied to - full details
@@ -556,9 +556,9 @@
 
 | Outcome | Count | Meaning |
 | --- | --- | --- |
-| [INCOMPLETE] FAILED_VALIDATION | 2018 | Form asked something we had no resume fact for - not submitted |
+| [INCOMPLETE] FAILED_VALIDATION | 2019 | Form asked something we had no resume fact for - not submitted |
 | [APPLIED] SUBMITTED | 549 | Application sent and confirmed by the company's site |
-| [CAPTCHA] CAPTCHA_BLOCKED | 497 | Form was filled but a captcha needs a human to clear it |
+| [CAPTCHA] CAPTCHA_BLOCKED | 498 | Form was filled but a captcha needs a human to clear it |
 | [ERROR] ERROR | 338 | Technical failure - not submitted |
 | [CLOSED] CLOSED | 51 | Posting was closed by the time we opened it |
 | [DRY RUN] SKIPPED | 20 | Dry run - filled but deliberately not submitted |
@@ -585,7 +585,7 @@
 | Experience | 3 year(s) |
 | Education | Bachelor's Degree Computer Science, Medi-Caps University, Indore (2024) |
 
-### Companies done: 285 (304 applications out of 1907 attempts)
+### Companies done: 285 (304 applications out of 1909 attempts)
 
 | # | Applied At (UTC) | Company | Job Title | Job Location | Source | Company Type | Match | Resume | Fields Filled | Email Used | Phone Used | Status | Apply Link |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1499,7 +1499,7 @@
 - **RepRally**: erest in RepRally! Your application was successfully submitted. We'll be reaching out soon. Powered by Privacy PolicySecurityVulnerability Disclosure
 - **Fieldguide**: cations. Overview Application Success Thank you for applying! Our team will review your information and get back to you with next steps. Powered by Privacy PolicySecurityVulnerability Disclosure
 
-### Attempts that did not go through (1603)
+### Attempts that did not go through (1605)
 
 | Attempted At (UTC) | Company | Job Title | Job Location | Outcome | What happened | Fields Filled | Unanswered Fields | Email Used | Phone Used | Job Link | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3106,6 +3106,8 @@
 | 2026-12-31 21:50:26 | LinkedIn | Software Engineer- Full stack (MSFT) | Bengaluru, KA, India | [INCOMPLETE] FAILED_VALIDATION | step 3: required questions we have no resume fact or confirmed answer for: Do you currently or have you previously worked at LinkedIn or Microsoft in any capaci | 29 | Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question), Let the company know about your interest working there (optional free-text question with no grounded answer - left blank), Description (optional free-text question with no grounded answer - left blank) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/LinkedIn3/744000167366988) | missing-LinkedIn3.png |
 | 2026-12-31 23:13:38 | Aumovio | R&D 1979: Vehicle Application Engineer | Bengaluru Urban, KA, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (Fields marked with * are required. I currently attend Cancel Save; Institution*) | 11 | Upload profile image (photo/image upload - the resume PDF does not belong here), City (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/Aumovio/744000165684399) | after-Aumovio-744000165684399.png |
 | 2026-12-31 23:16:26 | Aumovio | R&D 1979: Vehicle Application Engineer | Bengaluru Urban, KA, India | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission (Fields marked with * are required. I currently attend Cancel Save; Institution*) | 11 | Upload profile image (photo/image upload - the resume PDF does not belong here), City (could not set), Facebook (brain: no resume fact or job fact grounds this question), X (fka Twitter) (brain: no resume fact or job fact grounds this question) | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.smartrecruiters.com/Aumovio/744000165684399) | after-Aumovio-744000165684399.png |
+| 2027-01-01 01:46:32 | Thoughtworks | Consultant Developer(Full Stack) | TW Xi'an | [CAPTCHA] CAPTCHA_BLOCKED | no confirmation and a captcha challenge is showing after submit (recaptcha challenge visible (400x580)) - a human must clear it | 12 | - | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/thoughtworks/a02e4076-809c-4333-8912-e022ec3aa990/application) | after-thoughtworks-a02e4076-809c-4333-8912-e022ec3aa990.png |
+| 2027-01-01 01:47:06 | Thoughtworks | Developer Consultant (Typescript, React, NextJS, NestJS) | Singapore | [INCOMPLETE] FAILED_VALIDATION | form rejected the submission ('required field') | 12 | - | harshankkanungo259@gmail.com | +91 8109774968 | [open](https://jobs.ashbyhq.com/thoughtworks/a17fcf43-f65d-4a2f-acf2-48ba2992e3aa/application) | after-thoughtworks-a17fcf43-f65d-4a2f-acf2-48ba2992e3aa.png |
 
 ### Companies touched for this candidate
 
@@ -3148,6 +3150,7 @@
 | Endava | smartrecruiters | no | 10 | 0 | not yet |
 | Albert-Learning | smartrecruiters | no | 10 | 0 | not yet |
 | Bitgo | greenhouse | no | 9 | 0 | not yet |
+| Thoughtworks | ashby | no | 9 | 0 | not yet |
 | Rox Data Corp | ashby | no | 9 | 1 | DONE |
 | Talkiatry | ashby | no | 9 | 0 | not yet |
 | Supabase | ashby | no | 8 | 4 | DONE |
@@ -3156,7 +3159,6 @@
 | Brainwonders | smartrecruiters | no | 8 | 0 | not yet |
 | KODO | smartrecruiters | no | 8 | 0 | not yet |
 | Phantom | ashby | no | 7 | 1 | DONE |
-| Thoughtworks | ashby | no | 7 | 0 | not yet |
 | Ncontracts | ashby | no | 7 | 2 | DONE |
 | Crux | ashby | no | 7 | 0 | not yet |
 | Neural Concept | ashby | no | 7 | 2 | DONE |
