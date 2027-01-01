@@ -414,6 +414,15 @@ def cmd_apply(args) -> int:
                 blocked -= (_learn.learned_companies(cid) - stubborn)
             except Exception:
                 pass
+            try:
+                from . import selfheal as _sh
+                _q = _sh.quarantined()
+                blocked |= _q.get("companies", set())
+                _qsrcs = _q.get("sources") or set()
+                if _qsrcs:
+                    ranked = [m for m in ranked if (m.job.source or "").lower() not in _qsrcs]
+            except Exception:
+                pass
             ordered = _ordered(ranked, done_cos | blocked)
             try:
                 _scan_update(candidates={cid: {
@@ -508,6 +517,11 @@ def cmd_apply(args) -> int:
             _run_candidate(cid, ident)
 
     _finish(results, identities, stats, args)
+    try:
+        from . import selfheal as _sh
+        _sh.run_all()
+    except Exception:
+        pass
     return 0
 
 
@@ -664,6 +678,14 @@ def cmd_bda(args) -> int:
     return 0
 
 
+def cmd_selfheal(args) -> int:
+    from . import selfheal
+    report = selfheal.run_all(dry_run=bool(getattr(args, "dry_run", False)))
+    log(selfheal.summary(report))
+    return 0
+
+
+
 def build_parser() -> argparse.ArgumentParser:
     p = argparse.ArgumentParser(prog="jobbot", description="Find real AI-company jobs and apply with resume data only.")
     sub = p.add_subparsers(dest="cmd", required=True)
@@ -730,6 +752,9 @@ def build_parser() -> argparse.ArgumentParser:
     b.add_argument("--gigs-only", action="store_true", help="skip local-business search")
     b.add_argument("--limit", type=int, default=0, help="cap total leads this run (0 = no cap)")
     b.set_defaults(func=cmd_bda)
+    sh = sub.add_parser("selfheal", help="self-healing agents: auto-answer open questions, quarantine failing companies/sources, health checks")
+    sh.add_argument("--dry-run", action="store_true", help="report only, do not write anything")
+    sh.set_defaults(func=cmd_selfheal)
     return p
 
 

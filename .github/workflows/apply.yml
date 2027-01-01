@@ -72,6 +72,10 @@ jobs:
           uv run python -m jobbot.cli report --no-sheet || true
           uv run python -c "from jobbot import learn; learn.write_reports()" || true
 
+      - name: Self-heal
+        if: always() && steps.gate.outputs.go == '1'
+        run: uv run python -m jobbot.cli selfheal || true
+
       - name: Commit reports
         if: always() && steps.gate.outputs.go == '1'
         run: |
@@ -85,15 +89,10 @@ jobs:
             sleep 10
           done
 
-      # GitHub's */30 cron is best-effort and often skips hours, so each run
-      # queues its successor itself (a PAT is needed: runs started with the
-      # built-in github.token never trigger workflows). Always chained, even when
-      # paused: a paused run just idles and resumes within a minute of Start.
-      - name: Chain next run
+      # Runs started with the built-in github.token cannot trigger workflows, so
+      # chaining used to need a PAT secret - and a stale PAT failed the run (email
+      # spam). The */5 schedule cron + the jobbot-cloud concurrency group already
+      # queue the next run with no token at all. Nothing to do here.
+      - name: Next run (cron, no token)
         if: always() && steps.gate.outputs.go == '1'
-        continue-on-error: true  # a bad chain token must not email a failed run; cron still fires
-        env:
-          GH_TOKEN: ${{ secrets.JOBBOT_GH_PAT }}
-        run: |
-          if [ -z "$GH_TOKEN" ]; then echo "no JOBBOT_GH_PAT secret -> rely on cron"; exit 0; fi
-          gh workflow run apply.yml -R "$JOBBOT_REPO" -f minutes=300 && echo "next run queued" || echo "chain skipped: token rejected -> rely on cron"
+        run: echo "next run comes from the */5 cron schedule (no token needed)"

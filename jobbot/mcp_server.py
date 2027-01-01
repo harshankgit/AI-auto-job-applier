@@ -33,7 +33,7 @@ STOP_FILES = ("STOP", "STOP-harshank", "STOP-divya")
 CANDIDATES = ("harshank", "divya")
 BOT_CMD = [
     "-u", "-m", "jobbot.cli", "apply", "--candidate", "both", "--continuous", "--workers", "2",
-    "--india-remote-only", "--min-score", "50", "--min-score-floor", "40",
+    "--min-score", "45", "--min-score-floor", "40",
     "--skip-ats", "greenhouse,lever",
 ]
 STATUSES = ("SUBMITTED", "ALREADY_APPLIED", "FAILED_VALIDATION", "CAPTCHA_BLOCKED",
